@@ -470,6 +470,12 @@ Illā Tanşurūhu Faqad Naşarahu Allāhu 'Idh 'Akhrajahu Al-Ladhīna Kafarū Th
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+إلا تنصروه فقدۡ نصره ٱلله إذۡ أخۡرجه ٱلذين كفروا ثاني ٱثۡنيۡن إذۡ هما في ٱلۡغار إذۡ يقول لصٰحبه لا تحۡزنۡ إن ٱلله معناۖ فأنزل ٱلله سكينته عليۡه وأيده بجنودٖ لمۡ تروۡها وجعل كلمة ٱلذين كفروا ٱلسفۡلىٰۗ وكلمة ٱلله هي ٱلۡعلۡياۗ وٱلله عزيز حكيم
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

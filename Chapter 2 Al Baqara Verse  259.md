@@ -470,6 +470,12 @@ Aw Kālladhī Marra 'Alá Qaryatin Wa Hiya Khāwiyatun 'Alá 'Urūshihā Qāla '
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+أوۡ كٱلذي مر علىٰ قرۡيةٖ وهي خاوية علىٰ عروشها قال أنىٰ يحۡي هٰذه ٱلله بعۡد موۡتهاۖ فأماته ٱلله مائة عامٖ ثم بعثهۖ قال كمۡ لبثۡتۖ قال لبثۡت يوۡما أوۡ بعۡض يوۡمٖۖ قال بل لبثۡت مائة عامٖ فٱنظرۡ إلىٰ طعامك وشرابك لمۡ يتسنهۡۖ وٱنظرۡ إلىٰ حمارك ولنجۡعلك ءاية للناسۖ وٱنظرۡ إلى ٱلۡعظام كيۡف ننشزها ثم نكۡسوها لحۡماۚ فلما تبين له قال أعۡلم أن ٱلله علىٰ كل شيۡءٖ قديرٞ (خاوية: متهدمة, عروشها: سقوفها, أنى: كيف؟ يتسنه: يتغير, ننشزها: نرفعها، ونصل بعضها ببعض)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

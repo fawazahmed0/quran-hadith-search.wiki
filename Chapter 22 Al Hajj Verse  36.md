@@ -470,6 +470,12 @@ Wa Al-Budna Ja'alnāhā Lakum Min Sha'ā'iri Allāhi Lakum Fīhā Khayrun Fādhk
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وٱلۡبدۡن جعلۡنٰها لكم من شعـٰٓئر ٱلله لكمۡ فيها خيۡرٞۖ فٱذۡكروا ٱسۡم ٱلله عليۡها صوآفۖ فإذا وجبتۡ جنوبها فكلوا منۡها وأطۡعموا ٱلۡقانع وٱلۡمعۡترۚ كذٰلك سخرۡنٰها لكمۡ لعلكمۡ تشۡكرون (شعائر الله: أعلام دينه, صواف: قائمات؛ قد صفت ثلاث من قوائمها، وقيدت الرابعة, وجبت: سقطت على الأرض بعد النحر, القانع: الفقير الذي لم يسأل تعففا, والمعتر: الذي يسأل لحاجته)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

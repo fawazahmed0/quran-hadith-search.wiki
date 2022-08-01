@@ -470,6 +470,12 @@ Shahru Ramađāna Al-Ladhī 'Unzila Fīhi Al-Qur'ānu Hudáan Lilnnāsi Wa Bayyi
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+شهۡر رمضان ٱلذيٓ أنزل فيه ٱلۡقرۡءان هدى للناس وبينٰتٖ من ٱلۡهدىٰ وٱلۡفرۡقانۚ فمن شهد منكم ٱلشهۡر فلۡيصمۡهۖ ومن كان مريضا أوۡ علىٰ سفرٖ فعدةٞ منۡ أيام أخرۗ يريد ٱلله بكم ٱلۡيسۡر ولا يريد بكم ٱلۡعسۡر ولتكۡملوا ٱلۡعدة ولتكبروا ٱلله علىٰ ما هدىٰكمۡ ولعلكمۡ تشۡكرون
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

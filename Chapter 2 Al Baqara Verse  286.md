@@ -470,6 +470,12 @@ Lā Yukallifu Allāhu Nafsāan 'Illā Wus'ahā Lahā Mā Kasabat Wa 'Alayhā Mā
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+لا يكلف ٱلله نفۡسا إلا وسۡعهاۚ لها ما كسبتۡ وعليۡها ما ٱكۡتسبتۡۗ ربنا لا تؤاخذۡنآ إن نسينآ أوۡ أخۡطأۡناۚ ربنا ولا تحۡملۡ عليۡنآ إصۡرا كما حملۡته على ٱلذين من قبۡلناۚ ربنا ولا تحملۡنا ما لا طاقة لنا بهۖ وٱعۡف عنا وٱغۡفرۡ لنا وٱرۡحمۡنآۚ أنت موۡلىٰنا فٱنصرۡنا على ٱلۡقوۡم ٱلۡكٰفرين (إصرا: مشقة وثقلا)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

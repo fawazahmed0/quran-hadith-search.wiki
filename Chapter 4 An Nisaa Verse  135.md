@@ -470,6 +470,12 @@ Yā 'Ayyuhā Al-Ladhīna 'Āmanū Kūnū Qawwāmīna Bil-Qisţi Shuhadā'a Lill�
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+۞يـٰٓأيها ٱلذين ءامنوا كونوا قوـٰمين بٱلۡقسۡط شهدآء لله ولوۡ علىٰٓ أنفسكمۡ أو ٱلۡوٰلديۡن وٱلۡأقۡربينۚ إن يكنۡ غنيا أوۡ فقيرا فٱلله أوۡلىٰ بهماۖ فلا تتبعوا ٱلۡهوىٰٓ أن تعۡدلواۚ وإن تلۡوٓا أوۡ تعۡرضوا فإن ٱلله كان بما تعۡملون خبيرا (قوامين: قائمين, بالقسط: بالعدل, تلووا: تحرفوا الشهادة بألسنتكم, تعرضوا: تتركوا الشهادة)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

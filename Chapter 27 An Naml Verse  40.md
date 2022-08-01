@@ -470,6 +470,12 @@ Qāla Al-Ladhī 'Indahu 'Ilmun Mina Al-Kitābi 'Anā 'Ātīka Bihi Qabla 'An Yar
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+قال ٱلذي عنده علۡمٞ من ٱلۡكتٰب أنا ءاتيك به قبۡل أن يرۡتد إليۡك طرۡفكۚ فلما رءاه مسۡتقرا عنده قال هٰذا من فضۡل ربي ليبۡلونيٓ ءأشۡكر أمۡ أكۡفرۖ ومن شكر فإنما يشۡكر لنفۡسهۖ ومن كفر فإن ربي غنيٞ كريمٞ (يرتد إليك طرفك: قبل ارتداد أجفانك إذا نظرت إلى شيء, مستقرا عنده: حاضرا لديه ثابتا عنده)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

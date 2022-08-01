@@ -470,6 +470,12 @@ Wa Naza'nā Mā Fī Şudūrihim Min Ghillin Tajrī Min Taĥtihimu Al-'Anhāru Wa
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ونزعۡنا ما في صدورهم منۡ غلٖ تجۡري من تحۡتهم ٱلۡأنۡهٰرۖ وقالوا ٱلۡحمۡد لله ٱلذي هدىٰنا لهٰذا وما كنا لنهۡتدي لوۡلآ أنۡ هدىٰنا ٱللهۖ لقدۡ جآءتۡ رسل ربنا بٱلۡحقۖ ونودوٓا أن تلۡكم ٱلۡجنة أورثۡتموها بما كنتمۡ تعۡملون
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

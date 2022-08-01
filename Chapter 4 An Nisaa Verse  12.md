@@ -470,6 +470,12 @@ Wa Lakum Nişfu Mā Taraka 'Azwājukum 'In Lam Yakun Lahunna Waladun Fa'in Kāna
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+۞ولكمۡ نصۡف ما ترك أزۡوٰجكمۡ إن لمۡ يكن لهن ولدٞۚ فإن كان لهن ولدٞ فلكم ٱلربع مما تركۡنۚ منۢ بعۡد وصيةٖ يوصين بهآ أوۡ ديۡنٖۚ ولهن ٱلربع مما تركۡتمۡ إن لمۡ يكن لكمۡ ولدٞۚ فإن كان لكمۡ ولدٞ فلهن ٱلثمن مما تركۡتمۚ منۢ بعۡد وصيةٖ توصون بهآ أوۡ ديۡنٖۗ وإن كان رجلٞ يورث كلٰلة أو ٱمۡرأةٞ ولهٓ أخ أوۡ أخۡتٞ فلكل وٰحدٖ منۡهما ٱلسدسۚ فإن كانوٓا أكۡثر من ذٰلك فهمۡ شركآء في ٱلثلثۚ منۢ بعۡد وصيةٖ يوصىٰ بهآ أوۡ ديۡن غيۡر مضآرٖۚ وصية من ٱللهۗ وٱلله عليم حليمٞ (ولد: ابن، أو بنت, كلالة: من ليس له ولد، ولا والد)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

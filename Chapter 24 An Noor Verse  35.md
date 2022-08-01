@@ -470,6 +470,12 @@ Allāhu Nūru As-Samāwāti Wa Al-'Arđi Mathalu Nūrihi Kamishkāatin Fīhā Mi
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+۞ٱلله نور ٱلسمٰوٰت وٱلۡأرۡضۚ مثل نوره كمشۡكوٰةٖ فيها مصۡباحۖ ٱلۡمصۡباح في زجاجةۖ ٱلزجاجة كأنها كوۡكبٞ دريٞ يوقد من شجرةٖ مبٰركةٖ زيۡتونةٖ لا شرۡقيةٖ ولا غرۡبيةٖ يكاد زيۡتها يضيٓء ولوۡ لمۡ تمۡسسۡه نارٞۚ نور علىٰ نورٖۚ يهۡدي ٱلله لنوره من يشآءۚ ويضۡرب ٱلله ٱلۡأمۡثٰل للناسۗ وٱلله بكل شيۡء عليمٞ (نور السموات والأرض: أي: هو نور، وكتابه نور، وبه استنارت السموات والأرض، يدبر الأمر فيهما، ويهدي أهلهما, كمشكاة: هي: الكوة في الحائط غير النافذة, دري: مضيء)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

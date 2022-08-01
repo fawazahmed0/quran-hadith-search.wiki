@@ -470,6 +470,12 @@ Mā Kāna Allāhu Liyadhara Al-Mu'uminīna 'Alá Mā 'Antum 'Alayhi Ĥattá Yam�
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ما كان ٱلله ليذر ٱلۡمؤۡمنين علىٰ مآ أنتمۡ عليۡه حتىٰ يميز ٱلۡخبيث من ٱلطيبۗ وما كان ٱلله ليطۡلعكمۡ على ٱلۡغيۡب ولٰكن ٱلله يجۡتبي من رسله من يشآءۖ فـٔامنوا بٱلله ورسلهۚ وإن تؤۡمنوا وتتقوا فلكمۡ أجۡر عظيمٞ (يجتبي: يصطفي)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

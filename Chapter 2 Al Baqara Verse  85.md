@@ -470,6 +470,12 @@ Thumma 'Antum Hā'uulā' Taqtulūna 'Anfusakum Wa Tukhrijūna Farīqāan Minkum 
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ثم أنتمۡ هـٰٓؤلآء تقۡتلون أنفسكمۡ وتخۡرجون فريقا منكم من ديٰرهمۡ تظٰهرون عليۡهم بٱلۡإثۡم وٱلۡعدۡوٰن وإن يأۡتوكمۡ أسٰرىٰ تفٰدوهمۡ وهو محرم عليۡكمۡ إخۡراجهمۡۚ أفتؤۡمنون ببعۡض ٱلۡكتٰب وتكۡفرون ببعۡضٖۚ فما جزآء من يفۡعل ذٰلك منكمۡ إلا خزۡيٞ في ٱلۡحيوٰة ٱلدنۡياۖ ويوۡم ٱلۡقيٰمة يردون إلىٰٓ أشد ٱلۡعذابۗ وما ٱلله بغٰفل عما تعۡملون (تفادوهم: تسعوا في تحريرهم من الأسر, خزي: ذل، وفضيحة)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

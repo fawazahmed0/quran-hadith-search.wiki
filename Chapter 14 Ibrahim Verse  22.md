@@ -470,6 +470,12 @@ Wa Qāla Ash-Shayţānu Lammā Quđiya Al-'Amru 'Inna Allāha Wa'adakum Wa'da Al
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وقال ٱلشيۡطٰن لما قضي ٱلۡأمۡر إن ٱلله وعدكمۡ وعۡد ٱلۡحق ووعدتكمۡ فأخۡلفۡتكمۡۖ وما كان لي عليۡكم من سلۡطٰن إلآ أن دعوۡتكمۡ فٱسۡتجبۡتمۡ ليۖ فلا تلوموني ولوموٓا أنفسكمۖ مآ أنا بمصۡرخكمۡ ومآ أنتم بمصۡرخي إني كفرۡت بمآ أشۡركۡتمون من قبۡلۗ إن ٱلظـٰلمين لهمۡ عذاب أليمٞ (سلطان: حجة وقوة أقهركم بها على اتباعي, بمصرخكم: بمغيثكم, كفرت: تبرات)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

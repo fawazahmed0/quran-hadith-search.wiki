@@ -470,6 +470,12 @@ Qul Ta'ālaw 'Atlu Mā Ĥarrama Rabbukum 'Alaykum 'Allā Tushrikū Bihi Shay'āa
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+۞قلۡ تعالوۡا أتۡل ما حرم ربكمۡ عليۡكمۡۖ ألا تشۡركوا به شيۡـٔاۖ وبٱلۡوٰلديۡن إحۡسٰناۖ ولا تقۡتلوٓا أوۡلٰدكم منۡ إمۡلٰقٖ نحۡن نرۡزقكمۡ وإياهمۡۖ ولا تقۡربوا ٱلۡفوٰحش ما ظهر منۡها وما بطنۖ ولا تقۡتلوا ٱلنفۡس ٱلتي حرم ٱلله إلا بٱلۡحقۚ ذٰلكمۡ وصىٰكم به لعلكمۡ تعۡقلون (أتل: أقرا, إملاق: فقر)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

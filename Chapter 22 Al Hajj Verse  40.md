@@ -470,6 +470,12 @@ Al-Ladhīna 'Ukhrijū Min Diyārihim Bighayri Ĥaqqin 'Illā 'An Yaqūlū Rabbun
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ٱلذين أخۡرجوا من ديٰرهم بغيۡر حق إلآ أن يقولوا ربنا ٱللهۗ ولوۡلا دفۡع ٱلله ٱلناس بعۡضهم ببعۡضٖ لهدمتۡ صوٰمع وبيعٞ وصلوٰتٞ ومسٰجد يذۡكر فيها ٱسۡم ٱلله كثيراۗ ولينصرن ٱلله من ينصرهٓۚ إن ٱلله لقوي عزيز (صوامع: معابد رهبان النصارى, وبيع: كنائس النصارى, وصلوات: معابد اليهود, ومساجد: معابد المسلمين)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

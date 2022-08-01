@@ -470,6 +470,12 @@ Wa Laqad Şadaqakumu Allāhu Wa'dahu 'Idh Taĥussūnahum Bi'idhnihi Ĥattá 'Idh
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ولقدۡ صدقكم ٱلله وعۡدهٓ إذۡ تحسونهم بإذۡنهۖ حتىٰٓ إذا فشلۡتمۡ وتنٰزعۡتمۡ في ٱلۡأمۡر وعصيۡتم منۢ بعۡد مآ أرىٰكم ما تحبونۚ منكم من يريد ٱلدنۡيا ومنكم من يريد ٱلۡأٓخرةۚ ثم صرفكمۡ عنۡهمۡ ليبۡتليكمۡۖ ولقدۡ عفا عنكمۡۗ وٱلله ذو فضۡل على ٱلۡمؤۡمنين (تحسونهم: تقتلونهم, فشلتم: جبنتم، وضعفتم عن القتال)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

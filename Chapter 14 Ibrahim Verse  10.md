@@ -470,6 +470,12 @@ Qālat Rusuluhum 'Afī Allāhi Shakkun Fāţiri As-Samāwāti Wa Al-'Arđi Yad'�
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+۞قالتۡ رسلهمۡ أفي ٱلله شكٞ فاطر ٱلسمٰوٰت وٱلۡأرۡضۖ يدۡعوكمۡ ليغۡفر لكم من ذنوبكمۡ ويؤخركمۡ إلىٰٓ أجلٖ مسمىۚ قالوٓا إنۡ أنتمۡ إلا بشرٞ مثۡلنا تريدون أن تصدونا عما كان يعۡبد ءابآؤنا فأۡتونا بسلۡطٰنٖ مبينٖ (فاطر: منشئ ومبدع, بسلطان: بحجة، ودليل)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

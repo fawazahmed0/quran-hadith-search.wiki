@@ -470,6 +470,12 @@ Yas'aluka 'Ahlu Al-Kitābi 'An Tunazzila 'Alayhim Kitābāan Mina As-Samā'i Faq
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+يسۡـٔلك أهۡل ٱلۡكتٰب أن تنزل عليۡهمۡ كتٰبا من ٱلسمآءۚ فقدۡ سألوا موسىٰٓ أكۡبر من ذٰلك فقالوٓا أرنا ٱلله جهۡرة فأخذتۡهم ٱلصـٰعقة بظلۡمهمۡۚ ثم ٱتخذوا ٱلۡعجۡل منۢ بعۡد ما جآءتۡهم ٱلۡبينٰت فعفوۡنا عن ذٰلكۚ وءاتيۡنا موسىٰ سلۡطٰنا مبينا
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

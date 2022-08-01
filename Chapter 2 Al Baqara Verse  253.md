@@ -470,6 +470,12 @@ Tilka Ar-Rusulu Fađđalnā Ba'đahum 'Alá Ba'đin Minhum Man Kallama Allāhu W
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+۞تلۡك ٱلرسل فضلۡنا بعۡضهمۡ علىٰ بعۡضٖۘ منۡهم من كلم ٱللهۖ ورفع بعۡضهمۡ درجٰتٖۚ وءاتيۡنا عيسى ٱبۡن مرۡيم ٱلۡبينٰت وأيدۡنٰه بروح ٱلۡقدسۗ ولوۡ شآء ٱلله ما ٱقۡتتل ٱلذين منۢ بعۡدهم منۢ بعۡد ما جآءتۡهم ٱلۡبينٰت ولٰكن ٱخۡتلفوا فمنۡهم منۡ ءامن ومنۡهم من كفرۚ ولوۡ شآء ٱلله ما ٱقۡتتلوا ولٰكن ٱلله يفۡعل ما يريد (وأيدناه: قويناه, بروح القدس: جبريل - عليه السلام)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

@@ -470,6 +470,12 @@ Wa Mina Al-'Ibili Athnayni Wa Mina Al-Baqari Athnayni Qul 'Āldhakarayni Ĥarram
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ومن ٱلۡإبل ٱثۡنيۡن ومن ٱلۡبقر ٱثۡنيۡنۗ قلۡ ءآلذكريۡن حرم أم ٱلۡأنثييۡن أما ٱشۡتملتۡ عليۡه أرۡحام ٱلۡأنثييۡنۖ أمۡ كنتمۡ شهدآء إذۡ وصىٰكم ٱلله بهٰذاۚ فمنۡ أظۡلم ممن ٱفۡترىٰ على ٱلله كذبا ليضل ٱلناس بغيۡر علۡمۚ إن ٱلله لا يهۡدي ٱلۡقوۡم ٱلظـٰلمين (شهداء: شهودا حاضرين, وصاكم: أمركم)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

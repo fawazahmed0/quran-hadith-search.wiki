@@ -470,6 +470,12 @@ Wa 'Idh Taqūlu Lilladhī 'An'ama Allāhu 'Alayhi Wa 'An'amta 'Alayhi 'Amsik 'Al
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وإذۡ تقول للذيٓ أنۡعم ٱلله عليۡه وأنۡعمۡت عليۡه أمۡسكۡ عليۡك زوۡجك وٱتق ٱلله وتخۡفي في نفۡسك ما ٱلله مبۡديه وتخۡشى ٱلناس وٱلله أحق أن تخۡشىٰهۖ فلما قضىٰ زيۡدٞ منۡها وطرا زوجۡنٰكها لكيۡ لا يكون على ٱلۡمؤۡمنين حرجٞ فيٓ أزۡوٰج أدۡعيآئهمۡ إذا قضوۡا منۡهن وطراۚ وكان أمۡر ٱلله مفۡعولا (أنعم الله عليه: بالإسلام, وأنعمت عليه: بالعتق، وهو زيد بن حارثة - رضي الله عنه -, وتخفي في نفسك: هو: ما أوحاه الله إليك من طلاق زيد لامرأته، وزواجك منها, مبديه: مظهره, وتخشى الناس: تخاف من المنافقين أن يقولوا: تزوج محمد امرأة متبناه, قضى زيد منها وطرا: طلقها, حرج: إثم, أدعيائهم: من كانوا يتبنونهم, وطرا: حاجة)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

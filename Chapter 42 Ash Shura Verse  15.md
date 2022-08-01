@@ -470,6 +470,12 @@ Falidhalika Fād'u Wa Astaqim Kamā 'Umirta Wa Lā Tattabi' 'Ahwā'ahum Wa Qul '
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+فلذٰلك فٱدۡعۖ وٱسۡتقمۡ كمآ أمرۡتۖ ولا تتبعۡ أهۡوآءهمۡۖ وقلۡ ءامنت بمآ أنزل ٱلله من كتٰبٖۖ وأمرۡت لأعۡدل بيۡنكمۖ ٱلله ربنا وربكمۡۖ لنآ أعۡمٰلنا ولكمۡ أعۡمٰلكمۡۖ لا حجة بيۡننا وبيۡنكمۖ ٱلله يجۡمع بيۡنناۖ وإليۡه ٱلۡمصير (فلذلك فادع: قم بالدعوة إلى ذلك الدين, لا حجة بيننا وبينكم: لا جدال بيننا وبينكم؛ بعدما تبين الحق, المصير: المرجع)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

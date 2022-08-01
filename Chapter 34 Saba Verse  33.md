@@ -470,6 +470,12 @@ Wa Qāla Al-Ladhīna Astuđ'ifū Lilladhīna Astakbarū Bal Makru Al-Layli Wa An
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وقال ٱلذين ٱسۡتضۡعفوا للذين ٱسۡتكۡبروا بلۡ مكۡر ٱليۡل وٱلنهار إذۡ تأۡمروننآ أن نكۡفر بٱلله ونجۡعل لهٓ أنداداۚ وأسروا ٱلندامة لما رأوا ٱلۡعذابۚ وجعلۡنا ٱلۡأغۡلٰل فيٓ أعۡناق ٱلذين كفرواۖ هلۡ يجۡزوۡن إلا ما كانوا يعۡملون (بل مكر الليل والنهار: بل تدبير الشر لنا بالليل والنهار هو الذي أهلكنا, الندامة: التحسر)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

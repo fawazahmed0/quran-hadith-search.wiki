@@ -470,6 +470,12 @@ Yastaftūnaka Quli Allāhu Yuftīkum Fī Al-Kalālati 'Ini Amru'uun Halaka Laysa
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+يسۡتفۡتونك قل ٱلله يفۡتيكمۡ في ٱلۡكلٰلةۚ إن ٱمۡرؤا هلك ليۡس له ولدٞ ولهٓ أخۡتٞ فلها نصۡف ما تركۚ وهو يرثهآ إن لمۡ يكن لها ولدٞۚ فإن كانتا ٱثۡنتيۡن فلهما ٱلثلثان مما تركۚ وإن كانوٓا إخۡوة رجالا ونسآء فللذكر مثۡل حظ ٱلۡأنثييۡنۗ يبين ٱلله لكمۡ أن تضلواۗ وٱلله بكل شيۡء عليمۢ (الكلالة: من مات وليس له ولد، ولا والد, وله أخت: أي: أخت شقيقة، أو لأب)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

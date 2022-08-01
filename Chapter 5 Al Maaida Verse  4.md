@@ -470,6 +470,12 @@ Yas'alūnaka Mādhā 'Uĥilla Lahum Qul 'Uĥilla Lakumu Aţ-Ţayyibātu Wa Mā '
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+يسۡـٔلونك ماذآ أحل لهمۡۖ قلۡ أحل لكم ٱلطيبٰت وما علمۡتم من ٱلۡجوارح مكلبين تعلمونهن مما علمكم ٱللهۖ فكلوا ممآ أمۡسكۡن عليۡكمۡ وٱذۡكروا ٱسۡم ٱلله عليۡهۖ وٱتقوا ٱللهۚ إن ٱلله سريع ٱلۡحساب (الجوارح: ذوات الأنياب والمخالب؛ كالكلاب والصقور, مكلبين: معلمين لها الصيد)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

@@ -470,6 +470,12 @@ Wa Lā Tankiĥū Al-Mushrikāti Ĥattá Yu'uminna Wa La'amatun Mu'uminatun Khayr
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ولا تنكحوا ٱلۡمشۡركٰت حتىٰ يؤۡمنۚ ولأمةٞ مؤۡمنة خيۡرٞ من مشۡركةٖ ولوۡ أعۡجبتۡكمۡۗ ولا تنكحوا ٱلۡمشۡركين حتىٰ يؤۡمنواۚ ولعبۡدٞ مؤۡمن خيۡرٞ من مشۡركٖ ولوۡ أعۡجبكمۡۗ أولـٰٓئك يدۡعون إلى ٱلنارۖ وٱلله يدۡعوٓا إلى ٱلۡجنة وٱلۡمغۡفرة بإذۡنهۖ ويبين ءايٰته للناس لعلهمۡ يتذكرون
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

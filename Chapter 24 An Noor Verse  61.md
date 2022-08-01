@@ -470,6 +470,12 @@ Laysa 'Alá Al-'A'má Ĥarajun Wa Lā 'Alá Al-'A'raji Ĥarajun Wa Lā 'Alá Al-
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ليۡس على ٱلۡأعۡمىٰ حرجٞ ولا على ٱلۡأعۡرج حرجٞ ولا على ٱلۡمريض حرجٞ ولا علىٰٓ أنفسكمۡ أن تأۡكلوا منۢ بيوتكمۡ أوۡ بيوت ءابآئكمۡ أوۡ بيوت أمهٰتكمۡ أوۡ بيوت إخۡوٰنكمۡ أوۡ بيوت أخوٰتكمۡ أوۡ بيوت أعۡمٰمكمۡ أوۡ بيوت عمـٰتكمۡ أوۡ بيوت أخۡوٰلكمۡ أوۡ بيوت خٰلٰتكمۡ أوۡ ما ملكۡتم مفاتحهٓ أوۡ صديقكمۡۚ ليۡس عليۡكمۡ جناح أن تأۡكلوا جميعا أوۡ أشۡتاتاۚ فإذا دخلۡتم بيوتا فسلموا علىٰٓ أنفسكمۡ تحية منۡ عند ٱلله مبٰركة طيبةۚ كذٰلك يبين ٱلله لكم ٱلۡأٓيٰت لعلكمۡ تعۡقلون (ما ملكتم مفاتحه: البيوت التي وكلتم بحفظها في غيبة أصحابها, أشتاتا: متفرقين)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

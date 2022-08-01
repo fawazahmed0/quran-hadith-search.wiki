@@ -470,6 +470,12 @@ Yā 'Ayyuhā Al-Ladhīna 'Āmanū Lā Tattakhidhū 'Adūwī Wa 'Adūwakum 'Awliy
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+يـٰٓأيها ٱلذين ءامنوا لا تتخذوا عدوي وعدوكمۡ أوۡليآء تلۡقون إليۡهم بٱلۡمودة وقدۡ كفروا بما جآءكم من ٱلۡحق يخۡرجون ٱلرسول وإياكمۡ أن تؤۡمنوا بٱلله ربكمۡ إن كنتمۡ خرجۡتمۡ جهٰدا في سبيلي وٱبۡتغآء مرۡضاتيۚ تسرون إليۡهم بٱلۡمودة وأنا أعۡلم بمآ أخۡفيۡتمۡ ومآ أعۡلنتمۡۚ ومن يفۡعلۡه منكمۡ فقدۡ ضل سوآء ٱلسبيل (أولياء: خلصاء وأحباء, تلقون: تفضون, أن تؤمنوا: لأجل إيمانكم, ضل سواء السبيل: أخطأ طريق الهدى)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

@@ -470,6 +470,12 @@ Inna 'Iddata Ash-Shuhūri 'Inda Allāhi Athnā 'Ashara Shahrāan Fī Kitābi All
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+إن عدة ٱلشهور عند ٱلله ٱثۡنا عشر شهۡرا في كتٰب ٱلله يوۡم خلق ٱلسمٰوٰت وٱلۡأرۡض منۡهآ أرۡبعة حرمٞۚ ذٰلك ٱلدين ٱلۡقيمۚ فلا تظۡلموا فيهن أنفسكمۡۚ وقٰتلوا ٱلۡمشۡركين كآفة كما يقٰتلونكمۡ كآفةۚ وٱعۡلموٓا أن ٱلله مع ٱلۡمتقين (كتاب الله: اللوح المحفوظ, أربعة حرم: حرم الله فيها القتال، وهي: ذو القعدة، وذو الحجة، والمحرم، ورجب)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

@@ -470,6 +470,12 @@ Inna Al-Muslimīna Wa Al-Muslimāti Wa Al-Mu'uminīna Wa Al-Mu'umināti Wa Al-Q�
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+إن ٱلۡمسۡلمين وٱلۡمسۡلمٰت وٱلۡمؤۡمنين وٱلۡمؤۡمنٰت وٱلۡقٰنتين وٱلۡقٰنتٰت وٱلصـٰدقين وٱلصـٰدقٰت وٱلصـٰبرين وٱلصـٰبرٰت وٱلۡخٰشعين وٱلۡخٰشعٰت وٱلۡمتصدقين وٱلۡمتصدقٰت وٱلصـٰٓئمين وٱلصـٰٓئمٰت وٱلۡحٰفظين فروجهمۡ وٱلۡحٰفظٰت وٱلذـٰكرين ٱلله كثيرا وٱلذـٰكرٰت أعد ٱلله لهم مغۡفرة وأجۡرا عظيما (والقانتين: المطيعين، الخاضعين لله, والخاشعين: الخائفين من الله، المتواضعين, والحافظين فروجهم: أي: عن الزنى، ومقدماته، وعن كشف العورة ومسها لمن لا يحل لهم)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

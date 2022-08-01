@@ -470,6 +470,12 @@ Inna Al-Ladhīna 'Āmanū Wa Hājarū Wa Jāhadū Bi'amwālihim Wa 'Anfusihim F�
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+إن ٱلذين ءامنوا وهاجروا وجٰهدوا بأمۡوٰلهمۡ وأنفسهمۡ في سبيل ٱلله وٱلذين ءاووا ونصروٓا أولـٰٓئك بعۡضهمۡ أوۡليآء بعۡضٖۚ وٱلذين ءامنوا ولمۡ يهاجروا ما لكم من ولٰيتهم من شيۡء حتىٰ يهاجرواۚ وإن ٱسۡتنصروكمۡ في ٱلدين فعليۡكم ٱلنصۡر إلا علىٰ قوۡمۭ بيۡنكمۡ وبيۡنهم ميثٰقٞۗ وٱلله بما تعۡملون بصيرٞ (آووا: أنزلوا المهاجرين في دورهم)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

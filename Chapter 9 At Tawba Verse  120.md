@@ -470,6 +470,12 @@ Mā Kāna Li'hli Al-Madīnati Wa Man Ĥawlahum Mina Al-'A'rābi 'An Yatakhallaf�
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ما كان لأهۡل ٱلۡمدينة ومنۡ حوۡلهم من ٱلۡأعۡراب أن يتخلفوا عن رسول ٱلله ولا يرۡغبوا بأنفسهمۡ عن نفۡسهۚ ذٰلك بأنهمۡ لا يصيبهمۡ ظمأٞ ولا نصبٞ ولا مخۡمصةٞ في سبيل ٱلله ولا يطـٔون موۡطئا يغيظ ٱلۡكفار ولا ينالون منۡ عدوٖ نيۡلا إلا كتب لهم به عملٞ صٰلحۚ إن ٱلله لا يضيع أجۡر ٱلۡمحۡسنين (ولا يرغبوا بأنفسهم عن نفسه: بأن لا يرضوا بالراحة لأنفسهم مع تعبه - صلى الله عليه وسلم -, نصب: تعب, مخمصة: مجاعة, يغيظ: يغضب، ويغم, نيلا: قتلا، أو هزيمة، أو أذى)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

@@ -470,6 +470,12 @@ Wa Yastaftūnaka Fī An-Nisā' Quli Allāhu Yuftīkum Fīhinna Wa Mā Yutlá 'Al
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ويسۡتفۡتونك في ٱلنسآءۖ قل ٱلله يفۡتيكمۡ فيهن وما يتۡلىٰ عليۡكمۡ في ٱلۡكتٰب في يتٰمى ٱلنسآء ٱلـٰتي لا تؤۡتونهن ما كتب لهن وترۡغبون أن تنكحوهن وٱلۡمسۡتضۡعفين من ٱلۡولۡدٰن وأن تقوموا للۡيتٰمىٰ بٱلۡقسۡطۚ وما تفۡعلوا منۡ خيۡرٖ فإن ٱلله كان به عليما (بالقسط: بالعدل)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

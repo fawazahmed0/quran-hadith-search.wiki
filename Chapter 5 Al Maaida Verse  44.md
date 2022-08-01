@@ -470,6 +470,12 @@ Innā 'Anzalnā At-Tawrāata Fīhā Hudáan Wa Nūrun Yaĥkumu Bihā An-Nabīyū
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+إنآ أنزلۡنا ٱلتوۡرىٰة فيها هدى ونورٞۚ يحۡكم بها ٱلنبيون ٱلذين أسۡلموا للذين هادوا وٱلربـٰنيون وٱلۡأحۡبار بما ٱسۡتحۡفظوا من كتٰب ٱلله وكانوا عليۡه شهدآءۚ فلا تخۡشوا ٱلناس وٱخۡشوۡن ولا تشۡتروا بـٔايٰتي ثمنا قليلاۚ ومن لمۡ يحۡكم بمآ أنزل ٱلله فأولـٰٓئك هم ٱلۡكٰفرون (والربانيون: العباد من اليهود، الذين يربون الناس بشرع الله, والأحبار: علماء اليهود)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

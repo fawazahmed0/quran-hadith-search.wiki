@@ -470,6 +470,12 @@ Yā 'Ayyuhā Al-Ladhīna 'Āmanū 'Idhā Đarabtum Fī Sabīli Allāhi Fatabayya
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+يـٰٓأيها ٱلذين ءامنوٓا إذا ضربۡتمۡ في سبيل ٱلله فتبينوا ولا تقولوا لمنۡ ألۡقىٰٓ إليۡكم ٱلسلٰم لسۡت مؤۡمنا تبۡتغون عرض ٱلۡحيوٰة ٱلدنۡيا فعند ٱلله مغانم كثيرةٞۚ كذٰلك كنتم من قبۡل فمن ٱلله عليۡكمۡ فتبينوٓاۚ إن ٱلله كان بما تعۡملون خبيرا (ضربتم: خرجتم في الأرض, عرض الحياة: متاعها الزائل، والمقصود: الغنيمة)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

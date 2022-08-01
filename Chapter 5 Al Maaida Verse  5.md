@@ -470,6 +470,12 @@ Al-Yawma 'Uĥilla Lakumu Aţ-Ţayyibātu Wa Ţa'āmu Al-Ladhīna 'Ūtū Al-Kitā
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ٱلۡيوۡم أحل لكم ٱلطيبٰتۖ وطعام ٱلذين أوتوا ٱلۡكتٰب حلٞ لكمۡ وطعامكمۡ حلٞ لهمۡۖ وٱلۡمحۡصنٰت من ٱلۡمؤۡمنٰت وٱلۡمحۡصنٰت من ٱلذين أوتوا ٱلۡكتٰب من قبۡلكمۡ إذآ ءاتيۡتموهن أجورهن محۡصنين غيۡر مسٰفحين ولا متخذيٓ أخۡدانٖۗ ومن يكۡفرۡ بٱلۡإيمٰن فقدۡ حبط عمله وهو في ٱلۡأٓخرة من ٱلۡخٰسرين (وطعام الذين أوتوا الكتاب: ذبائحهم, والمحصنات: الحرائر، العفيفات, محصنين: عفيفين, ولا متخذي أخدان: غير متخذي عشيقات)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

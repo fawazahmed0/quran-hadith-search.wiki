@@ -470,6 +470,12 @@ Yaĥlifūna Billāhi Mā Qālū Wa Laqad Qālū Kalimata Al-Kufri Wa Kafarū Ba'
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+يحۡلفون بٱلله ما قالوا ولقدۡ قالوا كلمة ٱلۡكفۡر وكفروا بعۡد إسۡلٰمهمۡ وهموا بما لمۡ ينالواۚ وما نقموٓا إلآ أنۡ أغۡنىٰهم ٱلله ورسوله من فضۡلهۚ فإن يتوبوا يك خيۡرا لهمۡۖ وإن يتولوۡا يعذبۡهم ٱلله عذابا أليما في ٱلدنۡيا وٱلۡأٓخرةۚ وما لهمۡ في ٱلۡأرۡض من وليٖ ولا نصيرٖ (نقموا: كرهوا، وعابوا)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

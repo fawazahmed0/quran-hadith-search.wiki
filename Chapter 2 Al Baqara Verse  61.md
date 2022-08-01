@@ -470,6 +470,12 @@ Wa 'Idhi Qultum Yā Mūsá Lan Naşbira 'Alá Ţa'āmin Wāĥidin Fād'u Lanā R
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وإذۡ قلۡتمۡ يٰموسىٰ لن نصۡبر علىٰ طعامٖ وٰحدٖ فٱدۡع لنا ربك يخۡرجۡ لنا مما تنۢبت ٱلۡأرۡض منۢ بقۡلها وقثآئها وفومها وعدسها وبصلهاۖ قال أتسۡتبۡدلون ٱلذي هو أدۡنىٰ بٱلذي هو خيۡرۚ ٱهۡبطوا مصۡرا فإن لكم ما سألۡتمۡۗ وضربتۡ عليۡهم ٱلذلة وٱلۡمسۡكنة وبآءو بغضبٖ من ٱللهۚ ذٰلك بأنهمۡ كانوا يكۡفرون بـٔايٰت ٱلله ويقۡتلون ٱلنبيـۧن بغيۡر ٱلۡحقۚ ذٰلك بما عصوا وكانوا يعۡتدون (بقلها: البقول والخضر كالنعناع, وقثائها: الخيار, وفومها: الحنطة، والحبوب التي تؤكل, مصرا: بلدا, والمسكنة: فقر النفس, وباؤوا: رجعوا)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

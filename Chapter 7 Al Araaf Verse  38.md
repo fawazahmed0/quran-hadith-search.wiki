@@ -470,6 +470,12 @@ Qāla Adkhulū Fī 'Umamin Qad Khalat Min Qablikum Mina Al-Jinni Wa Al-'Insi Fī
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+قال ٱدۡخلوا فيٓ أممٖ قدۡ خلتۡ من قبۡلكم من ٱلۡجن وٱلۡإنس في ٱلنارۖ كلما دخلتۡ أمةٞ لعنتۡ أخۡتهاۖ حتىٰٓ إذا ٱداركوا فيها جميعا قالتۡ أخۡرىٰهمۡ لأولىٰهمۡ ربنا هـٰٓؤلآء أضلونا فـٔاتهمۡ عذابا ضعۡفا من ٱلنارۖ قال لكلٖ ضعۡفٞ ولٰكن لا تعۡلمون (أختها: نظيرتها التي اقتدت بها, اداركوا: تلاحقوا, ضعفا: مضاعفا)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

@@ -470,6 +470,12 @@ Wa Qaţţa'nāhumu Athnatay 'Ashrata 'Asbāţāan 'Umamāan Wa 'Awĥaynā 'Ilá 
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وقطعۡنٰهم ٱثۡنتيۡ عشۡرة أسۡباطا أمماۚ وأوۡحيۡنآ إلىٰ موسىٰٓ إذ ٱسۡتسۡقىٰه قوۡمهٓ أن ٱضۡرب بعصاك ٱلۡحجرۖ فٱنۢبجستۡ منۡه ٱثۡنتا عشۡرة عيۡناۖ قدۡ علم كل أناسٖ مشۡربهمۡۚ وظللۡنا عليۡهم ٱلۡغمٰم وأنزلۡنا عليۡهم ٱلۡمن وٱلسلۡوىٰۖ كلوا من طيبٰت ما رزقۡنٰكمۡۚ وما ظلمونا ولٰكن كانوٓا أنفسهمۡ يظۡلمون (وقطعناهم: فرقناهم, أسباطا: قبيلة بعدد الأسباط، وهم أبناء يعقوب - عليه السلام - الاثنا عشر, فانبجست: فانفجرت، والانبجاس أول الانفجار, الغمام: السحاب, المن: شيئا يشبه الصمغ طعمه كالعسل, والسلوى: طائرا يشبه السمانى)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

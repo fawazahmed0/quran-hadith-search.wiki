@@ -470,6 +470,12 @@ Wa 'In Ţallaqtumūhunna Min Qabli 'An Tamassūhunna Wa Qad Farađtum Lahunna Fa
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وإن طلقۡتموهن من قبۡل أن تمسوهن وقدۡ فرضۡتمۡ لهن فريضة فنصۡف ما فرضۡتمۡ إلآ أن يعۡفون أوۡ يعۡفوا ٱلذي بيده عقۡدة ٱلنكاحۚ وأن تعۡفوٓا أقۡرب للتقۡوىٰۚ ولا تنسوا ٱلۡفضۡل بيۡنكمۡۚ إن ٱلله بما تعۡملون بصير
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

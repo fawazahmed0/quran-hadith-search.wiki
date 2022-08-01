@@ -470,6 +470,12 @@ Wa Law 'Anna Qur'ānāan Suyyirat Bihi Al-Jibālu 'Aw Quţţi'at Bihi Al-'Arđu 
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ولوۡ أن قرۡءانا سيرتۡ به ٱلۡجبال أوۡ قطعتۡ به ٱلۡأرۡض أوۡ كلم به ٱلۡموۡتىٰۗ بل لله ٱلۡأمۡر جميعاۗ أفلمۡ يايۡـٔس ٱلذين ءامنوٓا أن لوۡ يشآء ٱلله لهدى ٱلناس جميعاۗ ولا يزال ٱلذين كفروا تصيبهم بما صنعوا قارعة أوۡ تحل قريبا من دارهمۡ حتىٰ يأۡتي وعۡد ٱللهۚ إن ٱلله لا يخۡلف ٱلۡميعاد (ييأس: يعلم ويتبين, قارعة: مصيبة)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

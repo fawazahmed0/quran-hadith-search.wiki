@@ -470,6 +470,12 @@ Mina Al-Ladhīna Hādū Yuĥarrifūna Al-Kalima 'An Mawāđi'ihi Wa Yaqūlūna S
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+من ٱلذين هادوا يحرفون ٱلۡكلم عن مواضعه ويقولون سمعۡنا وعصيۡنا وٱسۡمعۡ غيۡر مسۡمعٖ ورٰعنا ليۢا بألۡسنتهمۡ وطعۡنا في ٱلدينۚ ولوۡ أنهمۡ قالوا سمعۡنا وأطعۡنا وٱسۡمعۡ وٱنظرۡنا لكان خيۡرا لهمۡ وأقۡوم ولٰكن لعنهم ٱلله بكفۡرهمۡ فلا يؤۡمنون إلا قليلا (واسمع غير مسمع: يدعون على النبي - صلى الله عليه وسلم - قائلين: اسمع منا لا سمعت! وراعنا: افهم عنا، وأفهمنا, ليا بألسنتهم: يلوون ألسنتهم بذلك، وهم يريدون الدعاء عليه بالرعونة حسب لغتهم, وأقوم: أعدل قولا)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

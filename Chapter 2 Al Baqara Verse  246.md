@@ -470,6 +470,12 @@ Alam Tara 'Ilá Al-Mala'i Min Banī 'Isrā'īla Min Ba'di Mūsá 'Idh Qālū Lin
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ألمۡ تر إلى ٱلۡملإ منۢ بنيٓ إسۡرـٰٓءيل منۢ بعۡد موسىٰٓ إذۡ قالوا لنبيٖ لهم ٱبۡعثۡ لنا ملكا نقٰتلۡ في سبيل ٱللهۖ قال هلۡ عسيۡتمۡ إن كتب عليۡكم ٱلۡقتال ألا تقٰتلواۖ قالوا وما لنآ ألا نقٰتل في سبيل ٱلله وقدۡ أخۡرجۡنا من ديٰرنا وأبۡنآئناۖ فلما كتب عليۡهم ٱلۡقتال تولوۡا إلا قليلا منۡهمۡۚ وٱلله عليمۢ بٱلظـٰلمين (هل عسيتم: هل الأمر كما أتوقعه؟)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

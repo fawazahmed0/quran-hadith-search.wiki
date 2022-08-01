@@ -470,6 +470,12 @@ Yā 'Ayyuhā Al-Ladhīna 'Āmanū Tūbū 'Ilá Allāhi Tawbatan Naşūĥāan 'As
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+يـٰٓأيها ٱلذين ءامنوا توبوٓا إلى ٱلله توۡبة نصوحا عسىٰ ربكمۡ أن يكفر عنكمۡ سيـٔاتكمۡ ويدۡخلكمۡ جنـٰتٖ تجۡري من تحۡتها ٱلۡأنۡهٰر يوۡم لا يخۡزي ٱلله ٱلنبي وٱلذين ءامنوا معهۖ نورهمۡ يسۡعىٰ بيۡن أيۡديهمۡ وبأيۡمٰنهمۡ يقولون ربنآ أتۡممۡ لنا نورنا وٱغۡفرۡ لنآۖ إنك علىٰ كل شيۡءٖ قديرٞ (توبة نصوحا: صادقة لا يعود صاحبها إلى الذنب، ولا يريد العود إليه, لا يخزي: لا يذل، ولا يعذب, يسعى: يسير, بين أيديهم: أمامهم)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

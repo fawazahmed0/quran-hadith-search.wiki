@@ -470,6 +470,12 @@ Sayaqūlu Al-Mukhallafūna 'Idhā Anţalaqtum 'Ilá Maghānima Lita'khudhūhā D
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+سيقول ٱلۡمخلفون إذا ٱنطلقۡتمۡ إلىٰ مغانم لتأۡخذوها ذرونا نتبعۡكمۡۖ يريدون أن يبدلوا كلٰم ٱللهۚ قل لن تتبعونا كذٰلكمۡ قال ٱلله من قبۡلۖ فسيقولون بلۡ تحۡسدونناۚ بلۡ كانوا لا يفۡقهون إلا قليلا (مغانم: غنائم خيبر التي وعدكم الله بها, ذرونا: اتركونا)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

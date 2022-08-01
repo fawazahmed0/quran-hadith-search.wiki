@@ -470,6 +470,12 @@ Idh Tamshī 'Ukhtuka Fataqūlu Hal 'Adullukum 'Alá Man Yakfuluhu Faraja'nāka '
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+إذۡ تمۡشيٓ أخۡتك فتقول هلۡ أدلكمۡ علىٰ من يكۡفلهۖ فرجعۡنٰك إلىٰٓ أمك كيۡ تقر عيۡنها ولا تحۡزنۚ وقتلۡت نفۡسا فنجيۡنٰك من ٱلۡغم وفتنـٰك فتوناۚ فلبثۡت سنين فيٓ أهۡل مدۡين ثم جئۡت علىٰ قدرٖ يٰموسىٰ (يكفله: يربيه، ويرضعه, تقر عينها: تطيب نفسها, وفتناك فتونا: ابتليناك ابتلاء, على قدر: على وفق الوقت المقدر لإرسالك)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

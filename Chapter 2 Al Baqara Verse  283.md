@@ -470,6 +470,12 @@ Wa 'In Kuntum 'Alá Safarin Wa Lam Tjidū Kātibāan Farihānun Maqbūđatun Fa'
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+۞وإن كنتمۡ علىٰ سفرٖ ولمۡ تجدوا كاتبا فرهٰنٞ مقۡبوضةٞۖ فإنۡ أمن بعۡضكم بعۡضا فلۡيؤد ٱلذي ٱؤۡتمن أمٰنته ولۡيتق ٱلله ربهۗ ولا تكۡتموا ٱلشهٰدةۚ ومن يكۡتمۡها فإنهٓ ءاثمٞ قلۡبهۗ وٱلله بما تعۡملون عليمٞ (فرهان مقبوضة: هو أن يدفع لصاحب الحق شيئا؛ ليضمن حقه حتى يرد المدين الدين)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

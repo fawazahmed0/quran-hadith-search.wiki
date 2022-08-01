@@ -470,6 +470,12 @@ Anzala Mina As-Samā'i Mā'an Fasālat 'Awdiyatun Biqadarihā Fāĥtamala As-Say
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+أنزل من ٱلسمآء مآء فسالتۡ أوۡديةۢ بقدرها فٱحۡتمل ٱلسيۡل زبدا رابياۖ ومما يوقدون عليۡه في ٱلنار ٱبۡتغآء حلۡية أوۡ متٰعٖ زبدٞ مثۡلهۚ كذٰلك يضۡرب ٱلله ٱلۡحق وٱلۡبٰطلۚ فأما ٱلزبد فيذۡهب جفآءۖ وأما ما ينفع ٱلناس فيمۡكث في ٱلۡأرۡضۚ كذٰلك يضۡرب ٱلله ٱلۡأمۡثال (بقدرها: بقدر صغر الأودية وكبرها, زبدا: غثاء لا نفع فيه, رابيا: مرتفعا, جفاء: متلاشيا لا بقاء له، أو يرمى به؛ إذ لا فائدة منه)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

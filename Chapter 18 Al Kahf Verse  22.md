@@ -470,6 +470,12 @@ Sayaqūlūna Thalāthatun Rābi'uhum Kalbuhum Wa Yaqūlūna Khamsatun Sādisuhum
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+سيقولون ثلٰثةٞ رابعهمۡ كلۡبهمۡ ويقولون خمۡسةٞ سادسهمۡ كلۡبهمۡ رجۡمۢا بٱلۡغيۡبۖ ويقولون سبۡعةٞ وثامنهمۡ كلۡبهمۡۚ قل ربيٓ أعۡلم بعدتهم ما يعۡلمهمۡ إلا قليلٞۗ فلا تمار فيهمۡ إلا مرآء ظٰهرا ولا تسۡتفۡت فيهم منۡهمۡ أحدا (رجما بالغيب: قولا بالظن من غير دليل, فلا تمار فيهم: لا تجادل في عدتهم, إلا مراء ظاهرا: إلا جدالا ظاهرا لا عمق فيه بأن تتلو ما أوحي إليك)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

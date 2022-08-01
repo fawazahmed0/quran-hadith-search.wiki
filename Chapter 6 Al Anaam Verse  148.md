@@ -470,6 +470,12 @@ Sayaqūlu Al-Ladhīna 'Ashrakū Law Shā'a Allāhu Mā 'Ashraknā Wa Lā 'Ābā'
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+سيقول ٱلذين أشۡركوا لوۡ شآء ٱلله مآ أشۡركۡنا ولآ ءابآؤنا ولا حرمۡنا من شيۡءٖۚ كذٰلك كذب ٱلذين من قبۡلهمۡ حتىٰ ذاقوا بأۡسناۗ قلۡ هلۡ عندكم منۡ علۡمٖ فتخۡرجوه لنآۖ إن تتبعون إلا ٱلظن وإنۡ أنتمۡ إلا تخۡرصون (تخرصون: تكذبون)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

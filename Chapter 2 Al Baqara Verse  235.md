@@ -470,6 +470,12 @@ Wa Lā Junāĥa 'Alaykum Fīmā 'Arrađtum Bihi Min Khiţbati An-Nisā' 'Aw 'Akn
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ولا جناح عليۡكمۡ فيما عرضۡتم به منۡ خطۡبة ٱلنسآء أوۡ أكۡننتمۡ فيٓ أنفسكمۡۚ علم ٱلله أنكمۡ ستذۡكرونهن ولٰكن لا تواعدوهن سرا إلآ أن تقولوا قوۡلا معۡروفاۚ ولا تعۡزموا عقۡدة ٱلنكاح حتىٰ يبۡلغ ٱلۡكتٰب أجلهۚ وٱعۡلموٓا أن ٱلله يعۡلم ما فيٓ أنفسكمۡ فٱحۡذروهۚ وٱعۡلموٓا أن ٱلله غفور حليمٞ (عرضتم: لمحتم, أكننتم: أضمرتم, عقدة النكاح: عقد النكاح)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

@@ -470,6 +470,12 @@ Afaman Huwa Qā'imun 'Alá Kulli Nafsin Bimā Kasabat Wa Ja'alū Lillāhi Shurak
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+أفمنۡ هو قآئم علىٰ كل نفۡسۭ بما كسبتۡۗ وجعلوا لله شركآء قلۡ سموهمۡۚ أمۡ تنبـٔونه بما لا يعۡلم في ٱلۡأرۡض أم بظٰهرٖ من ٱلۡقوۡلۗ بلۡ زين للذين كفروا مكۡرهمۡ وصدوا عن ٱلسبيلۗ ومن يضۡلل ٱلله فما له منۡ هادٖ (أم بظاهر من القول: أي: تسمونهم شركاء في ظاهر القول، من غير أن يكون لهم حقيقة)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

@@ -470,6 +470,12 @@ Qad Nará Taqalluba Wajhika Fī As-Samā'i Falanuwalliyannaka Qiblatan Tarđāh�
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+قدۡ نرىٰ تقلب وجۡهك في ٱلسمآءۖ فلنولينك قبۡلة ترۡضىٰهاۚ فول وجۡهك شطۡر ٱلۡمسۡجد ٱلۡحرامۚ وحيۡث ما كنتمۡ فولوا وجوهكمۡ شطۡرهۗ وإن ٱلذين أوتوا ٱلۡكتٰب ليعۡلمون أنه ٱلۡحق من ربهمۡۗ وما ٱلله بغٰفل عما يعۡملون
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

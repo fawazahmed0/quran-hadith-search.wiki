@@ -470,6 +470,12 @@ Yā 'Ayyuhā Ar-Rasūlu Lā Yaĥzunka Al-Ladhīna Yusāri'ūna Fī Al-Kufri Mina
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+۞يـٰٓأيها ٱلرسول لا يحۡزنك ٱلذين يسٰرعون في ٱلۡكفۡر من ٱلذين قالوٓا ءامنا بأفۡوٰههمۡ ولمۡ تؤۡمن قلوبهمۡۛ ومن ٱلذين هادواۛ سمـٰعون للۡكذب سمـٰعون لقوۡم ءاخرين لمۡ يأۡتوكۖ يحرفون ٱلۡكلم منۢ بعۡد مواضعهۖ يقولون إنۡ أوتيتمۡ هٰذا فخذوه وإن لمۡ تؤۡتوۡه فٱحۡذرواۚ ومن يرد ٱلله فتۡنته فلن تمۡلك له من ٱلله شيۡـٔاۚ أولـٰٓئك ٱلذين لمۡ يرد ٱلله أن يطهر قلوبهمۡۚ لهمۡ في ٱلدنۡيا خزۡيٞۖ ولهمۡ في ٱلۡأٓخرة عذاب عظيمٞ (فتنته: ضلالته)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

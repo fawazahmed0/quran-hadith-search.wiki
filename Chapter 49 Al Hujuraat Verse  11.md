@@ -470,6 +470,12 @@ Yā 'Ayyuhā Al-Ladhīna 'Āmanū Lā Yaskhar Qawmun Min Qawmin 'Asá 'An Yakūn
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+يـٰٓأيها ٱلذين ءامنوا لا يسۡخرۡ قوۡمٞ من قوۡم عسىٰٓ أن يكونوا خيۡرا منۡهمۡ ولا نسآءٞ من نسآء عسىٰٓ أن يكن خيۡرا منۡهنۖ ولا تلۡمزوٓا أنفسكمۡ ولا تنابزوا بٱلۡألۡقٰبۖ بئۡس ٱلٱسۡم ٱلۡفسوق بعۡد ٱلۡإيمٰنۚ ومن لمۡ يتبۡ فأولـٰٓئك هم ٱلظـٰلمون (لا يسخر: لا يهزا، وينتقص, قوم: رجال, ولا تلمزوا: لا يعب، ولا يطعن بعضكم بعضا, ولا تنابزوا بالألقاب: لا يدع بعضكم بعضا بما يكره من الألقاب, بئس الاسم الفسوق: قبح الاسم والصفة الفسوق؛ وهو: السخرية، واللمز، والتنابز, بعد الإيمان: بعدما دخلتم في الإسلام)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

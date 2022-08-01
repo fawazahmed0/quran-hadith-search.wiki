@@ -470,6 +470,12 @@ Inna Rabbaka Ya'lamu 'Annaka Taqūmu 'Adná Min Thuluthayi Al-Layli Wa Nişfahu 
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+۞إن ربك يعۡلم أنك تقوم أدۡنىٰ من ثلثي ٱليۡل ونصۡفه وثلثه وطآئفةٞ من ٱلذين معكۚ وٱلله يقدر ٱليۡل وٱلنهارۚ علم أن لن تحۡصوه فتاب عليۡكمۡۖ فٱقۡرءوا ما تيسر من ٱلۡقرۡءانۚ علم أن سيكون منكم مرۡضىٰ وءاخرون يضۡربون في ٱلۡأرۡض يبۡتغون من فضۡل ٱلله وءاخرون يقٰتلون في سبيل ٱللهۖ فٱقۡرءوا ما تيسر منۡهۚ وأقيموا ٱلصلوٰة وءاتوا ٱلزكوٰة وأقۡرضوا ٱلله قرۡضا حسناۚ وما تقدموا لأنفسكم منۡ خيۡرٖ تجدوه عند ٱلله هو خيۡرا وأعۡظم أجۡراۚ وٱسۡتغۡفروا ٱللهۖ إن ٱلله غفورٞ رحيمۢ (تقوم: تصلي متهجدا من الليل, أدنى: أقل, لن تحصوه: لن يمكنكم قيام الليل كله, فتاب عليكم: خفف عليكم, يبتغون: يطلبون بالتنقل في الأرض, فضل الله: رزق الله, وأقرضوا: تصدقوا, قرضا حسنا: صدقة باخلاص، وطيب نفس)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

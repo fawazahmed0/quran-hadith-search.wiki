@@ -470,6 +470,12 @@ Fakhalafa Min Ba'dihim Khalfun Warithū Al-Kitāba Ya'khudhūna 'Arađa Hādhā 
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+فخلف منۢ بعۡدهمۡ خلۡفٞ ورثوا ٱلۡكتٰب يأۡخذون عرض هٰذا ٱلۡأدۡنىٰ ويقولون سيغۡفر لنا وإن يأۡتهمۡ عرضٞ مثۡله يأۡخذوهۚ ألمۡ يؤۡخذۡ عليۡهم ميثٰق ٱلۡكتٰب أن لا يقولوا على ٱلله إلا ٱلۡحق ودرسوا ما فيهۗ وٱلدار ٱلۡأٓخرة خيۡرٞ للذين يتقونۚ أفلا تعۡقلون (فخلف: فجاء, خلف: بدل سوء, ورثوا الكتاب: أخذوه من أسلافهم, عرض هذا الأدنى: ما يعرض لهم من دنيء المكاسب؛ كالرشوة, ميثاق الكتاب: العهود في التوراة؛ بإقامتها، والعمل بها, ودرسوا ما فيه: علموا ما في الكتاب، فضيعوه)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

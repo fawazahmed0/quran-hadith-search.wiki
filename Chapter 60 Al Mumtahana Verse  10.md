@@ -470,6 +470,12 @@ Yā 'Ayyuhā Al-Ladhīna 'Āmanū 'Idhā Jā'akumu Al-Mu'uminātu Muhājirātin 
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+يـٰٓأيها ٱلذين ءامنوٓا إذا جآءكم ٱلۡمؤۡمنٰت مهٰجرٰتٖ فٱمۡتحنوهنۖ ٱلله أعۡلم بإيمٰنهنۖ فإنۡ علمۡتموهن مؤۡمنٰتٖ فلا ترۡجعوهن إلى ٱلۡكفارۖ لا هن حلٞ لهمۡ ولا همۡ يحلون لهنۖ وءاتوهم مآ أنفقواۚ ولا جناح عليۡكمۡ أن تنكحوهن إذآ ءاتيۡتموهن أجورهنۚ ولا تمۡسكوا بعصم ٱلۡكوافر وسۡـٔلوا مآ أنفقۡتمۡ ولۡيسۡـٔلوا مآ أنفقواۚ ذٰلكمۡ حكۡم ٱلله يحۡكم بيۡنكمۡۖ وٱلله عليم حكيمٞ (فامتحنوهن: فاختبروهن؛ لتعلموا صدق إيمانهن, وآتوهم ما أنفقوا: وأعطوا أزواج اللاتي أسلمن مثل ما أنفقوا عليهن من المهور, جناح: إثم, أجورهن: مهورهن, بعصم الكوافر: بعقود نكاح زوجاتكم الكافرات, واسألوا ما أنفقتم: واطلبوا من المشركين مهور نسائكم المرتدات اللواتي لحقن بهم)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

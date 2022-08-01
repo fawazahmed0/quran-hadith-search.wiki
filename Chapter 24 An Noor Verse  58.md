@@ -470,6 +470,12 @@ Yā 'Ayyuhā Al-Ladhīna 'Āmanū Liyasta'dhinkumu Al-Ladhīna Malakat 'Aymānuk
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+يـٰٓأيها ٱلذين ءامنوا ليسۡتـٔۡذنكم ٱلذين ملكتۡ أيۡمٰنكمۡ وٱلذين لمۡ يبۡلغوا ٱلۡحلم منكمۡ ثلٰث مرـٰتٖۚ من قبۡل صلوٰة ٱلۡفجۡر وحين تضعون ثيابكم من ٱلظهيرة ومنۢ بعۡد صلوٰة ٱلۡعشآءۚ ثلٰث عوۡرٰتٖ لكمۡۚ ليۡس عليۡكمۡ ولا عليۡهمۡ جناحۢ بعۡدهنۚ طوـٰفون عليۡكم بعۡضكمۡ علىٰ بعۡضٖۚ كذٰلك يبين ٱلله لكم ٱلۡأٓيٰتۗ وٱلله عليم حكيمٞ (لم يبلغوا الحلم: أي: دون سن الاحتلام، والبلوغ, جناح: حرج)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

@@ -470,6 +470,12 @@ Alam Tara 'Ilá Al-Ladhīna Qīla Lahum Kuffū 'Aydiyakum Wa 'Aqīmū Aş-Şalā
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ألمۡ تر إلى ٱلذين قيل لهمۡ كفوٓا أيۡديكمۡ وأقيموا ٱلصلوٰة وءاتوا ٱلزكوٰة فلما كتب عليۡهم ٱلۡقتال إذا فريقٞ منۡهمۡ يخۡشوۡن ٱلناس كخشۡية ٱلله أوۡ أشد خشۡيةۚ وقالوا ربنا لم كتبۡت عليۡنا ٱلۡقتال لوۡلآ أخرۡتنآ إلىٰٓ أجلٖ قريبٖۗ قلۡ متٰع ٱلدنۡيا قليلٞ وٱلۡأٓخرة خيۡرٞ لمن ٱتقىٰ ولا تظۡلمون فتيلا (فتيلا: الخيط الذي يكون في شق نواة التمر)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

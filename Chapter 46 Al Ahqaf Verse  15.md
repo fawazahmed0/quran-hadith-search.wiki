@@ -470,6 +470,12 @@ Wa Waşşaynā Al-'Insāna Biwālidayhi 'Iĥsānāan Ĥamalat/hu 'Ummuhu Kurhāa
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ووصيۡنا ٱلۡإنسٰن بوٰلديۡه إحۡسٰناۖ حملتۡه أمه كرۡها ووضعتۡه كرۡهاۖ وحمۡله وفصٰله ثلٰثون شهۡراۚ حتىٰٓ إذا بلغ أشده وبلغ أرۡبعين سنة قال رب أوۡزعۡنيٓ أنۡ أشۡكر نعۡمتك ٱلتيٓ أنۡعمۡت علي وعلىٰ وٰلدي وأنۡ أعۡمل صٰلحا ترۡضىٰه وأصۡلحۡ لي في ذريتيٓۖ إني تبۡت إليۡك وإني من ٱلۡمسۡلمين (ووصينا: أمرناه، وألزمناه, كرها: على مشقة، وتعب, وفصاله: فطامه, بلغ أشده: نهاية قوته البدنية والعقلية, أوزعني: ألهمني)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

@@ -470,6 +470,12 @@ Yā 'Ayyuhā Al-Ladhīna 'Āmanū Shahādatu Baynikum 'Idhā Ĥađara 'Aĥadakum
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+يـٰٓأيها ٱلذين ءامنوا شهٰدة بيۡنكمۡ إذا حضر أحدكم ٱلۡموۡت حين ٱلۡوصية ٱثۡنان ذوا عدۡلٖ منكمۡ أوۡ ءاخران منۡ غيۡركمۡ إنۡ أنتمۡ ضربۡتمۡ في ٱلۡأرۡض فأصٰبتۡكم مصيبة ٱلۡموۡتۚ تحۡبسونهما منۢ بعۡد ٱلصلوٰة فيقۡسمان بٱلله إن ٱرۡتبۡتمۡ لا نشۡتري به ثمنا ولوۡ كان ذا قرۡبىٰ ولا نكۡتم شهٰدة ٱلله إنآ إذا لمن ٱلۡأٓثمين (ضربتم في الأرض: سافرتم)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

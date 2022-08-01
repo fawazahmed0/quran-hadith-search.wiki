@@ -470,6 +470,12 @@ Qul Lā 'Ajidu Fī Mā 'Ūĥiya 'Ilayya Muĥarramāan 'Alá Ţā'imin Yaţ'amuhu
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+قل لآ أجد في مآ أوحي إلي محرما علىٰ طاعمٖ يطۡعمهٓ إلآ أن يكون ميۡتة أوۡ دما مسۡفوحا أوۡ لحۡم خنزيرٖ فإنه رجۡس أوۡ فسۡقا أهل لغيۡر ٱلله بهۚ فمن ٱضۡطر غيۡر باغٖ ولا عادٖ فإن ربك غفورٞ رحيمٞ (دما مسفوحا: دما مراقا؛ وهو ما يخرج عند الذبح, رجس: نجس, أهل لغير الله به: ذكر عند ذبحه اسم غير الله, باغ: طالب بأكله منها التلذذ, عاد: متجاوز حد الضرورة)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

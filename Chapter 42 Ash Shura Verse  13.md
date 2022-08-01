@@ -470,6 +470,12 @@ Shara'a Lakum Mina Ad-Dīni Mā Waşşá Bihi Nūĥāan Wa Al-Ladhī 'Awĥaynā 
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+۞شرع لكم من ٱلدين ما وصىٰ به نوحا وٱلذيٓ أوۡحيۡنآ إليۡك وما وصيۡنا بهٓ إبۡرٰهيم وموسىٰ وعيسىٰٓۖ أنۡ أقيموا ٱلدين ولا تتفرقوا فيهۚ كبر على ٱلۡمشۡركين ما تدۡعوهمۡ إليۡهۚ ٱلله يجۡتبيٓ إليۡه من يشآء ويهۡديٓ إليۡه من ينيب (كبر: عظم, يجتبي إليه: يصطفي لتوحيده، ودينه, ينيب: يرجع إليه بالطاعة)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

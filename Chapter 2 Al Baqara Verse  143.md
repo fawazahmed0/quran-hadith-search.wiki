@@ -470,6 +470,12 @@ Wa Kadhalika Ja'alnākum 'Ummatan Wasaţāan Litakūnū Shuhadā'a 'Alá An-Nās
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وكذٰلك جعلۡنٰكمۡ أمة وسطا لتكونوا شهدآء على ٱلناس ويكون ٱلرسول عليۡكمۡ شهيداۗ وما جعلۡنا ٱلۡقبۡلة ٱلتي كنت عليۡهآ إلا لنعۡلم من يتبع ٱلرسول ممن ينقلب علىٰ عقبيۡهۚ وإن كانتۡ لكبيرة إلا على ٱلذين هدى ٱللهۗ وما كان ٱلله ليضيع إيمٰنكمۡۚ إن ٱلله بٱلناس لرءوفٞ رحيمٞ (ينقلب على عقبيه: يرتد عن دينه)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

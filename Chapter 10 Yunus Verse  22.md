@@ -470,6 +470,12 @@ Huwa Al-Ladhī Yusayyirukum Fī Al-Barri Wa Al-Baĥri Ĥattá 'Idhā Kuntum Fī 
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+هو ٱلذي يسيركمۡ في ٱلۡبر وٱلۡبحۡرۖ حتىٰٓ إذا كنتمۡ في ٱلۡفلۡك وجريۡن بهم بريحٖ طيبةٖ وفرحوا بها جآءتۡها ريح عاصفٞ وجآءهم ٱلۡموۡج من كل مكانٖ وظنوٓا أنهمۡ أحيط بهمۡ دعوا ٱلله مخۡلصين له ٱلدين لئنۡ أنجيۡتنا منۡ هٰذه لنكونن من ٱلشـٰكرين (الفلك: السفن, عاصف: شديدة الهبوب)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

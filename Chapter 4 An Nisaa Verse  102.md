@@ -470,6 +470,12 @@ Wa 'Idhā Kunta Fīhim Fa'aqamta Lahumu Aş-Şalāata Faltaqum Ţā'ifatun Minhu
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وإذا كنت فيهمۡ فأقمۡت لهم ٱلصلوٰة فلۡتقمۡ طآئفةٞ منۡهم معك ولۡيأۡخذوٓا أسۡلحتهمۡۖ فإذا سجدوا فلۡيكونوا من ورآئكمۡ ولۡتأۡت طآئفة أخۡرىٰ لمۡ يصلوا فلۡيصلوا معك ولۡيأۡخذوا حذۡرهمۡ وأسۡلحتهمۡۗ ود ٱلذين كفروا لوۡ تغۡفلون عنۡ أسۡلحتكمۡ وأمۡتعتكمۡ فيميلون عليۡكم ميۡلة وٰحدةۚ ولا جناح عليۡكمۡ إن كان بكمۡ أذى من مطر أوۡ كنتم مرۡضىٰٓ أن تضعوٓا أسۡلحتكمۡۖ وخذوا حذۡركمۡۗ إن ٱلله أعد للۡكٰفرين عذابا مهينا (تغفلون: تسهون, ميلة واحدة: حملة واحدة ليقضوا عليكم)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

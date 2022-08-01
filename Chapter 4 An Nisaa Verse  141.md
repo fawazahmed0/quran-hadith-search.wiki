@@ -470,6 +470,12 @@ Al-Ladhīna Yatarabbaşūna Bikum Fa'in Kāna Lakum Fatĥun Mina Allāhi Qālū 
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ٱلذين يتربصون بكمۡ فإن كان لكمۡ فتۡحٞ من ٱلله قالوٓا ألمۡ نكن معكمۡ وإن كان للۡكٰفرين نصيبٞ قالوٓا ألمۡ نسۡتحۡوذۡ عليۡكمۡ ونمۡنعۡكم من ٱلۡمؤۡمنينۚ فٱلله يحۡكم بيۡنكمۡ يوۡم ٱلۡقيٰمةۚ ولن يجۡعل ٱلله للۡكٰفرين على ٱلۡمؤۡمنين سبيلا (يتربصون بكم: ينتظرون ما يحل بكم, نستحوذ عليكم: نساعدكم)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

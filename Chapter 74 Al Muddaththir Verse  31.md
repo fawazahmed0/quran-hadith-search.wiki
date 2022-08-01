@@ -470,6 +470,12 @@ Wa Mā Ja'alnā 'Aşĥāba An-Nāri 'Illā Malā'ikatan Wa Mā Ja'alnā 'Iddatah
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وما جعلۡنآ أصۡحٰب ٱلنار إلا ملـٰٓئكةۖ وما جعلۡنا عدتهمۡ إلا فتۡنة للذين كفروا ليسۡتيۡقن ٱلذين أوتوا ٱلۡكتٰب ويزۡداد ٱلذين ءامنوٓا إيمٰنا ولا يرۡتاب ٱلذين أوتوا ٱلۡكتٰب وٱلۡمؤۡمنون وليقول ٱلذين في قلوبهم مرضٞ وٱلۡكٰفرون ماذآ أراد ٱلله بهٰذا مثلاۚ كذٰلك يضل ٱلله من يشآء ويهۡدي من يشآءۚ وما يعۡلم جنود ربك إلا هوۚ وما هي إلا ذكۡرىٰ للۡبشر (فتنة: اختبارا للكفار, ولا يرتاب: لا يشك, مرض: نفاق, جنود ربك: ملائكته)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

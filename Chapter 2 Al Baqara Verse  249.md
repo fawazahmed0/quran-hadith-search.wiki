@@ -470,6 +470,12 @@ Falammā Faşala Ţālūtu Bil-Junūdi Qāla 'Inna Allāha Mubtalīkum Binaharin
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+فلما فصل طالوت بٱلۡجنود قال إن ٱلله مبۡتليكم بنهرٖ فمن شرب منۡه فليۡس مني ومن لمۡ يطۡعمۡه فإنه منيٓ إلا من ٱغۡترف غرۡفةۢ بيدهۚ فشربوا منۡه إلا قليلا منۡهمۡۚ فلما جاوزه هو وٱلذين ءامنوا معه قالوا لا طاقة لنا ٱلۡيوۡم بجالوت وجنودهۚ قال ٱلذين يظنون أنهم ملٰقوا ٱلله كم من فئةٖ قليلة غلبتۡ فئة كثيرةۢ بإذۡن ٱللهۗ وٱلله مع ٱلصـٰبرين (يظنون: يوقنون)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

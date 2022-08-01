@@ -470,6 +470,12 @@ Alam Ya'tikum Naba'u Al-Ladhīna Min Qablikum Qawmi Nūĥin Wa 'Ādin Wa Thamūd
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ألمۡ يأۡتكمۡ نبؤا ٱلذين من قبۡلكمۡ قوۡم نوحٖ وعادٖ وثمود وٱلذين منۢ بعۡدهمۡ لا يعۡلمهمۡ إلا ٱللهۚ جآءتۡهمۡ رسلهم بٱلۡبينٰت فردوٓا أيۡديهمۡ فيٓ أفۡوٰههمۡ وقالوٓا إنا كفرۡنا بمآ أرۡسلۡتم به وإنا لفي شكٖ مما تدۡعوننآ إليۡه مريبٖ (فردوا أيديهم في أفواههم: عضوا أيديهم؛ تغيظا على الرسل ودينهم, مريب: موجب للريبة، والشك)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

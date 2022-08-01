@@ -470,6 +470,12 @@ Wa La'in Sa'altahum Man Khalaqa As-Samāwāti Wa Al-'Arđa Layaqūlunna Allāhu 
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ولئن سألۡتهم منۡ خلق ٱلسمٰوٰت وٱلۡأرۡض ليقولن ٱللهۚ قلۡ أفرءيۡتم ما تدۡعون من دون ٱلله إنۡ أرادني ٱلله بضر هلۡ هن كٰشفٰت ضرهٓ أوۡ أرادني برحۡمة هلۡ هن ممۡسكٰت رحۡمتهۚ قلۡ حسۡبي ٱللهۖ عليۡه يتوكل ٱلۡمتوكلون (حسبي: كافيني)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

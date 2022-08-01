@@ -470,6 +470,12 @@ Fabimā Naqđihim Mīthāqahum La'annāhum Wa Ja'alnā Qulūbahum Qāsiyatan Yu�
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+فبما نقۡضهم ميثٰقهمۡ لعنـٰهمۡ وجعلۡنا قلوبهمۡ قٰسيةۖ يحرفون ٱلۡكلم عن مواضعه ونسوا حظا مما ذكروا بهۚ ولا تزال تطلع علىٰ خآئنةٖ منۡهمۡ إلا قليلا منۡهمۡۖ فٱعۡف عنۡهمۡ وٱصۡفحۡۚ إن ٱلله يحب ٱلۡمحۡسنين (ونسوا: تركوا, حظا: نصيبا)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

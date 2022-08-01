@@ -470,6 +470,12 @@ Wa Rasūlāan 'Ilá Banī 'Isrā'īla 'Annī Qad Ji'tukum Bi'āyatin Min Rabbiku
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ورسولا إلىٰ بنيٓ إسۡرـٰٓءيل أني قدۡ جئۡتكم بـٔايةٖ من ربكمۡ أنيٓ أخۡلق لكم من ٱلطين كهيۡـٔة ٱلطيۡر فأنفخ فيه فيكون طيۡرۢا بإذۡن ٱللهۖ وأبۡرئ ٱلۡأكۡمه وٱلۡأبۡرص وأحۡي ٱلۡموۡتىٰ بإذۡن ٱللهۖ وأنبئكم بما تأۡكلون وما تدخرون في بيوتكمۡۚ إن في ذٰلك لأٓية لكمۡ إن كنتم مؤۡمنين (الأكمه: من ولد أعمى)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

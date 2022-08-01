@@ -470,6 +470,12 @@ Wa A'lamū 'Annamā Ghanimtum Min Shay'in Fa'anna Lillāhi Khumusahu Wa Lilrras�
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+۞وٱعۡلموٓا أنما غنمۡتم من شيۡءٖ فأن لله خمسه وللرسول ولذي ٱلۡقرۡبىٰ وٱلۡيتٰمىٰ وٱلۡمسٰكين وٱبۡن ٱلسبيل إن كنتمۡ ءامنتم بٱلله ومآ أنزلۡنا علىٰ عبۡدنا يوۡم ٱلۡفرۡقان يوۡم ٱلۡتقى ٱلۡجمۡعانۗ وٱلله علىٰ كل شيۡءٖ قدير (ولذي القربى: قرابة رسول الله - صلى الله عليه وسلم -، وهم: بنو هاشم، وبنو المطلب، جعل الخمس لهم مكان الصدقة؛ فإنها لا تحل لهم, وابن السبيل: المسافر، المنقطع, الجمعان: جمع المؤمنين، وجمع الكافرين)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

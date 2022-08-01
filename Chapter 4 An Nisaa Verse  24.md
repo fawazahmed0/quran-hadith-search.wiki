@@ -470,6 +470,12 @@ Wa Al-Muĥşanātu Mina An-Nisā' 'Illā Mā Malakat 'Aymānukum Kitāba Allāhi
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+۞وٱلۡمحۡصنٰت من ٱلنسآء إلا ما ملكتۡ أيۡمٰنكمۡۖ كتٰب ٱلله عليۡكمۡۚ وأحل لكم ما ورآء ذٰلكمۡ أن تبۡتغوا بأمۡوٰلكم محۡصنين غيۡر مسٰفحينۚ فما ٱسۡتمۡتعۡتم به منۡهن فـٔاتوهن أجورهن فريضةۚ ولا جناح عليۡكمۡ فيما ترٰضيۡتم به منۢ بعۡد ٱلۡفريضةۚ إن ٱلله كان عليما حكيما (والمحصنات: المتزوجات, ما ملكت أيمانكم: المسبيات، وهن الماخوذات من نساء الكفار في الجهاد, تبتغوا: تطلبوا, محصنين: أعفاء عن الحرام, مسافحين: زانين, أجورهن: مهورهن)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

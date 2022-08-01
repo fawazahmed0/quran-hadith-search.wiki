@@ -470,6 +470,12 @@ Qāla Laqad Žalamaka Bisu'uāli Na'jatika 'Ilá Ni'ājihi Wa 'Inna Kathīrāan 
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+قال لقدۡ ظلمك بسؤال نعۡجتك إلىٰ نعاجهۖ وإن كثيرا من ٱلۡخلطآء ليبۡغي بعۡضهمۡ علىٰ بعۡض إلا ٱلذين ءامنوا وعملوا ٱلصـٰلحٰت وقليلٞ ما همۡۗ وظن داود أنما فتنـٰه فٱسۡتغۡفر ربه وخرۤ راكعاۤ وأناب۩ (الخلطاء: الشركاء, ليبغي: ليعتدي, وظن: أيقن, فتناه: ابتليناه، وامتحناه, وخر راكعا: سجد لله تعالى, وأناب: رجع، وتاب)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

@@ -470,6 +470,12 @@ Wa Mā Lakum 'Allā Tunfiqū Fī Sabīli Allāhi Wa Lillahi Mīrāthu As-Samāw�
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وما لكمۡ ألا تنفقوا في سبيل ٱلله ولله ميرٰث ٱلسمٰوٰت وٱلۡأرۡضۚ لا يسۡتوي منكم منۡ أنفق من قبۡل ٱلۡفتۡح وقٰتلۚ أولـٰٓئك أعۡظم درجة من ٱلذين أنفقوا منۢ بعۡد وقٰتلواۚ وكلا وعد ٱلله ٱلۡحسۡنىٰۚ وٱلله بما تعۡملون خبيرٞ (الفتح: فتح مكة, الحسنى: الجنة)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

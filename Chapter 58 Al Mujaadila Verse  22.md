@@ -470,6 +470,12 @@ Lā Tajidu Qawmāan Yu'uminūna Billāhi Wa Al-Yawmi Al-'Ākhiri Yuwāddūna Man
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+لا تجد قوۡما يؤۡمنون بٱلله وٱلۡيوۡم ٱلۡأٓخر يوآدون منۡ حآد ٱلله ورسوله ولوۡ كانوٓا ءابآءهمۡ أوۡ أبۡنآءهمۡ أوۡ إخۡوٰنهمۡ أوۡ عشيرتهمۡۚ أولـٰٓئك كتب في قلوبهم ٱلۡإيمٰن وأيدهم بروحٖ منۡهۖ ويدۡخلهمۡ جنـٰتٖ تجۡري من تحۡتها ٱلۡأنۡهٰر خٰلدين فيهاۚ رضي ٱلله عنۡهمۡ ورضوا عنۡهۚ أولـٰٓئك حزۡب ٱللهۚ ألآ إن حزۡب ٱلله هم ٱلۡمفۡلحون (يوادون: يحبون, حاد: عادى, عشيرتهم: أقرباءهم, وأيدهم: قواهم, بروح منه: بنصر، وتاييد)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

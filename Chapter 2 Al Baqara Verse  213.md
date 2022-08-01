@@ -470,6 +470,12 @@ Kāna An-Nāsu 'Ummatan Wāĥidatan Faba'atha Allāhu An-Nabīyīna Mubashirīna
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+كان ٱلناس أمة وٰحدة فبعث ٱلله ٱلنبيـۧن مبشرين ومنذرين وأنزل معهم ٱلۡكتٰب بٱلۡحق ليحۡكم بيۡن ٱلناس فيما ٱخۡتلفوا فيهۚ وما ٱخۡتلف فيه إلا ٱلذين أوتوه منۢ بعۡد ما جآءتۡهم ٱلۡبينٰت بغۡيۢا بيۡنهمۡۖ فهدى ٱلله ٱلذين ءامنوا لما ٱخۡتلفوا فيه من ٱلۡحق بإذۡنهۗ وٱلله يهۡدي من يشآء إلىٰ صرٰطٖ مسۡتقيم
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

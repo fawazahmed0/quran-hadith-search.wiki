@@ -470,6 +470,12 @@ Huwa Al-Ladhī 'Akhraja Al-Ladhīna Kafarū Min 'Ahli Al-Kitābi Min Diyārihim 
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+هو ٱلذيٓ أخۡرج ٱلذين كفروا منۡ أهۡل ٱلۡكتٰب من ديٰرهمۡ لأول ٱلۡحشۡرۚ ما ظننتمۡ أن يخۡرجواۖ وظنوٓا أنهم مانعتهمۡ حصونهم من ٱلله فأتىٰهم ٱلله منۡ حيۡث لمۡ يحۡتسبواۖ وقذف في قلوبهم ٱلرعۡبۚ يخۡربون بيوتهم بأيۡديهمۡ وأيۡدي ٱلۡمؤۡمنين فٱعۡتبروا يـٰٓأولي ٱلۡأبۡصٰر (أهل الكتاب: هم يهود بني النضير, لأول الحشر: في أول إخراج، وإجلاء إلى الشام, لم يحتسبوا: لم يخطر لهم ببال, وقذف: ألقى, الرعب: الخوف الشديد, يا أولي الأبصار: يا أصحاب البصائر السليمة)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

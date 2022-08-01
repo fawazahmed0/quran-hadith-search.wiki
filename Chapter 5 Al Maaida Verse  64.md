@@ -470,6 +470,12 @@ Wa Qālati Al-Yahūdu Yadu Allāhi Maghlūlatun Ghullat 'Aydīhim Wa Lu'inū Bim
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وقالت ٱلۡيهود يد ٱلله مغۡلولةۚ غلتۡ أيۡديهمۡ ولعنوا بما قالواۘ بلۡ يداه مبۡسوطتان ينفق كيۡف يشآءۚ وليزيدن كثيرا منۡهم مآ أنزل إليۡك من ربك طغۡيٰنا وكفۡراۚ وألۡقيۡنا بيۡنهم ٱلۡعدٰوة وٱلۡبغۡضآء إلىٰ يوۡم ٱلۡقيٰمةۚ كلمآ أوۡقدوا نارا للۡحرۡب أطۡفأها ٱللهۚ ويسۡعوۡن في ٱلۡأرۡض فساداۚ وٱلله لا يحب ٱلۡمفۡسدين (مغلولة: محبوسة عن فعل الخير)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

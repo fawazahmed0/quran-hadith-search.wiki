@@ -470,6 +470,12 @@ Yā 'Ayyuhā An-Nabīyu 'Idhā Jā'aka Al-Mu'uminātu Yubāyi'naka 'Alá 'An Lā
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+يـٰٓأيها ٱلنبي إذا جآءك ٱلۡمؤۡمنٰت يبايعۡنك علىٰٓ أن لا يشۡركۡن بٱلله شيۡـٔا ولا يسۡرقۡن ولا يزۡنين ولا يقۡتلۡن أوۡلٰدهن ولا يأۡتين ببهۡتٰنٖ يفۡترينه بيۡن أيۡديهن وأرۡجلهن ولا يعۡصينك في معۡروفٖ فبايعۡهن وٱسۡتغۡفرۡ لهن ٱللهۚ إن ٱلله غفورٞ رحيمٞ (يبايعنك: يعاهدنك, ببهتان يفترينه: بأن يلحقن بأزواجهن أولادا ليسوا منهم)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

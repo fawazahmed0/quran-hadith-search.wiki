@@ -470,6 +470,12 @@ Wa Qawlihim 'Innā Qatalnā Al-Masīĥa 'Īsá Abna Maryama Rasūla Allāhi Wa M
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وقوۡلهمۡ إنا قتلۡنا ٱلۡمسيح عيسى ٱبۡن مرۡيم رسول ٱلله وما قتلوه وما صلبوه ولٰكن شبه لهمۡۚ وإن ٱلذين ٱخۡتلفوا فيه لفي شكٖ منۡهۚ ما لهم به منۡ علۡم إلا ٱتباع ٱلظنۚ وما قتلوه يقينۢا
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

@@ -470,6 +470,12 @@ Wa Lā Tu'uminū 'Illā Liman Tabi'a Dīnakum Qul 'Inna Al-Hudá Hudá Allāhi '
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ولا تؤۡمنوٓا إلا لمن تبع دينكمۡ قلۡ إن ٱلۡهدىٰ هدى ٱلله أن يؤۡتىٰٓ أحدٞ مثۡل مآ أوتيتمۡ أوۡ يحآجوكمۡ عند ربكمۡۗ قلۡ إن ٱلۡفضۡل بيد ٱلله يؤۡتيه من يشآءۗ وٱلله وٰسع عليمٞ
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

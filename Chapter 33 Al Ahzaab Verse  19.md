@@ -470,6 +470,12 @@ Ashiĥĥatan 'Alaykum Fa'idhā Jā'a Al-Khawfu Ra'aytahum Yanžurūna 'Ilayka Ta
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+أشحة عليۡكمۡۖ فإذا جآء ٱلۡخوۡف رأيۡتهمۡ ينظرون إليۡك تدور أعۡينهمۡ كٱلذي يغۡشىٰ عليۡه من ٱلۡموۡتۖ فإذا ذهب ٱلۡخوۡف سلقوكم بألۡسنة حداد أشحة على ٱلۡخيۡرۚ أولـٰٓئك لمۡ يؤۡمنوا فأحۡبط ٱلله أعۡمٰلهمۡۚ وكان ذٰلك على ٱلله يسيرا (أشحة: بخلاء بأموالهم وأنفسهم وجهودهم, جاء الخوف: حضر القتال, تدور أعينهم: خوفا، وهلعا, سلقوكم: رموكم, حداد: ذربة، سليطة، مؤذية, أشحة على الخير: بخلاء، وحسدة عند قسمة الغنائم)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

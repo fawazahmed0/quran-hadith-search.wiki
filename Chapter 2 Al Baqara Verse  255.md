@@ -470,6 +470,12 @@ Allāhu Lā 'Ilāha 'Illā Huwa Al-Ĥayyu Al-Qayyūmu Lā Ta'khudhuhu Sinatun Wa
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ٱلله لآ إلٰه إلا هو ٱلۡحي ٱلۡقيومۚ لا تأۡخذه سنةٞ ولا نوۡمٞۚ له ما في ٱلسمٰوٰت وما في ٱلۡأرۡضۗ من ذا ٱلذي يشۡفع عندهٓ إلا بإذۡنهۚ يعۡلم ما بيۡن أيۡديهمۡ وما خلۡفهمۡۖ ولا يحيطون بشيۡءٖ منۡ علۡمهٓ إلا بما شآءۚ وسع كرۡسيه ٱلسمٰوٰت وٱلۡأرۡضۖ ولا يـٔوده حفۡظهماۚ وهو ٱلۡعلي ٱلۡعظيم (القيوم: القائم على كل شيء, سنة: نعاس, كرسيه: موضع قدمي الرب سبحانه, يؤوده: يثقله)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

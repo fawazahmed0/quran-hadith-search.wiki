@@ -470,6 +470,12 @@ Wa 'Atimmū Al-Ĥajja Wa Al-'Umrata Lillāhi Fa'in 'Uĥşirtum Famā Astaysara M
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وأتموا ٱلۡحج وٱلۡعمۡرة للهۚ فإنۡ أحۡصرۡتمۡ فما ٱسۡتيۡسر من ٱلۡهدۡيۖ ولا تحۡلقوا رءوسكمۡ حتىٰ يبۡلغ ٱلۡهدۡي محلهۚ فمن كان منكم مريضا أوۡ بهٓ أذى من رأۡسه ففدۡيةٞ من صيام أوۡ صدقة أوۡ نسكٖۚ فإذآ أمنتمۡ فمن تمتع بٱلۡعمۡرة إلى ٱلۡحج فما ٱسۡتيۡسر من ٱلۡهدۡيۚ فمن لمۡ يجدۡ فصيام ثلٰثة أيامٖ في ٱلۡحج وسبۡعة إذا رجعۡتمۡۗ تلۡك عشرةٞ كاملةٞۗ ذٰلك لمن لمۡ يكنۡ أهۡله حاضري ٱلۡمسۡجد ٱلۡحرامۚ وٱتقوا ٱلله وٱعۡلموٓا أن ٱلله شديد ٱلۡعقاب (أحصرتم: منعتم لمرض، أو عدو, الهدي: ما يهدى إلى البيت من الأنعام, نسك: ذبيحة: شاة تذبح لفقراء الحرم, حاضري: ساكني)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

@@ -470,6 +470,12 @@ Kālladhīna Min Qablikum Kānū 'Ashadda Minkum Qūwatan Wa 'Akthara 'Amwālāa
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+كٱلذين من قبۡلكمۡ كانوٓا أشد منكمۡ قوة وأكۡثر أمۡوٰلا وأوۡلٰدا فٱسۡتمۡتعوا بخلٰقهمۡ فٱسۡتمۡتعۡتم بخلٰقكمۡ كما ٱسۡتمۡتع ٱلذين من قبۡلكم بخلٰقهمۡ وخضۡتمۡ كٱلذي خاضوٓاۚ أولـٰٓئك حبطتۡ أعۡمٰلهمۡ في ٱلدنۡيا وٱلۡأٓخرةۖ وأولـٰٓئك هم ٱلۡخٰسرون (فاستمتعوا بخلاقهم: فتمتعوا بنصيبهم من ملاذ الدنيا, وخضتم: دخلتم في الكذب والباطل, حبطت: بطلت)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

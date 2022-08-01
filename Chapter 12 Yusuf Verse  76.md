@@ -470,6 +470,12 @@ Fabada'a Bi'aw'iyatihim Qabla Wi'ā'i 'Akhīhi Thumma Astakhrajahā Min Wi'ā'i 
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+فبدأ بأوۡعيتهمۡ قبۡل وعآء أخيه ثم ٱسۡتخۡرجها من وعآء أخيهۚ كذٰلك كدۡنا ليوسفۖ ما كان ليأۡخذ أخاه في دين ٱلۡملك إلآ أن يشآء ٱللهۚ نرۡفع درجٰتٖ من نشآءۗ وفوۡق كل ذي علۡم عليمٞ (دين الملك: حكمه وقضائه؛ لأنه ليس فيه استعباد السارق)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

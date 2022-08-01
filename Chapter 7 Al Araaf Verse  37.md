@@ -470,6 +470,12 @@ Faman 'Ažlamu Mimmani Aftará 'Alá Allāhi Kadhibāan 'Aw Kadhaba Bi'āyātihi
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+فمنۡ أظۡلم ممن ٱفۡترىٰ على ٱلله كذبا أوۡ كذب بـٔايٰتهٓۚ أولـٰٓئك ينالهمۡ نصيبهم من ٱلۡكتٰبۖ حتىٰٓ إذا جآءتۡهمۡ رسلنا يتوفوۡنهمۡ قالوٓا أيۡن ما كنتمۡ تدۡعون من دون ٱللهۖ قالوا ضلوا عنا وشهدوا علىٰٓ أنفسهمۡ أنهمۡ كانوا كٰفرين (نصيبهم: حظهم, من الكتاب: ما كتب عليهم في اللوح من العذاب)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

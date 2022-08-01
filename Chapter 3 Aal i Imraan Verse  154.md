@@ -470,6 +470,12 @@ Thumma 'Anzala 'Alaykum Min Ba'di Al-Ghammi 'Amanatan Nu'āsāan Yaghshá Ţā'i
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ثم أنزل عليۡكم منۢ بعۡد ٱلۡغم أمنة نعاسا يغۡشىٰ طآئفة منكمۡۖ وطآئفةٞ قدۡ أهمتۡهمۡ أنفسهمۡ يظنون بٱلله غيۡر ٱلۡحق ظن ٱلۡجٰهليةۖ يقولون هل لنا من ٱلۡأمۡر من شيۡءٖۗ قلۡ إن ٱلۡأمۡر كله للهۗ يخۡفون فيٓ أنفسهم ما لا يبۡدون لكۖ يقولون لوۡ كان لنا من ٱلۡأمۡر شيۡءٞ ما قتلۡنا هٰهناۗ قل لوۡ كنتمۡ في بيوتكمۡ لبرز ٱلذين كتب عليۡهم ٱلۡقتۡل إلىٰ مضاجعهمۡۖ وليبۡتلي ٱلله ما في صدوركمۡ وليمحص ما في قلوبكمۡۚ وٱلله عليمۢ بذات ٱلصدور (أمنة: أمنا، وعدم خوف, مضاجعهم: مصارعهم)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

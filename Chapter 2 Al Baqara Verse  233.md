@@ -470,6 +470,12 @@ Wa Al-Wālidātu Yurđi'na 'Awlādahunna Ĥawlayni Kāmilayni Liman 'Arāda 'An 
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+۞وٱلۡوٰلدٰت يرۡضعۡن أوۡلٰدهن حوۡليۡن كامليۡنۖ لمنۡ أراد أن يتم ٱلرضاعةۚ وعلى ٱلۡموۡلود له رزۡقهن وكسۡوتهن بٱلۡمعۡروفۚ لا تكلف نفۡس إلا وسۡعهاۚ لا تضآر وٰلدةۢ بولدها ولا موۡلودٞ له بولدهۚ وعلى ٱلۡوارث مثۡل ذٰلكۗ فإنۡ أرادا فصالا عن تراضٖ منۡهما وتشاورٖ فلا جناح عليۡهماۗ وإنۡ أردتمۡ أن تسۡترۡضعوٓا أوۡلٰدكمۡ فلا جناح عليۡكمۡ إذا سلمۡتم مآ ءاتيۡتم بٱلۡمعۡروفۗ وٱتقوا ٱلله وٱعۡلموٓا أن ٱلله بما تعۡملون بصيرٞ (فصالا: فطاما)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

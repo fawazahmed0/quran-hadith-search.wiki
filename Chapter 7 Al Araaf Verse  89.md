@@ -470,6 +470,12 @@ Qadi Aftaraynā 'Alá Allāhi Kadhibāan 'In 'Udnā Fī Millatikum Ba'da 'Idh Na
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+قد ٱفۡتريۡنا على ٱلله كذبا إنۡ عدۡنا في ملتكم بعۡد إذۡ نجىٰنا ٱلله منۡهاۚ وما يكون لنآ أن نعود فيهآ إلآ أن يشآء ٱلله ربناۚ وسع ربنا كل شيۡء علۡماۚ على ٱلله توكلۡناۚ ربنا ٱفۡتحۡ بيۡننا وبيۡن قوۡمنا بٱلۡحق وأنت خيۡر ٱلۡفٰتحين (افتح: احكم, الفاتحين: الحاكمين)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

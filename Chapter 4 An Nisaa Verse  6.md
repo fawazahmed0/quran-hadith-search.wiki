@@ -470,6 +470,12 @@ Wa Abtalū Al-Yatāmá Ĥattá 'Idhā Balaghū An-Nikāĥa Fa'in 'Ānastum Minhu
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وٱبۡتلوا ٱلۡيتٰمىٰ حتىٰٓ إذا بلغوا ٱلنكاح فإنۡ ءانسۡتم منۡهمۡ رشۡدا فٱدۡفعوٓا إليۡهمۡ أمۡوٰلهمۡۖ ولا تأۡكلوهآ إسۡرافا وبدارا أن يكۡبرواۚ ومن كان غنيا فلۡيسۡتعۡففۡۖ ومن كان فقيرا فلۡيأۡكلۡ بٱلۡمعۡروفۚ فإذا دفعۡتمۡ إليۡهمۡ أمۡوٰلهمۡ فأشۡهدوا عليۡهمۡۚ وكفىٰ بٱلله حسيبا (وابتلوا: اختبروا, آنستم: علمتم, رشدا: حسن تصرف في الأموال, وبدارا: مبادرة, حسيبا: محاسبا، وشاهدا)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

@@ -470,6 +470,12 @@ Yā 'Ahla Al-Kitābi Lā Taghlū Fī Dīnikum Wa Lā Taqūlū 'Alá Allāhi 'Ill
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+يـٰٓأهۡل ٱلۡكتٰب لا تغۡلوا في دينكمۡ ولا تقولوا على ٱلله إلا ٱلۡحقۚ إنما ٱلۡمسيح عيسى ٱبۡن مرۡيم رسول ٱلله وكلمتهٓ ألۡقىٰهآ إلىٰ مرۡيم وروحٞ منۡهۖ فـٔامنوا بٱلله ورسلهۖ ولا تقولوا ثلٰثةۚ ٱنتهوا خيۡرا لكمۡۚ إنما ٱلله إلٰهٞ وٰحدٞۖ سبۡحٰنهٓ أن يكون له ولدٞۘ له ما في ٱلسمٰوٰت وما في ٱلۡأرۡضۗ وكفىٰ بٱلله وكيلا (لا تغلوا: لا تتجاوزوا الاعتقاد الحق, وكلمته: خلقه بالكلمة التي أرسل بها جبريل إلى مريم وهي: «كن»؛ فكان)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

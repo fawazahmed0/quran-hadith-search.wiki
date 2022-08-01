@@ -470,6 +470,12 @@ Fa'idhā Laqītumu Al-Ladhīna Kafarū Fađarba Ar-Riqābi Ĥattá 'Idhā 'Athkh
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+فإذا لقيتم ٱلذين كفروا فضرۡب ٱلرقاب حتىٰٓ إذآ أثۡخنتموهمۡ فشدوا ٱلۡوثاق فإما منۢا بعۡد وإما فدآء حتىٰ تضع ٱلۡحرۡب أوۡزارهاۚ ذٰلكۖ ولوۡ يشآء ٱلله لٱنتصر منۡهمۡ ولٰكن ليبۡلوا بعۡضكم ببعۡضٖۗ وٱلذين قتلوا في سبيل ٱلله فلن يضل أعۡمٰلهمۡ (فضرب الرقاب: اضربوا منهم الأعناق, أثخنتموهم: أضعفتموهم بكثرة القتال، وكسرتم شوكتهم, فشدوا الوثاق: أحكموا قيد الأسرى, منا: تمنون عليهم بإطلاق الأسرى من غير عوض, فداء: تطلبون منهم فدية تخلصهم من الأسر, حتى تضع الحرب أوزارها: أثقالها؛ والمراد: حتى تنتهي الحرب, ليبلو: ليختبر, يضل أعمالهم: يبطل ثواب أعمالهم)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

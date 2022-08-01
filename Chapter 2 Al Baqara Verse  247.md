@@ -470,6 +470,12 @@ Wa Qāla Lahum Nabīyuhum 'Inna Allāha Qad Ba'atha Lakum Ţālūta Malikāan Q�
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وقال لهمۡ نبيهمۡ إن ٱلله قدۡ بعث لكمۡ طالوت ملكاۚ قالوٓا أنىٰ يكون له ٱلۡملۡك عليۡنا ونحۡن أحق بٱلۡملۡك منۡه ولمۡ يؤۡت سعة من ٱلۡمالۚ قال إن ٱلله ٱصۡطفىٰه عليۡكمۡ وزاده بسۡطة في ٱلۡعلۡم وٱلۡجسۡمۖ وٱلله يؤۡتي ملۡكه من يشآءۚ وٱلله وٰسع عليمٞ (بسطة: سعة)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

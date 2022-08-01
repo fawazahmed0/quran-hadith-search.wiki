@@ -470,6 +470,12 @@ Lā Yu'uākhidhukumu Allāhu Bil-Laghwi Fī 'Aymānikum Wa Lakin Yu'uākhidhukum
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+لا يؤاخذكم ٱلله بٱللغۡو فيٓ أيۡمٰنكمۡ ولٰكن يؤاخذكم بما عقدتم ٱلۡأيۡمٰنۖ فكفـٰرتهٓ إطۡعام عشرة مسٰكين منۡ أوۡسط ما تطۡعمون أهۡليكمۡ أوۡ كسۡوتهمۡ أوۡ تحۡرير رقبةٖۖ فمن لمۡ يجدۡ فصيام ثلٰثة أيامٖۚ ذٰلك كفـٰرة أيۡمٰنكمۡ إذا حلفۡتمۡۚ وٱحۡفظوٓا أيۡمٰنكمۡۚ كذٰلك يبين ٱلله لكمۡ ءايٰته لعلكمۡ تشۡكرون (باللغو: ما لا يقصده الحالف؛ كقوله: لا والله، وبلى والله, عقدتم: قصدتم عقده بقلوبكم, واحفظوا أيمانكم: اجتنبوا اليمين من غير حاجة، وإن أوقعتموها فوفوا بها، وكفروها إن لم تفوا بها)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

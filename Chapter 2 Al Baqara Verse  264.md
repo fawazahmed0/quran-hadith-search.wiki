@@ -470,6 +470,12 @@ Yā 'Ayyuhā Al-Ladhīna 'Āmanū Lā Tubţilū Şadaqātikum Bil-Manni Wa Al-'A
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+يـٰٓأيها ٱلذين ءامنوا لا تبۡطلوا صدقٰتكم بٱلۡمن وٱلۡأذىٰ كٱلذي ينفق ماله رئآء ٱلناس ولا يؤۡمن بٱلله وٱلۡيوۡم ٱلۡأٓخرۖ فمثله كمثل صفۡوان عليۡه ترابٞ فأصابه وابلٞ فتركه صلۡداۖ لا يقۡدرون علىٰ شيۡءٖ مما كسبواۗ وٱلله لا يهۡدي ٱلۡقوۡم ٱلۡكٰفرين (صفوان: حجر أملس, وابل: مطر غزير, صلدا: أجرد لا تراب عليه)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

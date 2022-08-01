@@ -470,6 +470,12 @@ Mā 'Afā'a Allāhu 'Alá Rasūlihi Min 'Ahli Al-Qurá Falillāhi Wa Lilrrasūli
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+مآ أفآء ٱلله علىٰ رسوله منۡ أهۡل ٱلۡقرىٰ فلله وللرسول ولذي ٱلۡقرۡبىٰ وٱلۡيتٰمىٰ وٱلۡمسٰكين وٱبۡن ٱلسبيل كيۡ لا يكون دولةۢ بيۡن ٱلۡأغۡنيآء منكمۡۚ ومآ ءاتىٰكم ٱلرسول فخذوه وما نهىٰكمۡ عنۡه فٱنتهواۚ وٱتقوا ٱللهۖ إن ٱلله شديد ٱلۡعقاب (ولذي القربى: لأصحاب قرابة النبي - صلى الله عليه وسلم -, واليتامى: الأطفال الفقراء الذين مات آباؤهم, وابن السبيل: الغريب المسافر الذي نفدت نفقته، وانقطع عنه ماله, دولة: ملكا متداولا)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

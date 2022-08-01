@@ -470,6 +470,12 @@ Wa Bashiri Al-Ladhīna 'Āmanū Wa 'Amilū Aş-Şāliĥāti 'Anna Lahum Jannāti
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وبشر ٱلذين ءامنوا وعملوا ٱلصـٰلحٰت أن لهمۡ جنـٰتٖ تجۡري من تحۡتها ٱلۡأنۡهٰرۖ كلما رزقوا منۡها من ثمرةٖ رزۡقا قالوا هٰذا ٱلذي رزقۡنا من قبۡلۖ وأتوا به متشٰبهاۖ ولهمۡ فيهآ أزۡوٰجٞ مطهرةٞۖ وهمۡ فيها خٰلدون (متشابها: في اللون، والمنظر، لا في الطعم)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

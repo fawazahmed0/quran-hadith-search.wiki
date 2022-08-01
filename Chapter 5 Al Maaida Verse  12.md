@@ -470,6 +470,12 @@ Wa Laqad 'Akhadha Allāhu Mīthāqa Banī 'Isrā'īla Wa Ba'athnā Minhumu Athna
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+۞ولقدۡ أخذ ٱلله ميثٰق بنيٓ إسۡرـٰٓءيل وبعثۡنا منۡهم ٱثۡنيۡ عشر نقيباۖ وقال ٱلله إني معكمۡۖ لئنۡ أقمۡتم ٱلصلوٰة وءاتيۡتم ٱلزكوٰة وءامنتم برسلي وعزرۡتموهمۡ وأقۡرضۡتم ٱلله قرۡضا حسنا لأكفرن عنكمۡ سيـٔاتكمۡ ولأدۡخلنكمۡ جنـٰتٖ تجۡري من تحۡتها ٱلۡأنۡهٰرۚ فمن كفر بعۡد ذٰلك منكمۡ فقدۡ ضل سوآء ٱلسبيل (نقيبا: عريفا, وعزرتموهم: نصرتموهم)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

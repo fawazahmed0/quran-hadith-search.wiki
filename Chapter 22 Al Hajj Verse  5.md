@@ -470,6 +470,12 @@ Yā 'Ayyuhā An-Nāsu 'In Kuntum Fī Raybin Mina Al-Ba'thi Fa'innā Khalaqnākum
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+يـٰٓأيها ٱلناس إن كنتمۡ في ريۡبٖ من ٱلۡبعۡث فإنا خلقۡنٰكم من ترابٖ ثم من نطۡفةٖ ثم منۡ علقةٖ ثم من مضۡغةٖ مخلقةٖ وغيۡر مخلقةٖ لنبين لكمۡۚ ونقر في ٱلۡأرۡحام ما نشآء إلىٰٓ أجلٖ مسمى ثم نخۡرجكمۡ طفۡلا ثم لتبۡلغوٓا أشدكمۡۖ ومنكم من يتوفىٰ ومنكم من يرد إلىٰٓ أرۡذل ٱلۡعمر لكيۡلا يعۡلم منۢ بعۡد علۡمٖ شيۡـٔاۚ وترى ٱلۡأرۡض هامدة فإذآ أنزلۡنا عليۡها ٱلۡمآء ٱهۡتزتۡ وربتۡ وأنۢبتتۡ من كل زوۡجۭ بهيجٖ (ريب: شك, علقة: دم أحمر غليظ تعلق في الرحم, مضغة: قطعة لحم صغيرة قدر ما يمضغ, مخلقة: تامة الخلق, أشدكم: وقت شبابكم، واكتمال قوتكم, أرذل العمر: سن الهرم، وضعف العقل, هامدة: يابسة ميتة, اهتزت: تحركت بالنبات, وربت: ارتفعت، وزادت لارتوائها, من كل زوج: من كل نوع من أنواع النبات, بهيج: حسن يسر الناظرين)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

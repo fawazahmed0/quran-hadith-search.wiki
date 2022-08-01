@@ -470,6 +470,12 @@ Al-Ladhīna Yattabi'ūna Ar-Rasūla An-Nabīya Al-'Ummīya Al-Ladhī Yajidūnahu
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ٱلذين يتبعون ٱلرسول ٱلنبي ٱلۡأمي ٱلذي يجدونه مكۡتوبا عندهمۡ في ٱلتوۡرىٰة وٱلۡإنجيل يأۡمرهم بٱلۡمعۡروف وينۡهىٰهمۡ عن ٱلۡمنكر ويحل لهم ٱلطيبٰت ويحرم عليۡهم ٱلۡخبـٰٓئث ويضع عنۡهمۡ إصۡرهمۡ وٱلۡأغۡلٰل ٱلتي كانتۡ عليۡهمۡۚ فٱلذين ءامنوا به وعزروه ونصروه وٱتبعوا ٱلنور ٱلذيٓ أنزل معهٓ أولـٰٓئك هم ٱلۡمفۡلحون (الأمي: الذي لا يقرأ، ولا يكتب, إصرهم: ما كلفوه من الأعمال الشاقة, وعزروه: وقروه، وعظموه)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

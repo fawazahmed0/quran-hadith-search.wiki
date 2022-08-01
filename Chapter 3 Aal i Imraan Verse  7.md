@@ -470,6 +470,12 @@ Huwa Al-Ladhī 'Anzala 'Alayka Al-Kitāba Minhu 'Āyātun Muĥkamātun Hunna 'Um
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+هو ٱلذيٓ أنزل عليۡك ٱلۡكتٰب منۡه ءايٰتٞ محۡكمٰت هن أم ٱلۡكتٰب وأخر متشٰبهٰتٞۖ فأما ٱلذين في قلوبهمۡ زيۡغٞ فيتبعون ما تشٰبه منۡه ٱبۡتغآء ٱلۡفتۡنة وٱبۡتغآء تأۡويلهۖ وما يعۡلم تأۡويلهٓ إلا ٱللهۗ وٱلرـٰسخون في ٱلۡعلۡم يقولون ءامنا به كلٞ منۡ عند ربناۗ وما يذكر إلآ أولوا ٱلۡألۡبٰب (محكمات: واضحات الدلالة, أم الكتاب: أصل الكتاب الذي يرجع إليه عند الاشتباه, متشابهات: خفيات، لا يتعين المراد منها إلا بردها إلى المحكمات, زيغ: مرض، وانحراف, ابتغاء: طلب تفسيره على مذاهبهم المنحرفة, تاويله: تفسيره أو معرفة حقيقته, الألباب: العقول السليمة)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

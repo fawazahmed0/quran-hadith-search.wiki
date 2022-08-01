@@ -470,6 +470,12 @@ Wa Akhtāra Mūsá Qawmahu Sab'īna Rajulāan Limīqātinā Falammā 'Akhadhat/h
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وٱخۡتار موسىٰ قوۡمه سبۡعين رجلا لميقٰتناۖ فلمآ أخذتۡهم ٱلرجۡفة قال رب لوۡ شئۡت أهۡلكۡتهم من قبۡل وإيـٰيۖ أتهۡلكنا بما فعل ٱلسفهآء منآۖ إنۡ هي إلا فتۡنتك تضل بها من تشآء وتهۡدي من تشآءۖ أنت ولينا فٱغۡفرۡ لنا وٱرۡحمۡناۖ وأنت خيۡر ٱلۡغٰفرين (لميقاتنا: للوقت والأجل الذي واعدناه فيه, الرجفة: الزلزلة الشديدة)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

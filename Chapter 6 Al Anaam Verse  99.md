@@ -470,6 +470,12 @@ Wa Huwa Al-Ladhī 'Anzala Mina As-Samā'i Mā'an Fa'akhrajnā Bihi Nabāta Kulli
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وهو ٱلذيٓ أنزل من ٱلسمآء مآء فأخۡرجۡنا به نبات كل شيۡءٖ فأخۡرجۡنا منۡه خضرا نخۡرج منۡه حبا متراكبا ومن ٱلنخۡل من طلۡعها قنۡوانٞ دانيةٞ وجنـٰتٖ منۡ أعۡنابٖ وٱلزيۡتون وٱلرمان مشۡتبها وغيۡر متشٰبهۗ ٱنظروٓا إلىٰ ثمرهٓ إذآ أثۡمر وينۡعهٓۚ إن في ذٰلكمۡ لأٓيٰتٖ لقوۡمٖ يؤۡمنون (خضرا: زرعا، وشجرا أخضر, متراكبا: يركب بعضه فوق بعض, طلعها: ما تنشأ فيه عذوق الرطب, قنوان دانية: عذوق قريبة التناول, وينعه: نضجه، وبلوغه حين يبلغ)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

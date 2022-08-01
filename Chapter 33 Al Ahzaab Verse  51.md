@@ -470,6 +470,12 @@ Turjī Man Tashā'u Minhunna Wa Tu'uwī 'Ilayka Man Tashā'u Wa Mani Abtaghayta 
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+۞ترۡجي من تشآء منۡهن وتـٔۡويٓ إليۡك من تشآءۖ ومن ٱبۡتغيۡت ممنۡ عزلۡت فلا جناح عليۡكۚ ذٰلك أدۡنىٰٓ أن تقر أعۡينهن ولا يحۡزن ويرۡضيۡن بمآ ءاتيۡتهن كلهنۚ وٱلله يعۡلم ما في قلوبكمۡۚ وكان ٱلله عليما حليما (ترجي: تؤخر القسم في المبيت، عمن شئت من زوجاتك, وتؤوي: تضم في المبيت, ابتغيت: طلبت المبيت عندها, عزلت: أخرت قسمها, أدنى: أقرب, أن تقر أعينهن: أن يفرحن)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

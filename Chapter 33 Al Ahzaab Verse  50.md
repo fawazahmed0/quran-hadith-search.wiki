@@ -470,6 +470,12 @@ Yā 'Ayyuhā An-Nabīyu 'Innā 'Aĥlalnā Laka 'Azwājaka Al-Lātī 'Ātayta 'Uj
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+يـٰٓأيها ٱلنبي إنآ أحۡللۡنا لك أزۡوٰجك ٱلـٰتيٓ ءاتيۡت أجورهن وما ملكتۡ يمينك ممآ أفآء ٱلله عليۡك وبنات عمك وبنات عمـٰتك وبنات خالك وبنات خٰلٰتك ٱلـٰتي هاجرۡن معك وٱمۡرأة مؤۡمنة إن وهبتۡ نفۡسها للنبي إنۡ أراد ٱلنبي أن يسۡتنكحها خالصة لك من دون ٱلۡمؤۡمنينۗ قدۡ علمۡنا ما فرضۡنا عليۡهمۡ فيٓ أزۡوٰجهمۡ وما ملكتۡ أيۡمٰنهمۡ لكيۡلا يكون عليۡك حرجٞۗ وكان ٱلله غفورا رحيما (وما ملكت يمينك: الإماء التي تكون ملكا خالصا لك, أفاء الله عليك: أنعم به عليك بالجهاد, خالصة لك: خاصة بك, حرج: ضيق)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

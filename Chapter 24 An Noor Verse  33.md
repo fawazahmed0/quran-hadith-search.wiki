@@ -470,6 +470,12 @@ Wa Līasta'fifi Al-Ladhīna Lā Yajidūna Nikāĥāan Ĥattá Yughniyahumu Allā
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ولۡيسۡتعۡفف ٱلذين لا يجدون نكاحا حتىٰ يغۡنيهم ٱلله من فضۡلهۗ وٱلذين يبۡتغون ٱلۡكتٰب مما ملكتۡ أيۡمٰنكمۡ فكاتبوهمۡ إنۡ علمۡتمۡ فيهمۡ خيۡراۖ وءاتوهم من مال ٱلله ٱلذيٓ ءاتىٰكمۡۚ ولا تكۡرهوا فتيٰتكمۡ على ٱلۡبغآء إنۡ أردۡن تحصنا لتبۡتغوا عرض ٱلۡحيوٰة ٱلدنۡياۚ ومن يكۡرههن فإن ٱلله منۢ بعۡد إكۡرٰههن غفورٞ رحيمٞ (يبتغون: يطلبون, الكتاب: المكاتبة، بأن يشتروا أنفسهم من أسيادهم بمال مقسط يؤدونه إليهم, خيرا: رشدا وقدرة على الكسب, فتياتكم: جواريكم, البغاء: الزنى, تحصنا: تعففا)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

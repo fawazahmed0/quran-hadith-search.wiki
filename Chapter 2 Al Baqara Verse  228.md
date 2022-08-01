@@ -470,6 +470,12 @@ Wa Al-Muţallaqātu Yatarabbaşna Bi'anfusihinna Thalāthata Qurū'in Wa Lā Ya�
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وٱلۡمطلقٰت يتربصۡن بأنفسهن ثلٰثة قروٓءٖۚ ولا يحل لهن أن يكۡتمۡن ما خلق ٱلله فيٓ أرۡحامهن إن كن يؤۡمن بٱلله وٱلۡيوۡم ٱلۡأٓخرۚ وبعولتهن أحق بردهن في ذٰلك إنۡ أرادوٓا إصۡلٰحاۚ ولهن مثۡل ٱلذي عليۡهن بٱلۡمعۡروفۚ وللرجال عليۡهن درجةٞۗ وٱلله عزيز حكيم (يتربصن: ينتظرن, ثلاثة قروء: ثلاث حيض)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

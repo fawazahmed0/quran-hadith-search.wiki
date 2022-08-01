@@ -470,6 +470,12 @@ Wa Kadhalika Ba'athnāhum Liyatasā'alū Baynahum Qāla Qā'ilun Minhum Kam Labi
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وكذٰلك بعثۡنٰهمۡ ليتسآءلوا بيۡنهمۡۚ قال قآئلٞ منۡهمۡ كمۡ لبثۡتمۡۖ قالوا لبثۡنا يوۡما أوۡ بعۡض يوۡمٖۚ قالوا ربكمۡ أعۡلم بما لبثۡتمۡ فٱبۡعثوٓا أحدكم بورقكمۡ هٰذهٓ إلى ٱلۡمدينة فلۡينظرۡ أيهآ أزۡكىٰ طعاما فلۡيأۡتكم برزۡقٖ منۡه ولۡيتلطفۡ ولا يشۡعرن بكمۡ أحدا (بورقكم: بنقودكم الفضية, أزكى: أحل، وأطيب)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

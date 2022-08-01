@@ -470,6 +470,12 @@ Qul 'In Kāna 'Ābā'uukum Wa 'Abnā'uukum Wa 'Ikhwānukum Wa 'Azwājukum Wa 'As
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+قلۡ إن كان ءابآؤكمۡ وأبۡنآؤكمۡ وإخۡوٰنكمۡ وأزۡوٰجكمۡ وعشيرتكمۡ وأمۡوٰل ٱقۡترفۡتموها وتجٰرةٞ تخۡشوۡن كسادها ومسٰكن ترۡضوۡنهآ أحب إليۡكم من ٱلله ورسوله وجهادٖ في سبيله فتربصوا حتىٰ يأۡتي ٱلله بأمۡرهۗ وٱلله لا يهۡدي ٱلۡقوۡم ٱلۡفٰسقين (اقترفتموها: اكتسبتموها, كسادها: عدم رواجها)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

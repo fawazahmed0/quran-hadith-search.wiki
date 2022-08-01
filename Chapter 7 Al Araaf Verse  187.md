@@ -470,6 +470,12 @@ Yas'alūnaka 'Ani As-Sā'ati 'Ayyāna Mursāhā Qul 'Innamā 'Ilmuhā 'Inda Rabb
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+يسۡـٔلونك عن ٱلساعة أيان مرۡسىٰهاۖ قلۡ إنما علۡمها عند ربيۖ لا يجليها لوقۡتهآ إلا هوۚ ثقلتۡ في ٱلسمٰوٰت وٱلۡأرۡضۚ لا تأۡتيكمۡ إلا بغۡتةۗ يسۡـٔلونك كأنك حفي عنۡهاۖ قلۡ إنما علۡمها عند ٱلله ولٰكن أكۡثر ٱلناس لا يعۡلمون (أيان مرساها: متى وقوعها, يجليها: يظهرها, ثقلت: عظم علمها، وخفي, حفي عنها: حريص على العلم بها)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

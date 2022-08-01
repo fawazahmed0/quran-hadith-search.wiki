@@ -470,6 +470,12 @@ Wa Man Lam Yastaţi' Minkum Ţawlāan 'An Yankiĥa Al-Muĥşanāti Al-Mu'umināt
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ومن لمۡ يسۡتطعۡ منكمۡ طوۡلا أن ينكح ٱلۡمحۡصنٰت ٱلۡمؤۡمنٰت فمن ما ملكتۡ أيۡمٰنكم من فتيٰتكم ٱلۡمؤۡمنٰتۚ وٱلله أعۡلم بإيمٰنكمۚ بعۡضكم منۢ بعۡضٖۚ فٱنكحوهن بإذۡن أهۡلهن وءاتوهن أجورهن بٱلۡمعۡروف محۡصنٰت غيۡر مسٰفحٰتٖ ولا متخذٰت أخۡدانٖۚ فإذآ أحۡصن فإنۡ أتيۡن بفٰحشةٖ فعليۡهن نصۡف ما على ٱلۡمحۡصنٰت من ٱلۡعذابۚ ذٰلك لمنۡ خشي ٱلۡعنت منكمۡۚ وأن تصۡبروا خيۡرٞ لكمۡۗ وٱلله غفورٞ رحيمٞ (طولا: غني، وسعة, المحصنات: الحرائر, فتياتكم: إمائكم, محصنات: عفيفات, متخذات أخدان: مصاحبات أصدقاء للزنا سرا, العنت: الوقوع في الزنا)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

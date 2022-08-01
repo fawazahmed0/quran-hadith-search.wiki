@@ -470,6 +470,12 @@ Humu Al-Ladhīna Kafarū Wa Şaddūkum 'Ani Al-Masjidi Al-Ĥarāmi Wa Al-Hadya M
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+هم ٱلذين كفروا وصدوكمۡ عن ٱلۡمسۡجد ٱلۡحرام وٱلۡهدۡي معۡكوفا أن يبۡلغ محلهۚ ولوۡلا رجالٞ مؤۡمنون ونسآءٞ مؤۡمنٰتٞ لمۡ تعۡلموهمۡ أن تطـٔوهمۡ فتصيبكم منۡهم معرةۢ بغيۡر علۡمٖۖ ليدۡخل ٱلله في رحۡمته من يشآءۚ لوۡ تزيلوا لعذبۡنا ٱلذين كفروا منۡهمۡ عذابا أليما (والهدي: البدن التي ساقها رسول الله - صلى الله عليه وسلم - في عام الحديبية؛ ليهديها في الحرم, معكوفا: محبوسا, محله: المكان الذي يحل فيه نحره؛ وهو الحرم, رجال مؤمنون: مستضعفون، مستخفون بإيمانهم, تطؤوهم: خشية أن تهلكوهم إذا حاربتم الكفار, معرة: إثم، وعيب، وغرامة, تزيلوا: تميز هؤلاء المستضعفون عن الكفار)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

@@ -470,6 +470,12 @@ Yā 'Ayyuhā Al-Ladhīna 'Āmanū Lā Tadkhulū Buyūta An-Nabīyi 'Illā 'An Yu
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+يـٰٓأيها ٱلذين ءامنوا لا تدۡخلوا بيوت ٱلنبي إلآ أن يؤۡذن لكمۡ إلىٰ طعام غيۡر نٰظرين إنىٰه ولٰكنۡ إذا دعيتمۡ فٱدۡخلوا فإذا طعمۡتمۡ فٱنتشروا ولا مسۡتـٔۡنسين لحديثۚ إن ذٰلكمۡ كان يؤۡذي ٱلنبي فيسۡتحۡي منكمۡۖ وٱلله لا يسۡتحۡي من ٱلۡحقۚ وإذا سألۡتموهن متٰعا فسۡـٔلوهن من ورآء حجابٖۚ ذٰلكمۡ أطۡهر لقلوبكمۡ وقلوبهنۚ وما كان لكمۡ أن تؤۡذوا رسول ٱلله ولآ أن تنكحوٓا أزۡوٰجه منۢ بعۡدهٓ أبداۚ إن ذٰلكمۡ كان عند ٱلله عظيما (ناظرين إناه: منتظرين نضجه, متاعا: حاجة من أواني البيت، ونحوها)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

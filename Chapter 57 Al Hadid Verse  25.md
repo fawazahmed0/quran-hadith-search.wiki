@@ -470,6 +470,12 @@ Laqad 'Arsalnā Rusulanā Bil-Bayyināti Wa 'Anzalnā Ma'ahumu Al-Kitāba Wa Al-
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+لقدۡ أرۡسلۡنا رسلنا بٱلۡبينٰت وأنزلۡنا معهم ٱلۡكتٰب وٱلۡميزان ليقوم ٱلناس بٱلۡقسۡطۖ وأنزلۡنا ٱلۡحديد فيه بأۡسٞ شديدٞ ومنٰفع للناس وليعۡلم ٱلله من ينصره ورسله بٱلۡغيۡبۚ إن ٱلله قوي عزيزٞ (بالبينات: بالحجج الواضحات, والميزان: العدل في الأقوال، والأفعال, باس: قوة, عزيز: غالب لا يغلب)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

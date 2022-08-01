@@ -470,6 +470,12 @@ Wa 'Idh Qāla 'Ibrāhīmu Rabbi 'Arinī Kayfa Tuĥyī Al-Mawtá Qāla 'Awalam Tu
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وإذۡ قال إبۡرٰهـۧم رب أرني كيۡف تحۡي ٱلۡموۡتىٰۖ قال أولمۡ تؤۡمنۖ قال بلىٰ ولٰكن ليطۡمئن قلۡبيۖ قال فخذۡ أرۡبعة من ٱلطيۡر فصرۡهن إليۡك ثم ٱجۡعلۡ علىٰ كل جبلٖ منۡهن جزۡءا ثم ٱدۡعهن يأۡتينك سعۡياۚ وٱعۡلمۡ أن ٱلله عزيز حكيمٞ (فصرهن إليك: اضممهن إليك، وقطعهن)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

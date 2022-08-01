@@ -470,6 +470,12 @@ Muĥammadun Rasūlu Allāhi Wa Al-Ladhīna Ma'ahu 'Ashiddā'u 'Alá Al-Kuffāri 
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+محمدٞ رسول ٱللهۚ وٱلذين معهٓ أشدآء على ٱلۡكفار رحمآء بيۡنهمۡۖ ترىٰهمۡ ركعا سجدا يبۡتغون فضۡلا من ٱلله ورضۡوٰناۖ سيماهمۡ في وجوههم منۡ أثر ٱلسجودۚ ذٰلك مثلهمۡ في ٱلتوۡرىٰةۚ ومثلهمۡ في ٱلۡإنجيل كزرۡع أخۡرج شطۡـٔه فـٔازره فٱسۡتغۡلظ فٱسۡتوىٰ علىٰ سوقه يعۡجب ٱلزراع ليغيظ بهم ٱلۡكفارۗ وعد ٱلله ٱلذين ءامنوا وعملوا ٱلصـٰلحٰت منۡهم مغۡفرة وأجۡرا عظيمۢا (سيماهم: علامتهم, مثلهم: صفتهم, شطأه: ساقه، وفرعه, فآزره: قوى ذلك الشطء الزرع, فاستغلظ: صار غليظا, فاستوى على سوقه: قوي، واستوى قائما على سيقانه, الزراع: الزارعين الذين زرعوه، وهذا مثل ضربه الله لأصحاب النبي - صلى الله عليه وسلم - وأنهم يبدؤون قلة ضعفاء، ثم يكثرون ويقوون)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

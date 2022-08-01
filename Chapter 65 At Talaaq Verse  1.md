@@ -470,6 +470,12 @@ Yā 'Ayyuhā An-Nabīyu 'Idhā Ţallaqtumu An-Nisā' Faţalliqūhunna Li'iddatih
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+يـٰٓأيها ٱلنبي إذا طلقۡتم ٱلنسآء فطلقوهن لعدتهن وأحۡصوا ٱلۡعدةۖ وٱتقوا ٱلله ربكمۡۖ لا تخۡرجوهن منۢ بيوتهن ولا يخۡرجۡن إلآ أن يأۡتين بفٰحشةٖ مبينةٖۚ وتلۡك حدود ٱللهۚ ومن يتعد حدود ٱلله فقدۡ ظلم نفۡسهۚ لا تدۡري لعل ٱلله يحۡدث بعۡد ذٰلك أمۡرا (فطلقوهن لعدتهن: مستقبلات لعدتهن، أي: في طهر لم يقع فيه جماع, وأحصوا العدة: احفظوها؛ لتعلموا وقت الرجعة إن أردتم المراجعة, بفاحشة مبينة: بمعصية ظاهرة؛ كالزنى، والتطاول على الزوج باللسان)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

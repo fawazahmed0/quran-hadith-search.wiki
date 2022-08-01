@@ -470,6 +470,12 @@ Wa Mā Kāna Limu'uminin 'An Yaqtula Mu'umināan 'Illā Khaţa'an Wa Man Qatala 
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وما كان لمؤۡمن أن يقۡتل مؤۡمنا إلا خطـٔاۚ ومن قتل مؤۡمنا خطـٔا فتحۡرير رقبةٖ مؤۡمنةٖ وديةٞ مسلمة إلىٰٓ أهۡلهٓ إلآ أن يصدقواۚ فإن كان من قوۡم عدوٖ لكمۡ وهو مؤۡمنٞ فتحۡرير رقبةٖ مؤۡمنةٖۖ وإن كان من قوۡمۭ بيۡنكمۡ وبيۡنهم ميثٰقٞ فديةٞ مسلمة إلىٰٓ أهۡله وتحۡرير رقبةٖ مؤۡمنةٖۖ فمن لمۡ يجدۡ فصيام شهۡريۡن متتابعيۡن توۡبة من ٱللهۗ وكان ٱلله عليما حكيما
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

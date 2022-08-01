@@ -470,6 +470,12 @@ Wa 'Idh 'Akhadha Allāhu Mīthāqa An-Nabīyīna Lamā 'Ātaytukum Min Kitābin 
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وإذۡ أخذ ٱلله ميثٰق ٱلنبيـۧن لمآ ءاتيۡتكم من كتٰبٖ وحكۡمةٖ ثم جآءكمۡ رسولٞ مصدقٞ لما معكمۡ لتؤۡمنن به ولتنصرنهۚ قال ءأقۡررۡتمۡ وأخذۡتمۡ علىٰ ذٰلكمۡ إصۡريۖ قالوٓا أقۡررۡناۚ قال فٱشۡهدوا وأنا معكم من ٱلشـٰهدين (إصري: عهدي)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

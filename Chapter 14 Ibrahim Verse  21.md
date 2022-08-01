@@ -470,6 +470,12 @@ Wa Barazū Lillāhi Jamī'āan Faqāla Ađ-Đu'afā'u Lilladhīna Astakbarū 'In
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وبرزوا لله جميعا فقال ٱلضعفـٰٓؤا للذين ٱسۡتكۡبروٓا إنا كنا لكمۡ تبعا فهلۡ أنتم مغۡنون عنا منۡ عذاب ٱلله من شيۡءٖۚ قالوا لوۡ هدىٰنا ٱلله لهديۡنٰكمۡۖ سوآء عليۡنآ أجزعۡنآ أمۡ صبرۡنا ما لنا من محيصٖ (سواء علينا: يستوي علينا وعليكم, محيص: مهرب)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

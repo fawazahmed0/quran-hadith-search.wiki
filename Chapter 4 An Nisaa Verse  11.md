@@ -470,6 +470,12 @@ Yūşīkumu Allāhu Fī 'Awlādikum Lildhakari Mithlu Ĥažži Al-'Unthayayni Fa
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+يوصيكم ٱلله فيٓ أوۡلٰدكمۡۖ للذكر مثۡل حظ ٱلۡأنثييۡنۚ فإن كن نسآء فوۡق ٱثۡنتيۡن فلهن ثلثا ما تركۖ وإن كانتۡ وٰحدة فلها ٱلنصۡفۚ ولأبويۡه لكل وٰحدٖ منۡهما ٱلسدس مما ترك إن كان له ولدٞۚ فإن لمۡ يكن له ولدٞ وورثهٓ أبواه فلأمه ٱلثلثۚ فإن كان لهٓ إخۡوةٞ فلأمه ٱلسدسۚ منۢ بعۡد وصيةٖ يوصي بهآ أوۡ ديۡنۗ ءابآؤكمۡ وأبۡنآؤكمۡ لا تدۡرون أيهمۡ أقۡرب لكمۡ نفۡعاۚ فريضة من ٱللهۗ إن ٱلله كان عليما حكيما (إخوة: اثنان فأكثر)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 

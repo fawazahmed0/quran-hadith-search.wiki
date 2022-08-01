@@ -470,6 +470,12 @@ Al-Ladhīna Ya'kulūna Ar-Ribā Lā Yaqūmūna 'Illā Kamā Yaqūmu Al-Ladhī Ya
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer</td></tr></tbody></table></div>
 
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ٱلذين يأۡكلون ٱلربوٰا لا يقومون إلا كما يقوم ٱلذي يتخبطه ٱلشيۡطٰن من ٱلۡمسۚ ذٰلك بأنهمۡ قالوٓا إنما ٱلۡبيۡع مثۡل ٱلربوٰاۗ وأحل ٱلله ٱلۡبيۡع وحرم ٱلربوٰاۚ فمن جآءه موۡعظةٞ من ربه فٱنتهىٰ فله ما سلف وأمۡرهٓ إلى ٱللهۖ ومنۡ عاد فأولـٰٓئك أصۡحٰب ٱلنارۖ همۡ فيها خٰلدون (يتخبطه: يصرعه, المس: الجنون)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
+
 ## Assamese
 
 
