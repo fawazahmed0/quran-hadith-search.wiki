@@ -3181,6 +3181,12 @@ Ussi ney aasman say pani barsaya phir apni apni wusat kay mutabiq nalay beh nikl
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+osi ne aasmaan se paani barsaaya, phir apni apni was’ath ke mutaabiq naale beh nikle phir paani ke rele ne upar chade jhaag ko uta liya aur us cheez mein bhi jis ko aag mein daal kar tapaate hai zewar ya saaz wa samaan ke liye isi tarah ke jhaag hai, isi tarah Allah ta’ala haq wa baatil ki misaal bayaan farmata hai, ab jhaag to na kaara ho kar chala jata hai lekin jo logo ko nafa dene waali cheez hai wo zameen mein tehri rehti hai, Allah ta’ala isi tarah misaale bayaan farmata hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اسی نے آسمان سے پانی برسایا جس سے ندی نالے اپنی اپنی بشاط کے مطابق بہہ پڑے، پھر پانی کے ریلے نے پھولے ہوئے جھاگ کو اوپر اٹھا لیا، اور اسی قسم کا جھاگ اس وقت بھی اٹھتا ہے جب لوگ زیور یا برتن بنانے کے لیے دھاتوں کو آگ پر تپاتے ہیں۔ اللہ حق اور باطل کی مثال اسی طرح بیان کر رہا ہے کہ (دونوں قسم کا) جو جھاگ ہوتا ہے وہ تو باہر گر کر ضائع ہوجاتا ہے، لیکن وہ چیز جو لوگوں کے لیے فائدہ مند ہوتی ہے وہ زمین میں ٹھہر جاتی ہے۔ اسی قسم کی تمثیلیں ہیں جو اللہ بیان کرتا ہے۔
 </div>

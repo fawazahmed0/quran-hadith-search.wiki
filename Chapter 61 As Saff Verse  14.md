@@ -3181,6 +3181,12 @@ Aey eman walo! Tum Allah key madadgar bann jao. Jiss tarah hazrat marium kay bet
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aye imaan waalo! tum Allah ta’ala ke madadgaar ban jaao, jis tarah hazrath Maryam ke bete hazrath Isa(alaihissalaam) ne hawariyo se farmaya ke kaun hai jo Allah ki raah mein mera madadgaar bane? hawariyo ne kaha hum Allah ki raah mein madad gaar hai, pas bani israel mein se ek jamaath to imaan laayi aur ek jamaath ne kufr kiya, to hum ne momino ki un ke dushmano ke muqaable mein madad ki, pas wo ghaalib aa gaye
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے ایمان والو ! تم اللہ (کے دین) کے مددگار بن جاؤ، اسی طرح جیسے عیسیٰ بن مریم (علیہ السلام) نے حواریوں سے کہا تھا کہ : وہ کون ہیں جو اللہ کے واسطے میرے مددگار بنیں ؟ حواریوں نے کہا : ہم اللہ کے (دین کے) مددگار ہیں۔ پھر بنی اسرائیل کا ایک گروہ ایمان لے آیا، اور ایک گروہ نے کفر اختیار کیا، چنانچہ جو لوگ ایمان لائے تھے ہم نے ان کے دشمنوں کے خلاف ان کی مدد کی، نتیجہ یہ ہوا کہ وہ غالب آئے۔
 </div>

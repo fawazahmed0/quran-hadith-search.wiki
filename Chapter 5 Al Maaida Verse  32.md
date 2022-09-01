@@ -3181,6 +3181,12 @@ Issi waja say hum ney bani israeel per yeh likh diya kay jo shaks kissi ko bagha
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+isi wajeh se hum ne bani israel par ye likh diya ke jo shaqs kisi ko baghair us ke, ke wo kisi ka qaatil ho, ya zamin mein fasad machane wala ho qatl kar dale,tuh goya us ne tamam logo ka qatl kar diya aur jo shaqs kisi ek ki jan bacha le,us ne goya tamam logo ko zinda kar diya aur un ke pas hamare bahuth se rasol zaaher dalile le kar aae,lekin phir us ke badh bhi un mein ke aksar log zamin mein zulm wa zyadati aur zabardsti karne wale hee rahe
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اسی وجہ سے ہم نے بنی اسرائیل کو یہ فرمان لکھ دیا تھا کہ جو کوئی کسی کو قتل کرے، جبکہ یہ قتل نہ کسی اور جان کا بدلہ لینے کے لیے ہو اور نہ کسی کے زمین میں فساد پھیلانے کی وجہ سے ہو، تو یہ ایسا ہے جیسے اس نے تمام انسانوں کو قتل کردیا اور جو شخص کسی کی جان بچالے تو یہ ایسا ہے جیسے اس نے تمام انسانوں کی جان بچالی۔ اور واقعہ یہ ہے کہ ہمارے پیغمبر ان کے پاس کھلی کھلی ہدایات لے کر آئے، مگر اس کے بعد بھی ان میں سے بہت سے لوگ زمین میں زیادتیاں ہی کرتے رہے ہیں۔
 </div>

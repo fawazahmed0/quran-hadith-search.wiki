@@ -3181,6 +3181,12 @@ Hum aap kay chehray ko baar baar aasman ki taraf uthtay uthtay huye dekh rahey h
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+hum aap ke chehre ko baar baar asmaan ki taraf uthte hoye dekh rahe hai, ab hum aap ko us qible ki janib mutawajje21 karenge jis se aap khush ho jaaye, aap apna mu masjid haraam ki taraf pher le aur aap jahaa kahi ho apna mu osi taraf phera kare, ahale kitaab ko is baath ke Allah ki taraf se barhaq hone ka qatayi22 ilm hai, aur Allah ta’ala un amaal se ghaafil nahi jo ye karte hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 (اے پیغمبر) ہم تمہارے چہرے کو بار بار آسمان کی طرف اٹھتے ہوئے دیکھ رہے ہیں۔ چنانچہ ہم تمہارا رخ ضرور اس قبلے کی طرف پھیر دیں گے جو تمہیں پسند ہے لو اب اپنا رخ مسجد حرام کی سمت کرلو، اور (آئند ہ) جہاں کہیں تم ہو اپنے چہروں کا رخ (نماز پڑھتے ہوئے) اسی کی طرف رکھا کرو۔ اور جن لوگوں کو کتاب دی گئی ہے وہ خوب جانتے ہیں کہ یہی بات حق ہے جو ان کے پروردگار کی طرف سے آئی ہے اور جو کچھ یہ کر رہے ہیں اللہ اس سے غافل نہیں ہے۔
 </div>

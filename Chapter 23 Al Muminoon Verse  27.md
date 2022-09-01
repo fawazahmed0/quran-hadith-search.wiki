@@ -3181,6 +3181,12 @@ To hum ney unn ki taraf wahee bheji kay tu humari aankhon kay samney humari wahe
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+to hum ne un ki taraf wahi bheji, ke tu hamaari aankho ke saamne hamaari wahi ke mutaabiq ek kashti bana, jab hamara hukm aa jaaye aur tanvvor ubal pade, to , tu har qism ka ek ek joda us mein rakh le aur apne ahal ko bhi, magar un mein se jin ki baabath hamaari baath pehle guzar chuki hai, qabardaar jin logo ne zulm kiya hai, un ke baare mein, mujh se kuch kalaam na karna, wo to sab duboye jayenge
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 چنانچہ ہم نے ان کے پاس وحی بھیجی کہ : تم ہماری نگرانی میں اور ہماری وحی کے مطابق کشتی بناؤ۔ پھر جب ہمارا حکم آجائے، اور تنور ابل پڑے۔ تو ہر قسم کے جانوروں میں سے ایک ایک جوڑا لے کر اسے بھی اس کشتی میں سوار کرلینا۔ اور اپنے گھر والوں کو بھی، سوائے ان کے جن کے خلاف پہلے ہی حکم صادر ہوچکا ہے۔ اور ان ظالموں کے بارے میں مجھ سے کوئی بات نہ کرنا، یہ بات طے ہے کہ یہ سب غرق کیے جائیں گے۔
 </div>

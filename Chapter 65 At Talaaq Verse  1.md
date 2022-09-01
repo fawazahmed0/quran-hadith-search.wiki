@@ -3181,6 +3181,12 @@ Aey nabi! (apni ummat say kaho kay) jab tum apni biwiyon ko tallaq dena chahao t
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aye Nabi!(sallallahu alaihi wasallam) (apni ummath se kaho ke) jab tum apni biwiyo ko talaaq dena chaaho to un ki iddath (ke dino ke aghaaz) mein unhe talaaq do aur iddath ka hisaab rakho aur Allah se jo tumhaara parvardigaar hai darte raho, na tum unhe un ke gharo se nikaalo aur na wo (khud) nikle, haan ye aur baath hai ke wo khuli buraayi kar baithe, ye Allah ki muqarrar karda hadein hai, jo shaqs Allah ki hado se aage bad jaaye, us ne yaqinan apne upar zulm kiya, tum nahi jaante shaayad us ke baadh Allah ta’ala koyi nayi baath payda karde
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے نبی ! جب تم لوگ عورتوں کو طلاق دینے لگو تو انہیں ان کی عدت کے وقت طلاق دو ، اور عدت کو اچھی طرح شمار کرو اور اللہ سے ڈرو جو تمہارا پروردگار ہے، ان عورتوں کو ان کے گھروں سے نہ نکالو، اور نہ وہ خود نکلیں الا یہ کہ وہ کسی کھلی بےحیائی کا ارتکاب کریں، اور یہ اللہ کی (مقرر کی ہوئی) حدود ہیں اور جو کوئی اللہ کی (مقرر کی ہوئی) حدود سے آگے نکلے، اس نے خود اپنی جان پر ظلم کیا، تم نہیں جانتے، شاید اللہ اس کے بعد کوئی نئی بات پیدا کردے۔
 </div>

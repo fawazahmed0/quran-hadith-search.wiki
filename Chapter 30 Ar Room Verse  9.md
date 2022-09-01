@@ -3181,6 +3181,12 @@ Kiya enhon ney zamin mein chal phir ker yeh nahi dekha kay inn say pehlay logon 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+kya unhone zameen mein chal phir kar, ye nahi dekha ke un se pehle logo ka anjaam kaisa (bura) hoa? wo un se bahuth zyaada tawaana (aur taaqatwar) thein aur unhone (bhi) zameen boyi joti thi aur un se zyaada abaadh ki thi, aur un ke paas un ke rasool roushan dalaayel le kar aaye thein, ye to na mumkin tha ke Allah ta’ala un par zulm karta, lekin (dar asl) wo khud apni jaanu par zulm karte thein
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 کیا یہ لوگ زمین میں چلے پھرے نہیں ہیں، تاکہ وہ یہ دیکھتے کہ ان سے پہلے جو لوگ تھے ان کا انجام کیسا ہوا ؟ وہ طاقت میں ان سے زیادہ مضبوط تھے، اور انہوں نے زمین کو بھی جوتا تھا، اور جتنا ان لوگوں نے اسے آباد کیا ہے، اس سے زیادہ انہوں نے اس کو آباد کیا تھا، اور ان کے پاس ان کے پیغمبر کھلے کھلے دلائل لے کر آئے تھے، چنانچہ اللہ تو ایسا نہیں تھا کہ ان پر ظلم کرے، لیکن وہ خود اپنی جانوں پر ظلم کرتے رہے۔
 </div>

@@ -3181,6 +3181,12 @@ Pus unn kay rab ney unn ki dua qabool farma li kay tum say kissi kaam kerney wal
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+pas un ke rab ne un ki dua qubool farma li, ke tum mein se kisi kaam karne waale ke kaam ko qaah wo mard ho ya aurath, main hargiz zaaya nahi karta, tum aapas mein ek dosre ke hum jins ho, is liye wo log jinhone hijrath ki aur apne gharo se nikaal diye gaye aur jinhe meri raah mein eza di gayi aur jinhone jihaad kiya aur shaheed kiye gaye, main zaroor zaroor un ki buraiyya un se door kar donga, aur bil-yaqeen unhe un jannato mein le jaonga, jin ke niche nehre beh rahi hai, ye hai sawaab Allah ta’ala ki taraf se aur Allah ta’ala hee ke paas behetreen sawaab hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 چنانچہ ان کے پروردگار نے ان کی دعا قبول کی (اور کہا) کہ : میں تم میں سے کسی کا عمل ضائع نہیں کروں گا، خواہ وہ مرد ہو یا عورت۔ تم سب آپس میں ایک جیسے ہو۔ لہذا جن لوگوں نے ہجرت کی، اور انہیں ان کے گھروں سے نکالا گیا، اور میرے راستے میں تکلیفیں دی گئیں، اور جنہوں نے (دین کی خاطر) لڑائی لڑی اور قتل ہوئے، میں ان سب کی برائیوں کا ضرور کفارہ کردوں گا، اور انہیں ضرور بالضرور ایسے باغات میں داخل کروں گا جن کے نیچے نہریں بہتی ہوں گی۔ یہ سب کچھ اللہ کی طرف سے انعام ہوگا، اور اللہ ہی ہے جس کے پاس بہترین انعام ہے۔
 </div>

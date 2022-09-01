@@ -3181,6 +3181,12 @@ Phir uss ney iss ghum kay baad tum per aman nazil farmaya aur tum mein say aik j
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+phir us ne us gham ke baadh tum par aman naazil farmaaya aur tum mein se ek jamaath ko aman ki neend aane lagi, haan kuch wo log bhi thein ke unhe apni jaano ki padi hoyi thi, wo Allah ta’ala ke saath na-haq jahaalath bhari badh-gumaaniya kar rahe thein aur kehte thein kya hamein bhi kisi cheez ka iqtiyaar hai? aap keh dijiye ke kaam kul ka kul Allah ke iqtiyar mein hai, ye log apne dilo ke bhed aap ko nahi bataate, kehte hai ke agar hamein kuch bhi iqtiyaar hota to yahaa qatal na kiye jaate, aap keh dijiye ke go tum apne gharo mein hote, phir bhi jin ki qismath mein qatal hona tha wo to maqtal30 ki taraf chal khade hote, Allah ta’ala ko tumhaare sino ke andar ki cheez ka azamaana aur jo kuch tumhaare dilo mein hai us ko paak karna tha aur Allah ta’ala sino ke bedh se agaah hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 پھر اس غم کے بعد اللہ نے تم پر طمانینت نازل کی، ایک اونگھ جو تم میں سے کچھ لوگوں پر چھا رہی تھی۔ اور ایک گروہ وہ تھا جسے اپنی جانوں کی پڑی ہوئی تھی، وہ لوگ اللہ کے بارے میں ناحق ایسے گمان کر رہے تھے جو جہالت کے خیالات تھے، وہ کہہ رہے تھے : کیا ہمیں بھی کوئی اختیار حاصل ہے ؟ کہہ دو کہ : اختیار تو تمام تر اللہ کا ہے۔ یہ لوگ اپنے دلوں میں وہ باتیں چھپاتے ہیں جو آپ کے سامنے ظاہر نہیں کرتے۔ کہتے ہیں کہ اگر ہمیں بھی کچھ اختیار ہوتا تو ہم یہاں قتل نہ ہوتے۔ کہہ دو کہ : اگر تم اپنے گھروں میں ہوتے تب بھی جن کا قتل ہونا مقدر میں لکھا جاچکا تھا وہ خود باہر نکل کر اپنی اپنی قتل گاہوں تک پہنچ جاتے۔ اور یہ سب اس لیے ہوا تاکہ جو کچھ تمہارے سینوں میں ہے اللہ اسے آزمائے، اور جو کچھ تمہارے دلوں میں ہے اس کا میل کچیل دور کردے۔ اللہ دلوں کے بھید کو خوب جانتا ہے۔
 </div>

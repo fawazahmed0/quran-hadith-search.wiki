@@ -3181,6 +3181,12 @@ Kissi momin ko doosray momin ka qatal ker dena zaiba nahi magar ghalati say hoja
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+kisi momin ko dosre momin ka qatl kar dena zeba nahi magar ghalti se ho jaaye (to aur baath hai) jo shaqs kisi musalmaan ko bila qasd maar daale us par ek musalmaan ghulaam ki gardan azaad karna aur maqtool ke azizo ko qoon baha pahochaana hai, haan ye aur baath hai ke wo log ba-taur sadqa maaf karde aur agar maqtool tumhaari dushman khaum ka ho aur ho wo musalmaan to sirf ek momin ghulaam ki gardan azaad karna laazmi hai aur agar maqtool us khaum se ho ke tum mein aur un mein ahad wa paimaan hai to qoon baha laazim hai jo us ke kumbe waalo ko pahonchaaya jaaye aur ek musalmaan ghulaam ka azaad karna bhi (zaruri hai) pas jo na paaye us ke zimme do mahine ke lagaa-taar roze hai,Allah ta’ala se baqsh waane ke liye aur Allah ta’ala ba-qoobi jaanne waala aur hikmath waala hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 کسی مسلمان کا یہ کام نہیں ہے کہ وہ کسی دسرے مسلمان کو قتل کرے، الا یہ کہ غلطی سے ایسا ہوجائے۔ اور جو شخص کسی مسلمان کو غلطی سے قتل کر بیٹھے تو اس پر فرض ہے کہ وہ ایک مسلمان غلام آزاد کرے اور دیت (یعنی خون بہا) مقتول کے وارثوں کو پہنچائے، الا یہ کہ وہ معاف کردیں۔ اور اگر مقتول کسی ایسی قوم سے تعلق رکھتا ہو جو تمہاری دشمن ہے، مگر وہ خود مسلمان ہو تو بس ایک مسلمان غلام کو آزاد کرنا فرض ہے، (خون بہا دینا واجب نہیں) ۔ اور اگر مقتول ان لوگوں میں سے ہو جو (مسلمان نہیں، مگر) ان کے اور تمہارے درمیان کوئی معاہدہ ہے تو بھی یہ فرض ہے کہ خوں بہا اس کے وارثوں تک پہنچایا جائے، اور ایک مسلمان غلام کو آزاد کیا جائے۔ ہاں اگر کسی کے پاس غلام نہ ہو تو اس پر فرض ہے کہ دو مہینے تک مسلسل روزے رکھے۔ یہ توبہ کا طریقہ ہے جو اللہ نے مقرر کیا ہے، اور اللہ علیم و حکیم ہے۔
 </div>

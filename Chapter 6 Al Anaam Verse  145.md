@@ -3181,6 +3181,12 @@ Aap keh dijiye kay jo kuch ehkaam ba-zariya wahee meray pass aaye hain unn mein 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aap keh di jiye ke jo kuch ehkaam ba-zariye wahi mere paas aaye, un mein to main koyi haraam nahi paata, kisi khaane waale ke liye jo us ko khaaye magar ye ke murdaar ho, ya ke behta hoa qoon ho ya qinzeer ka gosht ho, kyo ke wo bil-kul na-paak hai, ya jo shirk ka zariye ho ke ghairuallah ke liye naam-zadh kar diya gaya ho, phir jo shaqs majboor ho jaaye bashart ye ke na to taalib lazzath ho aur na tajaawoz karne waala ho, to waqeyi aap ka rab ghafoor ur raheem hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 (اے پیغمبر ! ان سے) کہو کہ : جو وحی مجھ پر نازل کی گئی ہے اس میں تو میں کوئی ایسی چیز نہیں پاتا جس کا کھانا کسی کھانے والے کے لیے حرام ہو الا یہ کہ وہ مردار ہو، یا بہتا ہوا خون ہو، یا سور کا گوشت ہو، کیونکہ وہ ناپاک ہے، یا جو ایسا گناہ کا جانور ہو جس پر اللہ کے سوا کسی اور کا نام پکارا گیا ہو۔ ہاں جو شخص (ان چیزوں میں سے کسی کے کھانے پر) انتہائی مجبور ہوجائے جبکہ وہ نہ لذت حاصل کرنے کی غرض سے ایسا کر رہا ہو، اور نہ ضرورت کی حد سے آگے بڑھے، تو بیشک اللہ بہت بخشنے والا، بڑا مہربان ہے۔
 </div>

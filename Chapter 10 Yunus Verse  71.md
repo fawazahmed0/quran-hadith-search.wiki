@@ -3181,6 +3181,12 @@ Aur aap inn ko nooh (alh-e-salam) ka qissa parh ker sunaiye jab kay unhon ney ap
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aur aap un ko nuh(alaihissalam) ka qissa pad kar sunaiyye,jab ke unhone apni khaom se farmaya ke,ae meri khaom! agar tum ko mera rehna aur ehkaam e ilahi ki nasihath karna bhaari maalom hota hai to mera to Allah hee par bharosa hai,tum apni tadbeer maa apne shurka ke poqta karlo, phir tumhari tadbir tumhari ghutan ka baes na honi chahiye,phir mere sath kar guzro aur mujh ko mahullath na do
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور (اے پیغمبر) ان کے سامنے نوح کا واقعہ پڑھ کر سناؤ، جب انہوں نے اپنی قوم سے کہا تھا کہ : میری قوم کے لوگو ! اگر تمہارے درمیان میرا رہنا، اور اللہ کی آیات کے ذریعے خبردار کرنا تمہیں بھاری معلوم ہورہا ہے تو میں نے تو اللہ ہی پر بھروسہ کر رکھا ہے، اب تم اپنے شریکوں کو ساتھ ملا کر (میرے خلاف) اپنی تدبیروں کو خوب پختہ کرلو، پھر جو تدبیر تم کرو وہ تمہارے دل میں کسی گھٹن کا باعث نہ بنے، بلکہ میرے خلاف جو فیصلہ تم نے کیا ہو، اسے (دل کھول کر) کر گزرو، اور مجھے ذرا مہلت نہ دو ۔
 </div>

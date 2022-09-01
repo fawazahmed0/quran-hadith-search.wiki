@@ -3181,6 +3181,12 @@ Aey woh logo jo eman laye ho! Meray aur (khud) apney dushmanon ko apna dost na b
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aye wo logo jo imaan laaye ho, mere aur (khud) apne dushmano ko apna dosth na banaao, tum to dosti se un ki taraf paighaam bhejte ho aur wo us haq ke saath jo tumhaare paas aa chuka hai kufr karte hai, paighambar ko aur khud tumhe bhi mehez is wajeh jila watan karte hai, ke tum apne rab par imaan rakhte ho, agar tum meri raah mein jihaad ke liye aur meri raza mandhi ki talab mein nikalte ho (to un se dostiyaa na karo) tum un ke paas muhabbath ka paighaam poshida poshida bhejte ho aur mujhe qoob maloom hai jo tum ne chupaaya aur wo bhi jo tum ne zaaher kiye, tum mein se jo bhi us kaam ko karega wo yaqinan raah raasth se behek jayega
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے ایمان والو ! اگر تم میرے راستے میں جہاد کرنے کی خاطر اور میری خوشنودی حاصل کرنے کے لیے (گھروں سے) نکلے ہو تو میرے دشمنوں اور اپنے دشمنوں کو ایسا دوست مت بناؤ کہ ان کو محبت کے پیغام بھیجنے لگو، حالانکہ تمہارے پاس جو حق آیا ہے، انہوں نے اس کو اتنا جھٹلایا ہے کہ وہ رسول کو بھی اور تمہیں بھی صرف اس وجہ سے (مکے سے) باہر نکالتے رہے ہیں کہ تم اپنے پروردگار اللہ پر ایمان لائے ہو۔ تم ان سے خفیہ طور پر دوستی کی بات کرتے ہو، حالانکہ جو کچھ تم خفیہ طور پر کرتے ہو، اور جو کچھ علانیہ کرتے ہو، میں اس سب کو پوری طرح جانتا ہے۔ اور تم میں سے کوئی بھی ایسا کرے، وہ راہ راست سے بھٹک گیا۔
 </div>

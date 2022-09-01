@@ -3181,6 +3181,12 @@ Allah Taalaa per aur qayamat kay din per eman rakhney walon ko aap Allah aur uss
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+Allah ta’ala par aur qayaamath ke din par imaan rakhne waalo ko aap Allah aur us ke rasool ki muqaalifath karne waalo se muhabbath rakhte hoye hargiz na payenge, go wo un ke baap ya un ke bete ya un ke bhai ya un ke kumbe (qabile) ke (azeez) hee kyo na ho, yahi log hai jin ke dilo mein Allah ta’ala ne imaan ko likh diya hai, aur jin ki tayeed apni ruh se ki hai aur jinhe un jannato mein daakhil karega jin ke niche nehre beh rahi hai, jahaan ye hamesha rahenge, Allah un se raazi hai aur ye Allah se khush hai, ye khudaayi lashkar hai, agaah raho, beshak Allah ke gruh waale hee kamyaab log hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 جو لوگ اللہ اور آخرت کے دن پر ایمان رکھتے ہیں، ان کو تم ایسا نہیں پاؤ گے کہ وہ ان سے دوستی رکھتے ہوں، جنہوں نے اللہ اور اس کے رسول کی مخالفت کی ہے، چاہے وہ ان کے باپ ہوں، یا ان کے بیٹے یا ان کے بھائی یا ان کے خاندان والے۔ یہ وہ لوگ ہیں جن کے د لوں میں اللہ نے ایمان نقش کردیا ہے، اور اپنی روح سے ان کی مدد کی ہے، اور انہیں وہ ایسے باغوں میں داخل کرے گا جن کے نیچے نہریں بہتی ہوں گی، جہاں وہ ہمیشہ رہیں گے۔ اللہ ان سے راضی ہوگیا ہے اور وہ اللہ سے راضی ہوگئے ہیں۔ یہ اللہ کا گروہ ہے۔ یاد رکھو کہ اللہ کا گروہ ہی فلاح پانے والا ہے۔
 </div>

@@ -3181,6 +3181,12 @@ Aap say aurton kay baray mein hukum daryaft kertay hain aap keh dijiye! Kay khud
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aap se aurto ke baare mein hukm daryaafth karte hai,aap keh dijiye! ke khud Allah un ke baare mein hukm de raha hai aur Qur’aan ki wo aayate jo tum par un yateem ladkiyo ke baare mein padi jaati hai jinhe unka muqarrar haq tum nahi dete aur unhe apne nikaah mein laane ki raghbath rakhte ho aur kamzoor baccho ke baare mein aur us baare mein ke yatimo ki kaar guzaari insaaf ke saath karo,tum jo nek kaam karo,be-shuba Allah ose puri tarah jaanne waala hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور (اے پیغمبر) لوگ تم سے عورتوں کے بارے میں شریعت کا حکم پوچھتے ہیں۔ کہہ دو کہ اللہ تم کو ان کے بارے میں حکم بتاتا ہے، اور اس کتاب (یعنی قرآن) کی جو آیتیں جو تم کو پڑھ کر سنائی جاتی ہیں وہ بھی ان یتیم عورتوں کے بارے میں (شرعی حکم بتاتی ہیں) جن کو تم ان کا مقرر شدہ حق نہیں دیتے، اور ان سے نکاح کرنا بھی چاہتے ہو نیز کمزور بچوں کے بارے میں بھی (حکم بتاتی ہیں) اور یہ تاکید کرتی ہیں کہ تم یتیموں کی خاطر انصاف قائم کرو۔ اور تم جو بھلائی کا کام کرو گے، اللہ کو اس کا پورا پورا علم ہے۔
 </div>

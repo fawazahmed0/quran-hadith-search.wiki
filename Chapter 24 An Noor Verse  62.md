@@ -3181,6 +3181,12 @@ Ba-emaan log to wohi hain jo Allah Taalaa per aur uss kay rasool per yaqeen rakh
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ba imaan log to wahi hai jo Allah ta’ala par aur us ke rasool par yaqeen rakhte hai aur jab aise maamle mein jis mein logo ke jama hone ki zarurath hoti hai, nabi ke saath hote hai, to jab tak aap se ijaazath na le kahi nahi jaate, jo log aise mauqe par aap se ijaazath le lete hai, haqiqath mein yahi hai jo Allah ta’ala par aur us ke rasool par imaan la chuke hai, pas jab aise log aap se apne kisi kaam ke liye ijaazath talab kare to aap un mein se jise chaahe ijaazath de de, aur un ke liye Allah ta’ala se baqshish ki dua maange, beshak Allah baqshne waala meherbaan hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 مومن تو وہ لوگ ہیں جو اللہ اور اس کے رسول کو دل سے مانتے ہیں اور جب رسول کے ساتھ کسی اجتماعی کام میں شریک ہوتے ہیں تو ان سے اجازت لیے بغیر کہیں نہیں جاتے۔ (اے پیغمبر) جو لوگ تم سے اجازت لیتے ہیں، یہی وہ لوگ ہیں جو اللہ اور اس کے رسول کو دل سے مانتے ہیں۔ چنانچہ جب وہ اپنے کسی کام کے لیے تم سے اجازت مانگیں تو ان میں سے جن کو چاہو، اجازت دے دیا کرو، اور ان کے لیے اللہ سے مغفرت کی دعا کیا کرو۔ یقینا اللہ بہت بخشنے والا، بڑا مہربان ہے۔
 </div>

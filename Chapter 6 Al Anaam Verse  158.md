@@ -3181,6 +3181,12 @@ Kiya yeh log sirf iss amar kay muntazir hain kay inn kay pass farishtay aayen ya
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+kya ye log sirf us amr ke muntazir hai ke un ke paas farishte aaye ya un ke paas aap ka rab aaye ya aap ke rab ki koyi (badi) nishaani aaye? jis roz aap ke rab ki koyi badi nishaani aa pahonchegi kisi aise shaqs ka imaan us ke kaam na ayega jo pehle se imaan nahi rakhta, ya us ne apne imaan mein koyi nek amal na kiya ho, aap farma di jiye ke tum muntazir raho, hum bhi muntazir hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 یہ (ایمان لانے کے لیے) اس کے سوا کس بات کا انتظار کر رہے ہیں کہ ان کے پاس فرشتے آئیں، یا تمہارا پروردگار خود آئے، یا تمہارے پروردگار کی کچھ نشانیاں آجائیں ؟ (حالانکہ) جس دن تمہارے پروردگار کی کوئی نشانی آگئی، اس دن کسی ایسے شخص کا ایمان اس کے لیے کار آمد نہیں ہوگا جو پہلے ایمان نہ لایا ہو، یا جس نے اپنے ایمان کے ساتھ کسی نیک عمل کی کمائی نہ کی ہو۔ (لہذا ان لوگوں سے) کہہ دو کہ : اچھا، انتظار کرو، ہم بھی انتظار کر رہے ہیں۔
 </div>

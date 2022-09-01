@@ -3181,6 +3181,12 @@ Aey eman walo! Mard doosray mardon ka mazak na urayen mumkin hai kay yeh unn say
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aye imaan waalo! mard dosre mardo ka mazaaq na udaaye, mumkin hai ke ye un se behtar ho aur na aurte aurto ka mazaaq udaaye, mumkin hai ke ye un se behtar ho, aur aapas mein ek dosre ko aib na lagaao aur na kisi ko bure laqab do, imaan ke baadh fisq bura naam hai aur jo tauba na kare wahi zaalim log hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے ایمان والو ! نہ تو مرد دوسرے مردوں کا مذاق اڑائیں، ہوسکتا ہے کہ وہ (جن کا مذاق اڑا رہے ہیں) خود ان سے بہتر ہوں، اور نہ دوسری عورتیں دوسری عورتوں کا مذاق اڑائیں، ہوسکتا ہے کہ وہ (جن کا مذاق اڑا رہی ہیں) خود ان سے بہتر ہوں۔ اور تم ایک دوسرے کو طعنہ نہ دیا کرو، اور نہ ایک دوسرے کو برے القاب سے پکارو۔ ایمان لانے کے بعد گناہ کا نام لگنا بہت بری بات ہے۔ اور جو لوگ ان باتوں سے باز نہ آئیں تو وہ ظالم لوگ ہیں۔
 </div>

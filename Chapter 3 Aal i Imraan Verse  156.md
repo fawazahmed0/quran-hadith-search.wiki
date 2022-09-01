@@ -3181,6 +3181,12 @@ Aey eman walo! Tum unn logon ki tarah na ho jana jinhon ney kufur kiya aur apney
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aye imaan waalo! tum un logo ki tarah na ho jaana jinhone kufr kiya aur apne bhaiyyo ke haq mein jab ke wo safar mein ho ya jihaad mein ho, kaha ke agar ye hamaare paas hote to na marte, aur na maare jaate, us ki wajeh ye thi ke us qayaal ko Allah ta’ala un ki dili hasrath ka sabab bana de, Allah ta’ala jilaata hai aur maarta hai aur Allah tumhaare amaal ko dekh raha hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے ایمان والو ! ان لوگوں کی طرح نہ ہوجانا جنہوں نے کفر اختیار کرلیا ہے، اور جب ان کے بھائی کسی سرزمین میں سفر کرتے ہیں یا جنگ میں شامل ہوتے ہیں تو یہ ان کے بارے میں کہتے ہیں کہ : اگر وہ ہمارے پاس ہوتے تو نہ مرتے، اور نہ مارے جاتے۔ (ان کی اس بات کا) نتیجہ تو (صرف) یہ ہے کہ اللہ ایسی باتوں کو ان کے دلوں میں حسرت کا سبب بنا دیتا ہے، (ورنہ) زندگی اور موت تو اللہ دیتا ہے۔ اور جو عمل بھی تم کرتے ہو اللہ اسے دیکھ رہا ہے۔
 </div>

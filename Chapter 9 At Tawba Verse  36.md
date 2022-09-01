@@ -3181,6 +3181,12 @@ Maheenon ki ginti Allah kay nazdeek kitab Allah mein baara ki hai ussi din say j
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+mahino ki ginti Allah ke nazdik kitabullah mein bara ki hai,osi din se jab se asman aur zamin ko us ne paida kiya hai,un mein se char hurmath wa adab ke hai,yahi durust deen hai,tum un mahino mein apni jano par zulm na karo aur tum tamam mushriko se jihad karo jaise ke wo tum sub se ladte hai aur jan rakho ke Allah tala muttaqiyo ke sath hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 حقیقت یہ ہے کہ اللہ کے نزدیک مہینوں کی تعداد بارہ مہینے ہے۔ جو اللہ کی کتاب (یعنی لوح محفوظ) کے مطابق اس دن سے نافذ چلی آتی ہے جس دن اللہ نے آسمانوں اور زمین کو پیدا کیا تھا۔ ان (بارہ مہینوں) میں سے چار حرمت والے مہینے ہیں، یہی دین (کا) سیدھا سادہ (تقاضا) ہے، لہذا ان مہینوں کے معاملے میں اپنی جانوں پر ظلم نہ کرو، اور تم سب ملکر مشرکوں سے اسی طرح لڑو جیسے وہ سب تم سے لڑتے ہیں، اور یقین رکھو کہ اللہ متقی لوگوں کے ساتھ ہے۔
 </div>

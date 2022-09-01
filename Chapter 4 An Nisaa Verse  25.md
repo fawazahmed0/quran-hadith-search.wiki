@@ -3181,6 +3181,12 @@ Aur tum mein say jiss kissi ko aazad musalman aurton say nikkah kerney ki poori 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aur tum mein se jis kisi ko azaad musalmaan aurato se nikaah karne ki puri wus-ath wa taaqath na ho to wo musalmaan laundiyo se jin ke tum maalik ho (apna nikaah karle) Allah tumhaare amaal ko ba-qoobi jaanne waala hai, tum sab aapas mein ek hee to ho,is liye un ke maaliko ki ijaazath se un se nikaah karlo,aur qaayede ke mutaabiq un ke meher un ko do,wo paak daaman ho, na ke elaaniya badh-kaari karne waaliya, na qofiya ashnaayi karne waaliya,pas jab ye laundiya nikaah mein aa jaaye phir agar wo behayaayi ka kaam kare to unhe aadhi saza hai,us saza se jo azaad aurto ki hai, kanizo se nikaah ka ye hukm tum mein se un logo ke liye hai jinhe gunaah aur takleef ka andesha ho,aur tumhaara zabth7 karna bahuth behtar hai aur Allah ta’ala bada baqshne waala aur badi rehmath waala hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور تم میں سے جو لوگ اس بات کی طاقت نہ رکھتے ہوں کہ آزاد مسلمان عورتوں سے نکاح کرسکیں، تو وہ ان مسلمان کنیزوں میں سے کسی سے نکاح کر سکت ہیں جو تمہاری ملکیت میں ہوں، اور اللہ کو تمہارے ایمان کی پوری حالت خوب معلوم ہے۔ تم سب آپس میں ایک جیسے ہو۔ ، لہذا ان کنیزوں سے ان کے مالکوں کی اجازت سے نکاح کرلو، اور ان کو قاعدے کے مطابق ان کے مہر ادا کرو، بشرطیکہ ان سے نکاح کا رشتہ قائم کر کے انہیں پاک دامن بنایا جائے، نہ وہ صرف شہوت پوری کرنے کے لیے کوئی (ناجائز) کام کریں، اور نہ خفیہ طور پر ناجائز آشنائیاں پیدا کریں۔ پھر جب وہ نکاح کی حفاظت میں آجائیں، اور اس کے بعد کسی بڑی بےحیائی (یعنی زنا) کا ارتکاب کریں تو ان پر اس سزا سے آدھی سزا واجب ہوگی جو (غیر شادی شدہ) آزاد عورتوں کے لیے مقرر ہے۔ یہ سب (یعنی کنیزوں سے نکاح کرنا) تم میں سے ان لوگوں کے لیے ہے جن کو (نکاح نہ کرنے کی صورت میں) گناہ میں مبتلا ہونے کا اندیشہ ہو۔ اور اگر تم صبر ہی کیے رہو تو یہ تمہارے لیے بہت بہتر ہے۔ اور اللہ بہت بخشنے والا، بڑا مہربان ہے۔
 </div>

@@ -3181,6 +3181,12 @@ Phir inn kay baad aisay log inn kay janasheen huye kay kitab ko inn say hasil ki
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+phir un ke baadh aise log un ke jaanasheen hoye ke kitaab ko un se haasil kiya, wo us dunyaae duni ka maal mata le lete hai aur kehte hai ke hamaari zaroor maghfirath ho jayegi, halaan ke un ke paas waisa hee maal mata aane lage to us ko bhi le lenge, kya un se is kitaab ke us mazmoon ka ahad nahi liya gaya ke Allah ki taraf ba-juz haq baath ke aur kisi baath ki nisbath na kahe aur unhone us kitaab mein jo kuch tha us ko pad liya aur aaqirath waala ghar un logo ke liye behtar hai jo taqwa rakhte hai, phir kya tum nahi samajhte
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 پھر ان کے بعد ان کی جگہ ایسے جانشین آئے جو کتاب (یعنی تورات) کے وارث بنے، مگر ان کا حال یہ تھا کہ اس ذلیل دنیا کا سازو سامان (رشوت میں) لیتے، اور یہ کہتے کہ : ہماری بخشش ہوجائے گی۔ حالانکہ اگر اسی جیسا سازوسامان دوبارہ ان کے پاس آتا تو وہ اسے بھی (رشوت میں) لے لیتے۔ کیا ان سے کتاب میں مذکور یہ عہد نہیں لیا گیا تھا کہ وہ اللہ کی طرف حق کے سوا کوئی بات منسوب نہ کریں ؟ اور اس (کتاب) میں جو کچھ لکھا تھا وہ انہوں نے باقاعدہ پڑھا بھی تھا۔ اور آخرت والا گھر ان لوگوں کے لیے کہیں بہتر ہے جو تقوی اختیار کرتے ہیں۔ (اے یہود) کیا پھر بھی تم عقل سے کام نہیں لیتے ؟
 </div>

@@ -3181,6 +3181,12 @@ Misil unn logon kay jo tum say pehlay thay tum mein say woh ziyada qooat walay t
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+misl un logo ke jo tum se pehle thein,tum mein se wo zyada quwwath wale thein aur zyada mal wa aulad wale thein,pus wo apna deeni hisa barath gae,phir tum ne bhi apna hisa barath liya jaise tum se pehle ke log apne hisse se faeda mandh hoe thein aur tum ne bhi isi tarah mazaqana bahez ki jaise ke unhone ki thi,un ke amaal dunya aur aqirath mein gharath ho gae,yahi log nuqsan pane wale hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 (منافقو) تم انہی لوگوں کی طرح ہو جو تم سے پہلے ہوگزرے ہیں۔ وہ طاقت میں تم سے مضبوط تر اور مال اور اولاد میں تم سے کہیں زیادہ تھے۔ چنانچہ انہوں نے اپنے حصے کے مزے اڑا لیے، پھر تم نے اسی طرح اپنے حصے کے مزے اڑائے، جیسے تم سے پہلے لوگوں نے اپنے حصے کے مزے اڑائے تھے، اور تم بھی ویسی ہی بےہودہ باتوں میں پڑے جیسے وہ پڑے تھے۔ یہ وہ لوگ تھے جن کے اعمال دنیا اور آخرت میں غارت ہوگئے، اور یہی وہ لوگ تھے جنہوں نے خسارے کا سودا کیا۔
 </div>

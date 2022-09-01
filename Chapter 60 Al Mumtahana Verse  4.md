@@ -3181,6 +3181,12 @@ Tum logon ke liye Ibrahim aur uske saathiyon mein ek accha namuna hai ke unhon n
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+(musalmaano) tumhaare liye hazrath Ibraheem(alaihissalaam) mein aur un ke saathiyo mein behetreen namona hai, jab ke un sab ne apni khaum se barmala keh diya ke hum tum se aur jin jin ki tum Allah ke siva ibaadath karte ho, un sab se bilkul bezaar hai, hum tumhaare (aqaayedh ke) munkir hai, jab tak tum Allah ki wahdaaniyath par imaan na laao, hum mein tum mein hamesha ke liye baghz wa adaawath zaaher ho gayi, lekin Ibraheem(alaihissalaam) ki itni baath to apne baap se hoyi thi, ke main tumhaare liye isteghfaar zaroor karonga, aur tumhaare liye mujhe Allah ke saamne kisi cheez ka eqtiyaar kuch bhi nahi, aye hamaare parvardigaar, tujh hee par hum ne bharosa kiya hai aur teri hee taraf rujo karte hai aur teri hee taraf lautna hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 تمہارے لیے ابراہیم اور ان کے ساتھیوں میں بہترین نمونہ ہے، جب انہوں نے اپنی قوم سے کہا تھا کہ : ہمارا تم سے اور اللہ کے سوا تم جن جن کی عبادت کرتے ہو، ان سے کوئی تعلق نہیں ہے۔ ہم تمہارے (عقائد کے) منکر ہیں، اور ہمارے اور تمہارے درمیان ہمیشہ کے لیے دشمنی اور بغض پیدا ہوگیا ہے جب تک تم صرف ایک اللہ پر ایمان نہ لاؤ۔ البتہ ابراہیم نے اپنے باپ سے یہ ضرور کہا تھا کہ : میں آپ کے لیے اللہ سے مغفرت کی دعا ضرور مانگوں گا، اگرچہ اللہ کے سامنے میں آپ کو کوئی فائدہ پہنچانے کا کوئی اختیار نہیں رکھتا۔ اے ہمارے پروردگار آپ ہی پر ہم نے بھروسہ کیا ہے، اور آپ ہی کی طرف ہم رجوع ہوئے ہیں، اور آپ ہی کی طرف سب کو لوٹ کر جانا ہے۔
 </div>

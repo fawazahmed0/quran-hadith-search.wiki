@@ -3181,6 +3181,12 @@ Allah Taalaa tumhari qasmon mein laghv qasam per tum say moaakhiza nahi farmata 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+Allah ta’ala tumhaari qasmo mein lagho qasam par tum se mu-aaqeza13 nahi farmaata, lekin mu-aaqeza us par farmaata hai, ke tum jin qasmo ko mazbooth kardo, us ka kaffaara das muhtaajo ko khaana dena hai, ausad darje ka jo apne ghar waalo ko khilaate ho ya un ko kapda dena ya ek ghulaam ya laundi ko azaad karna hai, aur jis ko maqdoor14 na ho to teen din ke roze hai, ye tumhaari qasmo ka kaffaara hai, jab ke tum qasam khaalo aur apni qasmo ka qayaal rakho! isi tarah Allah ta’ala tumhaare waaste apne ehkaam bayaan farmaata hai, ta ke tum shukr karo
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اللہ تمہاری لغو قسموں پر تمہاری پکڑ نہیں کرے گا لیکن جو قسمیں تم نے پختگی کے ساتھ کھائی ہوں، ان پر تمہاری پکڑ کرے گا۔ چنانچہ اس کا کفارہ یہ ہے کہ دس مسکینوں کو وہ اوسط درجے کا کھانا کھلاؤ جو تم اپنے گھر والوں کو کھلایا کرتے ہو، یا ان کو کپڑے دو ، یا ایک غلام آزاد کرو۔ ہاں اگر کسی کے پاس (ان چیزوں میں سے) کچھ نہ ہو تو وہ تین دن روزے رکھے۔ یہ تمہاری قسموں کا کفارہ ہے جب تم نے کوئی قسم کھالی ہو (اور اسے توڑ دیا ہو) اور اپنی قسموں کی حفاظت کیا کرو۔ اسی طرح اللہ اپنی آیتیں کھول کھول کر تمہارے سامنے واضح کرتا ہے، تاکہ تم شکر ادا کرو۔
 </div>

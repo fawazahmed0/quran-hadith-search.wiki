@@ -3181,6 +3181,12 @@ Aur Allah ki raah mein wesa hi jihad kero jesay jihad ka haq hai ussi ney tumhen
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aur Allah ki raah mein waisa hee jihaad karo, jaise jihaad ka haq hai, osi ne tumhe barguzida banaya hai aur tum par deen ke baare mein koyi tangi nahi daali, deen apne baap Ibraheem(alaihissalaam) ka qaayam rakho, osi Allah ne tumhaara naam musalmaan rakha hai, is Qur’aan se pehle aur is mein bhi, ta ke paighambar tum par gawaah ho jaaye aur tum tamaam logo ke gawaah ban jaao, pas tumhe chahiye ke namaaze qaayam rakho aur zakaath ada karte raho aur Allah ko mazbooth thaam lo, wahi tumhara wali aur maalik hai, pas kya hee accha maalik hai aur kitna hee behtar madadgaar hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اللہ کے راستے میں جہاد کرو، جیسا کہ جہاد کا حق ہے۔ اس نے تمہیں (اپنے دین کے لیے) منتخب کرلیا ہے، اور تم پر دین کے معاملے میں کوئی تنگی نہیں رکھی۔ اپنے باپ ابراہیم کے دین کو مضبوطی سے تھام لو، اس نے پہلے بھی تمہارا نام مسلم رکھا تھا، اور اس (قرآن) میں بھی، تاکہ یہ رسول تمہارے لیے گواہ بنیں، اور تم دوسرے لوگوں کے لیے گواہ بنو۔ لہذا نماز قائم کرو، اور زکوٰۃ ادا کرو، اور اللہ کو مضبوطی سے تھامے رکھو، وہ تمہارا رکھوالا ہے، دیکھو، کتنا اچھا رکھوالا، اور کتنا اچھا مددگار۔
 </div>

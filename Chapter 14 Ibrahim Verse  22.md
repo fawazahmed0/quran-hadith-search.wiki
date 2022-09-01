@@ -3181,6 +3181,12 @@ Jab aur kaam ka faisla ker diya hayega to shetan kahey ga kay Allah ney to tumhe
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+jab aur kaam ka faisla kar diya jayega to shaitaan kahega ke Allah ne to tumhe saccha waada diya tha aur main ne tum se jo waade kiye thein un ka qilaaf kiya, mera tum par koyi dabaao to tha hee nahi, haan main ne tumhe pukaara aur tum ne meri maan li, pas tum mujhe ilzaam na lagaao, balke khud apne aap ko malaamath karo, na main tumhara fariyaad ras aur na tum meri fariyaad ko pahonchne wale, main to sare se maanta hee nahi ke tum mujhe is se pehle Allah ka shareek maante rahe, yaqinan zaalimo ke liye dardnaak azaab hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور جب ہر بات کا فیصلہ ہوجائے گا تو شیطان (اپنے ماننے والوں سے) کہے گا : حقیقت یہ ہے کہ اللہ نے تم سے سچا وعدہ کیا تھا اور میں نے تم سے وعدہ کیا تو اس کی خلاف ورزی کی۔ اور مجھے تم پر اس سے زیادہ کوئی اختیار حاصل نہیں تھا کہ میں نے تمہیں (اللہ کی نافرمانی کی) دعوت دی تو تم نے میری بات مان لی۔ لہذا اب مجھے ملامت نہ کرو۔ بلکہ خود اپنے آپ کو ملامت کرو۔ نہ تمہاری فریاد پر میں تمہاری مدد کرسکتا ہوں، اور نہ میری فریاد پر تم میری مدد کرسکتے ہو۔ تم نے اس سے پہلے مجھے اللہ کا جو شریک مان لیا تھا، (آج) میں نے اس کا انکار کردیا ہے۔ جن لوگوں نے یہ ظلم کیا تھا، ان کے حصے میں تو اب دردناک عذاب ہے۔
 </div>

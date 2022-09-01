@@ -3181,6 +3181,12 @@ Log aap say hurmat walay maheenon mein laraee ki babat sawal kertay hain aap keh
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+log aap se hurmath waale mahino45 mein ladaayi ki baabath46 sawaal karte hai, aap kehdi jiye ke un mein ladaayi karna bada gunaah hai, lekin Allah ki raah se rokna, us ke saath kufr karna, aur masjid haraam se rokna, wahaa ke rehne waalo ko wahaa se nikaalna, Allah ke nazdeek is se bhi bada gunaah hai, ye fitna qatal se bhi bada gunaah hai, ye log tum se ladaayi bhidaayi karte hee rahenge yahaa tak ke agar un se ho sake to tumhe tumhaare deen se murtad47 karde aur tum se jo log apne deen se palat jaaye aur osi kufr ki haalath mein mare un ke amaal dunyaawi aur uqravi sub ghaarath ho jayenge, ye log jahannami honge aur hamesha hamesha jahannam mein hee rahenge
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 لوگ آپ سے حرمت والے مہینے کے بارے میں پوچھتے ہیں کہ اس میں جنگ کرنا کیسا ہے ؟ آپ کہہ دیجیے کہ اس میں جنگ کرنا بڑا گناہ ہے، مگر لوگوں کو اللہ کے راستے سے روکنا، اس کے خلاف کفر کی روش اختیار کرنا، مسجد حرام پر بندش لگانا اور اس کے باسیوں کو وہاں سے نکال باہر کرنا اللہ کے نزدیک زیادہ بڑا گناہ ہے، اور فتنہ قتل سے بھی زیادہ سنگین چیز ہے، اور یہ (کافر) تم لوگوں سے برابر جنگ کرتے رہیں گے، یہاں تک کہ اگر ان کا بس چلے تو یہ تم کو تمہارا دین چھوڑنے پر آمادہ کردیں، اور اگر تم میں سے کوئی شخص اپنا دین چھوڑ دے، اور کافر ہونے کی حالت ہی میں مرے تو ایسے لوگوں کے اعمال دنیا اور آخرت دونوں میں اکارت ہوجائیں گے، ایسے لوگ دوزخ والے ہیں، وہ ہمیشہ اسی میں رہیں گے۔
 </div>

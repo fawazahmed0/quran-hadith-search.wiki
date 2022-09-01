@@ -3181,6 +3181,12 @@ Aey eman walo! Jab tum Allah ki raah mein jaa rahey ho to tehqeeq ker liya kero 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aye imaan waalo! jab tum Allah ki raah mein ja rahe ho tu tehqeeq kar liya karo aur jo tum se salaam-alaik kare tum ose ye na kehdo ke to imaan wala nahi, tum dunyaawi zindagi ke azbab ki talaash mein ho, to Allah ta’ala ke paas bahuth si ghanimate hai, pehle tum bhi to aise hee thein, phir Allah ta’ala ne tum par ehsaan kiya, lehaaza tum zaroor tehqeeq wa tafteesh kar liya karo, be-shak Allah ta’ala tumhaare amaal se ba-qabar hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ٍاے ایمان والو ! جب تم اللہ کے راستے میں سفر کرو تو تحقیق سے کام لیا کرو، اور جو شخص تم کو سلام کرے تو دنیوی زندگی کا سامان حاصل کرنے کی خواہش میں اس کو یہ نہ کہو کہ : تم مومن نہیں ہو۔ کیونکہ اللہ کے پاس مال غنیمت کے بڑے ذخیرے ہیں۔ تم بھی تو پہلے ایسے ہی تھے۔ پھر اللہ نے تم پر فضل کیا۔ لہذا تحقیق سے کام لو، بیشک جو کچھ تم کرتے ہو اللہ اس سب سے پوری طرح باخبر ہے۔
 </div>

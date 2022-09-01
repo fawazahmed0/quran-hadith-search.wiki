@@ -3181,6 +3181,12 @@ Kiya woh shaks jo apney rab kay pass ki daleel per ho aur uss kay sath Allah ki 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+kya wo shaqs jo apne rub ke paas ki dalil par ho aur us ke saath Allah ki taraf ka gawah ho aur us se pehle mosa ki kitab (gawah ho) jo peshwa aur rehmath hai (auro ke barabar ho sakta hai?) yahi log hai jo us par iman rakhte hai aur tamam firqo mein se jo bhi us ka munkir ho us ke aaqri waade ki jageh jahannum hai, pus tu us mein kisi qism ke shube mein na reh, yaqinan ye tere rub ki janib se sarasar barhaq hai, lekin aksar log iman laane wale nahi hote
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 بھلا بتاؤ کہ وہ شخص (ان کے برابر کیسے ہوسکتا ہے) جو اپنے رب کی طرف سے آئی ہوئی روشن ہدایت (یعنی قرآن) پر قائم ہو، جس کے پیچھے اس کی حقانیت کا ایک ثبوت تو خود اسی میں آیا ہے، اور اس سے پہلے موسیٰ کی کتاب بھی (اس کی حقانیت کا ثبوت ہے) جو لوگوں کے لیے قابل اتباع اور باعث رحمت تھی۔ ایسے لوگ اس (قرآن پر) ایمان رکھتے ہیں۔ اور ان گروہوں میں سے جو شخص اس کا انکار کرے، تو دوزخ ہی اس کی طے شدہ جگہ ہے۔ لہذا اس (قرآن) کے بارے میں شک میں نہ پڑو۔ یقین رکھو کہ یہ حق ہے جو تمہارے پروردگار کی طرف سے آیا ہے، لیکن اکثر لوگ ایمان نہیں لارہے۔
 </div>

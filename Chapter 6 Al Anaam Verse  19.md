@@ -3181,6 +3181,12 @@ Aap kahiye kay sab say bari cheez gawahi denay kay liye kaun hai aap kahiye kay 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aap kehiye ke sab se badi cheez gawaahi dene ke liye kaun hai, aap kahiye ke mere aur tumhaare darmiyaan Allah gawaah hai aur mere paas ye Qur’aan bataure wahi ke bheja gaya hai ta ke main is Qur’aan ke zariye se tum ko aur jis jis ko ye Qur’aan pahonche un sab ko daraao, kya tum sach moch yahi gawaahi doge ke Allah ta’ala ke saath kuch aur maboodh bhi hai, aap keh di jiye ke main to gawaahi nahi deta, aap farma di jiye ke bas wo to ek hee maboodh hai aur be-shak main tumhaare shirk se bezaar hoon
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 کہو : کون سی چیز ایسی ہے جو (کسی بات کی) گواہی دینے کے لیے سب سے اعلی درجے کی ہو ؟ کہو : اللہ (اور وہی) میرے اور تمہارے درمیان گواہ ہے۔ اور مجھ پر یہ قرآن وحی کے طور پر اس لیے نازل کیا گیا ہے تاکہ اس کے ذریعے میں تمہیں ڈراؤں، اور ان سب کو بھی جنہیں یہ قرآن پہنچے۔ کیا سچ مچ تم یہ گواہی دے سکتے ہو کہ اللہ کے ساتھ اور بھی معبود ہیں ؟ کہہ دو کہ : میں تو ایسی گواہی نہیں دوں گا۔ کہہ دو کہ : وہ تو صرف ایک خدا ہے اور جن جن چیزوں کو تم اس کی خدائی میں شریک ٹھہراتے ہو، میں ان سب سے بیزار ہوں۔
 </div>

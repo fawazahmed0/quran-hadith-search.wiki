@@ -3181,6 +3181,12 @@ Inn mein say jissay tu chahaye door rakh day aur jissay chahaye apnay pass rakh 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+un mein se jise tu chaahe door rakh de aur jise chaahe apne paas rakh le aur agar tu un mein se bhi kisi ko apne paas bulaale, jinhe tu ne alag kar rakha tha, to tujh par koyi gunaah nahi, us mein is baath ki zyaada tawaqqo hai ke, un aurto ki aankhe thandi rahe aur wo ranjida na ho, aur jo kuch bhi tu unhe de de, us par sab ki sab raazi rahe, tumhaare dilo mein jo kuch hai, ose Allah (qoob) jaanta hai, Allah ta’ala bada hee ilm aur hilm waala hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ان بیویوں میں سے تم جس کی باری چاہو ملتوی کردو، اور جس کو چاہو، اپنے پاس رکھو، اور جن کو تم نے الگ کردیا ہو ان میں سے اگر کسی کو واپس بلانا چاہو تو اس میں بھی تمہارے لیے کوئی گناہ نہیں ہے۔ اس طریقے میں اس بات کی زیادہ توقع ہے کہ ان سب کی آنکھیں ٹھنڈی رہیں گی، اور انہیں رنج نہیں ہوگا اور تم انہیں جو کچھ دے دو گے اس پر وہ سب کی سب راضی رہیں گی۔ اور اللہ ان سب باتوں کو جانتا ہے جو تمہارے دلوں میں ہیں اور اللہ علم اور حلم کا مالک ہے۔
 </div>

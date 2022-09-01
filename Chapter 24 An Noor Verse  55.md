@@ -3181,6 +3181,12 @@ Tum mein say unn logon say jo eman laye hain aur nek aemaal kiye hain Allah Taal
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+tum mein se un logo se jo imaan laaye hai, aur nek amaal kiye hai, Allah ta’ala waada farma chuka hai ke, unhe zaroor zameen mein qalifa banayega, jaise ke un logo ko qalifa banaya tha, jo un se pehle thein aur yaqinan un ke liye un ke us deen ko mazboti ke saath muh-kam kar ke jama dega, jise un ke liye wo pasand farma chuka hai aur un ke us khauf wa qatar ko wo aman wa amaan se badal dega, wo meri ibaadath karenge, mere saath kisi ko bhi shareek na teh rayenge, us ke baadh bhi jo log na shukri aur kufr kare, wo yaqinan faasiq hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 تم میں سے جو لوگ ایمان لے آئے ہیں اور جنہوں نے نیک عمل کیے ہیں، ان سے اللہ نے وعدہ کیا ہے کہ وہ انہیں ضرور زمین میں اپنا خلیفہ بنائے گا، جس طرح ان سے پہلے لوگوں کو بنایا تھا، اور ان کے لیے اس دین کو ضرور اقتدار بخشے گا جسے ان کے لیے پسند کیا ہے، اور ان کو جو خوف لاحق رہا ہے، اس کے بدلے انہیں ضرور امن عطا کرے گا۔ (بس) وہ میری عبادت کریں، میرے ساتھ کسی چیز کو شریک نہ ٹھہرائیں۔ اور جو لوگ اس کے بعد بھی ناشکری کریں گے تو ایسے لوگ نافرمان ہوں گے۔
 </div>

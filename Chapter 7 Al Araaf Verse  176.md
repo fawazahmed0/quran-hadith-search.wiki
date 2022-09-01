@@ -3181,6 +3181,12 @@ Aur agar hum chahatay to uss ko inn aayaton ki badolat buland martaba ker detay 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aur agar hum chaahte to us ko un aayato ki ba-daulat bulandh martaba kar dete lekin wo to dunya ki taraf maayel ho gaya aur apni nafsaani qaahish ki pairvi karne laga, so us ki haalath kutte ki si ho gayi ke agar tu us par hamla kare tabh bhi haampe ya us ko chohd de tabh bhi haampe, yahi haalath un logo ki hai jinhone hamaari aayato ko jhut laaya, so aap is haal ko bayaan kar di jye, shaayad wo log kuch sonche
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اگر ہم چاہتے تو ان آیتوں کی بدولت اسے سربلند کرتے، مگر وہ تو زمین ہی کی طرف جھک کر رہ گیا، اور اپنی خواہشات کے پیچھے پڑا رہا، اس لیے اس کی مثال اس کتے کی سی ہوگئی کہ اگر تم اس پر حملہ کرو تب بھی وہ زبان لٹکا کر ہانپے گا، اور اگر اسے (اس کے حال پر) چھوڑ دو تب بھی زبان لٹکا کر ہانپے گا۔ یہ ہے مثال ان لوگوں کی جنہوں نے ہماری آیتوں کو جھٹلایا ہے۔ لہذا تم یہ واقعات ان کو سناتے رہو، تاکہ یہ کچھ سوچیں۔
 </div>

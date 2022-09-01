@@ -3181,6 +3181,12 @@ Hajj aur umray ko Allah Taalaa kay liye poora kero haan agar tum rok liye jao to
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+haj aur umre ko Allah tala ke liye pura karo, haan agar tum rok liye jaao to jo qurbaani mayassar ho ose kar daalo, aur apne sar na mundwaao jab tak ke qurbaani, qurbaan gaah tak na pahonch jaaye, albatta tum mein se jo bimaar ho, ya us ke sar mein koyi takleef ho (jis ki wajeh se sar mundaale) to us par fidya hai, qwaah roze rakh le,qwaah sadqa de de, qwaah qurbani kare, pas jab tum aman ki haalath mein ho jaao to jo shaqs umre se le kar haj tak tamatto29 kare, pas ose jo qurbaani mayassar ho ose kar daale, jise taaqath hee na ho wo teen roze to haj ke dino mein rakh le aur saath waapsi mein, ye pure das ho gae, ye hukm un ke liye hai jo masjid haraam ke rehne waale na ho, logo! Allah se darte raho aur jaan lo ke Allah ta’ala saqth azaab waala hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور حج اور عمرہ اللہ کے لیے پورا پورا ادا کرو، ہاں اگر تمہیں روک دیا جائے تو جو قربانی میسر ہو (اللہ کے حضور پیش کردو) ) اور اپنے سر اس وقت تک نہ منڈاؤ جب تک قربانی اپنی جگہ نہ پہنچ جائے۔ ہاں اگر تم میں سے کوئی شخص بیمار ہو یا اس کے سر میں کوئی تکلیف ہو تو روزوں یا صدقے یا قربانی کا فدیہ دے۔ پھر جب تم امن حاصل کرلو جو شخص حج کے ساتھ عمرے کا فائدہ بھی اٹھائے وہ جو قربانی میسر ہو (اللہ کے حضور پیش کرے) ہاں اگر کسی کے پاس اس کی طاقت نہ ہو تو وہ حج کے دنوں میں تین روزے رکھے اور سات (روز) اس وقت جب تم (گھروں کو) لوٹ جاؤ۔ اس طرح یہ کل دس روزے ہوں گے یہ حکم ان لوگوں کے لیے ہے جن کے گھر والے مسجد حرام کے پاس نہ رہتے ہوں اور اللہ سے ڈرتے رہو، اور جان رکھو کہ اللہ کا عذاب بڑا سخت ہے۔
 </div>

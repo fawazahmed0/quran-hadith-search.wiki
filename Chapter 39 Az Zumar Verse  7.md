@@ -3181,6 +3181,12 @@ Agar tum na-shukri kero to (yaad rakho kay) Allah Taalaa tum (sab say) be-niyaz 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+agar tum na shukri karo to, (yaad rakho ke) Allah ta’ala tum (sab se) be niyaaz hai aur wo apne bandho ki na-shukri se khush nahi aur agar tum shukr karo, to wo ose tumhaare liye pasandh karega aur koyi kisi ka boojh nahi uthaata, phir tum sab ka lautna, tumhaare rab hee ki taraf hai, tumhe wo batla dega, jo tum karte thein, yaqinan wo dilo tak ki baatho ka waaqif hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اگر تم کفر اختیار کرو گے تو یقین رکھو کہ اللہ تم سے بےنیاز ہے، اور وہ اپنے بندوں کے لیے کفر پسند نہیں کرتا، اور اگر تم شکر کرو گے تو وہ اسے تمہارے لیے پسند کرے گا، اور کوئی بوجھ اٹھانے والا کسی دوسرے کا بوجھ نہیں اٹھائے گا، پھر تم سب کو اپنے پروردگار ہی کے پاس لوٹ کر جانا ہے، اس وقت وہ تمہیں بتائے گا کہ تم کیا کچھ کیا کرتے تھے۔ یقینا وہ دلوں کی باتیں بھی خوب جانتا ہے۔
 </div>

@@ -3181,6 +3181,12 @@ Aur hum ney madiyan ki taraf unn kay bhai shoaib (alh-e-salam) ko bheja. Unhon n
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aur hum ne madyan ki taraf un ke bhai Shoib (alaihissalaam) ko bheja, unhone farmaaya aye meri khaum! tum Allah ki ibaadath karo, us ke siva koyi tumhaara maboodh nahi, tumhaare paas tumhaare parvardigaar ki taraf se waaze daleel aa chuki hai, pas tum naap aur tol pura pura kiya karo aur logo ko un ki chize kam kar ke math do aur roye zameen mein, us ke baadh ke us ki durusti kardi gayi, fasaadh math phailaao, ye tumhaare liye naafe hai agar tum tasdeeq karo
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور مدین کی طرف ہم نے ان کے بھائی شعیب کو بھیجا۔ انہوں نے کہا : اے میری قوم کے لوگو ! اللہ کی عبادت کرو۔ اس کے سوا تمہارا کوئی معبود نہیں ہے۔ تمہارے پاس تمہارے پروردگار کی طرف سے ایک روشن دلیل آچکی ہے۔ لہذا ناپ تول پورا پورا کیا کرو۔ اور جو چیزیں لوگوں کی ملکیت میں ہیں ان میں ان کی حق تلفی نہ کرو۔ اور زمین میں اس کی اصلاح کے بعد فساد برپا نہ کرو۔ لوگو ! یہی طریقہ تمہارے لیے بھلائی کا ہے، اگر تم میری بات مان لو۔
 </div>

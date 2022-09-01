@@ -3181,6 +3181,12 @@ Eman walo! Tumhen halal nahi kay zabardasti aurton ko virsay mein ley betho unhe
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+imaan waalo! tumhe halaal nahi ke zabar-dasti aurto ko wirse mein le baitho unhe is liye rok na rakho ke jo tumne unhe de rakha hai,us mein se kuch le lo, haan ye aur baath hai ke wo koyi kholi burayi ya behayaayi kare,un ke saath acche tariqe se budobaash6 rakho,go tum unhe na-pasand karo,lekin bahuth mumkin hai ke tum kisi cheez ko bura jaano aur Allah ta’ala us mein bahuth hee bhalaayi karde
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے ایمان والو ! یہ بات تمہارے لیے حلال نہیں ہے کہ تم زبردستی عورتوں کے مالک بن بیٹھو، اور ان کو اس غرض سے مقید مت کرو کہ تم نے جو کچھ ان کو دیا ہے اس کا کچھ حصہ لے اڑو، الا یہ کہ وہ کھلی بےحیائی کا ارتکاب کریں، اور ان کے ساتھ بھلے انداز میں زندگی بسر کرو، اور اگر تم انہیں پسند نہ کرتے ہو تو یہ عین ممکن ہے کہ تم کسی چیز کو ناپسند کرتے ہو اور اللہ نے اس میں بہت کچھ بھلائی رکھ دی ہو۔
 </div>

@@ -3181,6 +3181,12 @@ Aur hum ney aap ki taraf haq kay sath yeh kitab nazil farmaee hai jo apney say a
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aur hum ne aap ki taraf haq ke sath ye kitab nazil farmai hai jo apne se agli ktabo ki tasdiq karne wali hai aur un ki muhafiz hai,is liye aap un ke aapas ke mamlath mein isi Allah ki utari hoi kitab ke sath hukm ki jiye,is haq se hut kar un ki qwahisho ke piche na jaiye,tum mein se har ek ke liye hum ne ek dastor aur rah muqarrar kar di hai,agar manzor e maula hota tuh tum sub ko ek hee ummath bana deta,lekin us ki chahath hai ke jo tumhe diya hai us mein tumhe azmae,tum nekiyo ki taraf jaldi karo,tum sub ka rujo9 Allah hee ki taraf hai,phir wo tumhe har wo chiz bata dega jis mein tum eqtilaf karte rehte ho
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور (اے رسول محمد ! (صلی اللہ علیہ وآلہ وسلم) ہم نے تم پر بھی حق پر مشتمل کتاب نازل کی ہے جو اپنے سے پہلی کتابوں کی تصدیق کرتی ہے اور ان کی نگہبان ہے۔ لہذا ان لوگوں کے درمیان اسی حکم کے مطابق فیصلہ کرو جو اللہ نے نازل کیا ہے، اور جو حق بات تمہارے پاس آگئی ہے اسے چھوڑ کر ان کی خواہشات کے پیچھے نہ چلو۔ تم میں سے ہر ایک (امت) کے لیے ہم نے ایک (الگ) شریعت اور طریقہ مقرر کیا ہے۔ اور اگر اللہ چاہتا تو تم سب کو ایک امت بنا دیتا، لیکن (الگ شریعتیں اس لیے دیں) تاکہ جو کچھ اس نے تمہیں دیا ہے اس میں تمہیں آزمائے۔ لہذا نیکیوں میں ایک دوسرے سے آگے بڑھنے کی کوشش کرو۔ اللہ ہی طرف تم سب کو لوٹ کر جانا ہے۔ اس وقت وہ تمہیں وہ باتیں بتائے گا جن میں تم اختلاف کیا کرتے تھے۔
 </div>

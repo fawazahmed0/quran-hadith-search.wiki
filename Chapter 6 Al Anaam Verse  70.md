@@ -3181,6 +3181,12 @@ Aur aisay logon say bilkul kinara kash rahen jinhon ney apney deen ko khel tamas
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aur aise logo se bil-kul kinaara kash rahe jinhone apne deen ko khel tamaasha bana rakha hai aur dunyaawi zindagi ne unhe dhoke mein daal rakha hai aur is Qur’aan ke zariye se nasihath bhi karte rahe ta ke koyi shaqs apne kirdaar ke sabab (us tarah) na phus jaaye, ke koyi ghairullah us ka na madadgaar ho aur na sifaarshi aur ye kaifiyath ho ke agar dunya bhar ka mu-aawza bhi de daale, tabh bhi us se na liya jaaye, aise hee hai ke apne kirdaar ke sabab phas gaye, un ke liye nihaayath tez garam paani peene ke liye hoga aur dard-naak saza hogi apne kufr ke sabab
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور چھوڑ دو ان لوگوں کو جنہوں نے اپنے دین کو کھیل تماشا بنا رکھا ہے اور جن کو دنیوی زندگی نے دھوکے میں ڈال دیا ہے، اور اس (قرآن) کے ذریعے (لوگوں کو) نصیحت کرتے رہو، تاکہ ایسا نہ ہو کہ کوئی شخص اپنے اعمال کے سبب اس طرح گرفتار ہوجائے کہ اللہ (کے عذاب) سے بچانے کے لیے اللہ کو چھوڑ کر نہ کوئی اس کا یارومددگار بن سکے نہ سفارشی، اور اگر وہ (اپنی رہائی کے لیے) ہر طرح کا فدیہ بھی پیش کرنا چاہے تو اس سے وہ قبول نہ کیا جائے۔ (چنانچہ) یہی (دین کو کھیل تماشا بنانے والے) وہ لوگ ہیں جو اپنے کیے کی بدولت گرفتار ہوگئے ہیں۔ چونکہ انہوں نے کفر اپنا رکھا تھا، اس لیے ان کے لیے کھولتے ہوئے پانی کا مشروب اور ایک دکھ دینے والا عذاب (تیار) ہے۔
 </div>

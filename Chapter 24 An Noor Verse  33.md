@@ -3181,6 +3181,12 @@ Aur unn logon ko pak daman rehna chahaye jo apna nikah kerney ka maqdoor nahi ra
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aur un logo ko paak daaman rehna chahiye jo apna nikaah karne ka maqdoor nahi rakhte, yahaan tak ke Allah ta’ala unhe apne fazl se maal daar bana de, tumhaare ghulaamo mein se jo koyi kuch tumhe de kar azaadi ki tehreer karaani chaahe, to tum aisi tehreer unhe kar diya karo, agar tum ko un mein koyi bhalaayi nazar aati ho, aur Allah ne jo maal tumhe de rakha hai, us mein se unhe bhi do, tumhaari jo laundiya paak daaman rehna chahti hai, unhe dunya ki zindagi ke faayede ki gharz se badh-kaari par majboor na karo, aur jo unhe majboor karde, to Allah ta’ala un par jabar ke baadh baqsh dene waala aur meherbaani karne wala hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور جن لوگوں کو نکاح کے مواقع میسر نہ ہوں، وہ پاک دامنی کے ساتھ رہیں، یہاں تک کہ اللہ اپنے فضل سے انہیں بےنیاز کردے۔ اور تمہاری ملکیت کے غلام باندیوں میں سے جو مکاتبت کا معاہدہ کرنا چاہیں، اگر ان میں بھلائی دیکھو تو ان سے مکاتبت کا معاہدہ کرلیا کرو اور (مسلمانو) اللہ نے تمہیں جو مال دے رکھا ہے اس میں سے ایسے غلام باندیوں کو بھی دیا کرو، اور اپنی باندیوں کو دنیوی زندگی کا سازوسامان حاصل کرنے کے لیے بدکاری پر مجبور نہ کرو جبکہ وہ پاک دامنی چاہتی ہوں، اور جو کوئی انہیں مجبور کرے گا تو ان کو مجبور کرنے کے بعد اللہ (ان باندیوں کو) بہت بخشنے والا، بڑا مہربان ہے۔
 </div>

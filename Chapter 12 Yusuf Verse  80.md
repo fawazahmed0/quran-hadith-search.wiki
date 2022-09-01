@@ -3181,6 +3181,12 @@ Jab yeh iss say mayus hogaye to tanahee mein beth ker mashwara kerney lagay. Inn
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+jab ye us se mayoos ho gaye to tanhaai mein bait kar mashwera karne lage, un mein jo sub se bada tha us na kaha tumhe maloom nahi ke tumhare waalid ne tum se Allah ki qasam le kar poqta qaul qaraar liya hai aur us se pehle yousuf ke baare mein tum kotaahi kar chuke ho, pus main to is sar zameen se na talonga jab tak ke waalid sahab khud mujhe ijaazat na de ya Allah ta’ala mere is maamle ka faisla karde, wahi behetreen faisla karne wala hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 چنانچہ جب وہ یوسف سے مایوس ہوگئے تو الگ ہو کر چپکے چپکے مشورہ کرنے لگے۔ ان سب میں جو بڑا تھا، اس نے کہا : کیا تمہیں معلوم نہیں کہ تمہارے والد نے تم سے اللہ کے نام پر عہد لیا تھا، اور اس سے پہلے تم یوسف کے معاملے میں جو قصور کرچکے ہو، (وہ بھی معلوم ہے) لہذا میں تو اس ملک سے اس وقت تک نہیں ٹلوں گا جب تک میرے والد مجھے اجازت نہ دیں، یا اللہ ہی میرے حق میں کوئی فیصلہ فرمادے۔ اور وہی سب سے بہتر فیصلہ کرنے والا ہے۔
 </div>

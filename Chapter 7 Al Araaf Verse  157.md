@@ -3181,6 +3181,12 @@ Jo log aisay rasool nabi ummi ka ittabaa kertay hain jin ko woh log apney pass t
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+jo log aise rasool nabi ummi ka itteba karte hai jin ko wo log apne paas tauraath aur injeel mein likha hoa paate hai, wo un ko nek baatho ka hukm farmaate hai aur bori baatho se mana karte hai aur paakiza chizo ko halaal bataate hai aur gandi chizo ko un par haraam farmaate hai aur un logo par jo boojh aur tauq thein un ko door karte hai, so jo log us nabi par imaan laate hai aur un ki himaayath karte hai aur un ki madad karte hai aur us noor ka itteba karte hai jo un ke saath bheja gaya hai, aise log puri falaah paane waale hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 جو اس رسول یعنی نبی امی کے پیچھے چلیں جس کا ذکر وہ اپنے پاس تورات اور انجیل میں لکھا ہوا پائیں گے جو انہیں اچھی باتوں کا حکم دے گا، برائیوں سے روکے گا، اور ان کے لیے پاکیزہ چیزوں کو حلال اور گندی چیزوں کو حرام قرار دے گا، اور ان پر سے وہ بوجھ اور گلے کے وہ طوق اتار دے گا جو ان پر لدے ہوئے تھے۔ چنانچہ جو لوگ اس (نبی) پر ایمان لائیں گے اس کی تعظیم کریں گے اس کی مدد کریں گے، اور اس کے ساتھ جو نور اتارا گیا ہے اس کے پیچھے چلیں گے تو وہی لوگ فلاح پانے والے ہوں گے۔
 </div>

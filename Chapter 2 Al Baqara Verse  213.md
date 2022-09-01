@@ -3181,6 +3181,12 @@ Dar-asal log aik hi giroh thay Allah Taalaa ney nabiyon ko khushkhabri denay aur
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+dar asl log ek hee gruh38 thein, Allah ta’ala ne nabiyo ko khush qabriya dene aur daraane waala bana kar bheja aur un ke saath sacchi kitabein naazil farmaayi, ta ke logo ke har eqtelaafi amr39 ka faisla ho jaaye, aur sirf unhee logo ne jinhe kitaab di gayi thi apne paas dalaayel40 aa chukne ke baadh aapas ke baghz wa eenaad41 ki wajeh se us mein eqtelaaf kiya, is liye Allah paak ne imaan waalo ki is eqtelaaf mein bhi haq ki taraf apni mashiyath42 se rehbari ki aur Allah jis ko chaahe sidhi raah ki taraf rehbari karta hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 (شروع میں) سارے انسان ایک ہی دین کے پیرو تھے، پھر (جب ان میں اختلاف ہوا تو) اللہ نے نبی بھیجے جو (حق والوں کو) خوشخبری سناتے، اور (باطل والوں کو) ڈراتے تھے، اور ان کے ساتھ حق پر مشتمل کتاب نازل کی، تاکہ وہ لوگوں کے درمیان ان باتوں کا فیصلہ کرے جن میں ان کا اختلاف تھا۔ اور (افسوس کی بات یہ ہے کہ) کسی اور نے نہیں بلکہ خود انہوں نے جن کو وہ کتاب دی گئی تھی، روشن دلائل آجانے کے بعد بھی، صرف باہمی ضد کی وجہ سے اسی (کتاب) میں اختلاف نکال لیا، پھر جو لوگ ایمان لائے اللہ نے انہیں اپنے حکم سے حق کی ان باتوں میں راہ راست تک پہنچایا جن میں انہوں نے اختلاف کیا تھا، اور اللہ جسے چاہتا ہے راہ راست تک پہنچا دیتا ہے۔
 </div>

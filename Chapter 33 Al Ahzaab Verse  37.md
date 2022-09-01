@@ -3181,6 +3181,12 @@ Osʹ ty skazav tomu, do koho Allah vyyavyv mylistʹ i do koho ty sam vyyavyv myl
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+(yaad karo) jab ke tu us shaqs se keh raha tha jis par Allah ne bhi in’aam kiya aur tu ne bhi, ke tu apni biwi ko apne paas rakh aur Allah se dar aur tu apne dil mein wo baath chupaaye hoye tha, jise Allah zaaher karne waala tha aur tu logo se khauf khaata tha, halaan ke Allah ta’ala us ka zyaada haqdaar tha, ke tu us se dare, pas jab ke zaidh ne us aurath se apni gharz puri karli, hum ne ose tere nikaah mein de diya, ta ke musalmaano par apne liye paalko ki biwiyo ke baare kisi tarah ki tangi na rahe, jab ke wo apni gharz un se puri karle, Allah ka ye hukm to ho kar hee rehne waala tha
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور (اے پیغمبر !) یاد کرو جب تم اس شخص سے جس پر اللہ نے بھی احسان کیا تھا اور تم نے بھی احسان کیا تھا یہ کہہ رہے تھے کہ : اپنی بیوی کو اپنے نکاح میں رہنے دو ، اور اللہ سے ڈرو، اور تم اپنے دل میں وہ بات چھپائے ہوئے تھے جسے اللہ کھول دینے والا تھا اور تم لوگوں سے ڈرتے تھے، حالانکہ اللہ اس بات کا زیادہ حق دار ہے کہ تم اس سے ڈرو۔ پھر جب زید نے اپنی بیوی سے تعلق ختم کرلیا تو ہم نے اس سے تمہارا نکاح کرادیا، تاکہ مسلمانوں کے لیے اپنے منہ بولے بیٹوں کی بیویوں (سے نکاح کرنے) میں اس وقت کوئی تنگی نہ رہے جب انہوں نے اپنی بیویوں سے تعلق ختم کرلیا ہو۔ اور اللہ نے جو حکم دیا تھا اس پر عمل تو ہو کر رہنا ہی تھا۔
 </div>

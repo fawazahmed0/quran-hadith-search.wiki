@@ -3181,6 +3181,12 @@ Phir agar iss ko (teesri baar) tallaq dey dey to abb iss kay liye halal nahi jab
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+phir agar us ko (tisri baar) talaaq dede, to ab us ke liye halaal nahi jab tak ke wo aurath us ke siva dosre se nikaah na kare, phir agar wo bhi talaaq dede, to un duno ko mel-jol kar lene mein koyi gunaah nahi, bashart ye ke, ye jaan le ke Allah ki hado ko qaayem rakh sakenge, ye Allah ta’ala ke hudoodh hai jinhe wo jaanne waalo ke liye bayaan farma raha hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 پھر اگر شوہر (تیسری) طلاق دیدے تو وہ (مطلقہ عورت) اس کے لیے اس وقت تک حلال نہیں ہوگی جب تک وہ کسی اور شوہر سے نکاح نہ کرے، ہاں اگر وہ (دوسرا شوہر بھی) اسے طلاق دیدے تو ان دونوں پر کوئی گناہ نہیں کہ وہ ایک دوسرے کے پاس (نیا نکاح کر کے) دوبارہ واپس آجائیں، بشرطیکہ انہیں یہ غالب گمان ہو کہ اب وہ اللہ کی حدود قائم رکھیں گے، اور یہ سب اللہ کی حدود ہیں جو وہ ان لوگوں کے لیے واضح کر رہا ہے جو سمجھ رکھتے ہوں۔
 </div>

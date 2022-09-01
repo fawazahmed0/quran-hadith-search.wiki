@@ -3181,6 +3181,12 @@ Qurbani kay oont hum ney tumharay liye Allah Taalaa ki nishaniyan muqarrar ker d
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+qurbaani ke oonto ko, hum ne tumhaare liye Allah ta’ala ki nishaaniyo mein shaamil kar diya hai, un mein tumhe nafa hai, pas unhe khada kar ke un par Allah ka naam lo, phir jab un ke pehlo zameen se lag jaaye, ose (khud bhi) khaao aur miskeen, sawaal se rukne waalo aur sawaal karne waalo ko bhi khilaao, isi tarah hum ne chau paayo ko tumhaare ma tehet kar diya hai, ke tum shukr guzaari karo
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور قربانی کے اونٹ اور گائے کو ہم نے تمہارے لیے اللہ کے شعائر میں شامل کیا ہے، تمہارے لیے ان میں بھلائی ہے۔ چنانچہ جب وہ ایک قطار میں کھڑے ہوں، ان پر اللہ کا نام لو، پھر جب (ذبح ہوکر) ان کے پہلو زمین پر گرجائیں تو ان (کے گوشت) میں سے خود بھی کھاؤ، اور ان محتاجوں کو بھی کھلاؤ جو صبر سے بیٹھے ہوں، اور ان کو بھی جو اپنی حاجت ظاہر کریں۔ اور ان جانوروں کو ہم نے اسی طرح تابع بنادیا ہے تاکہ تم شکر گزار بنو۔
 </div>

@@ -3181,6 +3181,12 @@ Aasmanon aur zamin ki pedaeesh raat din ka hair pher kashtiyon ka logon ko nafa 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+asmaano aur zameen ki paidayish, raath din ka her pher, kashtiyo ka logo ko nafa dene waali chizo ko liye hoye samandar mein chalna, asmaan se paani utaar kar, murda zamin ko zinda kar dena, is mein har qism ke jaanwaro ko phaila dena, hawaao ke ruq badalna, aur baadal jo asmaan aur zameen ke darmiyaan musaqqar hai, in mein aqal mandu ke liye khudrath ilaahi ki nishaniya hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 بیشک آسمان اور زمین کی تخلیق میں رات دن کے لگاتار آنے جانے میں اور ان کشتیوں میں جو لوگوں کے فائدے کا سامان لیکر سمندر میں تیرتی ہیں اس پانی میں جو اللہ نے آسمان سے اتارا اور اس کے ذریعے زمین کو اس کے مردہ ہوجانے کے بعد زندگی بخشی اور اس میں ہر قسم کے جانور پھیلا دیئے، اور ہواؤں کی گردش میں اور ان بادلوں میں جو آسمان اور زمین کے درمیان تابع دار بن کر کام میں لگے ہوئے ہیں، ان لوگوں کے لیے نشانیاں ہی نشانیاں ہیں جو اپنی عقل سے کام لیتے ہیں
 </div>

@@ -3181,6 +3181,12 @@ Aey payghumbar! Jab musalman aurten aap say inn baaton per bait kerney aayen kay
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aye paighambar jab musalmaan aurte aap se un baatho par baith karne aaye, ke wo Allah ke saath kisi ko shareek na karegi, chori na karengi, zina kaari na karengi, apni aulaad ko na maar dalengi aur koyi aisa buhtaan na baandhengi jo khud apne haatho pairo ke saamne ghad le aur kisi nek kaam mein teri be hukmi na karengi, to aap un se baith kar liya kare aur un ke liye Allah se maghfirath talab kare, beshak Allah ta’ala baqshne aur maaf karne waala hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے نبی ! جب تمہارے پاس مسلمان عورتیں اس بات پر بیعت کرنے کے لیے آئیں کہ وہ اللہ کے ساتھ کسی بھی چیز کو شریک نہیں مانیں گی، اور چوری نہیں کریں گی، اور زنا نہیں کریں گی، اور اپنی اولاد کو قتل نہیں کریں گی، اور نہ کوئی ایسا بہتان باندھیں گی جو انہوں نے اپنے ہاتھوں اور پاؤں کے درمیان گھڑ لیا ہو، اور نہ کسی بھلے کام میں تمہاری نافرمانی کریں گی، تو تم ان کو بیعت کرلیا کرو، اور ان کے حق میں اللہ سے مغفرت کی دعا کیا کرو، یقینا اللہ بہت بخشنے والا، بہت مہربان ہے۔
 </div>

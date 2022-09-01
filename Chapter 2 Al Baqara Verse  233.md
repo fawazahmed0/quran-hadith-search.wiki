@@ -3181,6 +3181,12 @@ Mayen apni aulad ko do saal kamil doodh pilayen jin ka irada doodh pilaney ki mu
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+maaye apni aulaad ko do saal kaamil doodh pilaaye jin ka iraada doodh pilaane ki muddath bilkul puri karne ka ho aur jin ke bacche hai un ke zimme un ka roti kapda hai jo mutaabiq dastoor ke ho, har shaqs utni hee takleef diya jaata hai jitni us ki taaqat ho, maa ko us ke bacche ki wajeh se ya baap ko us ki aulaad ki wajeh se koyi zarar na pahochaaya jaaye, waaris par bhi isi jaisi zimmedaari hai, phir agar duno (yani maa baap) apni raza mandi aur ba-hami mashwere se doodh chodaana chaahe to duno par kuch gunaah nahi aur agar tumhaara iraada apni aulaad ko doodh pilwaane ka ho to bhi tum par koyi gunaah nahi, jab ke tum un ko mutaabiq dastoor ke jo dena ho wo un ke hawaale kardo, Allah ta’ala se darte raho aur jaante raho ke Allah ta’ala tumhaare amaal ki dekh bhaal kar raha hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور مائیں اپنے بچوں کو پورے دو سال تک دودھ پلائیں، یہ مدت ان کے لیے ہے جو دودھ پلانے کی مدت پوری کرنا چاہیں، اور جس باپ کا وہ بچہ ہے اس پر واجب ہے کہ وہ معروف طریقے پر ان ماؤں کے کھانے اور لباس کا خرچ اٹھائے، ۔ (ہاں) کسی شخص کو اس کی وسعت سے زیادہ تکلیف نہیں دی جاتی، نہ تو ماں کو اپنے بچے کی وجہ سے ستایا جائے، اور نہ باپ کو اپنے بچے کی وجہ سے اور اسی طرح کی ذمہ داری وارث پر بھی ہے پھر اگر وہ دونوں (یعنی والدین) آپس کی رضا مندی اور باہمی مشورے سے (دو سال گزرنے سے پہلے ہی) دودھ چھڑانا چاہیں تو اس میں بھی ان پر کوئی گناہ نہیں ہے، اور اگر تم یہ چاہو کہ اپنے بچوں کو کسی انا سے دودھ پلواؤ تو بھی تم پر کوئی گناہ نہیں، جبکہ تم نے جو اجرت ٹھہرائی تھی وہ (دودھ پلانے والی انا کو) بھلے طریقے سے دے دو ، اور اللہ سے ڈرتے رہو، اور جان رکھو کہ اللہ تمہارے سارے کاموں کو اچھی طرح دیکھ رہا ہے۔
 </div>

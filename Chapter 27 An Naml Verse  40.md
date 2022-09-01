@@ -3181,6 +3181,12 @@ Jiss kay pass kitab ka ilm tha woh bol utha kay aap palak jhapkayen uss say bhi 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+jis ke paas kitaab ka ilm tha wo bol utha ke aap palak jhapkaaye, us se bhi pehle main ose aap ke paas pahoncha sakta hoon, jab aap se ose apne paas maujoodh paya to farmaane lage ke yahi mere rab ka fazl hai, ta ke wo mujhe azmaaye ke main shukr guzaari karta hoon ya na shukri, shukr guzaar apne hee na’fe ke liye shukr guzaari karta hai aur jo na shukri kare to wo mera parvardigaar (be parvaah aur buzrug) ghani aur kareem hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 جس کے پاس کتاب کا علم تھا، وہ بول اٹھا : میں آپ کی آنکھ جھپکنے سے پہلے ہی اسے آپ کے پاس لے آتا ہوں۔ چنانچہ جب سلیمان نے وہ تخت اپنے پاس رکھا ہوا دیکھا تو کہا : یہ میرے پروردگار کا فضل ہے، تاکہ وہ مجھے آزمائے کہ میں شکر کرتا ہوں یا ناشکری ؟ اور جو کوئی شکر کرتا ہے تو اپنے ہی فائدے کے لیے شکر کرتا ہے، اور اگر کوئی ناشکری کرے تو میرا پروردگار بےنیاز ہے، کریم ہے۔
 </div>

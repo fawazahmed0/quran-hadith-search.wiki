@@ -3181,6 +3181,12 @@ Aey eman walo! Tumharay aapas mein do shaks ka gawah hona munasib hai jabkay tum
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aye imaan waalo! tumhaare aapas mein do shaqs ka gawaah hona munaasib hai, jab ke tum mein se kisi ko mauth aane lage, aur wasiyath karne ka waqth ho, wo do shaqs aise ho, ke deendaar ho, qaah tum mein se ho, ya ghair logo mein se do shaqs ho, agar tum kahi safar mein gaye ho aur tumhe mauth aa jaaye, agar tum ko shuba ho to un duno ko baadh namaaz rok lo phir duno Allah ki qasam khaaye ke hum is qasam ke ewaz koyi nafa nahi lena chaahte agar che koyi qaraabatdaar bhi ho aur Allah tala ki baath ko hum poshida na karenge, hum us haalath mein saqth gunehgaar honge
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے ایمان والو ! جب تم میں سے کوئی مرنے کے قریب ہو تو وصیت کرتے وقت آپس کے معاملات طے کرنے کے لیے گواہ بنانے کا طریقہ یہ ہے کہ تم میں سے دو دیانت دار آدمی ہوں (جو تمہاری وصیت کے گواہ بنیں) یا اگر تم زمین میں سفر کر رہے ہو، اور وہیں تمہیں موت کی مصیبت پیش آجائے تو غیروں (یعنی غیر مسلموں) میں سے دو شخص ہوجائیں۔ پھر اگر تمہیں کوئی شک پڑجائے تو ان دو گواہوں کو نماز کے بعد روک سکتے ہو، اور وہ اللہ کی قسم کھا کر کہیں کہ ہم اس گواہی کے بدلے کوئی مالی فائدہ لینا نہیں چاہتے، چاہے معاملہ ہمارے کسی رشتہ دار ہی کا کیوں نہ ہو، اور اللہ نے ہم پر جس گواہی کی ذمہ داری ڈالی ہے، اس کو ہم نہیں چھپائیں گے، ورنہ ہم گنہگاروں میں شمار ہوں گے۔
 </div>

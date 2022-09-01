@@ -3181,6 +3181,12 @@ Pus aap logon ko issi tarah bulatay rahen aur jo kuch aap say kaha gaya hai uss 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+pas aap logo ko osi taraf bulaate rahe aur jo kuch aap se kaha gaya hai, us par mazbooti se jam jaaye aur un ki qaahisho par na chale aur kehde ke Allah ta’ala ne jitni kitaabe naazil farmaayi hai, mera un par imaan hai aur mujhe hukm diya gaya hai ke tum mein insaaf karta raho, hamaara aur tum sab ka parvardigaar Allah hee hai, hamaare amaal hamaare liye hai aur tumhaare amaal tumhaare liye hai, hum tum mein koyi kat hujjati nahi, Allah ta’ala hum (sab) ko jama karega aur osi ki taraf lautna hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 لہذا (اے پیغمبر) تم اسی بات کی طرف لوگوں کو دعوت دیتے رہو اور جس طرح تمہیں حکم دیا گیا ہے، (اسی دین پر) جمے رہو، اور ان لوگوں کی خواہشات کے پیچھے نہ چلو، اور کہہ دو کہ : میں تو اس کتاب پر ایمان لایا ہوں جو اللہ نے نازل کی ہے، اور مجھے حکم دیا گیا ہے کہ میں تمہارے درمیان انصاف کروں۔ اللہ ہمارا بھی رب ہے اور تمہارا بھی رب۔ ہمارے اعمال ہمارے لیے ہیں اور تمہارے اعمال تمہارے لیے۔ ہمارے اور تمہارے درمیان (اب) کوئی بحث نہیں۔ اللہ ہم سب کو جمع کرے گا، اور اسی کے پاس آخر سب کو لوٹنا ہے۔
 </div>

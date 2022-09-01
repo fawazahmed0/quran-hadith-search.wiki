@@ -3181,6 +3181,12 @@ Jo log eman laye aur hijrat ki aur apney maalon aur janon say Allah ki raah mein
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+jo log iman laaye aur hijrath ki aur apne malo aur jano se Allah ki rah mein jihad kiya aur jin logo ne un ko panaah di aur madad ki, ye sub apas mein ek dosre ke rafiq hai aur jo iman to lae hai lekin hijrath nahi ki tumhare liye un ki kuch bhi rafaaqath20 nahi, jab tak ke wo hijrath na kare,haan agar wo tum se deen ke bare mein madad talab kare tuh tum par madad karna zarori hai, sivaaye un logo ke, ke tum mein aur un mein ehado paiman hai, tum jo kuch kar rahe ho Allah qoob dekhta hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 جو لوگ ایمان لائے ہیں اور انہوں نے ہجرت کی ہے اور اپنے مالوں اور جانوں سے اللہ کے راستے میں جہاد کیا ہے، وہ اور جنہوں نے ان کو (مدینہ میں) آباد کیا اور ان کی مدد کی، یہ سب لوگ آپس میں ایک دوسرے کے ولی وارث ہیں۔ اور جو لوگ ایمان لے آئے ہیں، (مگر) انہوں نے ہجرت نہیں کی، جب تک وہ ہجرت نہ کرلیں (اے مسلمانو) تمہارا ان سے وراثت کا کوئی رشتہ نہیں ہے۔ ہاں اگر دین کی وجہ سے وہ تم سے کوئی مدد مانگیں تو تم پر ان کی مدد واجب ہے سوائے اس صورت کے جبکہ وہ مدد کسی ایسی قوم کے خلاف ہو جس کے ساتھ تمہارا کوئی معاہدہ ہے۔ اور جو کچھ تم کرتے ہو اللہ اسے اچھی طرح دیکھتا ہے۔
 </div>

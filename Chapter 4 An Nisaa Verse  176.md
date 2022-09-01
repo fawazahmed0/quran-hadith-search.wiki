@@ -3181,6 +3181,12 @@ Aap say fatwa poochtay hain aap keh dijiye kay Allah Taalaa (khud) tumhen kalala
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aap se fatwa pochte hai, aap keh dijiye ke Allah ta’ala (khud) tumhe kalaala26 ke baare mein fatwa deta hai, agar koyi shaqs mar jaaye jis ki aulaad na ho aur ek behan ho to us ke chohde hoye maal ka aadha hissa hai aur wo bhai us behan ka waaris hoga agar us ke aulaad na ho, pas agar behne do ho to unhe kul chohde hoye ka do tihaayi milega aur agar kayi shaqs us naate ke hai mardh bhi aur aurte bhi, to mardh ke liye hissa hai, misl do aurto ke, Allah ta’ala tumhaare liye bayaan farma raha hai, ke aisa na ho ke tum bahek jaao, aur Allah ta’ala har cheez se waaqif hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 (اے پیغمبر) لوگ تم سے) کلالہ کا حکم) پوچھتے ہیں۔ کہہ دو کہ اللہ تمہیں کلالہ کے بارے میں حکم بتاتا ہے، اگر کوئی شخص اس حال میں مرجائے کہ اس کی اولاد نہ ہو، اور اس کی ایک بہن ہو تو وہ اس کے ترکے میں سے آدھے کی حق دار ہوگی۔ اور اگر اس بہن کی اولاد نہ ہو (اور وہ مرجائے، اور اس کا بھائی زندہ ہو تو وہ اس بہن کا وارث ہوگا۔ اور اگر بہنیں دو ہوں تو بھائی کے ترکے سے وہ دو تہائی کی حق دار ہوں گی۔ اور اگر (مرنے والے کے) بھائی بھی ہوں اور بہنیں بھی تو ایک مرد کو دو عورتوں کے برابر حصہ ملے گا۔ اللہ تمہارے سامنے وضاحت کرتا ہے تاکہ تم گمراہ نہ ہو، اور اللہ ہر چیز کا پورا علم رکھتا ہے۔
 </div>

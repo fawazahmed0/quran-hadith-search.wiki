@@ -3181,6 +3181,12 @@ Aey eman walo! Adal-o-insaf per mazbooti say jamm janey walay aur khushnoodi-e-m
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aye imaan waalo adl wa insaaf par mazbooti se jam jaane waale aur khush-nudi maula ke liye sacchi gawaahi dene waale ban jaao, go wo khud tumhaare apne qilaaf ho ya apne maa baap ke ya rishtedaar azizo ke, wo shaqs agar ameer ho to aur faqeer ho to duno ke saath Allah ko zyaada taalluq hai, is liye tum qaahishe nafs ke piche pad kar insaaf na chohd dena aur agar tum ne kaj-bayaani22 ya pehlo tahi ki, to jaan lo ke jo kuch tum karoge Allah ta’ala us se puri tarah ba-qabar hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے ایمان والو ! انصاف قائم کرنے والے بنو، اللہ کی خاطر گواہی دینے والے، چاہے وہ گواہی تمہارے اپنے خلاف پڑتی ہو، یا والدین اور قریبی رشتہ داروں کے خلاف۔ وہ شخص (جس کے خلاف گواہی دینے کا حکم دیا جا رہا ہے) چاہے امیر ہو یا غریب، اللہ دونوں قسم کے لوگوں کا (تم سے) زیادہ خیر خواہ ہے، لہذا ایسی نفسانی خواہش کے پیچھے نہ چلنا جو تمہیں انصاف کرنے سے روکتی ہو۔ اور اگر تم توڑ مروڑ کرو گے (یعنی غلط گواہی دو گے) یا (سچی گواہی دینے سے) پہلو بچاؤ گے تو (یاد رکھنا کہ) اللہ تمہارے کاموں سے پوری طرح باخبر ہے۔
 </div>

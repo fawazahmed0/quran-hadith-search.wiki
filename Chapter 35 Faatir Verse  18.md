@@ -3181,6 +3181,12 @@ Koi bhi bojh uthaney wala doosray ka bojh nahi uthaye ga agar koi giran baar doo
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+koyi bhi boojh uthaane waala dosre ka boojh nahi uthaayega, agar koyi gira-baar1 dosre ko apna boojh uthaane ke liye bulaayega to wo us mein se kuch bhi na uthaayega, go qaraabat-daar hee ho, tu sirf unhee ko agaah kar sakta hai jo ghayebana taur par apne rab se darte hai aur namaazo ki paabandi karte hai aur jo bhi paak ho jaaye, wo apne hee nafe ke liye paak hoga, lautna Allah hee ki taraf hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور کوئی بوجھ اٹھانے والا کسی دوسرے کا بوجھ نہیں اٹھائے گا اور جس کسی پر بڑا بوجھ لدا ہوا ہو، وہ اگر کسی اور کو اس کے اٹھانے کی دعوت دے گا تو اس میں سے کچھ بھی اٹھایا نہیں جائے گا، چاہے وہ (جسے بوجھ اٹھانے کی دعوت دی گئی تھی) کوئی قریبی رشتہ دار ہی کیوں نہ ہو۔ (اے پیغمبر) تم انہی لوگوں کو خبردار کرسکتے ہو جو اپنے پروردگار کو دیکھے بغیر اس سے ڈرتے ہوں۔ اور جنہوں نے نماز قائم کی ہو، اور جو شخص پاک ہوتا ہے وہ اپنے ہی فائدے کے لیے پاک ہوتا ہے۔ اور آخرکار سب کو اللہ ہی کی طرف لوٹ کر جانا ہے۔
 </div>

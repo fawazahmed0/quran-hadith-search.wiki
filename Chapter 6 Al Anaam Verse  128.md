@@ -3181,6 +3181,12 @@ Aur jiss roz Allah Taalaa tamam khalaeeq ko jama keray ga (kahey ga) aey jamat j
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aur jis roz Allah ta’ala tamaam khalaayeq ko jama karega (kahega) aye jamaath jinnaath ki! tum ne insaano mein se bahuth se apna liye, jo insaan un ke saath talluq rakhne waale thein wo kahenge ke aye hamaare parvardigaar! hum mein ek ne dosre se fayeda haasil kiya tha aur hum apni is mu-ayyan miyaad tak, aa paahonche, jo tu ne hamaare liye mu-ayyan farmaayi, Allah farmayega ke tum sab ka thikaana dozakh hai jis mein hamesha rahoge, haan agar Allah hee ko manzoor ho to dosri baath hai, be-shak aap ka rab badi hikmath waala bada ilm waala hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور (اس دن کا دھیان رکھو) جس دن اللہ ان سب کو گھیر کر اکٹھا کرے گا، اور (شیاطین جنات سے کہے گا کہ) اے جنات کے گروہ ! تم نے انسانوں کو بہت بڑھ چڑھ کر گمراہ کیا۔ اور انسانوں میں سے جو ان کے دوست ہوں گے، وہ کہیں گے : اے ہمارے پروردگار ! ہم ایک دوسرے سے خوب مزے لیتے رہے ہیں۔ اور اب اپنی اس میعاد کو پہنچ گئے ہیں جو آپ نے ہمارے لیے مقرر کی تھی۔ اللہ کہے گا ؛ (اب) آگ تم سب کا ٹھکانا ہے، جس میں تم ہمیشہ رہو گے، الا یہ کہ اللہ کچھ اور چاہے۔ یقین رکھو کہ تمہارے پروردگار کی حکمت بھی کامل ہے، علم بھی کامل۔
 </div>

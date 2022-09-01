@@ -3181,6 +3181,12 @@ Yeh log aap say qayamat kay mutalliq sawal kertay hain kay iss ka waqoo kabb hog
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ye log aap se qayaamath ke mutaalleq sawaal karte hai ke us ka waqo kab hoga? aap farma di jiye ke us ka ilm sirf mere rab hee paas hai, us ke waqt par us ko siva Allah ke koyi aur zaaher na karega, wo asmaano aur zameen mein bada bhaari (haadesa) hoga, wo tum par mahez achaanak aa padegi, wo aap se is tarah pochte hai jaise goya aap us ki tahqiqaath kar chuke hai, aap farma di jiye ke us ka ilm qaas Allah hee ke paas hai, lekin aksar log nahi jaante
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 (اے رسول) لوگ تم سے قیامت کے بارے میں پوچھتے ہیں کہ وہ کب برپا ہوگی ؟ کہہ دو کہ : اس کا علم تو صرف میرے رب کے پاس ہے۔ وہی اسے اپنے وقت پر کھول کر دکھائے گا، کوئی اور نہیں۔ وہ آسمانوں اور زمین میں بڑی بھاری چیز ہے، جب آئے گی تو تمہارے پاس اچانک آجائے گی۔ یہ لوگ تم سے اس طرح پوچھتے ہیں جیسے تم نے اس کی پوری تحقیق کر رکھی ہے۔ کہہ دو کہ : اس کا علم صرف اللہ کے پاس ہے، لیکن اکثر لوگ (اس بات کو) نہیں جانتے۔
 </div>

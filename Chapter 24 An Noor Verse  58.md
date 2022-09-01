@@ -3181,6 +3181,12 @@ eman walo! Tum say tumhari milkiyat kay ghulamon ko aur unhen bhi jo tum mein sa
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+imaan waalo! tum se tumhaari milkiyath ke ghulaamo ko aur unhe bhi jo tum mein se bulughath ko na pahonche ho (apne aane ki) teen waqto mein ijaazath haasil karni zaruri hai, namaaze fajr se pehle aur zuhar ke waqt jab ke tum apne kapde utaar rakhte ho aur eisha ki namaaz ke baadh, ye teeno waqt tumhaari (khalwath) aur parde ke hai, in waqto ke ma siva, na to tum par koyi gunaah hai aur na un par, tum sab aapas mein ek dosre ke paas ba-kasrath aane jaane waale ho(hee) Allah is tarah khol khol kar apne ehkaam tum se bayaan farma raha hai, Allah ta’ala pure ilm aur kaamil hikmath wala hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے ایمان والو ! جو غلام لونڈیاں تمہاری ملکیت میں ہیں، اور تم میں سے جو بچے ابھی بلوغ تک نہیں پہنچے ان کو چاہیے کہ وہ تین اوقات میں (تمہارے پاس آنے کے لیے) تم سے اجازت لیا کریں۔ نماز فجر سے پہلے، اور جب تم دوپہر کے وقت اپنے کپڑے اتار کر رکھا کرتے ہو، اور نماز عشاء کے بعد یہ تین وقت تمہارے پردے کے اوقات ہیں۔ ان اوقات کے علاوہ نہ تم پر کوئی تنگی ہے، نہ ان پر۔ ان کا بھی تمہارے پاس آنا جانا لگا رہتا ہے، تمہارا بھی ایک دوسرے کے پاس۔ اللہ اسی طرح آیتوں کو تمہارے سامنے کھول کھول کر بیان کرتا ہے، اور اللہ علم کا بھی مالک ہے، حکمت کا بھی مالک۔
 </div>

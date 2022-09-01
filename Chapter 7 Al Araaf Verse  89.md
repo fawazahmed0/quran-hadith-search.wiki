@@ -3181,6 +3181,12 @@ Hum Allah Taalaa per bari jhooti tohmat laganey walay hojayen gay agar hum tumha
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+hum to Allah ta’ala par badi jhooti tuhmath lagaane waale ho jayenge agar hum tumhaare deen mein aa jaaye us ke baadh ke Allah ta’ala ne hum ko us se najaath di, aur hum se mumkin nahi ke tumhaare maz-hab mein phir aa jaaye, lekin haan ye ke Allah hee ne jo hamaara maalik hai muqaddar kiya ho, hamaare rab ka ilm har cheez ko moheeth hai, hum Allah hee par bharosa rakhte hai, aye hamaare parvardigaar! hamaare aur hamaari khaum ke darmiyaan haq ke mawaafiq faisla kar de aur tu sab se accha faisla karne waala hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ہم اللہ پر جھوٹا بہتان باندھیں گے، اگر تمہارے دین کی طرف لوٹ آئیں گے، جبکہ اللہ نے ہمیں اس سے نجات دے دی ہے۔ ہمارے لیے تو یہ ممکن ہی نہیں ہے کہ اس کی طرف واپس جائیں۔ ہاں اللہ ہمارا پروردگار ہی کچھ چاہے تو اور بات ہے۔ ہمارے رب نے اپنے علم سے ہر چیز کا احاطہ کیا ہوا ہے۔ اللہ ہی پر ہم نے بھروسہ کر رکھا ہے۔ اے ہمارے رب ! ہمارے اور ہماری قوم کے درمیان حق کا فیصلہ فرمادے۔ اور تو ہی سب سے بہتر فیصلہ کرنے والا ہے۔
 </div>

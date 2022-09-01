@@ -3181,6 +3181,12 @@ Aur shirk kerney wali aurton say tawaqt-e-kay woh eman na layen tum nikkah na ke
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aur shirk karne waali aurto se ta waqt ye ke51 wo imaan na laaye tum nikaah na karo, imaan waali laundi bhi shirk karne waali azaad aurath se bahuth behtar hai, go tumhe mushrika hee acchi lagti ho, aur na shirk karne waale mardo ke nikaah mein apni aurto ko do jab tak wo imaan na laaye, imaan waala ghulaam azaad mushrik se behtar hai, go mushrik tumhe accha lage, ye log jahannam ki taraf bulaate hai aur Allah jannath ki taraf aur apni baqshish ki taraf apne hukm se bulaata hai, wo apni aayate logo ke liye bayaan farma raha hai, ta ke wo nasihath haasil kare
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور مشرک عورتوں سے اس وقت تک نکاح نہ کرو جب تک وہ ایمان نہ لے آئیں۔ یقینا ایک مومن باندی کسی بھی مشرک عورت سے بہتر ہے، خواہ وہ مشرک عورت تمہیں پسند آرہی ہو، اور اپنی عورتوں کا نکاح مشرک مردوں سے نہ کراؤ جب تک وہ ایمان نہ لے آئیں۔ اور یقینا ایک مومن غلام کسی بھی مشرک مرد سے بہتر ہے خواہ وہ مشرک مرد تمہیں پسند آرہا ہو۔ یہ سب دوزخ کی طرف بلاتے ہیں جبکہ اللہ اپنے حکم سے جنت اور مغفرت کی طرف بلاتا ہے، اور اپنے احکام لوگوں کے سامنے صاف صاف بیان کرتا ہے تاکہ وہ نصیحت حاصل کریں۔
 </div>

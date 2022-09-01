@@ -3181,6 +3181,12 @@ Jab kay Allah Taalaa irshad farmaye ga kay aey essa bin marium mera inam yaad ke
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+jab ke Allah ta’ala irshaad farmayega ke aye Isa bin Maryam! mera in’aam yaad karo jo tum par aur tumhaari waaleda par hoa hai, jab main ne tum ko ruhul qudus se tayeed di, tum logo se kalaam karte thein godh mein bhi aur badi umr mein bhi aur jab ke main ne tum ko kitaab aur hikmath ki baatein aur tauraath aur injeel ki taleem di aur jab ke tum mere hukm se gaare22 se ek shakal banaate thein jaise parinde ki shakal hoti hai, phir tum us ke andar phook maar dete thein jis se wo parinda ban jaata tha mere hukm se aur tum accha kar dete thein maadar zaath andhe ko aur kodi ko mere hukm se aur jab ke tum murdo ko nikaal kar khada kar lete thein mere hukm se aur jab ke main ne bani israel ko tum se baaz rakha jab tum un ke paas dalile le kar aaye thein, phir un mein jo kaafir thein unhone kaha tha ke ba-juz khule jaadu ke ye aur kuch bhi nahi
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 (یہ واقعہ اس دن ہوگا) جب اللہ کہے گا : اے عیسیٰ ابن مریم میرا انعام یاد کرو جو میں نے تم پر اور تمہاری والدہ پر کیا تھا، جب میں نے روح القدس کے ذریعے تمہاری مدد کی تھی۔ تم لوگوں سے گہوارے میں بھی بات کرتے تھے، اور بڑی عمر میں بھی۔ اور جب میں نے تمہیں کتاب و حکمت اور تورات و انجیل کی تعلیم دی تھی، اور جب تم میرے حکم سے گارا لے کر اس سے پرندے کی جیسی شکل بناتے تھے، پھر اس میں پھونک مارتے تھے تو وہ میرے حکم سے (سچ مچ کا) پرندہ بن جاتا تھا، اور تم مادرزاد اندھے اور کوڑھی کو میرے حکم سے اچھا کردیتے تھے، اور جب تم میرے حکم سے مردوں کو (زندہ) نکال کھڑا کرتے تھے، اور جب میں نے بنی اسرائیل کو اس وقت تم سے دور رکھا جب تم ان کے پاس کھلی نشانیاں لے کر آئے تھے، اور ان میں سے جو کافر تھے انہوں نے کہا تھا کہ یہ کھلے جادو کے سوا کچھ نہیں۔
 </div>

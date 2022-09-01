@@ -3181,6 +3181,12 @@ Allah Taalaa farmaye ga jo firqay tum say pehlay guzar chukay hain jinnaat mein 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+Allah ta’ala farmayega ke jo firqe tum se pehle guzar chuke hai jinnaath mein se bhi aur aadmiyo mein se bhi, un ke saath tum bhi dozakh mein jaao, jis waqt bhi koyi jamaath daakhil hogi apni dosri jamaath ko laanath karegi, yaha tak ke jab us mein sab jama ho jayenge, to pichle log pehle logo ki nisbath kahenge, ke hamaare parvardigaar hum ko in logo ne gumraah kiya tha, so un ko dozakh ka azaab dogna de, Allah ta’ala farmayega ke sab hee ka dugna hai, lekin tum ko qabar nahi
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اللہ فرمائے گا کہ : جاؤ، جنات اور انسانوں کے ان گروہوں کے ساتھ تم بھی دوزخ میں داخل ہوجاؤ جو تم سے پہلے گزر چکے ہیں۔ (اسی طرح) جب بھی کوئی گروہ دوزخ میں داخل ہوگا وہ اپنے جیسوں پر لعنت بھیجے گا یہاں تک کہ جب ایک کے بعد ایک، سب اس میں اکٹھے ہوجائیں گے تو ان میں سے جو لوگ بعد میں آئے تھے، وہ اپنے سے پہلے آنے والوں کے بارے میں کہیں گے کہ : اے ہمارے پروردگار ! انہوں نے ہمیں غلط راستے پر ڈالا تھا، اس لیے ان کو آگ کا دگنا عذاب دینا۔ اللہ فرمائے گا کہ : سبھی کا عذاب دگنا ہے، لیکن تمہیں (ابھی) پتہ نہیں ہے۔
 </div>

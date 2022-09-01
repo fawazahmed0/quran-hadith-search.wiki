@@ -3181,6 +3181,12 @@ Aap keh dijiye kay agar tumharay baap aur tumharay larkay aur tumharay bhai aur 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aap keh dijiye ke agar tumhare baap aur tumhare ladke aur tumhare bhai aur tumhari biwiya aur tumhare kumbe qabile aur tumhare kamae hoe mal aur wo tijarath jis ki kami se tum darte ho aur wo haweliya jinhe tum pasand karte ho,agar ye tumhe Allah se aur us ke rasol se aur us ki rah mein jihad se bhi zyada aziz hai tuh tum intezar karo ke Allah tum par apna azaab le aaye, Allah tala fasiqo ko hidayath nahi deta
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 (اے پیغمبر ! مسلمانوں سے) کہہ دو کہ : اگر تمہارے باپ، تمہارے بیٹے، تمہارے بھائی، تمہاری بیویاں، اور تمہارا خاندان، اور وہ مال و دولت جو تم نے کمایا ہے اور وہ کاروبار جس کے مندا ہونے کا تمہیں اندیشہ ہے، اور وہ رہائشی مکان جو تمہیں پسند ہیں، تمہیں اللہ اور اس کے رسول سے، اور اس کے راستے میں جہاد کرنے سے زیادہ محبوب ہیں۔ تو انتظار کرو، یہاں تک کہ اللہ اپنا فیصلہ صادر فرما دے۔ اور اللہ نافرمان لوگوں کو منزل تک نہیں پہنچاتا۔
 </div>

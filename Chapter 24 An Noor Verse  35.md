@@ -3181,6 +3181,12 @@ Allah noor hai aasmanon ka aur zamin ka uss kay noor ki misal misil aik taaq kay
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+Allah noor hai asmaano ka aur zameen ka, us ke noor ki misaal misl ek taaq ke hai jis mein chiraagh ho aur chiraagh sheeshe ki qandil mein ho aur sheesha misl chamakte hoye roushan sitaare ke ho, wo chiraagh ek ba barkath daraqth zaitoon ke tel se jalaya jata ho, jo daraqth na mashriqi hai na maghribi, khud wo tel qareeb hai ke aap hee roushni dene lage, agar che ose aag na bhi chuye, noor par noor hai, Allah ta’ala apne noor ki taraf rehnumaayi karta hai jise chaahe logo (ke samjhaane) ko ye misaale Allah ta’ala bayaan farma raha hai aur Allah ta’ala har cheez ke haal se ba qoobi waaqif hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اللہ تمام آسمانوں اور زمین کا نور ہے اس کے نور کی مثال کچھ یوں ہے جیسے ایک طاق ہو جس میں چراغ رکھا ہو چراغ ایک شیشے میں ہو، شیشہ ایسا ہو جیسے ایک ستارا، موتی کی طرح چمکتا ہوا، وہ چراغ ایسے برکت والے درخت یعنی زیتون سے روشن کیا جائے جو نہ (صرف) مشرقی ہو نہ (صرف) مغربی ایسا لگتا ہو کہ اس کا تیل خود ہی روشنی دیدے گا۔ چاہے اسے آگ بھی نہ لگے، نور بالائے نور، اللہ اپنے نور تک جسے چاہتا ہے، پہنچا دیتا ہے، اور اللہ لوگوں کے فائدے کے لیے تمثیلیں بیان کرتا ہے، اور اللہ ہر چیز کو خوب جاننے والا ہے۔
 </div>

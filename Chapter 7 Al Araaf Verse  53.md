@@ -3181,6 +3181,12 @@ Inn logon ko aur kissi baat ka intizar nahi sirf iss kay akheet nateejay ka inti
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+un logo ko aur kisi baath ka intezaar nahi, sirf us ke akheer natije ka intezaar hai, jis roz us ka akheer natija pesh aayega aur us roz jo log us ko pehle se bhule hoye thein, yo kahenge ke waqeyi hamaare rab ke paighambar sacchi sacchi baatein laaye thein, so ab kya koyi hamaara sifaarishi hai ke wo hamaari sifaarish kar de ya kya hum phir waapas bheje ja sakte hai, ta ke hum log un amaal ke, jin ko hum kiya karte thein bar-qilaaf dosre amaal karenge, be-shak un logo ne apne aap ko qasaare mein daal diya aur ye jo jo baatein taraashte thein sab gom ho gayi
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 (اب) یہ (کافر) اس آخری انجام کے سوا کس بات کے منتظر ہیں جو اس کتاب میں مذکور ہے ؟ (حالانکہ) جس دن وہ آخری انجام آگیا جو اس کتاب نے بتایا ہے، اس دن یہ لوگ جو اس انجام کو پہلے بھلا چکے تھے، یہ کہیں گے کہ : ہمارے پروردگار کے پیغمبر واقعی سچی خبر لائے تھے، اب کیا ہمیں کچھ سفارشی میسر آسکتے ہیں جو ہماری سفارش کریں، یا کیا ایسا ہوسکتا ہے کہ ہمیں دوبارہ وہیں (دنیا میں) بھیج دیا جائے، تاکہ ہم جو (برے) کام پہلے کرتے رہے ہیں، ان کے برخلاف دوسرے (نیک) عمل کریں ؟ حقیقت یہ ہے کہ یہ لوگ اپنی جانوں کے لیے سخت گھاٹے کا سودا کرچکے ہیں، اور جو (دیوتا) انہوں نے گھڑ رکھے ہیں، انہیں (اس دن) ان کا کہیں سراغ نہیں ملے گا۔
 </div>

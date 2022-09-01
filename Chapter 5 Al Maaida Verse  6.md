@@ -3181,6 +3181,12 @@ Aey eman walo! Jab tum namaz kay liye utho to apney mun ko aur apney haathon ko 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ae iman walo! jab tum namaz ke liye uto tuh apne muh ko aur apne hatho ko kuhniyo sameth dhulo,apne saro ka masah karo,aur apne pao ko taqno sameth dhulo aur agar tum janabath ki halath mein ho tuh ghusol karlo,haan agar tum bimar ho ya safar ki halath mein ho ya tum mein se koi haajath zarori se farigh ho kar aya ho,ya tum aurto se mile ho aur tumhe pani na mile tuh tum pak mitthi se temum karlo,ose apne chehro aur hatho par mal lo,Allah tala tum par kisi qism ki tangi dalna nahi chahta, balke us ka irada tumhe paak karne ka aur tumhe apni bharpor nemath dene ka hai,ta ke tum shukar ada karte raho
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے ایمان والو ! جب تم نماز کے لیے اٹھو تو اپنے چہرے، اور کہنیوں تک اپنے ہاتھ دھو لو، اور اپنے سروں کا مسح کرو، اور اپنے پاؤں (بھی) ٹخنوں تک (دھو لیا کرو) اور اگر تم جنابت کی حالت میں ہو تو سارے جسم کو (غسل کے ذریعے) خوب اچھی طرح پاک کرو۔ اور اگر تم بیمار ہو یا سفر پر ہو یا تم میں سے کوئی قضائے حاجت کر کے آیا ہو یا تم نے عورتوں سے جسمانی ملاپ کیا ہو اور تمہیں پانی نہ ملے تو پاک مٹی سے تیمم کرو اور اپنے چہروں اور ہاتھوں کا اس (مٹی) سے مسح کرلو۔ اللہ تم پر کوئی تنگی مسلط کرنا نہیں چاہتا، لیکن یہ چاہتا ہے کہ تم کو پاک صاف کرے، اور یہ کہ تم پر اپنی نعمت تمام کردے، تاکہ تم شکر گزار بنو۔
 </div>

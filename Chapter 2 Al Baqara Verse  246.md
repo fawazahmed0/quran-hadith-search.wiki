@@ -3181,6 +3181,12 @@ Kiya aap ney (hazrat) musa kay baad wali bani israeel ki jamat ko nahi dekha jab
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+kya aap ne (hazrath) Moosa ke baadh waali bani israel ki jamaath ko nahi dekha, jab ke unhone apne paighambar se kaha ke kisi ko hamaara badshaah bana di jiye ta ke hum Allah ki raah mein jihaad kare, paighambar ne kaha ke mumkin hai jihaad farz ho jaane ke baadh tum jihaad na karo, unhone kaha ke bhala hum Allah ki raah mein jihaad kyo na karenge? hum to apne gharo se ujaade gaye hai aur baccho se door kar diye gaye hai, phir jab un par jihaad farz hoa to sivaaye thode se logo ke sab phir gaye aur Allah ta’ala zaalimo ko qoob jaanta hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 کیا تمہیں موسیٰ کے بعد بنی اسرائیل کے گروہ کے اس واقعے کا علم نہیں ہوا جب انہوں نے اپنے ایک نبی سے کہا تھا کہ ہمارا ایک بادشاہ مقرر کردیجیے تاکہ (اس کے جھنڈے تلے) ہم اللہ کے راستے میں جنگ کرسکیں۔ نبی نے کہا : کیا تم لوگوں سے یہ بات کچھ بعید ہے کہ جب تم پر جنگ فرض کی جائے تو تم نہ لڑو ؟ انہوں نے کہا : بھلا ہمیں کیا ہوجائے گا جو ہم اللہ کے راستے میں جنگ نہ کریں گے حالانکہ ہمیں اپنے گھروں اور اپنے بچوں کے پاس سے نکال باہر کیا گیا ہے۔ پھر (ہوا یہی کہ) جب ان پر جنگ فرض کی گئی تو ان میں سے تھوڑے لوگوں کو چھوڑ کر باقی سب پیٹھ پھیر گئے، اور اللہ ظالموں کو خوب جانتا ہے۔
 </div>

@@ -3181,6 +3181,12 @@ Aur munafiqon bhi maloom kerley jin say kaha gaya kay aao Allah ki raah mein jih
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aur munafiqo ko bhi maaloom kare jin se kaha gaya ke aao Allah ki raah mein jihaad karo, ya kaafiro ko hataao, to wo kehne lage ke agar hum ladaayi jaante hote to zaroor saath dete, wo us din banis-bath imaan ke kufr se bahuth qareeb thein, apne mu se wo baatein banaate hai, jo un ke dilo mein nahi aur Allah ta’ala qoob jaanta hai jise wo chupaate hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور منافقین کو بھی دیکھ لے، اور ان (منافقوں) سے کہا گیا تھا کہ آؤ اللہ کے راستے میں جنگ کرو یاد فاع کرو، تو انہوں نے کہا تھا کہ : اگر ہم دیکھتے کہ (جنگ کی طرح) جنگ ہوگی تو ہم ضرور آپ کے پیچھے چلتے۔ اس دن (جب وہ یہ بات کہہ رہے تھے) وہ ایمان کی بہ نسبت کفر سے زیادہ قریب تھے۔ وہ اپنے منہ سے وہ بات کہتے ہیں جو ان کے دلوں میں نہیں ہوتی اور جو کچھ یہ چھپاتے ہیں اللہ اسے خوب جانتا ہے۔
 </div>

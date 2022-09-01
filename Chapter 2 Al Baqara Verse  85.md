@@ -3181,6 +3181,12 @@ Lekin phir bhi tum ney aapas mein qatal kiya aur aapas kay aik firqay ko jila wa
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+lekin phir bhi tum ne aapas mein qatal kiya aur aapas ke ek firqe ko jila watan bhi kiya aur gunaah aur zyaadati ke kaamo mein un ke qilaaf dosre ki taraf daari ki, haan jab wo khaidi ho kar tumhaare paas aaye to tum ne un ke fidye diye, lekin un ka nikaalna jo tum par haraam tha (us ka kuch qayaal na kiya) kya baaz ehkaam par imaan rakhte ho aur baaz ke saath kufr karte ho? tum mein se jo bhi aisa kare us ki saza us ke siva kya ho, ke dunya mein ruswaayi aur qayaamath ke din saqth azaab ki maar, aur Allah ta’ala tumhaare amaal se be-qabar nahi
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اس کے بعد (آج) تم ہی وہ لوگ ہو کہ اپنے ہی آدمیوں کو قتل کرتے ہو، اور اپنے ہی میں سے کچھ لوگوں کو ان کے گھروں سے نکال باہر کرتے ہو، اور ان کے خلاف گناہ اور زیادتی کا ارتکاب کر کے (ان کے دشمنوں کی) مدد کرتے ہو، اور اگر وہ (دشمنوں کے) قیدی بن کر تمہارے پاس آجاتے ہیں تو تم ان کو فدیہ دے کر چھڑا لیتے ہو، حالانکہ ان کو (گھر سے) نکالنا ہی تمہارے لیے حرام تھا۔ تو کیا تم کتاب (تورات) کے کچھ حصے پر تو ایمان رکھتے ہو اور کچھ کا انکار کرتے ہو ؟ اب بتاؤ کہ جو شخص ایسا کرے اس کی سزا اس کے سوا کیا ہے کہ دنیوی زندگی میں اس کی رسوائی ہو ؟ اور قیامت کے دن ایسے لوگوں کو سخت ترین عذاب کی طرف بھیج دیا جائے گا۔ اور جو کچھ تم عمل کرتے ہو اللہ اس سے غافل نہیں ہے۔
 </div>

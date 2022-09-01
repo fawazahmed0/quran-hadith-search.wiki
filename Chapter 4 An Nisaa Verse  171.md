@@ -3181,6 +3181,12 @@ Aey ehal-e-kitab! Apney deen kay baray mein hadd say na guzar jao aur Allah per 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aye ahle kitaab! apne deen ke baare mein hadh se na guzar jaao aur Allah par bajuz haq ke aur kuch na kaho, masih Isa bin Maryam (alaihissalaam) to sirf Allah ta’ala ke rasool aur us ke kalima (kun se paida shuda) hai, jise maryam (alaihissalaam) ki taraf daal diya tha aur us ke paas ki ruh hai is liye tum Allah ko aur us ke sab rasulo ko maano aur na kaho ke Allah teen hai, us se baaz aa jaao ke tumhaare liye behetri hai, Allah ibaadath ke laayeq to sirf ek hee hai aur wo us se paak hai ke us ki aulaad ho, osi ke liye hai jo kuch asmaano mein hai aur jo kuch zameen mein hai aur Allah kaafi hai kaam banaane waala
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے اہل کتاب اپنے دین میں حد سے نہ بڑھو، اور اللہ کے بارے میں حق کے سوا کوئی بات نہ کہو۔ مسیح عیسیٰ ابن مریم تو محض اللہ کے رسول تھے اور اللہ کا ایک کلمہ تھا جو اس نے مریم تک پہنچایا، اور ایک روح تھی جو اسی کی طرف سے (پیدا ہوئی) تھی۔ لہذا اللہ اور اس کے رسولوں پر ایمان لاؤ اور یہ مت کہو کہ (خدا) تین ہیں۔ اس بات سے باز آجاؤ، کہ اسی میں تمہاری بہتری ہے، اللہ تو ایک ہی معبود ہے وہ اس بات سے بالکل پاک ہے کہ اس کا کوئی بیٹا ہو۔ آسمانوں اور زمین میں جو کچھ ہے اسی کا ہے، اور سب کی دیکھ بھال کے لیے اللہ کافی ہے۔
 </div>

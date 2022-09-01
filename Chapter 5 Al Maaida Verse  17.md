@@ -3181,6 +3181,12 @@ Yaqeenan woh log kafir hogaye jinhon ney kaha kay Allah hi maseeh ibn-e-mariyum 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+yeqinan wo log kafir ho gae jinhone kaha ke Allah hee masih ibn maryam hai,aap un se keh dijiye ke agar Allah tala masih bin maryam aur us ki waleda aur ro-ye zamin ke sub logo ko halak kar dena chahe tuh kaun hai jo Allah tala par kuch bhi eqtiyar rakhta ho?asman wa zamin aur duno ke darmiyan ka kul mulk Allah tala hee ka hai jo chahta hai paida karta hai aur Allah tala har chiz par qaadir hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 جن لوگوں نے یہ کہا ہے کہ اللہ ہی مسیح ابن مریم ہے وہ یقینا کافر ہوگئے ہیں۔ (اے نبی ! ان سے) کہہ دو کہ اگر اللہ مسیح ابن مریم کو اور ان کی ماں کو اور زمین میں جتنے لوگ ہیں ان سب کو ہلاک کرنا چاہے تو کون ہے جو اللہ کے مقابلے میں کچھ کرنے کی ذرا بھی طاقت رکھتا ہو ؟ تمام آسمانوں اور زمین پر اور ان کے درمیان جو کچھ موجود ہے اس پر تنہا ملکیت اللہ ہی کی ہے۔ وہ جو چیز چاہتا ہے پیدا کرتا ہے۔ اور اللہ ہر چیز پر پوری پوری قدرت رکھتا ہے۔
 </div>

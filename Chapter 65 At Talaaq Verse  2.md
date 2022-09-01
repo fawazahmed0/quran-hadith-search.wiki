@@ -3181,6 +3181,12 @@ Pus jab yen aurten apni iddat poori kerney kay qarib phonch jayen to unhen ya to
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+pas jab ye aurte apni iddath puri karne ke qareeb pahonch jaaye, to unhe ya to qayede ke mutaabiq apne nikaah mein rehne do ya dastoor ke mutaabiq unhe alag kardo aur aapas mein se do aadil shaqso ko gawaah karlo aur Allah ki raza mandhi ke liye theek theek gawaahi do, yahi hai wo jis ki nasihath ose ki jaati hai jo Allah par aur qayaamath ke din par imaan rakhta ho aur jo shaqs Allah se darta hai Allah us ke liye chutkaare ki shakal nikaal deta hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 پھر جب وہ عورتیں اپنی (عدت کی) میعاد کو پہنچنے لگیں تو تم یا تو انہیں بھلے طریقے پر (اپنے نکاح میں) روک رکھو، یا پھر بھلے طریقے سے ان کو الگ کردو، اور اپنے میں سے دو ایسے آدمیوں کو گواہ بنا لو جو عدل والے ہوں۔ اور اللہ کی خاطر سیدھی سیدھی گواہی دو ، لوگو ! یہ وہ بات ہے جس کی نصیحت اس شخص کو کی جارہی ہے جو اللہ پر اور یوم آخرت پر ایمان رکھتا ہو، اور جو کوئی اللہ سے ڈرے گا اللہ اس کے لیے مشکل سے نکلنے کا کوئی راستہ پیدا کردے گا۔
 </div>

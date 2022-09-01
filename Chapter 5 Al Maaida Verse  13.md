@@ -3181,6 +3181,12 @@ Phir unn ki ehad shikni ki waja say hum ney unn per apni laanat nazil farma di a
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+phir un ke ahad shikni ki wajeh se hum ne un par apni lanath nazil farma di aur un ke dil saqth kar diye ke wo kalam ko us ki jageh se badal dalte hai aur jo kuch nasihath unhe ki gai thi us ka bahuth bada hissa bhula baite,un ki ek na ek qayaanath par tujhe ittela milti hee rahegi,haan thode se aise nahi bhi hai,pus tu unhe maf karta ja aur darguzar karta reh, be-shak Allah tala ehsan karne walo ko dosth rakhta hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 پھر یہ ان کی عہد شکنی ہی تو تھی جس کی وجہ سے ہم نے ان کو اپنی رحمت سے دور کیا، اور ان کے دلوں کو سخت بنادیا۔ وہ باتوں کو اپنے موقع محل سے ہٹا دیتے ہیں۔ اور جس بات کی ان کو نصیحت کی گئی تھی اس کا ایک بڑا حصہ بھلا چکے ہیں اور ان میں سے کچھ لوگوں کو چھوڑ کر تمہیں آئے دن ان کی کسی نہ کسی خیانت کا پتہ چلتا رہتا ہے۔ لہذا (فی الحال) انہیں معاف کردو اور درگزر سے کام لو بیشک اللہ احسان کرنے والوں کو پسند کرتا ہے
 </div>

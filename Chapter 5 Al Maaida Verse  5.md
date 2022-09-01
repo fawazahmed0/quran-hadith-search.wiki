@@ -3181,6 +3181,12 @@ Kul pakeezah cheezen aaj tumharay liye halal ki gaeen aur ehal-e-kitab ka zabeeh
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+kul pakiza chize aaj tumhare liye halal ki gai aur ahle kitab ka zabiha tumhare liye halal hai,aur paak daaman musalman aurte aur jo log tum se pehle kitab diye gae hai un ki paak daaman aurte bhi halal hai,jab ke tum un ka meher ada karo, is tarah ke tum un se ba-qaeda nikah karo,ye nahi ke elaniya zina karo ya poshida budhkari karo,munkirin iman ke amaal zaya aur akarath hai aur aqirath mein wo haarne walo mein se hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 آج تمہارے لئے پاکیزہ چیزیں حلال کردی گئی ہیں، اور جن لوگوں کو (تم سے پہلے) کتاب دی گئی تھی، ان کا کھانا بھی تمہارے لیے حلال ہے اور تمہارا کھانا ان کے لیے حلال ہے نیز مومنوں میں سے پاک دامن عورتیں بھی اور ان لوگوں میں سے پاک دامن عورتیں بھی تمہارے لیے حلال ہیں جن کو تم سے پہلے کتاب دی گئی تھی جبکہ تم نے ان کو نکاح کی حفاظت میں لانے کے لیے ان کے مہر دے دیے ہوں، نہ تو (بغیر نکاح کے) صرف ہوس نکالنا مقصود ہو اور نہ خفیہ آشنائی پیدا کرنا۔ اور جو شخص ایمان سے انکار کرے اس کا سارا کیا دھراغارت ہوجائے گا اور آخرت میں اس کا شمار خسارہ اٹھانے والوں میں ہوگا۔
 </div>

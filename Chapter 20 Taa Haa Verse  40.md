@@ -3181,6 +3181,12 @@ Yaad kar jabke teri behan chal rahi thi, phir jaa kar kehti hai, “main tumhein
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+(yaad kar) jab ke teri behen chal rahi thi aur keh rahi thi ke agar tum kaho to main ose bata do, jo us ki nigehbaani kare, is tadhbeer se hum ne tujhe phir teri maa ke paas pahonchaaya, ke us ki aankhe thandi rahe aur wo ghamgeen na ho, aur tu ne ek shaqs ko maar daala tha, us par bhi hum ne tujhe gham se bacha liya, gharz hum ne tujhe acchi tarah aazmaa liya, phir tu kayi saal tak madyan ke logo mein tehra raha, phir taqdeere ilaahi ke mutaabiq, aye Mosa!(alaihissalaam) tu ayaa
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اس وقت کا تصور کرو جب تمہاری بہن گھر سے چلتی ہے، اور (فرعون کے کارندوں سے) یہ کہتی ہے کہ : کیا میں تمہیں اس (عورت) کا پتہ بتاؤں جو اس (بچے) کو پالے ؟ اس طرح ہم نے تمہیں تمہاری ماں کے پاس لوٹا دیا، تاکہ اس کی آنکھ ٹھنڈی رہے، اور وہ غمگین نہ ہو۔ اور تم نے ایک شخص کو مار ڈالا تھا، پھر ہم نے تمہیں اس گھٹن سے نجات دی، اور تمہیں کئی آزمائشوں سے گزارا۔ پھر تم کئی سال مدین والوں میں رہے، اس کے بعد اے موسیٰ ! تم ایک ایسے وقت پر یہاں آئے ہو جو پہلے سے مقدر تھا۔
 </div>

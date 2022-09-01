@@ -3181,6 +3181,12 @@ Jabkay tumharay pass walay kinaray per thay aur woh door walay kinaray per thay 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+jab ke tum paas wale kinare par thein aur wo door wale kinare par thein aur qafila tum se niche tha, agar tum aapas mein wade karte tuh yaqinan tum waqte mu-ayyan par pahochne mein muqtalif ho jate,lekin Allah ko tuh ek kam kar hee dalna tha jo muqarrar ho chuka tha,ta ke jo halak ho wo dalil par(yani yaqin jan kar)halak ho, aur jo zinda rahe wo bhi dalil par(haq pehchan kar) zinda rahe,beshak Allah bahuth sunne wala qoob janne wala hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وہ وقت یاد کرو جب تم لوگ وادی کے قریب والے کنارے پر تھے اور وہ لوگ دور والے کنارے پر، اور قافلہ تم سے نیچے کی طرف۔ اور اگر تم پہلے سے (لڑائی کا) وقت آپس میں طے کرتے تو وقت طے کرنے میں تمہارے درمیان ضرور اختلاف ہوجاتا، لیکن یہ واقعہ (کہ پہلے سے طے کیے بغیر لشکر ٹکرا گئے) اس لیے ہوا کہ جو کام ہو کر رہنا تھا، اللہ اسے پورا کر دکھائے، تاکہ جسے برباد ہونا ہو، وہ واضح دلیل دیکھ کر برباد ہو، اور جسے زندہ رہنا ہو وہ واضح دلیل دیکھ کر زندہ رہے، اور اللہ ہر بات سننے والا، ہر چیز جاننے والا ہے۔
 </div>

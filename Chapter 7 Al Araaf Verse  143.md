@@ -3181,6 +3181,12 @@ Aur jab musa (alh-e-salam) humaray waqt per aaye aur unn kay rab ney unn say baa
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aur jab Mosa(alaihissalaam) hamaare waqt par aaye aur un ke rab ne un se baatein ki, to arz kiya ke aye mere parvardigaar! apna didaar mujh ko kara di jiye, ke main aap ko ek nazar dekh lo, irshaad hoa ke tum mujh ko har giz nahi dekh sakte, lekin tum us pahaad ki taraf dekhte raho, wo agar apni jageh par bar-qaraar raha to tum bhi mujhe dekh sakoge, pas jab un ke rab ne pahaad par tajalli farmaayi to, tajalli ne us ke paraqche uda diye aur Mosa(alaihissalaam) be-hosh ho kar gir pade, phir jab hosh mein aaye to arz kiya beshak aap ki zaath munazzah15 hai, main aap ki janaab mein tauba karta hoon aur main sab se pehle aap par imaan laane waala hoon
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور جب موسیٰ ہمارے مقررہ وقت پر پہنچے اور ان کا رب ان سے ہم کلام ہوا تو وہ کہنے لگے : میرے پروردگار ! مجھے دیدار کرا دیجیے کہ میں آپ کو دیکھ لوں۔ فرمایا : تم مجھے ہرگز نہیں دیکھ سکو گے، البتہ پہاڑ کی طرف نظر اٹھاؤ، اس کے بعد اگر وہ اپنی جگہ برقرار رہا تو تم مجھے دیکھ لو گے۔ پھر جب ان کے رب نے پہاڑ پر تجلی فرمائی تو اس کو ریزہ ریزہ کردیا، اور موسیٰ بےہوش ہو کر گرپڑے۔ بعد میں جب انہیں ہوش آیا تو انہوں نے کہا : پاک ہے آپ کی ذات۔ میں آپ کے حضور توبہ کرتا ہوں اور (آپ کی اس بات پر کہ دنیا میں کوئی آپ کو نہیں دیکھ سکتا) میں سب سے پہلے ایمان لاتا ہوں۔
 </div>

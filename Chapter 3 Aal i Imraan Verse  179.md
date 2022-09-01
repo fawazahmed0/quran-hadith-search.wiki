@@ -3181,6 +3181,12 @@ Jiss haal per tum ho ussi per Allah eman walon ko na chor dey ga jab tak kay pak
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+jis haal par tum ho osi par Allah imaan waalo ko na chod dega jab tak ke paak aur na-paak ko alag alag na karde aur na Allah ta’ala aisa hai ke tumhe ghaib se agaah karde, balke Allah ta’ala apne rasulo mein se jis ka chaahe inteqaab kar leta hai, is liye tum Allah ta’ala par aur us ke rasulo par imaan rakho, aur agar tum imaan laao aur taqwa karo to tumhaare liye bada bhaari ajr hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اللہ ایسا نہیں کرسکتا کہ مومنوں کو اس حالت پر چھوڑ رکھے جس پر تم لوگ اس وقت ہو، جب تک وہ ناپاک کو پاک سے الگ نہ کردے، اور (دوسری طرف) وہ ایسا بھی نہیں کرسکتا کہ تم کو (براہ راست) غیب کی باتیں بتادے۔ ہاں وہ (جتنا بتانا مناسب سمجھتا ہے اس کے لیے) اپنے پیغمبروں میں سے جس کو چاہتا ہے چن لیتا ہے۔ لہذا تم اللہ اور اس کے رسولوں پر ایمان رکھو، اور اگر ایمان رکھو گے اور تقوی اختیار کرو گے تو زبردست ثواب کے مستحق ہوگے۔
 </div>

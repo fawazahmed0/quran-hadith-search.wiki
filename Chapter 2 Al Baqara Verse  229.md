@@ -3181,6 +3181,12 @@ Yeh tallaqen do martaba hain phir ya to achai say rokna ya umdagi kay sath chor 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ye talaaqe do martaba hai, phir ya to acchaayi se rokna, ya umdagi56 ke saath chohd dena hai, aur tumhe halaal nahi ke tum ne unhe jo de diya hai us mein se kuch bhi lo, haan ye aur baath hai ke duno ko Allah ki hade qaayem na rakh sakne ka khauf ho, is liye agar tumhe dar ho ke ye duno Allah ki hade qaayem na rakh sakenge to aurath rehaayi paane ke liye kuch de daale, is mein duno par gunaah nahi, ye Allah ki hudoodh hai, qabardaar in se aage na badna aur jo log Allah ki hado se tajaawuz57 kar jaaye wo zaalim hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 طلاق (زیادہ سے زیادہ) دو بار ہونی چاہیے، اس کے بعد (شوہر کے لیے دو ہی راستے ہیں) یا تو قاعدے کے مطابق (بیوی کو) روک رکھے (یعنی طلاق سے رجوع کرلے) یا خوش اسلوبی سے چھوڑ دے (یعنی رجوع کے بغیر عدت گزر جانے دے) اور (اے شوہرو) تمہارے لیے حلال نہیں ہے کہ تم نے ان (بیویوں) کو جو کچھ دیا ہو وہ (طلاق کے بدلے) ان سے واپس لو، الا یہ کہ دونوں کو اس بات کا اندیشہ ہو کہ (نکاح باقی رہنے کی صورت میں) اللہ کی مقرر کی ہوئی حدود کو قائم نہیں رکھ سکیں گے ۔ چنانچہ اگر تمہیں اس بات کا اندیشہ ہو کہ وہ دونوں اللہ کی حدود کو قائم نہ رکھ سکیں گے تو ان دونوں کے لیے اس میں کوئی گناہ نہیں ہے کہ عورت مالی معاوضہ دے کر علیحدگی حاصل کرلے۔ یہ اللہ کی مقرر کی ہوئی حدود ہیں، لہذا ان سے تجاوز نہ کرو۔ اور جو لوگ اللہ کی حدود سے تجاوز کرتے ہیں وہ بڑے ظالم لوگ ہیں۔
 </div>

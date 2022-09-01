@@ -3181,6 +3181,12 @@ Jab tum aurton ko tallaq do aur woh apni iddat khatam kerney per aayen to abb en
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+jab tum aurto ko talaaq do aur wo apni iddath58 qatam karne par aaye, to ab unhe acchi taraah basaao, ya bhalaayi ke saath alag kardo, aur unhe takleef pahochne ki gharz se zulm wa zyaadati ke liye na ruko, jo shaqs aisa kare us ne apni jaan par zulm kiya, tum Allah ke ehkaam ko hasi khel na banaao, aur Allah ka ehsaan jo tum par hai yaad karo aur jo kuch kitaab wa hikmath us ne naazil farmaayi hai jis se tumhe nasihath kar raha hai ose bhi, aur Allah ta’ala se darte raha karo aur jaan rakho ke Allah ta’ala har cheez ko jaanta hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور جب تم نے عورتوں کو طلاق دے دی ہو اور وہ اپنی عدت کے قریب پہنچ جائیں، تو یا تو ان کو بھلائی کے ساتھ (اپنی زوجیت میں) روک رکھو، یا انہیں بھلائی کے ساتھ چھوڑ دو ، اور انہیں ستانے کی خاطر اس لیے روک کر نہ رکھو کہ ان پر ظلم کرسکو اور جو شخص ایسا کرے گا وہ خود اپنی جان پر ظلم کرے گا، اور اللہ کی آیتوں کو مذاق مت بناؤ اور اللہ نے تم پر جو انعام فرمایا ہے اسے اور تم پر جو کتاب اور حکمت کی باتیں تمہیں نصیحت کرنے کے لیے نازل کی ہیں انہیں یاد رکھو، اور اللہ سے ڈرتے رہو، اور جان رکھو کہ اللہ ہر چیز کو خوب جانتا ہے۔
 </div>

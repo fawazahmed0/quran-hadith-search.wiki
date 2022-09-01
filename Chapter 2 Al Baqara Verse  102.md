@@ -3181,6 +3181,12 @@ Aur uss cheez kay peechay parr gaye jissay shayateen (hazrat) suleman ki hukooma
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aur us cheez ke piche lag gaye jise shayaateen hazrath Sulaiman ki hukumath mein padte thein, Sulaiman ne to kufr na kiya tha, balke ye kufr shaitaan ka tha, wo logo ko jaadu sikhaya karte thein aur baabul mein harooth marooth do farishto par jo utaara gaya tha wo duno bhi kisi shaqs ko us waqth tak nahi sikhaate thein jab tak ye na kehde ke hum to ek azmaayesh hai, tu kufr na kar, phir log un se wo sikhte jis se qaawind wa biwi mein judaayi daal de aur dar asl wo baghair Allah ta’ala ki marzi ke kisi ko koyi nuqsaan nahi pahocha sakte, ye log wo sikhte hai jo unhe nuqsaan pahochaaye aur nafa na pahocha sa ke, aur wo bil yaqeen jaante hai ke us ke lene waale ka aaqirath mein koyi hissa nahi,aur wo badh tareen cheez hai jis ke badhle wo apne aap ko faruqth kar rahe hai, kaash ke ye jaante hote
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور یہ (بنی اسرائیل) ان (منتروں) کے پیچھے لگ گئے جو سلیمان (علیہ السلام) کی سلطنت کے زمانے میں شیاطین پڑھا کرتے تھے۔ اور سلیمان (علیہ السلام) نے کوئی کفر نہیں کیا تھا، البہ شیاطین لوگوں کو جادو کی تعلیم دے کر کفر کا ارتکاب کرتے تھے۔ نیز (یہ بنی اسرائیل) اس چیز کے پیچھے لگ گئے جو شہر بابل میں ہاروت اور ماروت نامی دو فرشتوں پر نازل کی گئی تھی۔ یہ دو فرشتے کسی کو اس وقت تک کوئی تعلیم نہیں دیتے تھے جب تک اس سے یہ نہ کہہ دیں گے کہ : ہم محض آزمائش کے لیے (بھیجے گئے) ہیں، لہذا تم (جادو کے پیچھے لگ کر) کفر اختیار نہ کرنا۔ پھر بھی یہ لوگ ان سے وہ چیزیں سیکھتے تھے جس کے ذریعے مرد اور اس کی بیوی میں جدائی پیدا کردیں۔ (ویسے یہ واضح رہے کہ) وہ اس کے ذریعے کسی کو اللہ کی مشیت کے بغیر کوئی نقصان نہیں پہنچا سکتے تھے۔ (مگر) وہ ایسی باتیں سیکھتے تھے جو ان کے لیے نقصان دہ تھیں اور فائدہ مند نہ تھیں۔ اور وہ یہ بھی خوب جانتے تھے کہ جو شخص ان چیزوں کا خریدار بنے گا، آخرت میں اس کا کوئی حصہ نہیں ہوگا۔ اور حقیقت یہ ہے کہ وہ چیز بہت بری تھی جس کے بدلے انہوں نے اپنی جانیں بیچ ڈالیں۔ کاش کہ ان کو (اس بات کا حقیقی) علم ہوتا۔
 </div>

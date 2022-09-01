@@ -3181,6 +3181,12 @@ Hum ney toraat nazil farmaee hai jiss mein hidayat-o-noor hai yahudiyon mein iss
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+hum ne taurath nazil faramai hai,jis mein hidayath wa noor hai,yahodiyo mein isi taurath ke sath Allah tala ke manne wale ambiya (alaihissalam)aur ahalullaah aur ulema faisle karte thein, kyo ke unhe Allah ki us kitab ki hifazath ka hukm diya gaya tha aur wo us par eqrari gawah thein,ab tumhe chahiye ke logo se na daro aur sirf mera darr rakho,meri ayato ko thode thode mol par na becho,jo log Allah ki utari hoi wahi ke sath faisle na kare wo (pure aur puqta)kafir hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 بیشک ہم نے تورات نازل کی تھی جس میں ہدایت تھی اور نور تھا۔ تمام نبی جو اللہ تعالیٰ کے فرمانبردار تھے، اسی کے مطابق یہودیوں کے معاملات کا فیصلہ کرتے تھے، اور تمام اللہ والے اور علماء بھی (اسی پر عمل کرتے رہے) کیونکہ ان کو اللہ کی کتاب کا محافظ بنایا گیا تھا، اور وہ اس کے گواہ تھے۔ لہذا (اے یہودیو) تم لوگوں سے نہ ڈرو، اور مجھ سے ڈرو، اور تھوڑی سی قیمت لینے کی خاطر میری آیتوں کا سودا نہ کیا کرو۔ اور جو لوگ اللہ کے نازل کیے ہوئے حکم کے مطابق فیصلہ نہ کریں، وہ لوگ کافر ہیں۔
 </div>

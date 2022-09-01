@@ -3181,6 +3181,12 @@ yaqeenan hum ney apney payghambaron ko khuli doleelen dey ker bheja our unkay sa
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+yaqinan hum ne apne payghambaro ko khuli dalile de kar bheja aur un ke saath kitaab aur mizaan(taraazo) naazil farmaaya ta ke log adl par qaayam rahe aur hum ne lohe ko utaara jis mein saqth haybath wa quwwath hai aur logo ke liye aur bhi (bahuth se) fayde hai aur is liye bhi ke Allah jaan le ke us ki aur us ke rasulo ki madad be dekhe kaun karta hai, beshak Allah quwwath wala aur zabardasth hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 حقیقت یہ ہے کہ ہم نے اپنے پیغمبروں کو کھلی ہوئی نشانیاں دے کر بھیجا، اور ان کے ساتھ کتاب بھی اتاری، اور ترازو بھی، تاکہ لوگ انصاف پر قائم رہیں، اور ہم نے لوہا اتارا جس میں جنگی طاقت بھی ہے اور لوگوں کے لیے دوسرے فائدے بھی، اور یہ اس لیے تاکہ اللہ جان لے کہ کون ہے جو اس کو دیکھے بغیر اس (کے دین) کی اور اس کے پیغمبروں کی مدد کرتا ہے۔ یقین رکھو کہ اللہ بڑی قوت کا، بڑے اقتدار کا مالک ہے۔
 </div>

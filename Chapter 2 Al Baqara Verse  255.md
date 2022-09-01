@@ -3181,6 +3181,12 @@ Allah Taalaa hi mabood-e-bar haq hai jiss kay siwa koi mabood nahi jo zinda aur 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+Allah ta’ala hee maboodh bar-haq hai jis ke siva koyi maboodh nahi jo zinda aur sab ka thaamne waala hai, jise na oong aaye na neend, us ki milkiyath mein zameen aur asmaano ki tamaam cheeze hai, kaun hai jo us ki ijaazath ke baghair us ke saamne shifa’ath kar sake, wo jaanta hai jo un ke saamne hai aur jo un ke piche hai, aur wo us ke ilm mein se kisi cheez ka ehaata nahi kar sakte magar jitna wo chaahe, us ki kursi ki wus-ath ne zameen wa asmaan ko gher rakha hai aur Allah ta’ala un ki hifaazath se na thakta aur na uktaata70 hai, wo to bahuth buland aur bahuth bada hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اللہ وہ ہے جس کے سوا کوئی معبود نہیں جو سدا زندہ ہے جو پوری کائنات سنبھالے ہوئے ہے جس کو نہ کبھی اونگھ لگتی ہے، نہ نیند۔ آسمانوں میں جو کچھ ہے (وہ بھی) اور زمین میں جو کچھ ہے (وہ بھی) سب اسی کا ہے۔ کون ہے جو اس کے حضور اس کی اجازت کے بغیر کسی کی سفارش کرسکے ؟ وہ سارے بندوں کے تمام آگے پیچھے کے حالات کو خوب جانتا ہے، اور وہ لوگ اس کے علم کی کوئی بات اپنے علم کے دائرے میں نہیں لاسکتے، سوائے اس بات کے جسے وہ خود چاہے، اس کی کرسی نے سارے آسمانوں اور زمین کو گھیرا ہوا ہے، اور ان دونوں کی نگہبانی سے اسے ذرا بھی بوجھ نہیں ہوتا، اور وہ بڑا عالی مقام، صاحب عظمت ہے۔
 </div>

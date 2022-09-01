@@ -3181,6 +3181,12 @@ Aur Allah aisa hai kay tum ko khushki aur darya mein chalata hai yahan tak kay j
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+wo Allah aisa hai ke tum ko khushki aur darya mein chalata hai yaha tak ke jab tum kashti mein hote ho aur wo kashtiya logo ko mawafiq hawa ke zariye se le kar chalti hai aur wo log un se khush hote hai,un par ek jhoka saqth hawa ka ata hai aur har taraf se un par mauje uthti chali ati hai aur wo samajhte hai ke (bore) aa ghire (us waqt) sub khalis eteqad kar ke Allah hee ko pukarte hai ke agar tu hum ko is se bacha le tuh hum zaror shukr guzar ban jaenge
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وہ اللہ ہی تو ہے جو تمہیں خشکی میں بھی اور سمندر میں بھی سفر کراتا ہے، یہاں تک کہ جب تم کشتیوں میں سوار ہوتے ہو، اور یہ کشتیاں لوگوں کو لے کر خوشگوار ہوا کے ساتھ پانی پر چلتی ہیں اور لوگ اس بات پر مگن ہوتے ہیں تو اچانک ان کے پاس ایک تیز آندھی آتی ہے اور ہر طرف سے ان پر موجیں اٹھتی ہیں اور وہ سمجھ لیتے ہیں کہ وہ ہر طرف سے گھر گئے۔ تو اس وقت وہ خلوص کے ساتھ صرف اللہ پر اعتقاد کر کے صرف اسی کو پکارتے ہیں (اور کہتے ہیں کہ) “ (یا اللہ !) اگر تو نے ہمیں اس (مصیبت سے) نجات دے دی تو ہم ضرور بالضرور شکر گزار لوگوں میں شامل ہوجائیں گے۔”
 </div>

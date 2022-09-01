@@ -3181,6 +3181,12 @@ Baaz ehal-e-kitab to aisay hain kay agar tu enhen khazaney ka amin bana dey to b
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+baaz ahle kitaab to aise hai, ke agar unhe tu qazaane ka ameen bhi banaade to bhi wo tujhe waapas karde aur un mein se baaz aise bhi hai, ke agar tu unhe ek dinaar bhi amaanath de, to tujhe adaa na kare, haan ye aur baath hai ke tu us ke sar par hee khada rahe, ye is liye ke unhone keh rakha hai ke hum par un jaahilo(ghair yahoodi) ke haq ka koyi gunaah nahi, ye log ba-wajoodh jaanne ke Allah ta’ala par jhoot kehte hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اہل کتاب میں کچھ لوگ تو ایسے ہیں کہ اگر تم ان کے پاس دولت کا ایک ڈھیر بھی امانت کے طور پر رکھوا دو تو وہ تمہیں واپس کردیں گے، اور انہی میں سے کچھ ایسے ہیں کہ اگر ایک دینار کی امانت بھی ان کے پاس رکھواؤ تو وہ تمہیں واپس نہیں دیں گے، الا یہ کہ تم ان کے سر پر کھڑے رہو۔ ان کا یہ طرز عمل اس لیے ہے کہ انہوں نے یہ کہہ رکھا ہے کہ : امیوں (یعنی غیر یہودی عربوں) کے ساتھ معاملہ کرنے میں ہماری کوئی پکڑ نہیں ہوگی۔ اور (اس طرح) وہ اللہ پر جان بوجھ کر جھوٹ باندھتے ہیں۔
 </div>

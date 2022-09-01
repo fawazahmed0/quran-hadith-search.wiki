@@ -3181,6 +3181,12 @@ Aur eman walon aur nek amal kerney walon ko unn jannaton ki khushkhabriyan do ji
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aur imaan waalo aur nek amal karne waalo ko un jannato ki khush qabryaa do, jin ke niche nehre beh rahi hai, jab kabhi wo phalo ka rizkh diye jayenge aur hum-shakal laye jayenge to kahenge ye wahi hai jo hum is se pehle diye gaye thein, aur un ke liye biwiya hai saaf suthri aur wo un jannatho mein hamesha rehne wale hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور جو لوگ ایمان لائے ہیں اور انہوں نے نیک عمل کئے ہیں ان کو خوشخبری دے دو کہ ان کے لئے ایسے باغات (تیار) ہیں جن کے نیچے نہریں بہتی ہوں گی جب کبھی ان کو ان (باغات) میں سے کوئی پھل رزق کے طور پر دیا جائے گا تو وہ کہیں گے ” یہ تو وہی ہے جو ہمیں پہلے بھی دیا گیا تھا “ اور انہیں وہ رزق ایسا ہی دیا جائے گا جو دیکھنے میں ملتا جلتا ہوگا اور ان کے لئے وہاں پاکیزہ بیویاں ہوں گی اور وہ ان (باغات) میں ہمیشہ ہمیشہ رہیں گے۔
 </div>

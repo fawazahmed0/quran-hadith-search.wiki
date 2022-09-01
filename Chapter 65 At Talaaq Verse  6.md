@@ -3181,6 +3181,12 @@ Tum apni taqat kay mutabiq jahan tum rehtay ho wahan inn (tallaq wali) aurton ko
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+tum apni taaqath ke mutaabiq jahaa tum rehte ho, wahaa un (talaaq waali) aurto ko rakho aur unhe tang karne ke liye takleef na pahonchaao aur agar wo hamal se ho, to jab tak baccha payda ho le unhe qarch dete raha karo, phir agar tumhaare kehne se wahi doodh pilaaye to, tum unhe un ki ujrath de do aur baaham munaasib taur par mashwera kar liya karo aur agar tum aapas mein kash ma kash karo to, us ke kehne se koyi aur doodh pilaayegi
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ان عورتوں کو اپنی حیثیت کے مطابق اسی جگہ رہائش مہیا کرو جہاں تم رہتے ہو اور انہیں تنگ کرنے کے لیے انہیں ستاؤ نہیں، اور اگر وہ حاملہ ہوں تو ان کو اس وقت تک نفقہ دیتے رہو جب تک وہ اپنے پیٹ کا بچہ جن لیں۔ پھر اگر وہ تمہارے لیے بچے کو دودھ پلائیں تو انہیں ان کی اجرت ادا کرو، اور (اجرت مقرر کرنے کے لیے) آپس میں بھلے طریقے سے بات طے کرلیا کرو، اور اگر تم ایک دوسرے کے لیے مشکل پیدا کرو گے تو اسے کوئی اور عورت دودھ پلائے گی۔
 </div>

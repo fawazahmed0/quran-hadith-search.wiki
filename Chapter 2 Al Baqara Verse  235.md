@@ -3181,6 +3181,12 @@ Tum per iss mein koi gunah nahi kay tum isharatan kanayatan inn aurton say nikka
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+tum par is mein koyi gunaah nahi ke tum ishaaratan kinaayatan61 un aurto se nikaah ki baabat kaho ya apne dil mein poshida62 iraada karo, Allah ta’ala ko ilm hai ke tum zaroor un ko yaad karoge, lekin tum un se poshida waade na karlo, haan ye aur baath hai ke tum bhali baath bola karo, aur aqd nikaah jab tak ke iddath qatam na ho jaaye poqta na karo, jaan rakho ke Allah ta’ala ko tumhaare dilo ki baatho ka bhi ilm hai, tum us se khauf khaate raha karo aur ye bhi jaan rakho ke Allah ta’ala baqshish aur hilm63 waala hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور (عدت کے دوران) اگر تم ان عورتوں کو اشارے کنائے میں نکاح کا پیغام دو یا (ان سے نکاح کا ارادہ) دل میں چھپائے رکھو تو تم پر کوئی گناہ نہیں ہے، اللہ جانتا ہے کہ تم ان (سے نکاح) کا خیال تو دل میں لاؤ گے، لیکن ان سے نکاح کا دو طرفہ وعدہ مت کرنا، الا یہ کہ مناسب طریقے سے کوئی بات کہہ دو اور نکاح کا عقد پکا کرنے کا اس وقت تک ارادہ بھی مت کرنا جب تک عدت کی مقررہ مدت اپنی میعاد کو نہ پہنچ جائے، اور یاد رکھو کہ جو کچھ تمہارے دلوں میں ہے اللہ اسے خوب جانتا ہے، لہذا اس سے ڈرتے رہو، اور یاد کھو کہ اللہ بہت بخشنے والا بڑا بردبار ہے۔
 </div>

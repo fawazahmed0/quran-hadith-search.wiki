@@ -3181,6 +3181,12 @@ Haram ki gaeen tum per tumhari maayen aur tumhari larkiyan tumhari behnen tumhar
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+haraam ki gayi tum par tumhaari maaye tumhaari ladkiya aur tumhaari behne,tumhaari phupiya aur tumhaari qalaaye,aur bhai ki ladkiya aur bahan ki ladkiya aur tumhaari wo maaye jinhone tumhe doodh pilaaya ho aur tumhaari doodh shareek behne aur tumhaari saas aur tumhaari wo parvarish karda ladkiya jo tumhaari goodh mein hai,tumhaari un aurto se jin se tum duqool kar chuke ho,haan agar tum ne un se jima na kiya ho to tum par koyi gunaah nahi aur tumhaare sulbi sageh beto ki biwiya aur tumhaara do behno ka jama karna,haan jo guzar chuka so guzar chuka,yaqinan Allah ta’ala baqshne waala meherbaan hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 تم پر حرام کردی گئی ہیں تمہاری مائیں، تمہاری بیٹیاں، تمہاری بہنیں، تمہاری پھوپھیاں، تمہاری خالائیں، اور بھتیجیاں اور بھانجیاں، اور تمہاری وہ مائیں جنہوں نے تمہیں دودھ پلایا ہے، اور تمہاری دودھ شریک بہنیں، اور تمہاری بیویوں کی مائیں، اور تمہارے زیر پرورش تمہاری سوتیلی بیٹیاں جو تمہاری ان بیویوں (کے پیٹ) سے ہوں جن کے ساتھ تم نے خلوت کی ہو۔ ہاں اگر تم نے ان کے ساتھ خلوت نہ کی ہو (اور انہیں طلاق دے دی ہو یا ان کا انتقال ہوگیا ہو) تو تم پر (ان کی لڑکیوں سے نکاح کرنے میں) کوئی گناہ نہیں ہے، نیز تمہارے صلبی بیٹوں کی بیویاں بھی تم پر حرام ہیں، اور یہ بات بھی حرام ہے کہ تم دو بہنوں کو ایک ساتھ نکاح میں جمع کرو، البتہ جو کچھ پہلے ہوچکا وہ ہوچکا۔ بیشک اللہ بہت معاف کرنے والا، بڑا مہربان ہے۔
 </div>

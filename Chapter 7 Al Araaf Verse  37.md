@@ -3181,6 +3181,12 @@ So uss shaks say ziyada zalim kaun hoga jo Allah Taalaa per jhoot banadhay ya us
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+so us shaqs se zyaada zaalim kaun hoga jo Allah ta’ala par jhoot baandhe ya us ki aayatho ko jhota bataaye, un logo ke naseeb ka jo kuch kitaab se hai wo un ko mil jayenga, yaha tak ke jab un ke paas hamaare bheje hoye farishte un ki jaan qabz karne aayenge to kahenge ke wo kaha gaye jin ki tum Allah ko chohd kar ibaadath karte thein, wo kahenge ke hum se sab ghayb ho gaye aur apne kaafir hone ka iqraar karenge
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اب بتاؤ کہ اس شخص سے بڑا ظالم کون ہوگا جو اللہ پر جھوٹ باندھے، یا اس کی آیتوں کو جھٹلائے ؟ ایسے لوگوں کے مقدر میں (رزق کا) جتنا حصہ لکھا ہوا ہے، وہ انہیں (دنیا کی زندگی میں) پہنچتا رہے گا۔ یہاں تک کہ جب ان کے پاس ہمارے بھیجے ہوئے فرشتے ان کی روح قبض کرنے کے لیے آپہنچیں گے تو وہ کہیں گے کہ : کہاں ہیں وہ (تمہارے معبود) جنہیں تم اللہ کے بجائے پکارا کرتے تھے ؟ یہ جواب دیں گے کہ : وہ سب ہم سے گم ہوچکے ہیں۔ اور وہ خود اپنے خلاف گواہی دیں گے کہ وہ کافر تھے۔
 </div>

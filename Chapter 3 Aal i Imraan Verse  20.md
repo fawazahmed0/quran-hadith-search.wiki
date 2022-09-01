@@ -3181,6 +3181,12 @@ Phir bhi agar yeh aap say jhagren to aap keh den kay mein aur meray tabey daaron
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+phir bhi agar ye aap se jhagde to aap kehde ke main aur mere tabedaaro ne Allah ta’ala ke saamne apna sare tasleem qam8 kar diya aur ahle kitaab se aur an-pad logo se keh dijiye! ke kya tum bhi ita’ath karte ho? pas agar ye bhi tabedaar ban jaaye to yaqinan hidaayath waale hai aur agar ye rugardaani9 kare to aap par sirf pahocha dena hai aur Allah bandho ko qoob dekh bhaal raha hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 پھر بھی اگر یہ تم سے جھگڑیں تو کہہ دو کہ : میں نے تو اپنا رخ اللہ کی طرف کرلیا ہے اور جنہوں نے میری اتباع کی ہے انہوں نے بھی، اور اہل کتاب سے اور (عرب کے) ان پڑھ (مشرکین) سے کہہ دو کہ کیا تم بھی اسلام لاتے ہو ؟ پھر اگر وہ اسلام لے آئیں تو ہدایت پاجائیں گے، اور اگر انہوں نے منہ موڑا تو تمہاری ذمہ داری صرف پیغام پہنچانے کی حد تک ہے اور اللہ تمام بندوں کو خود دیکھ رہا ہے۔
 </div>

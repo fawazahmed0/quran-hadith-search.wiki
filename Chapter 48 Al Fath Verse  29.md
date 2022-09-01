@@ -3181,6 +3181,12 @@ Muhammad (PBUH) Allah kay rasool hain aur jo log unn kay sath hain kafiron per s
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+Muhammad(sallallahu alaihi wasallam) Allah ke rasool hai aur jo log un ke saath hai kaafiro par saqth hai, aapas mein rahem dil hai, tu unhe dekhega ke ruku aur sajde kar rahe hai, Allah ta’ala ke fazl aur raza mandhi ki justaju mein hai, un ka nishaan un ke chehro par sajdo ke asar se hai, un ki yahi misaal tauraath mein hai aur un ki misaal injeel mein hai, misl us kheti ke jis ne apna ankhwa nikaala, phir ose mazbooth kiya aur wo mota ho gaya, phir apne ta ne par sidha khada ho gaya aur kisaano ko khush karne laga, ta ke un ki wajeh se kaafiro ko chidaaye, in imaan waalo aur nek amaal waalo se Allah ne baqshish ka aur bahuth bade sawaab ka waada kiya hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 محمد (صلی اللہ علیہ وآلہ وسلم) اللہ کے رسول ہیں۔ اور جو لوگ ان کے ساتھ ہیں، وہ کافروں کے مقابلے میں سخت ہیں (اور) آپس میں ایک دوسرے کے لیے رحم دل ہیں۔ تم انہیں دیکھو گے کہ کبھی رکوع میں ہیں، کبھی سجدے میں، (غرض) اللہ کے فضل اور خوشنودی کی تلاش میں لگے ہوئے ہیں۔ ان کی علامتیں سجدے کے اثر سے ان کے چہروں پر نمایاں ہیں۔ یہ ہیں ان کے وہ اوصاف جو تورات میں مذکور ہیں۔ اور انجیل میں ان کی مثال یہ ہے کہ جیسے ایک کھیتی ہو جس نے اپنی کونپل نکالی، پھر اس کو مضبوط کیا، پھر وہ موٹی ہوگئی، پھر اپنے تنے پر اس طرح سیدھی کھڑی ہوگئی کہ کاشتکار اس سے خوش ہوتے ہیں۔ تاکہ اللہ ان (کی اس ترقی) سے کافروں کا دل جلائے۔ یہ لوگ جو ایمان لائے ہیں اور انہوں نے نیک عمل کیے ہیں، اللہ نے ان سے مغفرت اور زبردست ثواب کا وعدہ کرلیا ہے۔
 </div>

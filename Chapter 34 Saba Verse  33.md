@@ -3181,6 +3181,12 @@ Woh dabay huey log un baday banne walon se kahenge, ‘Nahin, balke shab-o-roz k
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+(us ke jawaab me) ye kamzoor log un mutakabbiro se kahenge, (nahi nahi) balke din raath makr wa fareb se hamein Allah ke saath kufr karne aur us ke shareek muqarrar karne ka tumhara hukm dena, hamaari be imaani ka baayes hoa aur azaab ko dekhte hee sab ke sab dil mein pashema ho rahe honge aur kaafiro ki gardano mein hum tauq daal denge, unhe sirf un ke kiye karaaye amaal ka badhla diya jayega
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور جنہیں کمزور سمجھا گیا تھا وہ ان سے کہیں گے جو بڑے بنے ہوئے تھے کہ : نہیں، یہ تمہاری رات دن کی مکاری ہی تو تھی (جس نے ہمیں روکا تھا) جب تم ہمیں تاکید کرتے تھے کہ ہم اللہ سے کفر کا معاملہ کریں، اور اس کے ساتھ (دوسروں کو) شریک مانیں۔ اور یہ سب جب عذاب کو دیکھ لیں گے تو اپنا پچھتاوا چھپا رہے ہوں گے۔ اور جن جن لوگوں نے کفر اختیار کیا تھا ہم ان سب کے گلوں میں طوق ڈال دیں گے۔ ان کو کسی اور بات کا نہیں، انہی اعمال کا بدلہ دیا جائے گا جو وہ کیا کرتے تھے۔
 </div>

@@ -3181,6 +3181,12 @@ Aey eman walon apni kheyraat ko ehsan jata ker aur ezza phoncha ker barbad na ke
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aye imaan walo apni qairaath ko ehsaan jataa kar aur eza pahochaa kar barbaadh na karo jis taraah wo shaqs jo apna maal logo ke dikhaawe ke liye qarch kare aur aur na Allah ta’ala par imaan rakhe na qayaamath par, us ki misaal us saaf patthar ki taraah hai jis par thodi si mitthi ho phir us par zoordaar mina76 barse aur wo ose bilkul saaf aur saqth chohd de, in riyaa kaaro ko apni kamaayi mein se koyi cheez haath nahi lagti aur Allah ta’ala kaafiro ki khaum ko sidhi raah nahi dikhaata
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے ایمان والو اپنے صدقات کو احسان جتلا کر اور تکلیف پہنچا کر اس شخص کی طرح ضائع مت کرو جو اپنا مال لوگوں کو دکھانے کے لیے خرچ کرتا ہے اور اللہ اور یوم آخرت پر ایمان نہیں رکھتا۔ چنانچہ اس کی مثال ایسی ہے جیسے ایک چکنی چٹان پر مٹی جمی ہو، پھر اس پر زور کی بارش پڑے اور اس (مٹی کو بہا کر چٹان) کو (دوبارہ) چکنی بنا چھوڑے۔ ایسے لوگوں نے جو کمائی کی ہوتی ہے وہ ذرا بھی ان کے ہاتھ نہیں لگتی، اور اللہ (ایسے) کافروں کو ہدایت تک نہیں پہنچاتا۔
 </div>

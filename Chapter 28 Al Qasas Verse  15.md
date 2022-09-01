@@ -3181,6 +3181,12 @@ Aur musa (alh-e-salam) aik aisay waqt shehar mein aaye jabkay shehar kay log gha
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aur Mosa(alaihissalaam) ek aise waqt shahar mein aaye jab ke shahar ke log ghaflath mein thein, yaha do shaqso ko ladte hoye paaya, ye ek to us ke rafiqo mein se tha aur ye dosra us ke dushmano mein se, us ki khaum waale ne us ke qilaaf jo us ke dushmano mein se tha, us se faryaad ki, jis par Mosa(alaihissalaam) ne us ko mukka maara, jis se wo mar gaya, Mosa(alaihissalaam) kehne lage ye to shaitaani kaam hai, yaqinan shaitaan dushman aur khule taur par behkaane wala hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور (ایک دن) وہ شہر میں ایسے وقت داخل ہوئے جب اس کے باشندے غفلت میں تھے تو انہوں نے دیکھا کہ وہاں دو آمی لڑ رہے ہیں، ایک تو ان کی اپنی برادری کا تھا، اور دوسرا ان کی دشمن قوم کا۔ اب جو شخص ان کی برادری کا تھا، اس نے انہیں ان کی دشمن قوم کے آدمی کے مقابلے میں مدد کے لیے پکارا، اس پر موسیٰ نے اس کو ایک مکا مارا جس نے اس کا کام تمام کردیا۔ (پھر) انہوں نے (پچھتا کر) کہا کہ : یہ تو کوئی شیطان کی کاروائی ہے۔ حقیقت یہ ہے کہ وہ ایک کھلا دشمن ہے جو غلط راستے پر ڈال دیتا ہے۔
 </div>

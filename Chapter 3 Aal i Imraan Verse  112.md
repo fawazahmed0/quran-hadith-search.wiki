@@ -3181,6 +3181,12 @@ Inn per her jagah zillat ki maar pari illa yeh kay Allah Taalaa ki ya logon ki p
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+un par har jagah zillath ki maar padi, illa ye ke Allah ta’ala ki ya logo ki panaah mein ho, ye ghazab ilaahi ke mustaheq ho gaye, aur un par faqiri daal di gayi, ye is liye ke ye log Allah ta’ala ki aayato se kufr karte thein aur be’wajah ambiya ko qatal karte thein, ye badhla hai un ki na-farmaaniyo aur zyaadatiyo ka
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وہ جہاں کہیں پائے جائیں، ان پر ذلت کا ٹھپہ لگا دیا گیا ہے، الا یہ کہ اللہ کی طرف سے کوئی سبب پیدا ہوجائے یا انسانوں کی طرف سے کوئی ذریعہ نکل آئے جو ان کو سہارا دیدے، انجام کار وہ اللہ کا غضب لے کر لوٹے ہیں اور ان پر محتاجی مسلط کردی گئی ہے۔ اس کی وجہ یہ ہے وہ اللہ کی آیتوں کا انکار کرتے تھے، اور پیغمبروں کو ناحق قتل کرتے تھے۔ (نیز) اس کی وجہ یہ ہے کہ وہ نافرمانی کرتے تھے، اور ساری حدیں پھلانگ جایا کرتے تھے۔
 </div>

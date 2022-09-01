@@ -3181,6 +3181,12 @@ Tumhari madad mein (pooray) bakheel hain phir jab khof-o-dehshat ka moqa aajaye 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+tumhaari madad mein(pure) baqeel hai, phir jab khauf wa dehshath ka mauqa aa jaaye to aap unhe dekhenge ke aap ki taraf nazre jamaate hai aur un ki aankhe is tarah ghoomti hai jaise us shaqs ki jis par mauth ki ghashi taari, phir jab khauf jaata rehta hai, to tum par apni tez zabaano se badi baatein banaate hai, maal ke bade hee harees hai, ye imaan laaye hee nahi hai, Allah ta’ala ne un ke tamaam amaal na boodh kar diye aur Allah ta’ala par ye bahuth hee asaaan hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 (اور وہ بھی) تمہارے ساتھ لالچ رکھتے ہوئے چنانچہ جب خطرے کا موقع آجاتا ہے تو وہ تمہاری طرف چکرائی ہوئی آنکھوں سے اس طرح دیکھتے ہیں جیسے کسی پر موت کی غشی طاری ہورہی ہو۔ پھر جب خطرہ دور ہوجاتا ہے تو تمہارے سامنے مال کی حرص میں تیز تیز زبانیں چلاتے ہیں۔ یہ لوگ ہرگز ایمان نہیں لائے ہیں، اس لیے اللہ نے ان کے اعمال ضائع کردیے ہیں، اور یہ بات اللہ کے لیے بہت آسان ہے۔
 </div>

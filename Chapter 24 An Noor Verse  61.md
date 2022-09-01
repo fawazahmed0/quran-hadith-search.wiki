@@ -3181,6 +3181,12 @@ Andhay per langray per beemar per aur khud tum per (mutlaqan) koi harj nahi kay 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+andhe par langde par bimaar par aur khud tum par (muth-laqan) koyi harj nahi ke tum apne gharo se kha lo, ya apne baapo ke gharo se, ya apni maao ke gharo se ya apne bhaiyyo ke gharo se ya apni behno ke gharo se ya apne chachao ke gharo se ya apni phupiyo ke gharo se ya apne mamuo ke gharo se ya apni qalaao ke gharo se, ya un gharo se jin ki kunjiyo ke tum maalik ho, ya apne dosto ke gharo se, tum par us mein bhi koyi gunah nahi ke tum sab saath baith kar khana khao ya alag alag, pas jab tum gharo mein jaane lago, to apne ghar waalo ko salaam kar liya karo, dua e khair hai jo ba-barkath aur pakiza hai, Allah ta’ala ki taraf se naazil shuda, yo hee Allah ta’ala khol khol kar tum se apne ehkaam bayaan farma raha hai ta ke tum samajh lo
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 نہ کسی نابینا کے لیے اس میں کوئی گناہ ہے، نہ کسی پاؤں سے معذور شخص کے لیے کوئی گناہ ہے، نہ کسی بیمار شخص کے لیے کوئی گناہ ہے، اور نہ خود تمہارے لیے کہ تم اپنے گھروں سے کچھ کھالو ، یا اپنے باپ دادا کے گھروں سے، یا اپنی ماؤں کے گھروں سے، یا اپنے بھائیوں کے گھروں سے، یا اپنی بہنوں کے گھروں سے، یا اپنے چچاؤں کے گھروں سے، یا اپنی پھوپیوں کے گھروں سے، یا اپنے ماموؤں کے گھروں سے، یا اپنی خالاؤں کے گھروں سے، یا ان گھروں سے جن کی چابیاں تمہارے اختیار میں ہوں۔ یا اپنے دوستوں کے گھروں سے، اس میں بھی تمہارے لیے کوئی گناہ نہیں ہے کہ سب ملکر کھاؤ، یا الگ الگ۔ چنانچہ جب تم گھروں میں داخل ہو تو اپنے لوگوں کو سلام کیا کرو، کہ یہ ملاقات کی وہ بابرکت پاکیزہ دعا ہے جو اللہ کی طرف سے آئی ہے۔ اللہ اسی طرح آیتوں کو تمہارے سامنے کھول کھول کر بیان کرتا ہے، تاکہ تم سمجھ جاؤ۔
 </div>

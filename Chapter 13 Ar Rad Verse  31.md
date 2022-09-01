@@ -3181,6 +3181,12 @@ Agar (bil farz) kissi quran (aasmani kitab) kay zariye pahar chala diye jatay ya
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+agar (bil-farz) kisi Qur’aan (aasmaani kitaab) ke zariye pahaad chalaa diye jaate ya zameen tukde tukde kar di jaati ya murdo se batein karadi jaati (phir bhi wo imaan na laate) baath ye hai ke sab kaam Allah ke haath mein hai, to kya imaan walo ko us baath par dil jamyee nahi ke agar Allah ta’ala chaahe to tamaam logo ko hidayath de de, kuffaar ko to un ke kufr ke badhle hamesha hee koi na koi saqt saza pahonchti rahegi ya un ke makaano ke qareeb nazil hoti rahegi, ta waqt ye ke waada ilaahi aa pahonche, yaqinan Allah ta’ala waada qillafi nahi karta
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اگر کوئی قرآن ایسا بھی اترتا ہے جس کے ذریعے پہاڑ اپنی جگہ سے ہٹا دیے جاتے یا اس کی بدولت زمین شق کردی جاتی (اور اس سے دریا نکل پڑتے) یا اس کے نتیجے میں مردوں سے بات کرلی جاتی، (تب بھی یہ لوگ ایمان نہ لاتے) ۔ حقیقت تو یہ ہے کہ تمام تر اختیار اللہ کا ہے۔ کیا پھر بھی ایمان والوں نے یہ سوچ کر اپنا ذہن فارغ نہیں کیا کہ اگر اللہ چاہتا تو سارے ہی انسانوں کو (زبردستی) راہ پر لے آتا ؟ اور جنہوں نے کفر اپنایا ہے ان پر تو ان کے کرتوت کی وجہ سے ہمیشہ کوئی نہ کوئی کھڑ کھڑانے والی مصیبت پڑتی رہتی ہے، یا ان کی بستی کے قریب کہیں نازل ہوتی رہتی ہے، یہاں تک کہ (ایک دن) اللہ نے جو وعدہ کر رکھا ہے وہ آکر پورا ہوجائے گا۔ یقین رکھو کہ اللہ وعدے کی خلاف ورزی نہیں کرتا۔
 </div>

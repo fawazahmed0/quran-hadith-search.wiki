@@ -3181,6 +3181,12 @@ Ya uss shaks ki manind kay jiss ka guzar uss basti per hua jo chatt kay bal ondh
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ya us shaqs ke maanind73 ke jis ka guzar us basti par hoa jo chath ke bal aundhi padi hoyi thi,wo kehne laga us ki mauth ke baadh Allah ta’ala ose kis tarah zinda karega? to Allah ta’ala ne ose maar diya, sau saal ke liye phir ose uthaaya, pocha kitni muddat tujh par guzri? kehne laga ek din ya din ka kuch hissa, farmaaya balke tu sau saal tak raha, phir ab tu apne khaane pine ko dekh, ke bilkul qaraab nahi hoa, aur apne ghadhe ko bhi dekh, hum tujhe logo ke liye ek nishaani banaate hai, tu dekh ke hum haddiyo ko kis taraah uthaate hai phir un par gosht chadaate hai, jab ye sab zaaher ho chuka to kehne laga main jaanta hoon ke Allah ta’ala har cheez par qaadir hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 یا (تم نے) اس جیسے شخص (کے واقعے) پر (غور کیا) جس کا ایک بستی پر ایسے وقت گزر ہوا جب وہ چھتوں کے بل گری پڑی تھی ؟ اس نے کہا کہ : اللہ اس بستی کو اس کے مرنے کے بعد کیسے زندہ کرے گا ؟ پھر اللہ نے اس شخص کو سو سال تک کے لیے موت دی، اور اس کے بعد زندہ کردیا۔ (اور پھر) پوچھا کہ تم کتنے عرصے تک (اس حالت میں) رہے ہو ؟ اس نے کہا : ایک دن یا ایک دن کا کچھ حصہ۔ اللہ نے کہا : نہیں بلکہ تم سو سال اسی طرح رہے ہو۔ اب اپنے کھانے پینے کی چیزوں کو دیکھو کہ وہ ذرا نہیں سڑیں۔ اور (دوسری طرف) اپنے گدھے کو دیکھو (کہ گل سڑ کر اس کا کیا حال ہوگیا ہے) اور یہ ہم نے اس لیے کیا تاکہ ہم تمہیں لوگوں کے لیے (اپنی قدرت کا) ایک نشان بنادیں، اور (اب اپنے گدھے کی) ہڈیوں کو دیکھو کہ ہم کس طرح انہیں اٹھاتے ہیں، پھر ان کو گوشت کا لباس پہناتے ہیں۔ چنانچہ جب حقیقت کھل کر اس کے سامنے آگئی تو وہ بول اٹھا کہ : مجھے یقین ہے اللہ ہر چیز پر قدرت رکھتا ہے۔
 </div>

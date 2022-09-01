@@ -3181,6 +3181,12 @@ Yehi woh log hain jinhon ney kufur kiya aur tumko masjid-e-haram say roka aur qu
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+yahi wo log hai jinhone kufr kiya aur tum ko masjide haraam se roka aur qurbaani ke liye mauqoof jaanwar ko us ki qurbaan gaah mein pahonchne se (roka) aur agar aise bahuth se musalmaan mard aur (bahuth si) musalmaan aurte na hoti, jin ki tum ko qabar na thi, yani un ke pas jaane ka ehtemaal na hota, jis par un ki wajeh se tum ko bhi be-qabri mein zarar pahonchta (to tumhe ladne ki ijaazath de di jaati, lekin aisa nahi kiya gaya) ta ke Allah ta’ala apni rahmath mein jis ko chaahe daakhil kare aur agar ye alag alag hote to un mein jo kaafir thein hum un ko dard naak saza dete
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 یہی لوگ تو ہیں جنہوں نے کفر اختیار کیا، اور تمہیں مسجد حرام سے روکا، اور قربانی کے جانوروں کو جو ٹھہرے ہوئے کھڑے تھے، اپنی جگہ پہنچنے سے روک دیا، اور اگر کچھ مسلمان مرد اور مسلمان عورتیں (مکہ میں) نہ ہوتیں جن کے بارے میں تمہیں خبر بھی نہ ہوتی کہ تم انہیں پیس ڈالو گے، اور اس کی وجہ سے بیخبر ی میں تم کو نقصان پہنچ جاتا (تو ہم ان کافروں سے تمہاری صلح کے بجائے جنگ کروا دیتے، لیکن ہم نے جنگ کو اس لیے روکا) تاکہ اللہ جس کو چاہے، اپنی رحمت میں داخل کردے۔ (البتہ) اگر وہ مسلمان وہاں سے ہٹ جاتے تو ہم ان (اہل مکہ) میں سے جو کافر تھے، انہیں دردناک سزا دیتے۔
 </div>

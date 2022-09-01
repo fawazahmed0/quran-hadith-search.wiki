@@ -3181,6 +3181,12 @@ Allah Taalaa ney tumharay liye wohi deen muqarrar ker diya hai jiss kay qaeem ke
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+Allah ta’ala ne tumhaare liye wahi deen muqarrar kar diya hai, jis ke qaayam karne ka us ne Nuh (alaihissalaam) ko hukm diya tha aur jo (ba zariye wahi) hum ne teri taraf bhej di hai aur jis ka taakidi hukm hum ne Ibraheem(alaihissalaam) aur Mosa(alaihissalaam) aur Isa(alaihissalaam) ko diya tha, ke is deen ko qaayam rakhna aur us mein phot na daalna, jis cheez ki taraf aap unhe bula rahe hai, wo to (un) mushrikeen par gira guzarti hai, Allah ta’ala jise chaahta hai, apna barguzida banaata hai aur jo bhi us ki taraf rujo kare, wo us ki sahih rehnumaayi karta hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اس نے تمہارے لیے دین کا وہی طریقہ طے کیا ہے جس کا حکم اس نے نوح کو دیا تھا، اور جو (اے پیغمبر) ہم نے تمہارے پاس وحی کے ذریعے بھیجا ہے اور جس کا حکم ہم نے ابراہیم، موسیٰ اور عیسیٰ کو دیا تھا کہ تم دین کو قائم کرو، اور اس میں تفرقہ نہ ڈالنا۔ (پھر بھی) مشرکین کو وہ بات بہت گراں گزرتی ہے جس کی طرف تم انہیں دعوت دے رہے ہو۔ اللہ جس کو چاہتا ہے چن کر اپنی طرف کھینچ لیتا ہے اور جو کوئی اس سے لو لگاتا ہے اسے اپنے پاس پہنچا دیتا ہے۔
 </div>

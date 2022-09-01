@@ -3181,6 +3181,12 @@ Jaan lo kay tum jiss qisam ki aur jo kuch ghanimat hasil kero uss mein say panch
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+jaan lo ke tum jis qism ki jo kuch ghanimath hasil karo us mein se panchwa hissa tuh Allah ka hai aur rasol ka aur qarabatdaaro ka aur yatimo aur miskino ka aur musafiro ka,agar tum Allah par iman lae ho aur us chiz par jo hum ne apne bandhe par us din utara hai jo din haq wa batil ki judai ka tha,jis din do fauje bhid gai thi,Allah har chiz par qaadir hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور (مسلمانو) یہ بات اپنے علم میں لے آؤ کہ تم جو کچھ مال غنیمت حاصل کرو اس کا پانچواں حصہ اللہ اور رسول اور ان کے قرابت داروں اور یتیموں اور مسکینوں اور مسافروں کا حق ہے (جس کی ادائیگی تم پر واجب ہے) اگر تم اللہ پر اور اس چیز پر ایمان رکھتے ہو جو ہم نے اپنے بندے پر فیصلے کے دن نازل کی تھی جس دن دو جماعتیں باہم ٹکرائی تھیں، اور اللہ ہر چیز پر قادر ہے۔
 </div>

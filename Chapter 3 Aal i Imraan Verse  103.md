@@ -3181,6 +3181,12 @@ Allah Taalaa ki rassi ko mill ker sab mazbooti say thaam lo aur phoot na dalo au
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+Allah ta’ala ki rassi ko sab mil kar mazbooth thaam lo aur phoot na daalo aur Allah ta’ala ki us waqth ki nemath ko yaad karo, jab tum ek dosre ke dushman thein, to us ne tumhaare dilo mein ulfath daal di, pas tum us ki meherbaani se bhai bhai ho gaye aur tum aag ke ghade ke kinaare pahonch chuke thein, to us ne tumhe bacha liya, Allah ta’ala isi tarah tumhaare liye apni nishaaniya bayaan karta hai, ta ke tum hidaayath paao
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اللہ کی رسی کو سب ملکر مضبوطی سے تھامے رکھو، اور آپس میں پھوٹ نہ ڈالو، اور اللہ نے تم پر جو انعام کیا ہے اسے یاد رکھو کہ ایک وقت تھا جب تم ایک دوسرے کے دشمن تھے، پھر اللہ نے تمہارے دلوں کو جوڑ دیا اور تم اللہ کے فضل سے بھائی بھائی بن گئے، اور تم آگ کے گڑھے کے کنارے پر تھے، اللہ نے تمہیں اس سے نجات عطا فرمائی۔ اسی طرح اللہ تمہارے لیے اپنی نشانیاں کھول کھول کر واضح کرتا ہے، تاکہ تم راہ راست پر آجاؤ۔
 </div>

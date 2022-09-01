@@ -3181,6 +3181,12 @@ Aur siwaye tumharay deen per chalney walon kay aur kissi ka yaqeen na kero. Aap 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aur sivaye tumhaare deen par chalne waalo ke, aur kisi ka yaqeen na karo, aap keh dijiye ke be-shak hidaayath to Allah hee ki hidaayath hai(aur ye bhi kehte hai ke is baath ka bhi yaqeen na karo) ke koyi is jaisa diya jaaye jaisa tum diye gaye ho, ya ye ke, ye tum se tumhaare rab ke paas jhagda karenge, aap keh dijiye, ke fazl to Allah ta’ala hee ke haath mein hai, wo jise chaahe ose de, Allah ta’ala wus-ath waala aur jaanne waala hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 مگر دل سے ان لوگوں کے سوا کسی کی نہ ماننا جو تمہارے دین کے متبع ہیں۔ آپ ان سے کہہ دیجیے کہ ہدایت تو وہی ہدایت ہے جو اللہ کی دی ہوئی ہو، یہ ساری باتیں تم اس ضد میں کر رہے ہو کہ کسی کو اس جیسی چیز (یعنی نبوت اور آسمانی کتاب) کیوں مل گئی جیسی کبھی تمہیں دی گئی تھی یا یہ (مسلمان) تمہارے رب کے آگے تم پر غالب کیوں آگئے۔ آپ کہہ دیجیے کہ فضیلت تمام تر اللہ کے ہاتھ میں ہے، وہ جس کو چاہتا ہے دے دیتا ہے، اور اللہ بڑی وسعت والا ہے، ہر چیز کا علم رکھتا ہے۔
 </div>

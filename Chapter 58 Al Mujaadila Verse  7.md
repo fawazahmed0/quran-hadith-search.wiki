@@ -3181,6 +3181,12 @@ Kiya tu ney nahi dekha kay Allah aasmanon ki aur zamin ki her cheez say waqif ha
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+kya tu ne nahi dekha ke, Allah asmaano ki aur zameen ki har cheez se waaqif hai, teen aadmiyo ki sargoshi nahi hoti, magar Allah un ka chautha hota hai aur na paanch ki magar un ka cheta wo hota hai, aur na us se kam ki aur na zyaada ki, magar wo saath hee hota hai, jahaan bhi wo ho, phir qayaamath ke din unhe un ke amaal se agaah karega, beshak Allah ta’ala har cheez se waaqif hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 کیا تم نے نہیں دیکھا کہ آسمانوں اور زمین میں جو کچھ ہے اللہ اسے جانتا ہے ؟ کبھی تین آدمیوں میں کوئی سرگوشی ایسی نہیں ہوتی جس میں چوتھا وہ نہ ہو، اور نہ پانچ آدمیوں کی کوئی سرگوشی ایسی ہوتی ہے جس میں چھٹا وہ نہ ہو، اور چاہے سرگوشی کرنے والے اس سے کم ہوں یا زیادہ، وہ جہاں بھی ہوں، اللہ ان کے ساتھ ہوتا ہے۔ پھر وہ قیامت کے دن انہیں بتائے گا کہ انہوں نے کیا کچھ کیا تھا۔ بیشک اللہ ہر چیز کو جاننے والا ہے۔
 </div>

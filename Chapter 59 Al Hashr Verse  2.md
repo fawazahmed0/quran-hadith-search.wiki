@@ -3181,6 +3181,12 @@ Wohi hai jiss ney ehal-e-kitab mein say kafiron ko unn kay gharon say pehlay has
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+wahi hai jis ne ahle kitaab mein se kaafiro ko un ke gharo se pehle hashr ke waqt nikaala, tumhaara gumaan (bhi) na tha ke wo niklenge aur wo khud (bhi) samajh rahe thein ke un ke (sangeen) qile unhe Allah ke azaab se bacha lenge, pas un par Allah ka azaab aisi jageh se aa pada ke unhe gumaan bhi na tha aur un ke dilo mein Allah ne rob daal diya aur wo apne gharo ko apne hee haatho ujaad rahe thein aur musalmaano ke haatho (barbaadh karwa rahe thein) pas aye aankho waalo! ibrath haasil karo
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وہی ہے جس نے اہل کتاب میں سے کافر لوگوں کو ان کے گھروں سے پہلے اجتماع کے موقع پر نکال دیا۔ (مسلمانو) تمہیں یہ خیال بھی نہیں تھا کہ وہ نکلیں گے، اور وہ بھی یہ سمجھے ہوئے تھے کہ ان کے قلعے انہیں اللہ سے بچا لیں گے۔ پھر اللہ ان کے پاس ایسی جگہ سے آیا جہاں ان کا گمان بھی نہیں تھا، اور اللہ نے ان کے د لوں میں رعب ڈال دیا کہ وہ اپنے گھروں کو خود اپنے ہاتھوں سے بھی اور مسلمانوں کے ہاتھ سے بھی اجاڑ رہے تھے۔ لہذا اے آنکھوں والو ! عبرت حاصل کرو۔
 </div>

@@ -3181,6 +3181,12 @@ Yeh mushrikeen (yun) kahen gay kay agar Allah Taalaa ko manzoor hota to na hum s
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ye mushrikeen (yo) kahenge ke agar Allah ta’ala ko manzoor hota to na hum shirk karte aur na hamaare baap dada aur na hum kisi cheez ko haraam keh sakte, isi tarah jo log un se pehle ho chuke hai unhone bhi takzeeb ki thi, yaha tak ke unhone hamaare azaab ka maza chaka, aap kahiye ke kya tumhaare paas koyi dalile hai to us ko hamaare rubaro zaaher karo, tum log mahez qayaali baatho par chalte ho aur tum bil-kul atkal se baatein banaate ho
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 جن لوگوں نے شرک اپنایا ہوا ہے وہ یہ کہیں گے کہ : اگر اللہ چاہتا تو نہ ہم شرک کرتے، نہ ہمارے باپ دادا، اور نہ ہم کسی بھی چیز کو حرام قرار دیتے، ان سے پہلے کے لوگوں نے بھی اسی طرح (رسولوں کو) جھٹلایا تھا، یہاں تک کہ انہوں نے ہمارے عذاب کا مزہ چکھ لیا۔ تم ان سے کہو کہ : کیا تمہارے پاس کوئی علم ہے جو ہمارے سامنے نکال کر پیش کرسکو ؟ تم تو جس چیز کے پیچھے چل رہے ہو وہ گمان کے سوا کچھ نہیں، اور تمہارا کام اس کے سوا کچھ نہیں کہ وہمی اندازے لگاتے رہو۔
 </div>

@@ -3181,6 +3181,12 @@ Aur aik momin shaks ney ji firaon kay khandan mein say tha aur apna eman chupaye
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aur ek momin shaqs ne jo feraun ke khandaan mein se tha aur apna imaan chupaaye hoye tha, kaha ke kya tum ek shaqs ko mahez is baath par qatl karte ho, ke wo kehta hai ke mera rab Allah hai aur tumhaare rab ki taraf se dalile le kar aaya hai, agar wo jhuta ho, to us ka jhot osi par hai aur agar wo saccha ho to, jis (azaab) ka wo tum se waada kar raha hai, us mein se kuch na kuch to tum par aa padega, Allah ta’ala us ki rehbari nahi karta, jo hadh se guzar jaane waale aur jhute ho
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور فرعون کے خاندان میں سے ایک مومن شخص جو ابھی تک اپنا ایمان چھپائے ہوئے تھا بول اٹھا کہ کیا تم ایک شخص کو صرف اس لیے قتل کر رہے ہو کہ وہ کہتا ہے میرا پروردگار اللہ ہے ؟ حالانکہ وہ تمہارے پاس تمہارے پروردگار کی طرف سے روشن دلیلیں لے کر آیا ہے۔ اور اگر وہ جھوٹا ہی ہو تو اس کا جھوٹ اسی پر پڑے گا اور اگر سچا ہو تو جس چیز سے وہ تمہیں ڈرا رہا ہے اس میں کچھ تو تم پر آ ہی پڑے گی اللہ کسی ایسے شخص کو ہدایت نہیں دیتا جو حد سے گذر جانے والا (اور) جھوٹ بولنے کا عادی ہو۔
 </div>

@@ -3181,6 +3181,12 @@ Aur (haram ki gaeen) shoher wali aurten magar woh jo tumhari milkiyat mein aajay
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aur haraam ki gayi shuhar waali aurte magar wo jo tumhaari milkiyath mein aa jaaye,Allah ta’ala ne ye ehkaam tum par farz kar diye hai aur in aurto ke siva aur aurte tumhaare liye halaal ki gayi ke apne maal ke meher se tum un se nikaah karna chaaho, bure kaam se bachne ke liye na ke shehwath raani karne ke liye,is liye jin se tum faayeda uthaao unhe un ka muqarrar kiya hoa meher de do,aur meher muqarrar ho jaane ke baadh tum aapas ki raza-mandhi se jo taye karlo us mein tum par koyi gunaah nahi, beshak Allah ta’ala ilm waala hikmath waala hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 نیز وہ عورتیں (تم پر حرام ہیں) جو دوسرے شوہروں کے نکاح میں ہوں، البتہ جو کنیزیں تمہاری ملکیت میں آجائیں (وہ مستثنی ہیں) اللہ نے یہ احکام تم پر فرض کردیئے ہیں۔ ان عورتوں کو چھوڑ کر تمام عورتوں کے بارے میں یہ حلال کردیا گیا ہے کہ تم اپنا مال (بطور مہر) خرچ کر کے انہیں (اپنے نکاح میں لانا) چاہو، بشرطیکہ تم ان سے باقاعدہ نکاح کا رشتہ قائم کر کے عفت حاصل کرو، صرف شہوت نکالنا مقصود نہ ہو۔ چنانچہ جن عورتوں سے (نکاح کر کے) تم نے لطف اٹھایا ہو، ان کو ان کا وہ مہر ادا کرو جو مقرر کیا گیا ہو۔ البتہ مہر مقرر کرنے کے بعد بھی جس (کمی بیشی) پر تم آپس میں راضی ہوجاؤ، اس میں تم پر کوئی گناہ نہیں۔ یقین رکھو کہ اللہ ہر بات کا علم بھی رکھتا ہے، حکمت کا بھی مالک ہے۔
 </div>

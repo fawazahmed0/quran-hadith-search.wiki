@@ -3181,6 +3181,12 @@ Uss ney tum sab ko aik hi jaan say peda kiya hai phir ussi say uss ka jora peda 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+us ne tum sab ko ek hee jaan se paida kiya hai, phir osi se us ka joda paida kiya aur tumhaare liye, chau paayo mein se (aat nar wa maada) utaare, wo tumhe tumhaari maao ke peto mein ek banaawat ke baadh dosri banaawat par banaata hai, teen teen andhero mein, yahi Allah ta’ala tumhaara rab hai, osi ke liye badshaahath hai, us ke siva koyi maboodh nahi, phir tum kaha bahek rahe ho
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اس نے تم سب کو ایک شخص سے پیدا کیا پھر اسی سے اس کا جوڑ بنایا، اور تمہارے لیے مویشیوں میں سے آٹھ جوڑے پیدا کیے وہ تمہاری تخلیق تمہاری ماؤں کے پیٹ میں اس طرح کرتا ہے کہ تین اندھیریوں کے درمیان تم بناوٹ کے ایک مرحلے کے بعد دوسرے مرحلے سے گزرتے ہو۔ وہ ہے اللہ جو تمہارا پروردگار ہے۔ ساری بادشاہی اسی کی ہے، اس کے سوا کوئی عبادت کے لائق نہیں ہے۔ پھر بھی تمہارا منہ آخر کوئی کہاں سے موڑ دیتا ہے ؟
 </div>

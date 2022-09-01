@@ -3181,6 +3181,12 @@ Wohi Allah Taalaa hai jiss ney tujh per kitab utari jiss mein wazeh mazboot aaya
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+wahi Allah ta’ala hai jis ne tujh par kitaab utaari, jis mein waaze mazbooth aayate hai jo asal kitaab hai aur baaz mutashaabe1 aayate hai, pas jin ke dil mein kaji2 hai wo to is ke mutashaabe aayato ke piche lag jaate hai, fitne ki talab aur un ki muraad ki justajo ke liye, halaan ke un ke haqiqi muraad3 ko sivaaye Allah ta’ala ke koyi nahi jaanta, aur puqta wa mazbooth ilm waale yahi kehte hai ke hum to un par imaan la chuke, ye hamaare rab ki taraf se hai aur nasihath to sirf aqal-mandh haasil karte hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 (اے رسول) وہی اللہ ہے جس نے تم پر کتاب نازل کی ہے جس کی کچھ آیتیں تو محکم ہیں جن پر کتاب کی اصل بنیاد ہے اور کچھ دوسری آیتیں متشابہ ہیں۔ اب جن لوگوں کے دلوں میں ٹیڑھ ہے وہ ان متشابہ آیتوں کے پیچھے پڑے رہتے ہیں تاکہ فتنہ پیدا کریں اور ان آیتوں کی تاویلات تلاش کریں، حالانکہ ان آیتوں کا ٹھیک ٹھیک مطلب اللہ کے سوا کوئی نہیں جانتا، اور جن لوگوں کا علم پختہ ہے وہ یہ کہتے ہیں کہ : ہم اس (مطلب) پر ایمان لاتے ہیں (جو اللہ کو معلوم ہے) سب کچھ ہمارے پروردگار ہی کی طرف سے ہے، اور نصیحت وہی لوگ حاصل کرتے ہیں جو عقل والے ہیں۔
 </div>

@@ -3181,6 +3181,12 @@ Aur jab tum ney kah aey musa! hum say aik hi qisam kay khaney per sabar na hosak
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aur jab tum ne kaha aye Moosa! hum se ek hee qism ke khaane par hargiz sabr na ho sakega, is liye apne rub se dua ki jiye ke wo hamein zameen ki paidawaar saag, kakdi, gyaho, masoor aur pyaaz de, aap ne farmaaya, behtar cheez ke badhle adna cheez kyo talab karte ho! accha shaher mein jaao waha tumhaari chaahath ki ye sub cheeze milengi, un par zillath wa maskani daal di gayi aur Allah ka ghazab le kar wo laute, ye is liye ke wo Allah ta’ala ki ayato ke saath kufr karte thein aur nabiyo ko na haq qatal karte thein, ye un ki na farmaaniyo aur zyaadatiyo ka natija hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور (وہ وقت بھی) جب تم نے کہا تھا کہ اے موسیٰ ہم ایک ہی کھانے پر صبر نہیں کرسکتے لہذا اپنے پروردگار سے مانگیے کہ وہ ہمارے لئے کچھ وہ چیزیں پیدا کرے جو زمین اگایا کرتی ہے یعنی زمین کی ترکاریاں، اس کی ککڑیاں، اس کی گندم، اس کی دالیں اور اس کی پیاز۔ موسیٰ نے کہا ” جو (غذا) بہتر تھی کیا تم اس کو ایسی چیزوں سے بدلنا چاہتے ہو جو گھٹیا درجے کی ہیں ؟ (خیر !) ایک شہر میں جا اترو۔ تو وہاں تمہیں وہ چیزیں مل جائیں گی جو تم نے مانگی ہیں اور ان (یہودیوں پر ذلت اور بیکسی کا ٹھپہ لگادیا گیا، اور وہ اللہ تعالیٰ کا غضب لے کر لوٹے۔ یہ سب اس لئے ہوا کہ وہ اللہ کی آیتوں کا انکار کرتے تھے اور پیغمبروں کو ناحق قتل کردیتے تھے۔ یہ سب اس لئے ہوا کہ انہوں نے نافرمانی کی اور وہ بےحد زیادتیاں کرتے تھے۔)
 </div>

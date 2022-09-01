@@ -3181,6 +3181,12 @@ Kuch log to kahen gay kay ashaab-e-kahaf teen thay aut chotha unn ka kuta tha. K
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+kuch log to kahenge ke as-haabe kahaf teen thein aur chautha un ka kutta tha, kuch kahenge ke paanch thein aur cheta un ka kutta tha, ghaib ki baato mein atkal (ke teer ta-ke) chalaate hai, kuch kahenge ke wo saath hai aur aatwa un ka kutta hai, aap keh dijiye ke mera parvardigaar un ki tedaad ko ba-qoobi jaane wala hai, unhe bahuth hee kam log jaante hai, pas aap unke muqaddame mein sirf sarsari guftago hee kare aur un mein se kisi se un ke baare mein pooch gaj bhi na kare
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 کچھ لوگ کہیں گے کہ وہ تین آدمی تھے، اور چوتھا ان کا کتا تھا، اور کچھ کہیں گے کہ وہ پانچ تھے، اور چھٹا ان کا کتا تھا۔ یہ سب اٹکل کے تیر چلانے کی باتیں ہیں۔ اور کچھ کہیں گے کہ وہ سات تھے، اور آٹھواں ان کا کتا تھا، کہہ دو کہ : میرا رب ہی ان کی صحیح تعداد کو جانتا ہے۔ تھوڑے سے لوگوں کے سوا کسی کو ان کا پورا علم نہیں۔ لہذا ان کے بارے میں سرسری گفتگو سے آگے بڑھ کر کوئی بحث نہ کرو، اور نہ ان کے بارے میں کسی سے پوچھ گچھ کرو۔
 </div>

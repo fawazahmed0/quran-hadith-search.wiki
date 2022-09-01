@@ -3181,6 +3181,12 @@ Aur (unn kay liye) jinhon ney iss ghar mein (yani madina) aur eman mein inn say 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aur (un ke liye) jinhone us ghar mein (yaani madina) aur imaan mein un se pehle jageh bana li hai aur apni taraf hijrath kar ke aane waalo se muhabbath karte hai aur muhaajireen ko jo kuch de diya jaaye us se wo apne dilo mein koyi tangi nahi rakhte, balke khud apne upar unhe tarjih dete hai, go khud ko kitni hee saqth haajath ho (baath ye hai) ke jo bhi apne nafs ke buql se bachaaya gaya wahi kamyaab (aur ba muraadh) hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 (اور یہ مال فیئ) ان لوگوں کا حق ہے جو پہلے ہی سے اس جگہ (یعنی مدینہ میں) ایمان کے ساتھ مقیم ہیں۔ جو کوئی ان کے پاس ہجرت کے آتا ہے یہ اس سے محبت کرتے ہیں، اور جو کچھ ان (مہاجرین) کو دیا جاتا ہے، یہ اپنے سینوں میں اس کی کوئی خواہش بھی محسوس نہیں کرتے، اور ان کو اپنے آپ پر ترجیح دیتے ہیں، چاہے ان پر تنگ دستی کی حالت گزر رہی ہو۔ اور جو لوگ اپنی طبیعت کے بخل سے محفوظ ہوجائیں، وہی ہیں جو فلاح پانے والے ہیں۔
 </div>

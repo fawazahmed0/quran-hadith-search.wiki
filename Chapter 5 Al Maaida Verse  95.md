@@ -3181,6 +3181,12 @@ Aey eman walo! (wehshi) shikar ko qatal mat kero jabkay tum halat-e-ehraam mein 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aye imaan waalo! (wehshi) shikaar ko qatl math karo jab ke tum haalath ehraam mein ho, aur jo shaqs tum se us ko jaan bojh kar qatl karega ta us par fidya waajib hoga jo ke masaawi hoga us jaanwar ke, jis ko us ne qatl kiya hai, jis ka faisla tum mein se do mutebar shaqs karde qaah wo fidya qaas chaupaayo mein se ho, jo niyaaz ke taur par kaabe tak pahochaaya jaaye aur qaah kaffaara masaakeen ko de diya jaaye aur qaah us ke baraabar roze rakh liye jaaye ta ke apne kiye ki shaamath ka maza chake, Allah ta’ala ne guzishta ko maaf kar diya aur jo shaqs phir aisi hee harkath karega to Allah ta’ala inteqaam lega aur Allah zabardast hai inteqaam lene waala
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے ایمان والو ! جب تم احرام کی حالت میں ہو تو کسی شکار کو قتل نہ کرو۔ اور اگر تم میں سے کوئی اسے جان بوجھ کر قتل کردے تو اس کا بدلہ دینا واجب ہوگا (جس کا طریقہ یہ ہوگا کہ) جو جانور اس نے قتل کیا ہے، اس جانور کے برابر چوپایوں میں سے کسی جانور کو جس کا فیصلہ تم میں سے دو دیانت دار تجربہ کار آدمی کریں گے، کعبہ پہنچا کر قربان کیا جائے، یا (اس کی قیمت کا) کفارہ مسکینوں کا کھانا کھلا کر ادا کیا جائے، یا اس کے برابر روزے رکھے جائیں، تاکہ وہ شخص اپنے کیے کا بدلہ چکھے۔ پہلے جو کچھ ہوچکا اللہ نے اسے معاف کردیا، اور جو شخص دوبارہ ایسا کرے گا تو اللہ اس سے بدلہ لے گا، اور اللہ اقتدار اور انتظام کا مالک ہے۔
 </div>

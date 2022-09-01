@@ -3181,6 +3181,12 @@ Jab (hazrat) taloot lashkaron ko ley ker niklay to kaha suno Allah Taalaa tumhen
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+jab (hazrath) Talooth lashkaro ko le kar nikle to kaha suno Allah ta’ala tum ko ek neher se azmaane waala hai, jis ne us mein se paani pi liya wo mera nahi aur jo ose na chake wo mera hai, haan ye aur baath hai ke apne haath se ek chullo bhar le, lekin sivaaye chand ke baaqi sab ne wo paani pi liya, (hazrath)Talooth momineen sameth jab neher se guzar gaye to wo log kehne lage ke aaj to hum mein taaqath nahi ke jaaloth aur us ke lashkaro se lade, lekin Allah ta’ala ki mulaqaath par yaqeen rakhne waalo ne kaha, basa auqaat choti aur thodi si jamaate badi aur bahuth si jamaato par Allah ke hukm se ghalba pa leti hai, Allah ta’ala sabr waalo ke saath hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 چنانچہ جب طالوت لشکر کے ساتھ روانہ ہوا تو اس نے (لشکر والوں سے) کہا کہ : اللہ ایک دریا کے ذریعے تمہارا امتحان لینے والا ہے، جو شخص اس دریا سے پانی پیے گا وہ میرا آدمی نہیں ہوگا، اور جو اسے نہیں چکھے گا وہ میرا آدمی ہوگا، الا یہ کہ کوئی اپنے ہاتھ سے ایک چلو بھر لے (تو کچھ حرج نہیں) پھر (ہوا یہ کہ) ان میں سے تھوڑے آدمیوں کے سوا باقی سب نے اس دریا سے (خوب) پانی پیا۔ چنانچہ جب وہ (یعنی طالوت) اور اس کے ساتھ ایمان رکھنے والے دریا کے پار اترے، تو یہ لوگ (جنہوں نے طالوت کا حکم نہیں مانا تھا) کہنے لگے کہ : آج جالوت اور اس کے لشکر کا مقابلہ کرنے کی ہم میں بالکل طاقت نہیں ہے۔ (مگر) جن لوگوں کا ایمان تھا کہ وہ اللہ سے جا ملنے والے ہیں انہوں نے کہا کہ : نہ جانے کتنی چھوٹی جماعتیں ہیں جو اللہ کے حکم سے بڑی جماعتوں پر غالب آئی ہیں، اور اللہ ان لوگوں کا ساتھی ہے جو صبر سے کام لیتے ہیں۔
 </div>

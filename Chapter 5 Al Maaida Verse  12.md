@@ -3181,6 +3181,12 @@ Aur Allah Taalaa ney bani israeel say ehad-o-paymaan liya aur unhi mein say baar
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aur Allah tala ne bani israel se ahad wa paima liya aur unhee mein se baara sardar hum ne muqarrar farmae, aur Allah tala ne farma diya ke yaqinan main tumhare sath hoon, agar tum namaz qayam rakhoge aur zakath dete rahoge aur mere rasulo ko mante rahoge aur un ki madad karte rahoge aur Allah tala ko behtar qarz dete rahoge,tuh yaqinan main tumhari boraiya tum se door rakhonga aur tumhe un jannato mein le jaonga jin ke niche chashme beh rahe hai,ab us ahad wa paima ke badh bhi tum mein se jo inkari ho jae,wo yaqinan rahe rasth se bhatak gaya
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور یقینا اللہ نے بنی اسرائیل سے عہد لیا تھا، اور ہم نے ان میں سے بارہ نگران مقرر کیے تھے اور اللہ نے کہا تھا کہ میں تمہارے ساتھ ہوں، اگر تم نے نماز قائم کی، زکوٰۃ ادا کی، میرے پیغمبروں پر ایمان لائے، عزت سے ان کا ساتھ دیا اور اللہ کو اچھا قرض دیا تو یقین جانو کہ میں تمہاری برائیوں کا کفارہ کردوں گا، اور تمہیں ان باغات میں داخل کروں گا جن کے نیچے نہریں بہتی ہوں گی، پھر اس کے بعد بھی تم میں سے جو شخص کفر اختیار کرے گا تو درحقیقت وہ سیدھی راہ سے بھٹک جائے گا
 </div>

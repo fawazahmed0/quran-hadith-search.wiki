@@ -3181,6 +3181,12 @@ Aap kahiye kay aao mein tum ko woh cheezen parh ker sunaon jin (yani jin ki mukh
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aap kahiye ke aao main tum ko wo cheez pad kar sunaao jin (yaani jin ki muqaalifath) ko tumhaare rab ne tum par haraam farma diya hai, wo ye ke Allah ke saath kisi cheez ko shareek math tehraao aur maa baap ke saath ehsaan karo aur apni aulad ko iflaas ke sabab qatl math karo,hum tum ko aur un ko rizkh dete hai aur behayaayi ke jitne tariqe hai un ke paas bhi math jaao qaah wo alaaniya ho qaah poshida aur jis ka qoon karna Allah ta’ala ne haraam kar diya hai us ko qatl math karo haan magar haq ke saath, in ka tum ko takidi hukm diya hai ta ke tum samjho
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 (ان سے) کہو کہ : آؤ، میں تمہیں پڑھ کر سناؤں کہ تمہارے پروردگار نے (درحقیقت) تم پر کونسی باتیں حرام کی ہیں۔ وہ یہ ہیں کہ اس کے ساتھ کسی کو شریک نہ ٹھہراؤ، اور ماں باپ کے ساتھ اچھا سلوک کرو، اور غربت کی وجہ سے اپنے بچوں کو قتل نہ کرو۔ ہم تمہیں بھی رزق دیں گے اور ان کو بھی۔ اور بےحیائی کے کاموں کے پاس بھی نہ پھٹکو، چاہے وہ بےحیائی کھلی ہوئی ہو یا چھپی ہوئی، اور جس جان کو اللہ نے حرمت عطا کی ہے اسے کسی برحق وجہ کے بغیر قتل نہ کرو۔ لوگو ! یہ ہیں وہ باتیں جن کی اللہ نے تاکید کی ہے تاکہ تمہیں کچھ سمجھ آئے۔
 </div>

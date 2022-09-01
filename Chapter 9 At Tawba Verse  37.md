@@ -3181,6 +3181,12 @@ Meheenon ka aagey peechay ker dena kufur ki ziyadti hai iss say woh log gumrahi 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+mahino ka aage piche kar dena kufr ki zyadati hai,is se wo log gumrahi mein dale jate hai jo kafir hai,ek sal tuh ose halal kar lete hai aur ek sal osi ko hurmath wala kar lete hai,ke Allah ne jo hurmath rakhi hai us ke shumaar mein tuh muwaafaqath5 karle,phir ise halal banale jise Allah ne haraam kiya hai,unhe un ke bore kaam bhale dikha diye gae hai aur khaume kuffar ki Allah rehnumai nahi farmata
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور یہ نسیئ (یعنی مہینوں کو آگے پیچھے کردینا) تو کفر میں ایک مزید اضافہ ہے جس کے ذریعے کافروں کو گمراہ کیا جاتا ہے۔ یہ لوگ اس عمل کو ایک سال حلال کرلیتے ہیں، اور ایک سال حرام قرار دے دیتے ہیں، تاکہ اللہ نے جو مہینے حرام کیے ہیں ان کی بس گنتی پوری کرلیں، اور (اس طرح) جو بات اللہ نے حرام قرار دی تھی اسے حلال سمجھ لیں۔ ان کی بدعملی ان کی نگاہ میں خوشنما بنادی گئی ہے، اور اللہ ایسے کافر لوگوں کو ہدایت تک نہیں پہنچاتا۔
 </div>

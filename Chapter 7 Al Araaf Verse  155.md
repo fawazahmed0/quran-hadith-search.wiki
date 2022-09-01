@@ -3181,6 +3181,12 @@ Aur musa (alh-e-salam) ney sattar aadmi apni qom mein say humaray waqt-e-moyyen 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aur Mosa(alaihissalaam) ne sattar aadmi apni khaum mein se hamaare waqte mu-ayyan ke liye muntaqab kiye, so jab un ko zalzale ne aa pakda to Mosa(alaihissalaam) arz karne lage ke aye mere parvardigaar agar tujh ko ye manzoor hota to us se qabl hee un ko aur mujh ko halaak kar deta, kya to hum mein se chandh be-waqufo ki harkath par sab ko halaak kar dega? ye waqea mahez teri taraf se ek imtehaan hai, aise imtehanaath se jis ko to chaahe gumraahi mein daal de aur jis ko chaahe hidaayath par qaayem rakhe, tu hee tuh hamaara kaar-saaz hai, pas hum par maghfirath aur rehmath farma aur tu sab maafi dene waalo se zyaada accha hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور موسیٰ نے اپنی قوم کے ستر آدمی منتخب کیے، تاکہ انہیں ہمارے طے کیے ہوئے وقت پر (کوہ طور) لائیں۔ پھر جب انہیں زلزلے نے آپکڑا تو موسیٰ نے کہا : میرے پروردگار ! اگر آپ چاہتے تو ان کو اور خود مجھ کو بھی پہلے ہی ہلاک کردیتے، کیا ہم میں سے کچھ بیوقوفوں کی حرکت کی وجہ سے آپ ہم سب کو ہلاک کردیں گے ؟ (ظاہر ہے کہ نہیں۔ لہذا پتہ چلا کہ) یہ واقعہ آپ کی طرف سے صرف ایک امتحان ہے جس کے ذریعے آپ جس کو چاہیں گمراہ کردیں، اور جس کو چاہیں ہدایت دے دیں۔ آپ ہی ہمارے رکھوالے ہیں۔ اس لیے ہمیں معاف کردیجیے، اور ہم پر رحم فرمایے۔ بیشک آپ سارے معاف کرنے والوں سے بہتر معاف کرنے والے ہیں۔
 </div>

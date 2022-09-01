@@ -3181,6 +3181,12 @@ Hajj kay maheenay muqarrar hain iss liye jo shaks inn mein hajj lazim ker ley wo
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+haj ke mahine muqarrar hai, is liye jo shaqs in mein haj laazim karle, wo apni biwi se mel milap karne, gunah karne aur ladaayi jhagde karne se bachta rahe, tum jo neki karoge us se Allah ta’ala ba qabar hai, aur apne saath safar qarch le liya karo, sub se behtar tosha Allah ta’ala ka darr hai, aur aye aqal-mando mujh se darte raha karo
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 حج کے چند متعین مہینے ہیں۔ چنانچہ جو شخص ان مہینوں میں (احرام باندھ کر) اپنے اوپر حج لازم کرلے تو حج کے دوران نہ وہ کوئی فحش بات کرے نہ کوئی گناہ نہ کوئی جھگڑا۔ اور تم جو کوئی نیک کام کرو گے اللہ اسے جان لے گا، اور (حج کے سفر میں) زاد راہ ساتھ لے جایا کرو، کیونکہ بہترین زاد راہ تقوی ہے اور اے عقل والو ! میری نافرمانی سے ڈرتے رہو
 </div>

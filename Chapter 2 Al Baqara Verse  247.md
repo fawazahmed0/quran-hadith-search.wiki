@@ -3181,6 +3181,12 @@ Aur unhen unn kay nabi ney farmaya kay Allah Taalaa ney taloot ko tumahra badsha
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aur unhe un ke nabi ne faramaaya ke Allah ta’ala ne taalooth ko tumhaara badshaah bana diya hai, to kehne lage ke bhala us ki hum par kaise hukumath ho sakti hai? us se to bahuth zyaada haqdaar badshaahath ke hum hai, us ko to maali kushaadgi bhi nahi di gayi, nabi ne farmaaya suno, Allah ta’ala ne isi ko tum par barguzida kiya hai aur ose ilmi aur jismaani bartari bhi ata farmaayi hai, baath ye hai ke Allah jise chaahe apna mulk de, Allah ta’ala kushaadgi waala aur ilm waala hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور ان کے نبی نے ان سے کہا کہ : اللہ نے تمہارے لیے طالوت کو بادشاہ بنا کر بھیجا ہے۔ کہنے لگے : بھلا اس کو ہم پر بادشاہت کرنے کا حق کہاں سے آگیا ؟ ہم اس کے مقابلے میں بادشاہت کے زیادہ مستحق ہیں، اور اس کو تو مالی وسعت بھی حاصل نہیں۔ نبی نے کہا : اللہ نے ان کو تم پر فضیلت دے کر چنا ہے اور انہیں علم اور جسم میں (تم سے) زیادہ وسعت عطا کی ہے، اور اللہ اپنا ملک جس کو چاہتا ہے دیتا ہے، اور اللہ بڑی وسعت اور بڑا علم رکھنے والا ہے۔
 </div>

@@ -3181,6 +3181,12 @@ Kafiron kay ghol kay ghol jahannum ki taraf hankaye jayen gay jab woh uss kay pa
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+kaafiro ke ghaul ke ghaul jahannam ki taraf hankaaye jayenge, jab wo us ke paas pahonch jayenge, us ke darwaaze un ke liye khol diye jayenge aur wahaan ke nigehbaan un se sawaal karenge ke, kya tumhaare paas tum mein se rasool nahi aaye thein? jo tum par tumhaare rab ki aayate padte thein aur tumhe is din ki mulaqaath se daraate thein? ye jawaab denge ke haan durusth hai lekin azaab ka hukm kaafiro par saabith ho gaya
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور جن لوگوں نے کفر اپنایا تھا انہیں جہنم کی طرف گروہوں کی شکل میں ہانکا جائے گا، یہاں تک کہ جب وہ اس کے پاس پہنچ جائیں گے تو اس کے دروازے کھولے جائیں گے اور اس کے محافظ ان سے کہیں گے کہ کیا تمہارے پاس تمہارے اپنے لوگوں میں سے پیغمبر نہیں آئے تھے جو تمہیں تمہارے رب کی آیتیں پڑھ کر سناتے ہوں، اور تمہیں اس دن کا سامنا کرنے سے خبر دار کرتے ہوں ؟ وہ کہیں گے کہ بیشک آئے تھے، لیکن عذاب کی بات کافروں پر سچی ہو کر رہی۔
 </div>

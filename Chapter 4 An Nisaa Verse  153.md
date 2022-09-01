@@ -3181,6 +3181,12 @@ Aap say yeh ehal-e-kitab darkhuast kertay hain kay aap inn kay pass koi aasmani 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aap se ye ahle kitaab darqaast karte hai ke aap un ke paas koi asmaani kitaab laaye, hazrath Mosa (alaihissalaam) se to unhone is se bahuth badi darqaast ki thi ke hamein khullam khulla Allah ta’ala ko dikhaade, pas un ke us zulm ke baayes un par kadaake ki bijli aa padi, phir ba-wajoodh ye ke un ke paas bahuth dalile pahonch chuki thi, unhone bachde ko apna maboodh bana liya, lekin hum ne ye bhi maaf farma diya aur hum ne Mosa ko khola ghalba(aur sarih dalil) inaayath farmaayi
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 (اے پیغمبر) اہل کتاب تم سے (جو) مطالبہ کر رہے ہیں کہ تم ان پر آسمان سے کوئی کتاب نازل کرواؤ، تو (یہ کوئی نئی بات نہیں، کیونکہ) یہ لوگ تو موسیٰ اسے اس سے بھی بڑا مطالبہ کرچکے ہیں۔ چنانچہ انہوں نے (موسیٰ سے) کہا تھا کہ ہمیں اللہ کھلی آنکھوں دکھاؤ، چنانچہ ان کی سرکشی کی وجہ سے ان کو بجلی کے کڑکے نے آپکڑا تھا، پھر ان کے پاس جو کھلی کھلی نشانیاں آئیں، ان کے بعد بھی انہوں نے بچھڑے کو معبود بنا لیا تھا۔ اس پر بھی ہم نے انہیں معاف کردیا، اور ہم نے موسیٰ کو واضح اقتدار عطا کیا۔
 </div>

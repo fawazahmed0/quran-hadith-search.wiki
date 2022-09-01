@@ -3181,6 +3181,12 @@ Dehatiyon mein say jo log peechay chor diyey gaye thay woh abb tujh say kahen ga
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+dehaatiyo mein se jo log piche chohd diye gaye thein, wo ab tujh se kahenge ke hum apne maal aur baal baccho mein lage reh gaye, pas aap hamaare liye maghfirath talab kijiye, ye log apni zabaano se wo kehte hai jo un ke dilo mein nahi hai, aap jawaab de dijiye ke tumhaare liye Allah ki taraf se kisi cheez ka bhi eqtiyaar kaun rakhta hai, agar wo tumhe nuqsaan pahochana chaahe to, ya tumhe koyi nafa dena chaahe to, balke tum jo kuch kar rahe ho, us se Allah qoob ba qabar hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وہ دیہاتی جو (حدیبیہ کے سفر میں) پیچھے رہ گئے تھے، اب وہ تم سے ضرور یہ کہیں گے کہ : ہمارے مال و دولت اور ہمارے اہل و عیال نے ہمیں مشغول کرلیا تھا، اس لیے ہمارے لیے مغفرت کی دعا کردیجیے۔ وہ اپنی زبانوں سے وہ باتیں کہتے ہیں جو ان کے دلوں میں نہیں ہوتیں۔ (ان سے) کہو کہ : اچھا تو اگر اللہ تمہیں کوئی نقصان پہنچانا چاہے یا فائدہ پہنچانا چاہے تو کون ہے جو اللہ کے سامنے تمہارے معاملے میں کچھ بھی کرنے کی طاقت رکھتا ہو ؟ بلکہ جو کچھ تم کرتے ہو، اللہ اس سے پوری طرح باخبر ہے۔
 </div>

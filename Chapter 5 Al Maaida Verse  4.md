@@ -3181,6 +3181,12 @@ Aap say daryaft kertay hain kay unn kay liye kiya kuch halal hai? Aap keh dijiye
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aap se daryafth karte hai ke un ke liye kya kuch halal hai? aap keh dijiye ke tamam pak chize tumhare liye halal ki gai hai, aur jin shikar khelne wale janwaro ko tum ne sudhaar rakha hai yani jinhe tum thoda bahuth wo sikhate ho jis ki talim Allah tala ne tumhe de rakhi hai,pus jis shikar ko wo tumhare liye pakad kar rok rakhe,tuh tum us se khalo aur us par Allah tala ke nam ka zikr kar liya karo,aur Allah tala se darte raho,yaqinan Allah tala jald hisab lene wala hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 لوگ تم سے پوچھتے ہیں کہ ان کے لیے کون سی چیزیں حلال ہیں ؟ کہہ دو کہ : تمہارے لیے تمام پاکیزہ چیزیں حلال کی گئی ہیں۔ اور جن شکاری جانوروں کو تم نے اللہ کے بتائے ہوئے طریقے کے مطابق سکھا سکھا کر (شکار کے لیے) سدھا لیا ہو، وہ جس جانور کو (شکار کر کے) تمہارے لیے روک رکھیں، اس میں سے تم کھا سکتے ہو، اور اس پر اللہ کا نام لیا کرو، اور اللہ سے ڈرتے رہو، اللہ جلد حساب لینے والا ہے
 </div>

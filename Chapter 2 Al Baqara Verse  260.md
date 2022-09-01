@@ -3181,6 +3181,12 @@ Aur jab ibrahim (alh-e-salam) ney kaha aey meray perwerdigar! Mujhay dikha tu mu
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aur jab Ibraheem (alaihissalaam) ne kaha ke aye mere parvardigaar! mujhe dikha, tu murdo ko kis tarah zinda karega? (janaab baari ta’ala ne) farmaaya kya tumhe imaan nahi? jawaab diya imaan to hai lekin mere dil ki taskeen74 ho jayegi, farmaaya chaar parinde lo un ke tukde kar daalo phir har pahaad par un ka ek ek tukda rakh do phir unhe pukaaro, tumhaare paas daudte hoye aa jayenge, aur jaan rakho ke Allah ta’ala ghaalib aur hikmato waala hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور (اس وقت کا تذکرہ سنو) جب ابراہیم نے کہا تھا کہ میرے پروردگار مجھے دکھایے کہ آپ مردوں کو کیسے زندہ کرتے ہیں ؟ اللہ نے کہا : کیا تمہیں یقین نہیں ؟ کہنے لگے : یقین کیوں نہ ہوتا ؟ مگر (یہ خواہش اس لیے کی ہے) تاکہ میرے دل کو پورا اطمینان حاصل ہوجائے۔ اللہ نے کہا : اچھا تو چار پرندے لو، اور انہیں اپنے سے مانوس کرلو، پھر (ان کو ذبح کر کے) ان کا ایک ایک حصہ ہر پہاڑ پر رکھ دو ، پھر ان کو بلاؤ، وہ چاروں تمہارے پاس دوڑے چلے آئیں گے۔ اور جان رکھو کہ اللہ پوری طرح صاحب اقتدار بھی ہے، اعلی درجے کی حکمت والا بھی۔
 </div>

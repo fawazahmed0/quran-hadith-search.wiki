@@ -3181,6 +3181,12 @@ Agar aap inn say poochen kay aasman-o-zamin ko kiss ney peda kiya hai? To yaqeen
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+agar aap un se puche ke asmaan aur zameen ko kis ne paida kiya hai? to yaqinan wo yahi jawaab denge, ke Allah ne, aap un se kahiye ke accha ye to bataao, jinhe tum Allah ke siva pukaarte ho, agar Allah ta’ala mujhe nuqsaan pahonchaana chaahe to, kya ye us ke nuqsaan ko hata sakte hai? ya Allah ta’ala mujh par meherbaani ka iraada kare, to kya ye us ki meherbaani ko rok sakte hai? aap kehde ke Allah mujhe kaafi hai, tawakkal karne waale osi par tawakkal karte hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اگر تم ان سے پوچھو کہ آسمانوں اور زمین کو کس نے پیدا کیا ہے ؟ تو وہ ضرور یہی کہیں گے کہ اللہ نے (ان سے) کہو کہ : ” ذرا مجھے یہ بتاؤ کہ تم اللہ کو چھوڑ کر جن (بتوں) کو پکارتے ہو، اگر اللہ مجھے کوئی نقصان پہنچانے کا ارادہ کرلے تو کیا یہ اس کے پہنچائے ہوئے نقصان کو دور کرسکتے ہیں ؟ یا اگر اللہ مجھ پر مہربانی فرمانا چاہے تو کیا یہ اس کی رحمت کو روک سکتے ہیں ؟ “ کہو کہ ” میرے لیے اللہ ہی کافی ہے۔ بھروسہ رکھنے والے اسی پر بھروسہ رکھتے ہیں۔ “
 </div>

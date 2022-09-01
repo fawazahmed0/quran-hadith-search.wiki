@@ -3181,6 +3181,12 @@ Aur yateemon ko unn kay baligh ho janey tak sidhartay aur aazmatay raho phir aga
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aur yaqtimo ko un ke baaligh ho jaane tak sudhaarte aur azmaate raho, phir agar un mein tum hoshyaari aur husn tadbeer3 paao, to unhe un ke maal saunp do aur un ke bade ho jaane ke darr se un ke maalo ko jaldi jaldi fuzool qarchiyo mein tabaah na kardo, maal-daaro ko chaahiye ke (un ke maal se) bachte rahe, haan miskeen muhtaaj ho to dastoor ke mutaabiq waajbi taur se khaale, phir jab unhe un ke maal saunpo to gawaah banaalo, dar-asl hisaab lene waala Allah ta’ala hee kaafi hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور یتیموں کو جانچتے رہو، یہاں تک کہ جب وہ نکاح کے لائق عمر کو پہنچ جائیں، تو اگر تم یہ محسوس کرو کہ ان میں سمجھ داری آچکی ہے تو ان کے مال انہی کے حوالے کردو۔ اور یہ مال فضول خرچی کر کے اور یہ سوچ کر جلدی جلدی نہ کھا بیٹھو کہ وہ کہیں بڑے نہ ہوجائیں۔ اور (یتیموں کے سرپرستوں میں سے) جو خود مال دار ہو وہ تو اپنے آپ کو (یتیم کا مال کھانے سے) بالکل پاک رکھے، ہاں اگر وہ خود محتاج ہو تو معروف طریق کار کو ملحوظ رکھتے ہوئے کھالے۔ پھر جب تم ان کے مال انہیں دو تو ان پر گواہ بنا لو، اور اللہ حساب لینے کے لیے کافی ہے۔
 </div>

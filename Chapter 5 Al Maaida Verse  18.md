@@ -3181,6 +3181,12 @@ Yahud-o-nasaara kehtay hain kay hum Allah kay betay aur uss kay dost hain aap ke
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+yahod wa nasara kehte hai ke hum Allah ke bete aur us ke dosth hai,aap keh dijiye ke phir tumhe tumhare gunaho ke ba’es Allah kyo saza deta hai ?nahi balke tum bhi us ki maqloq mein se ek insan ho, wo jise chahta hai baqsh deta hai aur jise chahta hai azaab karta hai,zamin wa asman aur un ke darmiyan ki har chiz Allah tala ki milkiyath hai aur osi ki taraf lautna hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 یہود و نصاری کہتے ہیں کہ : ہم اللہ کے بیٹے اور اس کے چہیتے ہیں (ان سے) کہو کہ پھر اللہ تمہارے گناہوں کی وجہ سے تمہیں سزا کیوں دیتا ہے ؟ نہیں ! بلکہ تم انہی انسانوں کی طرح انسان ہو جو اس نے پیدا کیے ہیں۔ وہ جس کو چاہتا ہے بخش دیتا ہے اور جس کو چاہتا ہے عذاب دیتا ہے۔ آسمانوں اور زمین پر اور ان کے درمیان جو کچھ موجود ہے اس پر تنہا ملکیت اللہ ہی کی ہے، اور اسی کی طرف (سب کو) لوٹ کر جانا ہے۔
 </div>

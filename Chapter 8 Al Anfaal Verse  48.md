@@ -3181,6 +3181,12 @@ Jabkay unn kay aemaal ko shetan zeenat daar dikha raha tha aur keh raha tha kay 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+jab ke un ke amaal ko shaitan un he zinatdar dikha raha tha aur keh raha tha ke logo mein se koi bhi aaj tum par ghalib nahi aa sakta,main khud bhi tumhara himayati ho,lekin jab duno jamate namodar hoi tuh apni ediyo ke bal piche hat gaya aur kehne laga main tuh tum se bari ho,mein wo dekh raha ho,jo tum nahi dekh rahe,main Allah se darta ho aur Allah tala saqt azaab wala hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور وہ وقت (بھی قابل ذکر ہے) جب شیطان نے ان (کافروں) کو یہ سمجھایا تھا کہ ان کے اعمال بڑے خوشنما ہیں اور یہ کہا تھا کہ : آج انسانوں میں کوئی نہیں ہے جو تم پر غالب آسکے، اور میں تمہاری کوئی ذمہ داری نہیں لے سکتا، مجھے جو کچھ نظر آرہا ہے وہ تمہیں نظر نہیں آرہا۔ مجھے اللہ سے ڈر لگ رہا ہے اور اللہ کا عذاب بڑا سخت ہے۔
 </div>

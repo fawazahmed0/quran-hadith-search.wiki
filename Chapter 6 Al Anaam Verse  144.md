@@ -3181,6 +3181,12 @@ Aur oont mein do qisam aur gaye mein do qisam aap kahiye kay kiya Allah Taalaa n
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aur oont mein do qism aur gaaye mein do qism, aap kahiye ke Allah ta’ala ne un duno naro ko haraam kiya hai ya duno maada ko? ya us ko jis ko duno maada pet mein liye hoye ho? kya tum haazir thein jis waqt Allah ta’ala ne tum ko us ka hukm diya? to us se zyaada kaun zaalim hoga jo Allah ta’ala par bila daleel jhoti tuhmath lagaaye ta ke logo ko gumraah kare, yaqinan Allah ta’ala zaalim logo ko raasta nahi dikh laata
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اسی طرح اونٹوں کی بھی دو صنفیں (نر اور مادہ اللہ نے) پیدا کی ہیں، اور گائے کی بھی دو صنفیں۔ ان سے کہو کہ : کیا دونوں نروں کو اللہ نے حرام کیا ہے، یا دونوں مادہ کو ؟ یا ہر اس بچے کو جو دونوں نسلوں کی مادہ کے پیٹ میں موجود ہو ؟ کیا تم اس وقت خود حاضر تھے جب اللہ نے تمہیں اس کا حکم دیا تھا ؟ (اگر نہیں، اور یقینا نہیں) تو پھر اس شخص سے بڑھ کر ظالم کون ہوگا جو اللہ پر اس لیے جھوٹ باندھے تاکہ کسی علمی بنیاد کے بغیر لوگوں کو گمراہ کرسکے ؟ حقیقت یہ ہے کہ اللہ ظالم لوگوں کو ہدایت تک نہیں پہنچاتا۔
 </div>

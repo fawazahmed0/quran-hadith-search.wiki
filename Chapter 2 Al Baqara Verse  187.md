@@ -3181,6 +3181,12 @@ Rozay ki raaton mein apni biwiyon say milna tumharay liye halal kiya gaya woh tu
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+roze ki raatho mein apni biwiyo se milna tumhaare liye halaal kiya gaya, wo tumhaara libaas hai aur tum un ke libaas ho, tumhari poshida qayaanato ka Allah ta’ala ko ilm hai, us ne tumhaari tauba qubool farma kar tum se dar guzar farma liya, ab tumhe un se mubaashirath ki aur Allah ta’ala ki likhi hoyi cheez ko talaash karne ki ijaazath hai, tum khaate pite raho yaha tak ke subaah ka safedh dhaaga, siyaah dhaage se zaaher ho jaaye, phir raath tak roze ko pura karo, aur aurto se us waqth mubaashirath na karo jab ke tum masjido mein etekaaf mein ho, ye Allah ta’ala ki hudoodh hai, tum in ke qareeb bhi na jaao, isi tarah Allah ta’ala apni aayate logo ke liye bayaan farmaata hai, ta ke wo bache
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 تمہارے لئے حلال کردیا گیا ہے کہ روزوں کی رات میں تم اپنی بیویوں سے بےتکلف صحبت کرو، وہ تمہارے لئے لباس ہیں، اور اتم ان کے لیے لباس ہو، اللہ کو علم تھا کہ تم اپنے آپ سے خیانت کر رہے تھے، پھر اس نے تم پر عنایت کی اور تمہاری غلطی معاف فرمادی چنانچہ اب تم ان سے صحبت کرلیا کرو، اور جو کچھ اللہ نے تمہارے لیے لکھ رکھا ہے اسے طلب کرو، اور اس وقت تک کھاؤ پیو جب تک صبح کی سفید دھاری سیادہ دھاری سے ممتاز ہو کر تم پر واضح (نہ) ہوجائے، اس کے بعد رات آنے تک روزے پورے کرو، اور ان (اپنی بیویوں) سے اس حالت میں مباشرت نہ کرو جب تم مسجدوں میں اعتکاف میں بیٹھے ہو، یہ اللہ کی (مقرر کی ہوئی) حدود ہیں، لہذا ان (کی خلاف ورزی) کے قریب بھی مت جانا، اسی طرح اللہ اپنی نشانیاں لوگوں کے سامنے کھول کھول کر بیان کرتا ہے، تاکہ وہ تقوی اختیار کریں۔
 </div>

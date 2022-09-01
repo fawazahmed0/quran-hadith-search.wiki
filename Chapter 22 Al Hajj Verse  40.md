@@ -3181,6 +3181,12 @@ Yeh woh hain jinhen na-haq apnay gharon say nikala gaya sirf unn kay iss qol per
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ye wo hai jinhe na haq apne gharo se nikala gaya, sirf un ke us qaul par ke hamaara parvardigaar faqath Allah hai, agar Allah ta’ala logo ko aapas mein ek dosre se na hata ta rehta, to ibaadath khaane aur girje aur masjide aur yahoodiyo ke ma-badh aur wo masjide bhi dha di jaati, jahaan Allah ka naam ba kasrath liya jaata hai, jo Allah ki madad karega, Allah bhi zaroor us ki madad karega, beshak Allah ta’ala badi khuwwato waala, bade ghalbe waala hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 یہ وہ لوگ ہیں جنہیں صرف اتنی بات پر اپنے گھروں سے ناحق نکالا گیا ہے کہ انہوں نے یہ کہا تھا کہ ہمارا پروردگار اللہ ہے۔ اور اگر اللہ لوگوں کے ایک گروہ (کے شر) کو دوسرے کے ذریعے دفع نہ کرتا رہتا تو خانقاہیں اور کلیسا اور عبادت گا ہیں اور مسجدیں جن میں اللہ کا کثرت سے ذکر کیا جاتا ہے، سب مسمار کردی جاتیں۔ اور اللہ ضرور ان لوگوں کی مدد کرے گا جو اس (کے دین) کی مدد کریں گے۔ بلاشبہ اللہ بڑی قوت والا، بڑے اقتدار والا ہے۔
 </div>

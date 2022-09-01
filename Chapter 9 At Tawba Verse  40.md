@@ -3181,6 +3181,12 @@ Agar tum inn (nabi PBUH) ki madad na kero yo Allah hi ney inn ki madad ki uss wa
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+agar tum un(nabi saws) ki madad na karo tuh Allah hee ne un ki madad ki us waqt jab ke unhe kafiro ne (des se) nikal diya tha,do mein se dosra jab ke wo duno ghaar mein thein,jab ye apne sathi se keh rahe thein ke gham na kar Allah hamare sath hai,pus janaab bari ne apni taraf se taskin7 us par nazil farma kar un lashkaro se us ki madad ki jinhe tum ne dekha hee nahi,us ne kafiro ki bath pasth kardi aur buland wa aziz tuh Allah ka kalma hee hai,Allah ghalib hai hikmath wala hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اگر تم ان کی (یعنی نبی کریم (صلی اللہ علیہ وآلہ وسلم) کی) مدد نہیں کرو گے تو (ان کا کچھ نقصان نہیں، کیونکہ) اللہ ان کی مدد اس وقت کرچکا ہے جب ان کو کافر لوگوں نے ایسے وقت (مکہ سے) نکالا تھا جب وہ دو آدمیوں میں سے دوسرے تھے، جب وہ دونوں غار میں تھے، جب وہ اپنے ساتھی سے کہہ رہے تھے کہ : غم نہ کرو اللہ ہمارے ساتھی ہے۔ چنانچہ اللہ نے ان پر اپنی طرف سے تسکین نازل فرمائی، اور ان کی ایسے لشکروں سے مدد کی جو تمہیں نظر نہیں آئے، اور کافر لوگوں کا بول نیچا کر دکھایا، اور بول تو اللہ ہی کا بالا ہے، اور اللہ اقتدار کا بھی مالک ہے، حکمت کا بھی مالک۔
 </div>

@@ -3181,6 +3181,12 @@ Yeh log tumharay anjam kaar ka intizar kertay rehtay hain phir agar tumhen Allah
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ye log tumhaare anjaame kaar ka intezaar karte rehte hai, phir agar tumhe Allah fatah de, to ye kehte hai ke kya hum tumhaare saathi nahi aur agar kaafiro ko thuda sa ghalba mil jaaye to (un se) kehte hai ke hum tum par ghaalib na aane lage thein aur kya hum ne tumhe musalmaano ke haatho se na bachaya tha? pas qayaamath mein khud Allah ta’ala tumhaare darmiyaan faisla karega aur Allah ta’ala kaafiro ko imaan waalo par har-giz raah na dega
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 (اے مسلمانو) یہ وہ لوگ ہیں جو تمہارے (انجام کے) انتظار میں بیٹھے رہتے ہیں۔ چنانچہ اگر تمہیں اللہ کی طرف سے فتح ملے تو (تم سے) کہتے ہیں کہ : کیا ہم تمہارے ساتھ نہ تھے ؟ اور اگر کافروں کو (فتح) نصیب ہو تو (ان سے) کہتے ہیں کہ : کیا ہم نے تم پر قابو نہیں پالیا تھا ؟ اور کیا (اس کے باوجود) ہم نے تمہیں مسلمانوں سے نہیں بچایا ؟ بس اب تو تو اللہ ہی قیامت کے دن تمہارے اور ان کے درمیان فیصلہ کرے گا، اور اللہ کافروں کے لیے مسلمانوں پر غالب آنے کا ہرگز کوئی راستہ نہیں رکھے گا۔
 </div>

@@ -3181,6 +3181,12 @@ Musalman aurton say kaho kay woh bhi apni nigahen neechi rakhen aur apni ismat m
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+musalmaan aurto se kaho ke wo bhi apni nigaahe nichi rakhe aur apni ismath mein farq na aane de aur apni zeenath ko zaaher na kare sivaaye us ke, jo zaaher hai aur apne girebaano par apni odniyaa daale rahe aur apni araayesh ko kisi ke saamne zaaher na kare, sivaaye apne qaawind ke ya apne waalid ke ya apne qusur ke ya apne ladko ke ya apne qaawindh ke ladko ke ya apne bhaiyyo ke ya apne bhatijo ke ya apne bhaanjo ke ya apne mel jol ki aurto ke ya ghulaamo ke ya aise naukar chaakar mardo ke jo shehwath waale na ho ya aise baccho ke jo aurto ke parde ki baatho se muttale nahi, aur is tarah zor zor se pao maar kar na chale ke un ki poshida zeenath maloom ho jaaye, aye musalmano! tum sab ke sab Allah ki janaab mein tauba karo, ta ke tum najaath paao
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور مومن عورتوں سے کہہ دو کہ وہ اپنی نگاہیں نیچی رکھیں، اور اپنی شرمگاہوں کی حفاظت کریں، اور اپنی سجاوٹ کو کسی پر ظاہر نہ کریں، سوائے اس کے جو خود ہی ظاہر ہوجائے۔ اور اپنی اوڑھنیوں کے آنچل اپنے گریبانوں پر ڈال لیا کریں، اور اپنی سجاوٹ اور کسی پر ظاہر نہ کریں، سوائے اپنے شوہروں کے، یا اپنے باپ، یا اپنے شوہروں کے باپ کے، یا اپنے بیٹوں یا اپنے شوہروں کے بیٹوں کے، یا اپنے بھائیوں یا اپنے بھائیوں کے بیٹوں، یا اپنی بہنوں کے بیٹوں کے، یا اپنی عورتوں کے، یا ان کے جو اپنے ہاتھوں کی ملکیت میں ہیں یا ان خدمت گزاروں کے جن کے دل میں کوئی (جنسی) تقاضا نہیں ہوتا یا ان بچوں کے جو ابھی عورتوں کے چھپے ہوئے حصوں سے آشنا نہیں ہوئے اور مسلمان عورتوں کو چاہیے کہ وہ اپنے پاؤں زمین پر اس طرح نہ ماریں کہ انہوں نے جو زینت چھپا رکھی ہے وہ معلوم ہوجائے۔ اور اے مومنو ! تم سب اللہ کے سامنے توبہ کرو، تاکہ تمہیں فلاح نصیب ہو۔
 </div>

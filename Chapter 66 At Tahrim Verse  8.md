@@ -3181,6 +3181,12 @@ Aey eman walo! Tum Allah kay samney sachi khalis tauba kero. Qareeb hai kay tumh
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aye imaan waalo! tum Allah ke saamne sacchi qaalis tauba karo, qareeb hai ke tumhaara rab tumhaare gunaah door karde aur tumhe aisi jannato mein daakhil kare jin ke niche nehre jaaari hai, jis din Allah ta’ala Nabi ko aur imaan daaro ko jo un ke saath hai ruswa na karega, un ka noor un ke saamne aur un ke daaye daud raha hoga, ye duaye karte honge, aye hamaare rab hamein kaamil noor ata farma aur hamein baqsh de, yaqinan tu har cheez par qaadir hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے ایمان والو ! اللہ کے حضور سچی توبہ کرو، کچھ بعید نہیں کہ تمہارا پروردگار تمہاری برائیاں تم سے جھاڑ دے، اور تمہیں ایسے باغات میں داخل کردے جن کے نیچے نہریں بہتی ہیں، اس دن جب اللہ نبی کو اور جو لوگ ان کے ساتھ ایمان لائے ہیں ان کو رسوا نہیں کرے گا۔ ان کا نور ان کے آگے اور ان کی دائیں طرف دوڑ رہا ہوگا۔ وہ کہہ رہے ہوں گے کہ : اے ہمارے پروردگار ! ہمارے لیے اس نور کو مکمل کردیجیے اور ہماری مغفرت فرما دیجیے۔ یقینا آپ ہر چیز پر پوری قدرت رکھنے والے ہیں۔
 </div>

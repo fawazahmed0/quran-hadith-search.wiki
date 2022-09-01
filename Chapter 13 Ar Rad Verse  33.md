@@ -3181,6 +3181,12 @@ Aaya woh Allah jo nigehbani kerney wala hai her shaks ki uss kay kiye huye aemaa
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aaya wo Allah jo nigehbaani karne wala hai, har shaqs ki us ke kiye hoye amaal par, un logo ne Allah ke shareek tehraye hai, keh dijiye zara un ke naam to lo, kya tum Allah ko wo batein bataate ho jo wo zameen mein jaanta hee nahi ya sirf upri batein bata rahe ho, baat asal ye hai ke kufr karne walo ke liye un ke makr saja diye gaye hai aur wo sahih raah se rook diye gaye hai aur jis ko Allah gumraah karde us ko raah dikhaane wala koi nahi
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 بھلا بتاؤ کہ ایک طرف وہ ذات ہے جو ہر ہر شخص کے ہر ہر کام کی نگرانی کر رہی ہے، اور دوسری طرف ان لوگوں نے اللہ کے ساتھ شریک مانے ہوئے ہیں ؟ کہو کہ : ذرا ان (خدا کے شریکوں) کے نام تو بتاؤ (اگر کوئی نام لو گے) تو کیا اللہ کو کسی ایسے وجود کی خبر دو گے جس کا دنیا بھر میں اللہ کو بھی پتہ نہیں ہے ؟ یا خالی زبان سے ایسے نام لے لو گے جن کے پیچھے کوئی حقیقت نہیں ؟ حقیقت تو یہ ہے کہ ان کافروں کو اپنی مکارانہ باتیں بڑی خوبصورت لگتی ہیں اور (اس طرح) ان کی ہدایت کے راستے میں رکاوٹ پیدا ہوگئی ہے۔ اور جسے اللہ گمراہی میں پڑا رہنے دے، اسے کوئی راہ پر لانے والا میسر نہیں آسکتا۔
 </div>

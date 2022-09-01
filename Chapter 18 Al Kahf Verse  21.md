@@ -3181,6 +3181,12 @@ Hum ney iss tarah logon ko unn kay haal say aagah ker diya kay woh jaan len kay 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+hum ne is tarah logo ko un ke haal se agaah kar diya ke wo jaan le ke Allah ka waada bilkul saccha hai aur qayaamath mein koyi shak wa shuba nahi, jab ke wo apne amr mein aapas mein eqtelaaf kar rahe thein, kehne lage un ke ghaar par ek imaarath bana lo, un ka rub hee un ke haal ka zyaada aalim hai, jin logo ne un ke baare mein ghalba paaya, wo kehne lage ke hum to un ke aas paas masjid bana lenge
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور یوں ہم نے ان کی خبر لوگوں تک پہنچا دی، تاکہ وہ یقین سے جان لیں کہ اللہ کا وعدہ سچا ہے، نیز یہ کہ قیامت کی گھڑی آنے والی ہے، اس میں کوئی شک نہیں۔ (پھر وہ وقت بھی آیا) جب لوگ ان کے بارے میں آپس میں جھگڑ رہے تھے، چنانچہ کچھ لوگوں نے کہا کہ ان پر ایک عمارت بنادو ۔ ان کا رب ہی ان کے معاملے کو بہتر جانتا ہے۔ (آخر کار) جن لوگوں کو ان کے معاملات پر غلبہ حاصل تھا انہوں نے کہا کہ : ہم تو ان کے اوپر ایک مسجد ضرور بنائیں گے۔
 </div>

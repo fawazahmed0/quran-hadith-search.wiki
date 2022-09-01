@@ -3181,6 +3181,12 @@ Iss ney jab unn ki iss pur fareb gheebat ka haal suna to unhen bulwa bheja aur u
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+us ne jab un ki is, pur-fareb gheebat ka haal suna to unhe bulwa bheja aur un ke liye ek majlis murattab ki aur un mein se har ek ko churi di aur kaha aye yousuf! un ke saamne se chale aao, un aurton ne jab ose dekha to bahuth bada jaana aur apne haath kaat liye aur zabaan se nikal gaya ke Hasha-lillah! ye insaan to hargiz nahi, ye to yaqinan koi bahuth hee buzrug farishta hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 چنانچہ جب اس (عزیز کی بیوی) نے ان عورتوں کے مکر کی یہ بات سنی تو اس نے پیغام بھیج کر انہیں (اپنے گھر) بلوا لیا۔ اور ان کے لیے ایک تکیوں والی نشست تیار کی، اور ان میں سے ہر ایک کے ہاتھ میں ایک چاقو دے دیا۔ اور (یوسف سے) کہا کہ : ذرا باہر نکل کر ان کے سامنے آجاؤ، اب جو ان عورتوں نے یوسف کو دیکھا تو انہیں حیرت انگیز (حد تک حسین) پایا، اور (ان کے حسن سے مبہوت ہوکر) اپنے ہاتھ کاٹ ڈالے، اور بول اٹھیں کہ : حاشا للہ ! یہ شخص کوئی انسان نہیں ہے، ایک قابل تکریم فرشتے کے سوا یہ کچھ اور نہیں ہوسکتا۔
 </div>

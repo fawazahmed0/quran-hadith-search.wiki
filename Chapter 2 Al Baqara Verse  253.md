@@ -3181,6 +3181,12 @@ Yeh rasool hain jin mein say hum ney baaz ko baaz per fazilat di hai inn mein sa
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ye rasool hai jin mein se hum ne baaz ko baaz par fazilath di hai, in mein se baaz wo hai jin se Allah ta’ala ne baath cheeth ki hai aur baaz ke darje bulandh kiye hai, aur hum ne Isa bin Maryam ko maujezaath ataa farmaaye aur ruhul qudos se un ki tayeed ki, agar Allah ta’ala chaahta to un ke baadh waale apne paas daleel aa jaane ke baadh hargiz aapas mein ladaayi bhidaayi na karte, lekin un logo ne eqtelaaf kiya, un mein se baaz to momin hoye aur baaz kaafir, aur agar Allah ta’ala chaahta to ye aapas mein na ladte, lekin Allah ta’ala jo chaahta hai karta hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 یہ پیغبر جو ہم نے (مخلوق کی اصلاح کے لیے) بھیجے ہیں، ان کو ہم نے ایک دوسرے پر فضیلت عطا کی ہے، ان میں سے بعض وہ ہیں جن سے اللہ نے کلام فرمایا، اور ان میں سے بعض کو اس نے بدرجہا بلندی عطا کی اور ہم نے عیسیٰ ابن مریم کو کھلی نشانیاں دیں اور روح القدس سے ان کی مدد فرمائی اور اگر اللہ چاہتا تو ان کے بعد والے لوگ اپنے پاس روشن دلائل آجانے کے بعد آپس میں نہ لڑتے، لیکن انہوں نے خود اختلاف کیا، چنانچہ ان میں سے کچھ وہ تھے جو ایمان لائے اور کچھ وہ جنہوں نے کفر اپنایا۔ اور اگر اللہ چاہتا تو وہ آپس میں نہ لڑتے، لیکن اللہ وہی کرتا ہے جو وہ چاہتا ہے
 </div>

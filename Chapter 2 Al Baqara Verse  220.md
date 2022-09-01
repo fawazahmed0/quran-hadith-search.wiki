@@ -3181,6 +3181,12 @@ Duniya aur aakhirat kay umoor ko. Aur tujh say yateemon kay baray mein bhi sawal
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+dunya aur aaqirath ke umoor ko, aur tujh se yatimo ke baare mein bhi sawaal karte hai, aap keh dijiye ke un ki khair qwahi behtar hai, tum agar un ka maal apne maal mein mila bhi lo, to wo tumhaare bhai hai, badh niyyath aur nek niyyath har ek ko Allah qoob jaanta hai aur agar Allah chaahta to tumhe mashaqqath50 mein daal deta, yaqinan Allah ta’ala ghalba waala aur hikmath wala hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 دنیا کے بارے میں بھی اور آخرت کے بارے میں بھی۔ اور لوگ آپ سے یتیموں کے بارے میں پوچھتے ہیں، آپ کہہ دیجیے کہ ان کی بھلائی چاہنا نیک کام ہے، اور اگر تم ان کے ساتھ مل جل کر رہو تو (کچھ حرج نہیں کیونکہ) وہ تمہارے بھائی ہی تو ہیں، اور اللہ خوب جانتا ہے کہ کون معاملات بگاڑنے والا ہے اور کون سنوارنے والا، اور اگر اللہ چاہتا تو تمہیں مشکل میں ڈال دیتا۔ یقینا اللہ کا اقتدار بھی کامل ہے، حکمت بھی کامل۔
 </div>

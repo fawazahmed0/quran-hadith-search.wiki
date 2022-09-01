@@ -3181,6 +3181,12 @@ Inn kay baad phir bhi hum apney rasoolon ko pay-dar-pay bhejtay rahey aur inn ka
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+un ke baadh phir hum apne rasulo ko pay dar pay bhejte rahe aur un ke baadh Isa bin maryam(alaihissalaam) ko bheja aur unhe injeel ata farmaayi aur un ke maanne waalo ke dilo mein shafaqqath aur rahem payda kar diya, haan ruhbaaniyath (tarke dunya) to un logo ne az khud ejaadh karli thi, hum ne un par ose waajib na kiya tha, siwaye Allah ki raza joyi ke, so unhone us ki puri ria’yath na ki, phir bhi hum ne un mein se jo imaan laaye thein, unhe un ka ajr diya aur un mein zyaada tar log na farmaan hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 پھر ہم نے ان کے پیچھے انہی کے نقش قدم پر اپنے اور پیغمبر بھیجے، اور ان کے پیچھے عیسیٰ ابن مریم کو بھیجا اور انہیں انجیل عطا کی، اور جن لوگوں نے ان کی پیروی کی ان کے دلوں میں ہم نے شفقت اور رحم دلی پیدا کردی۔ اور جہاں تک رہبانیت کا تعلق ہے وہ انہوں نے خود ایجاد کرلی تھی، ہم نے اس کو ان کے ذمے واجب نہیں کیا تھا۔ لیکن انہوں نے اللہ کی خوشنودی حاصل کرنی چاہی، پھر اس کی ویسی رعایت نہ کرسکے جیسے اس کا حق تھا۔ غرض ان میں سے جو ایمان لائے تھے، ان کو ہم نے ان کا اجر دیا، اور ان میں سے بہت لوگ نافرمان ہی رہے۔
 </div>

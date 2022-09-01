@@ -3181,6 +3181,12 @@ Ya yun na kaho kay agar hum per koi kitab nazil hoti to hum inn say bhi ziyada r
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ya yo na kaho ke agar hum par koyi kitaab naazil hoti to hum un se bhi zyaada raahe raasth par hote, so ab tumhaare paas tumhaare rab ke paas se ek kitaab waaze aur rehnumaayi ka zariya aur rehmath aa chuki hai, ab us shaqs se zyaada zaalim kaun hoga jo hamaari aayato ko jhota bataaye aur us se roke, hum jald hee un logo ko jo ke hamaari aayato se rokte hai, un ke us rokne ke sabab saqth saza denge
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 یا یہ کہو کہ اگر ہم لوگوں پر کتاب نازل ہوجاتی تو ہم ان (یہودیوں اور عیسائیوں) سے یقینا زیادہ ہدایت پر ہوتے۔ لو ! پھر تمہارے پاس تمہارے پروردگار کی طرف سے ایک روشن دلیل اور ہدایت و رحمت کا سامان آگیا ہے۔ اب اس سے بڑھ کر ظالم کون ہوگا جو اللہ کی آیتوں کو جھٹلائے اور ان سے منہ موڑ لے ؟ جو لوگ ہماری آیتوں سے منہ موڑ رہے ہیں، ان کو ہم بہت برا عذاب دیں گے۔ کیونکہ وہ برابر منہ موڑے ہی رہے۔
 </div>

@@ -3181,6 +3181,12 @@ Apni janon aur maalon say Allah ki raah mein jihad kerney walay momin aur baghai
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+apni jaano aur maalo se Allah ki raah mein jihaad karne waale momin aur baghair uzr17 ke bait rehne waale momin baraabar nahi, apne maalo se aur apni jaano se jihaad karne waalo ko bait rehne waalo par Allah ta’ala ne darjo mein bahuth fazilath de rakhi hai aur yo to Allah ta’ala ne har ek ko qoobi aur acchaayi ka waada diya hai lekin mujahedeen ko bait rehne waalo par bahuth bade ajr ki fazilath de rakhi hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 جن مسلمانوں کو کوئی معذوری لاحق نہ ہو اور وہ (جہاد میں جانے کے بجائے گھر میں) بیٹھ رہیں وہ اللہ کے راستے میں اپنے مال و جان سے جہاد کرنے والوں کے برابر نہیں ہیں۔ جو لوگ اپنے مال و جان سے جہاد کرتے ہیں ان کو اللہ نے بیٹھ رہنے والوں پر درجے میں فضیلت دی ہے۔ اور اللہ نے سب سے اچھائی کا وعدہ کر رکھا ہے۔ اور اللہ نے مجاہدین کو بیٹھ رہنے والوں پر فضیلت دے کر بڑا ثواب بخشا ہے۔
 </div>

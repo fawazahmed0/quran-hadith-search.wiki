@@ -3181,6 +3181,12 @@ Madinay kay rehney walon ko aur jo dehaati unn kay gird-o-paish mein hain unn ko
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+madine ke rehne walo ko aur jo dehati un ke gird wa pesh hai un ko ye zeba na tha ke rasol Allah ko (chod kar) piche reh jae aur na ye ke apni jaan ko un ki jaan se aziz samjhe,ye us sabab se ke un ko Allah ki raah mein jo piyas lagi aur jo thakaan pahochi aur jo bhok lagi aur jo kisi aisi jageh chale jo kuffar ke liye maujibe ghaiz20 hoa ho aur dushmano ki jo kuch qabar li un sub par un ke naam(ek ek ) nek kaam likha gaya,yaqinan Allah tala muqliseen ka ajr zaya nahi karta
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 مدینہ کے باشندوں اور ان کے ارد گرد کے دیہات میں رہنے والوں کے لیے یہ جائز نہیں تھا کہ وہ اللہ کے رسول (کا ساتھ دینے سے) پیچھے رہیں، اور نہ یہ جائز تھا کہ وہ بس اپنی جان پیاری سمجھ کر ان کی (یعنی رسول اللہ (صلی اللہ علیہ وآلہ وسلم) کی) جان سے بےفکر ہوبیٹھیں۔ یہ اس لیے کہ ان (مجاہدین) کو جب کبھی اللہ کے راستے میں پیاس لگتی ہے، یا تھکن ہوتی ہے، یا بھوک ستاتی ہے، یا وہ کوئی ایسا قدم اٹھاتے ہیں جو کافروں کو گھٹن میں ڈالے، یا دشمن کے مقابلے میں کوئی کامیابی حاصل کرتے ہیں تو ان کے اعمال نامے میں (ہر ایسے کام کے وقت) ایک نیک عمل ضرور لکھا جاتا ہے۔ یقین جانو کہ اللہ نیک لوگوں کے کسی عمل کو بیکار جانے نہیں دیتا۔
 </div>

@@ -3181,6 +3181,12 @@ Sood khor log na kharay hongay magar ussi tarah jiss tarah woh khara hota hai ji
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+soodh qoor log na khade honge magar isi tarah jis tarah wo khada hota hai jise shaitaan cho kar qibti banaade, ye is liye ke ye kaha karte thein ke tijaarath bhi soodh hee ki tarah hai halaan ke Allah ta’ala ne tijaarath ko halaal kiya aur soodh ko haraam, jo shaqs apne paas aayi hoyi Allah ta’ala ki nasihath sun kar ruk gaya, us ke liye wo hai jo guzra aur us ka maamla Allah ta’ala ki taraf hai aur jo phir dobaara (haraam ki taraf) lauta, wo jahannami hai, aise log hamesha hee us mein rahenge
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 جو لوگ سود کھاتے ہیں وہ (قیامت میں) اٹھیں گے تو اس شخص کی طرح اٹھیں گے جسے شیطان نے چھوکر پاگل بنادیا ہو، یہ اس لیے ہوگا کہ انہوں نے کہا تھا کہ : بیع بھی تو سود ہی کی طرح ہوتی ہے۔ حالانکہ اللہ نے بیع کو حلال کیا ہے اور سود کو حرام قرار دیا ہے۔ لہذا جس شخص کے پاس اس کے پروردگار کی طرف سے نصیحت آگئی اور وہ (سودی معاملات سے) باز آگیا تو ماضی میں جو کچھ ہوا وہ اسی کا ہے۔ اور اس (کی باطنی کیفیت) کا معاملہ اللہ کے حوالے ہے۔ اور جس شخص نے لوٹ کر پھر وہی کام کیا تو ایسے لوگ دوزخی ہیں، وہ ہمیشہ اسی میں رہیں گے۔
 </div>

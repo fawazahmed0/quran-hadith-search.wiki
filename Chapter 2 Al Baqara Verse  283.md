@@ -3181,6 +3181,12 @@ Aur agar tum safar mein ho aur likhney wala na pao to rehan qabzay mein rakh liy
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aur agar tum safar mein ho aur likhne waala na paao to rehen qabza mein rakh liya karo, haan agar aapas mein ek dosre se mutma-in ho, to jise amaanat di gayi hai wo ose adaa karde aur Allah ta’ala se darta rahe jo us ka rab hai aur gawaahi ko na chupaao, aur jo ose chupaale wo gunehgaar dil waala hai aur jo kuch tum karte ho ose Allah ta’ala qoob jaanta hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اگر تم سفر پر ہو اور تمہیں کوئی لکھنے والا نہ ملے تو (ادائیگی کی ضمانت کے طور پر) رہن قبضے میں رکھ لیے جائیں۔ ہاں اگر تم ایک دوسرے پر بھروسہ کرو تو جس پر بھروسہ کیا گیا ہے وہ اپنی امانت ٹھیک ٹھیک ادا کرے اور اللہ سے ڈرے جو اس کا پروردگار ہے۔ اور گواہی کو چھپاؤ، اور جو گواہی کو چھپائے وہ گنہگار دل کا حامل ہے، اور جو عمل بھی تم کرتے ہو اللہ اس سے خوب واقف ہے۔
 </div>

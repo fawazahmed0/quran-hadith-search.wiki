@@ -3181,6 +3181,12 @@ Maah-e-ramzan woh hai jiss mein quran utaara gaya jo logon ko hidayat kerney wal
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+maahe ramzaan wo hai jis mein Qur’aan utaara gaya jo logo ko hidaayath karne waala hai aur jis mein hidaayath ki aur haq wa baatil ki tameez ki nishaaniya hai, tum mein se jo shaqs is mahine ko paaye ose roze rakhna chahiye, haan jo bimaar ho ya musaafir ho ose dosre dino mein ye ginti puri karni chahiye, Allah ta’ala ka iraada tumhaare sath asaani ka hai,saqti ka nahi, wo chaahta hai ke tum ginti puri karlo aur Allah ta’ala ki di hoyi hidaayath par us ki badaayi bayaan karo aur us ka shukar karo
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 رمضان کا مہینہ وہ ہے جس میں قرآن نازل کیا گیا جو لوگوں کے لئے سراپا ہدایت، اور ایسی روشن نشانیوں کا حامل ہے جو صحیح راستہ دکھاتی اور حق و باطل کے درمیان دو ٹوک فیصلہ کردیتی ہیں، لہذا تم میں سے جو شخص بھی یہ مہینہ پائے وہ اس میں ضرور روزہ رکھے، اور اگر کوئی شخص بیمار ہو یا سفر پر ہو تو وہ دوسرے دنوں میں اتنی ہی تعداد پوری کرلے، اللہ تمہارے ساتھ آسانی کا معاملہ کرنا چاہتا ہے اور تمہارے لئے مشکل پیدا کرنا نہیں چاہتا، تاکہ (تم روزوں کی) گنتی پوری کرلو، اور اللہ نے تمہیں جو راہ دکھائی اس پر اللہ کی تکبیر کہو اور تاکہ تم شکر گزار بنو۔
 </div>

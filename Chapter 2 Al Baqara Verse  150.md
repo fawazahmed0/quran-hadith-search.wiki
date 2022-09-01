@@ -3181,6 +3181,12 @@ Aur jiss jagah say aap niklen apna mun masjid-e-haram ki taraf pher len aur jaha
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aur jis jagah se aap nikle apna mu masjid haraam ki taraf pherle aur jaha kahi tum ho apne chehre osi taraf kiya karo, ta ke logo ki koi hujjath23 tum par baaqi na reh jaaye, sivaaye un logo ke jinhone un mein se zulm kiya hai, tum un se na daro, mujh hee se daro aur ta ke main apni nemath tum par puri karo aur is liye bhi ke tum raahe rasth pao
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور جہاں سے بھی تم نکلو، اپنا منہ مسجد حرام کی طرف کرو، اور تم جہاں کہیں ہو اپنے چہرے اسی کی طرف رکھو تاکہ لوگوں کو تمہارے خلاف حجت بازی کا موقع نہ ملے البتہ ان میں جو لوگ ظلم کے خوگر ہیں (وہ کبھی خاموش نہ ہوں گے) سو ان کا کچھ خوف نہ رکھو، ہاں میرا خوف رکھو اور تاکہ میں تم پر اپنا انعام مکمل کردوں اور تاکہ تم ہدایت حاصل کرلو۔
 </div>

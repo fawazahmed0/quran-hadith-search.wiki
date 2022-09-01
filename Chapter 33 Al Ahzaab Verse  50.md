@@ -3181,6 +3181,12 @@ Aey nabi hum ney teray liye teri woh biwiyan halal kerdi hain jinehn tum unn kay
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aye Nabi!(sallallahu alaihi wasallam) hum ne tere liye, teri wo biwiya halaal kardi hai, jinhe tu un ke meher de chuka hai aur wo laundiya bhi, jo Allah ta’ala ne ghanimath mein tujhe di hai aur tere chacha ki ladkiya aur phopiyo ki betiya aur tere mamuo ki betiya aur teri qalaao ki betiyaa bhi, jinhone tere saath hijrath ki hai aur wo ba imaan aurath jo apna nafs nabi ko hiba karde, ye is surath mein ke khud nabi bhi us se nikaah karna chaahe, ye qaas taur par sirf tere liye hee hai aur momino ke liye nahi, hum ose ba qoobi jaante hai, jo hum ne un par un ki biwiyo aur laundiyo ke baare mein (ehkaam) muqarrar kar rakhe hai, ye is liye ke tujh par harj waaqe na ho, Allah ta’ala bahuth baqshne waala aur bade rahem waala hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے نبی ! ہم نے تمہارے لیے وہ بیویاں حلال کردی ہیں جن کو تم نے ان کا مہرا دا کردیا ہے۔ نیز اللہ نے غنیمت کا جو مال تمہیں عطا کیا ہے اس میں سے جو کنیزیں تمہاری ملکیت میں آچکی ہیں وہ بھی (تمہارے لیے حلال ہیں) اور تمہاری وہ چچا کی بیٹیاں اور پھوپی کی بیٹیاں اور ماموں کی بیٹیاں اور خالاؤں کی بیٹیاں بھی جنہوں نے تمہارے ساتھ ہجرت کی ہے۔ نیز کوئی مسلمان عورت جس نے مہر کے بغیر نبی کو اپنے آپ (سے نکاح کرنے) کی پیش کش کی ہو، بشرطیکہ نبی اس سے نکاح کرنا چاہے۔ یہ سارے احکام خاص تمہارے لیے ہیں، دوسرے مومنوں کے لیے نہیں۔ ہمیں وہ احکام خوب معلوم ہیں جو ہم نے ان کی بیویوں اور کنیزوں کے بارے میں ان پر عائد کیے ہیں۔ (اور تمہیں ان سے مستثنی کیا ہے) تاکہ تم پر کوئی تنگی نہ رہے اور اللہ بہت بخشنے والا بڑا مہربان ہے۔
 </div>

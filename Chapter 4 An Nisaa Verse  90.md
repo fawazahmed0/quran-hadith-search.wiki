@@ -3181,6 +3181,12 @@ Siwaye unn kay jo uss qom say talluq rakhtay hon jin say tumhara mohaeeda ho chu
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+sivaaye un ke jo us khaum se taalluq rakhte ho jin se tumhaara maaheda ho chuka hai ya jo tumhaare paas us haalath mein aaye ke tum se jung karne se bhi tang dil hai aur apni khaum se bhi jung karne se tang dil hai aur agar Allah ta’ala chaahta to unhe tum par musallath kar deta aur wo tum se yaqinan jung karte,pas agar ye log tum se kinaara kashi eqtiyaar karle aur tum se ladaayi na kare aure tumhari jaanib sulaah ka paighaam daale to Allah ta’ala ne tumhaare liye un par koyi raah ladaayi ki nahi ki
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ہاں وہ لوگ اس حکم سے مستثنی ہیں جو کسی ایسی قوم سے جا ملیں جن کے اور تمہارے درمیان کوئی (صلح کا) معاہدہ ہے، یا وہ لوگ جو تمہارے پاس اس طرح آئیں کہ ان کے دل تمہارے خلاف جنگ کرنے سے بھی بیزار ہوں، اور اپنی قوم کے خلاف جنگ کرنے سے بھی اور اگر اللہ چاہتا تو انہیں تم پر مسلط کردیتا تو وہ تم سے ضرور جنگ کرتے۔ چنانچہ اگر وہ تم سے کنارہ کشی کرتے ہوئے تم سے جنگ نہ کریں، اور تم کو امن کی پیشکش کردیں تو اللہ نے تم کو ان کے خلاف کسی کاروائی کا کوئی حق نہیں دیا۔
 </div>

@@ -3181,6 +3181,12 @@ Kiya tu ney ussay nahi dekha jo saltanat paa ker ibrahim (alh-e-salam) say uss k
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+kya tu ne ose nahi dekha jo saltanath pa kar Ibraheem (alaihissalaam) se us ke rab ke baare mein jhagad raha tha, jab Ibraheem (alaihissalaam) ne kaha ke mera rab to wo hai jo jilaata72 hai aur maarta hai, wo kehne laga main bhi jilaata aur maarta hoon, Ibraheem (alaihissalaam) ne kaha Allah suraj ko mashriq ki taraf se le aata hai, tu ose maghrib ki jaanib se le aa, ab to wo kaafir bhoon-chuka reh gaya, aur Allah ta’ala zaalimo ko hidaayath nahi deta
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 کیا تم نے اس شخص (کے حال) پر غور کیا جس کو اللہ نے سلطنت کیا دے دی تھی کہ وہ اپنے پروردگار (کے وجود ہی) کے بارے میں ابراہیم سے بحث کرنے لگا ؟ جب ابراہیم نے کہا کہ : میرا پروردگار وہ ہے جو زندگی بھی دیتا ہے اور موت بھی، تو وہ کہنے لگا کہ : میں بھی زندگی دیتا ہوں اور موت دیتا ہوں۔ ابراہیم نے کہا : اچھا اللہ تو سورج کو مشرق سے نکالتا ہے، تم ذرا اسے مغرب سے تو نکال کر لاؤ، اس پر وہ کافر مبہوت ہو کر رہ گیا۔ اور اللہ ایسے ظالموں کو ہدایت نہیں دیا کرتا۔
 </div>

@@ -3181,6 +3181,12 @@ Khoob jaan rakho kay duniya ki zindagi sirf khel tamasha zeenat aor aapas main f
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+qoob jaan rakho ke dunya ki zindagi sirf khel tamaasha, zeenath aur aapas mein faqr (wa ghuroor) aur maal wa aulaad mein ek ka dosre se apne aap ko zyaada batlaana hai, jaise baarish aur us ki paydawaar kisaano ko acchi maloom hoti hai, phir jab wo khushk ho jaati hai to zard rang mein us ko tum dekhte ho, phir wo bilkul chura chura ho jaati hai aur aaqirath mein saqth azaab aur Allah ki maghfirath aur raza mandhi hai, aur dunya ki zindagi bajuz dhuke ke samaan ke aur kuch bhi to nahi
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 خوب سمجھ لو کہ اس دنیا والی زندگی کی حقیقت بس یہ ہے کہ وہ نام ہے کھیل کود کا، ظاہری سجاوٹ کا، تمہارے ایک دوسرے پر فخر جتانے کا، اور مال اور اولاد میں ایک دوسرے سے بڑھنے کی کوشش کرنے کا۔ اس کی مثال ایسی ہے جیسے ایک بارش جس سے اگنے والی چیزیں کسانوں کو بہت اچھی لگتی ہیں، پھر وہ اپنا زور دکھاتی ہیں، پھر تم اس کو دیکھتے ہو کہ زرد پڑگئی ہے، پھر وہ چورا چورا ہوجاتی ہے۔ اور آخرت میں (ایک تو) سخت عذاب ہے، اور (دوسرے) اللہ کی طرف سے بخشش ہے، اور خوشنودی، او دنیا والی زندگی دھکے کے سامان کے سوا کچھ بھی نہیں ہے۔
 </div>

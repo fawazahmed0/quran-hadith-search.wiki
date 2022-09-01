@@ -3181,6 +3181,12 @@ Aur woh bani isareel ki taraf rasool hoga kay mein tumharay pass tumharay rab ki
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aur wo bani israel ki taraf rasool hoga, ke main tumhaare paas tumhaare rab ki nishaani laaya hoon, main tumhaare liye parinde ki shakal ki tarah mitthi ka parinda banaata hoon, phir us mein phuk maarta hoon, to wo Allah ta’ala ke hukm se parinda ban jaata hai aur Allah ta’ala ke hukm se main maadar zaath andhe ko aur kodih ko accha kar deta hoon aur murdo ko zinda karta hoon, aur jo kuch tum khaao aur jo apne gharo mein zaqira karo, main tumhe bata deta hoon, us mein tumhaare liye badi nishaani hai agar tum imaan laane waale ho
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اسے بنی اسرائیل کے پاس رسول بنا کر بھیجے گا (جو لوگوں سے یہ کہے گا) کہ : میں تمہارے پاس تمہارے رب کی طرف سے ایک نشانی لے کر آیا ہوں، (اور وہ نشانی یہ ہے) کہ میں تمہارے سامنے گارے سے پرندے جیسی ایک شکل بناتا ہوں، پھر اس میں پھونک مارتا ہوں، تو وہ اللہ کے حکم سے پرندہ بن جاتا ہے، اور میں اللہ کے حکم سے مادر زاد اندھے اور کوڑھی کو تندرست کردیتا ہوں، اور مردوں کو زندہ کردیتا ہوں، اور تم لوگ جو کچھ اپنے گھروں میں کھاتے یا ذخیرہ کر کے رکھتے ہو میں وہ سب بتادیتا ہوں۔ اگر تم ایمان لانے والے ہو تو ان تمام باتوں میں تمہارے لیے (کافی) نشانی ہے۔
 </div>

@@ -3181,6 +3181,12 @@ Deewar ka qissa yeh hai kay iss shehar mein do yateem bachay hain jin ka khazana
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+diwaar ka qissa ye hai ke us shahar mein do yateem bacche hain, jin ka qazaana un ki is diwaar ke niche dafan hain, un ka baap bada nek shaqs tha, to tere rub ki chaahath thi ke ye duno yateem apni jawaani ki umr mein aa kar apna ye qazaana tere rub ki meherbani aur rehmath se nikaal le, main ne apni raay se koyi kaam nahi kiya, ye thi asl haqiqath un waaqeyaath ki, jin par aap se sabr na ho saka
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 رہی یہ دیوار، تو وہ اس شہر میں رہنے والے دو یتیم لڑکوں کی تھی، اور اس کے نیچے ان کا ایک خزانہ گڑا ہوا تھا، اور ان دونوں کا باپ ایک نیک آدمی تھا۔ اس لیے آپ کے پروردگار نے یہ چاہا کہ یہ دونوں لڑکے اپنی جوانی کی عمر کو پہنچیں، اور اپنا خزانہ نکال لیں۔ یہ سب کچھ آپ کے رب کی رحمت کی بنا پر ہوا ہے، اور میں نے کوئی کام اپنی رائے سے نہیں کیا۔ یہ تھا مقصد ان باتوں کا جن پر آپ سے صبر نہیں ہوسکا۔
 </div>

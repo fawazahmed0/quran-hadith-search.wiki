@@ -3181,6 +3181,12 @@ Aap ney farmaya! Iss ka apni dunbiyon kay sath teri aik dunbi mila lenay ka sawa
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aap ne farmaya is ka apni dumbiyo ke saath teri ek dumbi milaane ka sawaal, beshak tere upar ek zulm hai aur aksar hisse daar aur shareek (aise hee hote hai ke) ek dosre par zulm karte hai, sivaaye un ke jo imaan laaye aur jinhone nek amal kiye aur aise log bahuth hee kam hai aur (hazrath) Dawoodh(alaihissalaam) samajh gaye ke hum ne unhe azmaaya hai, phir to apne rub se isteghfaar karne lage aur aajizi karte hoye gir pade aur (puri tarah) rujo kiya
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 داؤد نے کہا : اس نے اپنی دنبیوں میں شامل کرنے کے لیے تمہاری دنبی کا جو مطالبہ کیا ہے اس میں یقینا تم پر ظلم کیا ہے۔ اور بہت سے لوگ جن کے درمیان شرکت ہوتی ہے وہ ایک دوسرے کے ساتھ زیادتی کرتے ہیں، سوائے ان کے جو ایمان لائے ہیں، اور جنہوں نے نیک عمل کیے ہیں، اور وہ بہت کم ہیں۔ اور داؤد کو خیال آیا کہ ہم نے دراصل ان کی آزمائش کی ہے، اس لیے انہوں نے اپنے پروردگار سے معافی مانگی، جھک کر سجدے میں گرگئے اور اللہ سے لو لگائی۔
 </div>

@@ -3181,6 +3181,12 @@ Aur hum ney unn ko baara khaandanon mein taqseem ker kay sab ki alag alag jamat 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aur hum ne un ko baara khaandaano mein taqseem kar ke sab ki alag alag jamaath muqarrar kar di aur hum ne Mosa(alaihissalaam) ko hukm diya jab ke un ki khaum ne un se paani manga ke apne asa ko fala patthar par maaro, pas fauran us se baara chashme phot nikle, har har shaqs ne apne paani pine ka mauqa22 maloom kar liya aur hum ne un par abr ko saaya figan23 kiya aur un ko man-wa-salwa (taranjabeen aur batere) pahonchaaye, khaao nafees chizo se jo ke hum ne tum ko di hai aur unhone hamaara koyi nuqsaan nahi kiya, lekin apna hee nuqsaan karte thein
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور ہم نے ان کو (یعنی بنی اسرائیل کو) بارہ خاندانوں میں اس طرح تقسیم کردیا تھا کہ وہ الگ الگ (انتقامی) جماعتوں کی صورت اختیار کر گئے تھے۔ اور جب موسیٰ کی قوم نے ان سے پانی مانگا تو ہم نے ان کو وحی کے ذریعے حکم دیا کہ اپنی لاٹھی فلاں پتھر پر مارو۔ چنانچہ اس پتھر سے بارہ چشمے پھوٹ پڑے۔ ہر خاندان کو اپنی پانی پینے کی جگہ معلوم ہوگئی۔ اور ہم نے ان کو بادل کا سایہ دیا، اور ہم نے ان پر من وسلوی (یہ کہہ کر) اتارا کہ : کھاؤ وہ پاکیزہ رزق جو ہم نے تمہیں دیا ہے۔ اور (اس کے باوجود انہوں نے ناشکری کی تو) انہوں نے ہمارا کوئی نقصان نہیں کیا، بلکہ وہ خود اپنی جانوں پر ظلم کرتے رہے۔
 </div>

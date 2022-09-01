@@ -3181,6 +3181,12 @@ Aey eman walo! Jab tak tumhen ijazat na di jaye tum nabi kay gharon mein na jaya
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aye imaan waalo! jab tak tumhe ijaazath na di jaaye, tum Nabi(sallallahu alaihi wasallam) ke gharo mein na jaaya karo, khaane ke liye aise waqt mein ke us ke pakne ka intezaar karte raho, balke jab bulaaye jaaye jaao aur jab kha chuko, nikal khade ho, wahi baato mein mashghool na ho jaaya karo, Nabi(sallallahu alaihi wassalaam) ko tumhaari is baath se takleef hoti hai, to wo lehaaz kar jaate hai aur Allah ta’ala bayaan haq mein kisi ka lehaaz nahi karta, jab tum Nabi(sallallahu alaihi wasallam) ki biwiyo se koyi cheez talab karo to pardeh ke piche se talab karo, tumhaare aur un ke dilo ke liye kaamil paakizgi yahi hai, na tumhe ye jaayez hai ke tum rasool Allah (sallallahu alaihi wasallam) ko takleef do aur na tumhe ye halaal hai ke aap ke baadh kisi waqt bhi aap ki biwiyo se nikaah karo (yaad rakho) Allah ke nazdeek ye bahuth bada (gunaah) hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے ایمان والو ! نبی کے گھروں میں (بلا اجازت) داخل نہ ہو، الا یہ کہ تمہیں کھانے پر آنے کی اجازت دے دی جائے، وہ بھی اس طرح کہ تم اس کھانے کی تیاری کے انتظار میں نہ بیٹھے رہو، لیکن جب تمہیں دعوت دی جائے تو جاؤ، پھر جب کھانا کھا چکو تو اپنی اپنی راہ لو، اور باتوں میں جی لگا کر نہ بیٹھو۔ حقیقت یہ ہے کہ اس بات سے نبی کو تکلیف پہنچتی ہے اور وہ تم سے (کہتے ہوئے) شرماتے ہیں، اور اللہ حق بات میں کسی سے نہیں شرماتا اور جب تمہیں نبی کی بیویوں سے کچھ مانگنا ہو تو پردے کے پیچھے سے مانگو۔ یہ طریقہ تمہارے دلوں کو بھی اور ان کے دلوں کو بھی زیادہ پاکیزہ رکھنے کا ذریعہ ہوگا۔ اور تمہارے لیے جائز نہیں ہے کہ تم اللہ کے رسول کو تکلیف پہنچاؤ، اور نہ یہ جائز ہے کہ ان کے بعد ان کی بیویوں سے کبھی بھی نکاح کرو۔ یہ اللہ کے نزدیک بڑی سنگین بات ہے۔
 </div>

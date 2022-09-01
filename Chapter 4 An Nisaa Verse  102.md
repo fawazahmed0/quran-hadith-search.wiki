@@ -3181,6 +3181,12 @@ Jab tum inn mein ho aur inn kay liye namaz khari kero to chahaiye kay inn ki aik
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+jab tum un mein ho aur un ke liye namaaz khadi karo to chaahiye ke un ki ek jamaath tumhaare saath apne hatyaar liye khadi ho,phir jab ye sajda kar chuke to ye hat kar tumhaare piche aa jaaye aur wo dosri jamaath jis ne namaaz nahi padi, wo aa jaaye aur tere saath namaaz ada kare aur apna bachaao aur apne hatyaar liye rahe,kaafir chaahte hai ke kisi tarah tum apne hatyaaro aur apne samaan se be-qabar ho jaao to wo tum par achaanak dhaaba bol de, haan apne hatyaar utaar rakhne mein us waqth tum par koyi gunaah nahi ke tumhe takleef ho ya ba-wajeh baarish ke, ya ba-sabab bimaar ho jaane ke aur apne bachaao ki chize saath liye raho,yaqinan Allah ta’ala ne munkiro ke liye zillath ki maar tayyaar kar rakhi hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور (اے پیغمبر) جب تم ان کے درمیان موجود ہو اور انہیں نماز پڑھاؤ تو (دشمن سے مقابلے کے وقت اس کا طریقہ یہ ہے کہ) مسلمانوں کا ایک گروہ تمہارے ساتھ کھڑا ہوجائے اور اپنے ہتھیار ساتھ لے لے۔ پھر جب یہ لوگ سجدہ کرچکیں تو تمہارے پیچھے ہوجائیں، اور دوسرا گروہ جس نے ابھی تک نماز نہ پڑھی ہو آگے آجائے، اور وہ تمہارے ساتھ نماز پڑھے، اور وہ اپنے ساتھ اپنے بچاؤ کا سامان اور اپنے ہتھیار لے لے۔ کافر لوگ یہ چاہتے ہیں کہ تم اپنے ہتھیاروں اور اپنے سامان سے غافل ہوجاؤ تو وہ ایک دم تم پر ٹوٹ پڑیں۔ اور اگر تمہیں بارش کی وجہ سے تکلیف ہو یا تم بیمار ہو تو اس میں بھی تم پر کوئی گناہ نہیں ہے کہ تم اپنے ہتھیار اتار کر رکھ دو ، ہاں اپنے بچاؤ کا سامان ساتھ لے لو۔ بیشک اللہ نے کافروں کے لیے ذلت والا عذاب تیار کر رکھا ہے۔
 </div>

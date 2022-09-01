@@ -3181,6 +3181,12 @@ Allah Taalaa kissi jaan ko uss ki taqat say ziyada akleef nahi deta jo neki woh 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+Allah ta’ala kisi jaan ko us ki taaqath se zyaada takleef nahi deta, jo neki wo kare wo us ke liye aur jo buraayi wo kare wo us par hai, aye hamaare rab! agar hum bhol gaye ho ya qata ki ho, to hamein na pakadna, aye hamaare rab! hum par wo bojh na daal jo hum se pehle logo par daala tha, aye hamaare rab! hum par wo bojh na daal jis ki hamein taaqath na ho aur hum se darguzar farma! aur hamein baqsh de aur hum par rahem kar! to hee hamaara maalik hai, hamein kaafiro ki khaum par ghalba ata farma
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اللہ کسی بھی شخص کو اس کی وسعت سے زیادہ ذمہ داری نہیں سونپتا، اس کو فائدہ بھی اسی کام سے ہوگا جو وہ اپنے ارادے سے کرے، اور نقصان بھی اسی کام سے ہوگا جو اپنے ارادے سے کرے۔ (مسلمانو اللہ سے یہ دعا کیا کرو کہ) اے ہمارے پروردگار اگر ہم سے کوئی بھول چوک ہوجائے تو ہماری گرفت نہ فرمایئے۔ اور اے ہمارے پروردگار ہم پر اس طرح کا بوجھ نہ ڈالیے جیسا آپ نے ہم سے پہلے لوگوں پر ڈالا تھا۔ اور اے ہمارے پروردگار ہم پر ایسا بوجھ نہ ڈالیے جسے اٹھانے کی ہم میں طاقت نہ ہو، اور ہماری خطاؤں سے درگزر فرمایئے، ہمیں بخش دیجیے اور ہم پر رحم فرمایئے۔ آپ ہی ہمارے حامی و ناصر ہیں، اس لیے کافر لوگوں کے مقابلے میں ہمیں نصرت عطا فرمایئے۔
 </div>

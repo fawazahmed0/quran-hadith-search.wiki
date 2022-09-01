@@ -3181,6 +3181,12 @@ Kiya tu ney unn logon ko nahi dekha? Jinhen kaana phoosi say rok diya gaya tha w
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+kya tu ne un logo ko nahi dekha, jinhe kaana phosi se rok diya gaya tha, wo phir bhi us roke hoye kaam ko dobara karte hai aur aapas mein gunaah ki aur zulm wa zyaadati ki aur na farmaaniye paighambar ki sargoshiyaa karte hai aur jab tere paas aate hai to, tujhe un lafzo mein salaam karte hai, jin lafzo mein Allah ta’ala ne nahi kaha, aur apne dil mein kehte hai ke Allah ta’ala hamein us par jo hum kehte hai saza kyo nahi deta, un ke liye jahannam kaafi (saza) hai jis mein ye jayenge, so wo bura thikaana hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 کیا تم نے ان لوگوں کو نہیں دیکھا جنہیں سرگوشی کرنے سے منع کردیا گیا تھا، پھر بھی وہ وہی کام کرتے ہیں جس سے انہیں منع کیا گیا تھا ؟ اور وہ ایک دوسرے کے ساتھ ایسی سرگوشیاں کرتے ہیں جو گناہ، زیادتی اور رسول کی نافرمانی پر مشتمل ہوتی ہیں۔ اور (اے پیغمبر) جب وہ تمہارے پاس آتے ہیں تو تمہیں ایسے طریقے سے سلام کرتے ہیں جس سے اللہ نے تمہیں سلام نہیں کیا، اور اپنے دلوں میں کہتے ہیں کہ : ہم جو کچھ کہہ رہے ہیں اس پر اللہ ہمیں سزا کیوں نہیں دے دیتا ؟ جہنم ہی ان (کی خبر لینے) کے لیے کافی ہے، وہ اسی میں جا پہنچیں گے، اور وہ پہنچنے کی بہت بری جگہ ہے۔
 </div>

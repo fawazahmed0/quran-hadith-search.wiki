@@ -3181,6 +3181,12 @@ Hum ney issi tarah tumhen aadil ummat banaya hai takay tum logon per gawah hojao
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+hum ne isi tarah tumhe aadil ummath banaya hai ta ke tum logo par gawaah ho jaao aur rasool (sallallahualaihiwasallam) tum par gawaah ho jaaye, jis qible par tum pehle se thein ose hum ne sirf is liye muqarrar kiya tha ke hum jaan le ke rasool ka saccha taabedar kaun hai aur kaun hai jo apni ediyo ke bal palat jaata hai, go ye kaam mushkil hai, magar jinhe Allah ne hidaayath di hai (un par koi mushkil nahi) Allah ta’ala tumhaare imaan zaaya na karega, Allah ta’ala logo ke saath shafaqqath aur meherbaani karne waala hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور (مسلمانو) اسی طرح تو ہم نے تم کو ایک معتدل امت بنایا ہے تاکہ تم دوسرے لوگوں پر گواہ بنو، اور رسول تم پر گواہ بنے اور جس قبلے پر تم پہلے کار بند تھے، اسے ہم نے کسی اور وجہ سے نہیں، بلکہ صرف یہ دیکھنے کے لیے مقرر کیا تھا کہ کون رسول کا حکم مانتا ہے اور کون الٹے پاؤں پھرجاتا ہے ؟ اور اس میں شک نہیں کہ یہ بات تھی بڑی مشکل، لیکن ان لوگوں کے لیے (ذرا بھی مشکل نہ ہوئی) جن کو اللہ نے ہدایت دے دی تھی۔ اور اللہ تعالیٰ ایسا نہیں کہ تمہارے ایمان کو ضائع کردے۔ درحقیقت اللہ لوگوں پر بہت شفقت کرنے والا، بڑا مہربان ہے۔
 </div>

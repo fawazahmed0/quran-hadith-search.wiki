@@ -3181,6 +3181,12 @@ Aur teen shakson kay haal per bhi jin ka moamla multawee chor diya gaya tha. Yah
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aur teen shaqso ke haal par bhi jin ka mamla multawi chod diya gaya tha yaha tak ke jab zamin bawajod apni faraqi ke un par tang hone lagi aur wo khud apni jaan se tang aa gae aur unhone samajh liya ke Allah se kahi panah nahi mil sakti bajuz us ke,ke osi ki taraf rujo kiya jae,phir un ke haal par tawajje farmai ta ke wo ainda bhi tauba kar sake,beshak Allah tala bahuth tauba qubol karne wala bada rahem wala hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور ان تینوں پر بھی (اللہ نے رحمت کی نظر فرمائی ہے) جن کا فیصلہ ملتوی کردیا گیا تھا، یہاں تک کہ جب ان پر یہ زمین اپنی ساری وسعتوں کے باوجود تنگ ہوگئی، ان کی زندگیاں ان پر دو بھر ہوگئیں، اور انہوں نے سمجھ لیا کہ اللہ (کی پکڑ) سے خود اسی کی پناہ میں آئے بغیر کہیں اور پناہ نہیں مل سکتی، تو پھر اللہ نے ان پر رحم فرمایا، تاکہ وہ آئندہ اللہ ہی سے رجوع کیا کریں۔ یقین جانو اللہ بہت معاف کرنے والا، بڑا مہربان ہے۔
 </div>

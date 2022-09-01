@@ -3181,6 +3181,12 @@ Kiya tum mein say koi yeh bhi chahata hai kay uss ka khujooron aur angooron ka b
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+kya tum mein se koyi bhi ye chaahta hai ke us ka khajuro aur anguro ka baagh ho jis mein nehre beh rahi ho aur har qism ke phal maujood ho, us shaqs ka bhudaapa aa gaya ho, us ke nanhe nanhe se bacche bhi ho, aur achaanak baagh ko bagola lag jaaye jis mein aag bhi ho, pas wo baagh jal jaaye, isi tarah Allah ta’ala tumhaare liye aayate bayaan karta hai ta ke tum ghaur wa fikr karo
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 کیا تم میں سے کوئی یہ پسند کرے گا کہ اس کا کھجوروں اور انگوروں کا ایک باغ ہو جس کے نیچے نہریں بہتی ہوں (اور) اس کو اس باغ میں اور بھی ہر طرح کے پھل حاصل ہوں، اور بڑھاپے نے اسے آپکڑا ہو، اور اس کے بچے ابھی کمزور ہوں، اتنے میں ایک آگ سے بھرا بگولا آکر اس کو اپنی زد میں لے لے اور پورا باغ جل کر رہ جائے ؟ اسی طرح اللہ تمہارے لیے اپنی آیتیں کھول کھول کر بیان کرتا ہے تاکہ تم غور کرو۔
 </div>

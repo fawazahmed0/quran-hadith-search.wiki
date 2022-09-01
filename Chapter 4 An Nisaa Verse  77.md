@@ -3181,6 +3181,12 @@ Kiya tum ney unhen nahi dekha jinhen hukum kiya gaya tha kay apney haathon ko ro
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+kya tum ne unhe nahi dekha jinhe hukm kiya gaya tha ke apne haatho ko roke rakho aur namaaze padte raho aur zakaath ada karte raho,phir jab unhe jihaad ka hukm diya gaya to osi waqt un ki ek jamaath logo se is qadar darne lagi jaise Allah ta’ala ka dar ho, balke us se bhi zyaada,aur kehne lage aye hamaare rab! tu ne hum par jihaad kyo farz kar diya? kyo hamein thodi si zindagi aur na jine di? aap keh dijiye ke dunya ki soodh-mandhi 13 to bahuth hee kam hai aur parhezgaaro ke liye to aaqirath hee behtar hai,aur tum par ek dhaage ke baraabar bhi sitam rawa na rakha jayega
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 کیا تم نے ان لوگوں کو نہیں دیکھا جن سے (مکی زندگی میں) کہا جاتا تھا کہ اپنے ہاتھ روک کر رکھو، اور نماز قائم کیے جاؤ اور زکوٰۃ دیتے رہو۔ پھر جب ان پر جنگ فرض کی گئی تو ان میں سے ایک جماعت (دشمن) لوگوں سے ایسی ڈرنے لگی جیسے اللہ سے ڈرا جاتا ہے، یا اس سے بھی زیادہ ڈرنے لگی، اور ایسے لوگ کہنے لگے کہ : اے ہمارے پروردگار ! آپ نے ہم پر جنگ کیوں فرض کردی، تھوڑی مدت تک ہمیں مہلت کیوں نہیں دی ؟ کہہ دو کہ دنیا کا فائدہ تو تھوڑا سا ہے اور جو شخص تقوی اختیار کرے اس کے لیے آخرت کہیں زیادہ بہتر ہے، اور تم پر ایک تاگے کے برابر بھی ظلم نہیں ہوگا۔
 </div>

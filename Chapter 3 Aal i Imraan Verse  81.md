@@ -3181,6 +3181,12 @@ Jab Allah Taalaa ney nabiyon say ehad liya kay jo kuch mein tumhen kitab-o-hikma
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+jab Allah ta’ala ne nabiyo se ahadh liya ke jo kuch main tumhe kitaab wa hikmath do, phir tumhaare paas wo rasool aaye, jo tumhaare paas ki cheez ko sach bataaye, to tumhaare liye us par imaan laana aur us ki madad karna zarori hai, farmaaya ke tum us ke eqraari15 ho aur us par mera zimma le rahe ho? sab ne kaha ke hamein iqraar hai, farmaaya to ab gawaah raho aur khud main bhi tumhaare saath gawaaho mein ho
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور (ان کو وہ وقت یاد دلاؤ) جب اللہ نے پیغمبروں سے عہد لیا تھا کہ : اگر میں تم کو کتاب اور حکمت عطا کروں، پھر تمہارے پاس کوئی رسول آئے جو اس (کتاب) کی تصدیق کرے جو تمہارے پاس ہے، تو تم اس پر ضرور ایمان لاؤ گے، اور ضرور اس کی مدد کرو گے۔ اللہ نے (ان پیغمبروں سے) کہا تھا کہ : کیا تم اس بات کا اقرار کرتے ہو اور میری طرف سے دی ہوئی یہ ذمہ داری اٹھاتے ہو ؟ انہوں نے کہا تھا : ہم اقرار کرتے ہیں۔ اللہ نے کہا : تو پھر (ایک دوسرے کے اقرار کے) گواہ بن جاؤ، اور میں بھی تمہارے ساتھ گواہی میں شامل ہوں۔
 </div>

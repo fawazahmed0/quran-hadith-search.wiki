@@ -3181,6 +3181,12 @@ Sari achaee mashriq-o-maghrib ki taraf mun kerney mein hi nahi bulkay acha woh s
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+sari acchaayi mashriq aur maghrib ki taraf mu karne mein hee nahi, balke haqiqatan accha wo shaqs hai jo Allah ta’ala par,qayaamath ke din par farishto par, kitabullah par aur nabiyo par imaan rakhne waala ho, jo maal se muhabbath karne ke ba wajoodh qaraabat-daaro, yatimo, miskino, musafiro aur sawal karne waale ko de, ghulaamo ko azaad kare namaaz ki paabandi aur zakaath ki adayegi kare, jab waada kare tab ose pura kare, tangdasti, dukh dard aur ladaayi ke waqth sabr kare, yahi sacche log hai aur yahi parhezgar hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 نیکی بس یہی تو نہیں ہے کہ اپنے چہرے مشرق یا مغرب کی طرف کرلو، بلکہ نیکی یہ ہے کہ لوگ اللہ پر، آخرت کے دن پر، فرشتوں پر اور اللہ کی کتابوں اور اس کے نبیوں پر ایمان لائیں، اور اللہ کی محبت میں اپنا مال رشتہ داروں، یتیموں، مسکینوں، مسافروں اور سائلوں کو دیں، اور غلاموں کو آزاد کرانے میں خڑچ کریں، اور نماز قائم کریں اور زکوٰۃ ادا کریں، اور جب کوئی عہد کرلیں تو اپنے عہد کو پورا کرنے کے عادی ہوں، اور تنگی اور تکلیف میں نیز جنگ کے وقت صبر و استقلال کے خوگر ہوں۔ ایسے لوگ ہیں جو سچے (کہلانے کے مستحق) ہیں، اور یہی لوگ ہیں جو متقی ہیں۔
 </div>

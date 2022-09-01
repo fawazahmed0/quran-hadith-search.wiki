@@ -3181,6 +3181,12 @@ Mard aurton per haakim hain iss waja say kay Allah Taalaa ney aik ko doosray per
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+mard aurto par haakim hai is wajeh se ke Allah ta’ala ne ek ko dosre par fazilath di hai aur is wajeh se ke mardo ne apne maal qarch kiye hai,pas nek farma-bardaar aurte qaawind ki adam maujodgi mein ba-hifaazath ilaahi nigehdaasht rakhne waaliya hai aur jin aurto ki na-farmaani aur badh-dimaaghi ka tumhe khauf ho unhe nasihath karo aur unhe alag bistaro par chohd do aur unhe maar ki saza do, phir agar wo tabedaari kare, to un par koyi raasta talaash na karo,be’shak Allah ta’ala badi bulandi aur badaayi waala hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 مرد و عورتوں کے نگران ہیں، کیونکہ اللہ نے ان میں سے ایک کو دوسرے پر فضیلت دی ہے، اور کیونکہ مردوں نے اپنے مال خرچ کیے ہیں۔ چنانچہ نیک عورتیں فرمانبردار ہوتی ہیں، مرد کی غیر موجودگی میں اللہ کی دی ہوئی حفاظت سے (اس کے حقوق کی) حفاظت کرتی ہیں۔ اور جن عورتوں سے تمہیں سرکشی کا اندیشہ ہو تو (پہلے) انہیں سمجھاؤ، اور (اگر اس سے کام نہ چلے تو) انہیں خواب گاہوں میں تنہا چھوڑ دو ، (اور اس سے بھی اصلاح نہ ہو تو) انہیں مار سکتے ہو۔ پھر اگر وہ تمہاری بات مان لیں تو ان کے خلاف کاروائی کا کوئی راستہ تلاش نہ کرو۔ یقین رکھو کہ اللہ سب کے اوپر، سب سے بڑا ہے۔
 </div>

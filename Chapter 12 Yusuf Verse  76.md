@@ -3181,6 +3181,12 @@ Pus yousuf ney inn kay saman ki talash kerna shuroo ki apney bhai kay saman ki t
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+pas yousuf ne un ke samaan ki talaash shuro ki, apne bhai ke samaan ki talashi se pehle phir us paimaane ko apne bhai ke samaan (zambil) se nikala, hum ne yousuf ke liye isi tarah ye tadbeer ki, us badshah ke qanoon ke ro se ye apne bhai ko na le sakta tha magar ye ke Allah ko manzoor ho, hum jis ke chaahe darje buland karde, har zi ilm par fauqiyath rakhne wala dosra zi ilm maujoodh hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 چنانچہ یوسف نے اپنے (سگے) بھائی کے تھیلے سے پہلے دوسرے بھائیوں کے تھیلوں کی تلاشی شروع کی، پھر اس پیالے کو اپنے (سگے) بھائی کے تھیلے میں سے برآمد کرلیا۔ اس طرح ہم نے یوسف کی خاطر یہ تدبیر کی۔ اللہ کی یہ مشیت نہ ہوتی تو یوسف کے لیے یہ ممکن نہیں تھا کہ وہ بادشاہ کے قانون کے مطابق اپنے بھائی کو اپنے پاس رکھ لیتے، اور ہم جس کو چاہتے ہیں، اس کے درجے بلند کردیتے ہیں، اور جتنے علم والے ہیں، ان سب کے اوپر ایک بڑا علم رکھنے والا موجود ہے۔
 </div>

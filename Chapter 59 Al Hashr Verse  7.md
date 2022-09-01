@@ -3181,6 +3181,12 @@ Bastiyon walon ka jo (maal) Allah Taalaa tumharay laray bhiray baghair apney ras
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+bastiyo waalo ka jo (maal) Allah ta’ala tumhaare lade bhide baghair apne rasool ke haath lagaaye, wo Allah ka hai aur rasool ka aur qaraabath waalo ka aur yatimo, miskino ka aur musaafiro ka hai, ta ke tumhaare daulath mandho ke haath mein hee ye maal gardish karta na reh jaaye aur tumhe jo kuch rasool de le, lo aur jis se roke ruk jaao, aur Allah ta’ala se darte raha karo, yaqinan Allah ta’ala saqth azaab waala hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اللہ اپنے رسول کو (دوسری) بستیوں سے جو مال بھی فیئ کے طور پر دلوا دے، تو وہ اللہ کا حق ہے اور اس کے رسول کا، اور قرابت داروں کا، اور یتیموں، مسکینوں اور مسافروں کا، تاکہ وہ مال صرف انہی کے درمیان گردش کرتا نہ رہ جائے جو تم میں دولت مند لوگ ہیں۔ اور رسول تمہیں جو کچھ دیں، وہ لے لو، اور جس چیز سے منع کریں اس سے رک جاؤ، اور اللہ سے ڈرتے رہو۔ بیشک اللہ سخت سزا دینے و الا ہے۔
 </div>

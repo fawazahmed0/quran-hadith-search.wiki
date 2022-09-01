@@ -3181,6 +3181,12 @@ Kaha aey meri qom! Dekho to agar mein apney rab ki taraf say roshan daleel liye 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+kahaa, aye meri qaum! dekho to agar main apne rub ki taraf se roushan daleel liye hoye hoon aur us ne mujhe apne paas se behetreen rozi de rakhi hai, mera ye irada bilkul nahi ke tumhara qilaaf kar ke khud us cheez ki taraf jhuk jao jis se tumhe rook raha hoon, mera irada to apni taaqath bhar islah karne kaa hee hai, meri taufeeq Allah hee ki madad se hai, osi par mera bharosa hai aur osi ki taraf main rujo karta hoon
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 شعیب نے کہا : اے میری قوم کے لوگو ! ذرا مجھے یہ بتاؤ کہ اگر میں اپنے پروردگار کی طرف سے ایک روشن دلیل پر قائم ہوں، اور اس نے خاص اپنے پاس سے مجھے اچھا رزق عطا فرمایا ہے، (تو پھر میں تمہارے غلط طریقے پر کیوں چلوں ؟) اور میرا ایسا کوئی ارادہ نہیں ہے کہ میں جس بات سے تمہیں منع کر رہا ہوں، تمہارے پیچھے جاکر وہی کام خود کرنے لگوں۔ میرا مقصد اپنی استطاعت کی حد تک اصلاح کے سوا کچھ نہیں ہے، اور مجھے جو کچھ توفیق ہوتی ہے صرف اللہ کی مدد سے ہوتی ہے، اسی پر میں نے بھروسہ کر رکھا ہے اور اسی کی طرف میں (ہر معاملے میں) رجوع کرتا ہوں۔
 </div>

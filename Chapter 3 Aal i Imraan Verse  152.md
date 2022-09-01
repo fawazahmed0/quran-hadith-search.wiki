@@ -3181,6 +3181,12 @@ Allah Taalaa ney tum say apna wada sacha ker dikhaya jabkay tum uss kay hukum sa
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+Allah ta’ala ne tum se apna waada saccha kar dikhaaya, jab ke tum us ke hukm se unhe kaat rahe thein yahaa tak ke jab tum ne pasth-himmati eqtiyaar ki aur kaam mein jhagadne lage aur nafarmaani ki, us ke baadh ke us ne tumhaari chaahath ki cheez tumhe dikhaadi, tum mein se baaz dunya chaahte thein aur baaz ka iraada aaqirath ka tha, to phir us ne tumhe un se pher diya, ta ke tum ko azmaaye aur yaqinan us ne tumhaari laghzish29 se darguzar farma liya aur imaan waalo par Allah ta’ala bade fazl waala hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اللہ نے یقینا اس وقت اپنا وعدہ پورا کردیا تھا جب تم دشمنوں کو اسی کے حکم سے قتل کر رہے تھے، یہاں تک کہ جب تم نے کمزوری دکھائی اور حکم کے بارے میں باہم اختلاف کیا اور جب اللہ نے تمہاری پسندیدہ چیز تمہیں دکھائی تو تم نے (اپنے امیر کا) کہنا نہیں مانا تم میں سے کچھ لوگ وہ تھے جو دنیا چاہتے تھے، اور کچھ وہ تھے جو آخرت چاہتے تھے۔ پھر اللہ نے ان سے تمہارا رخ پھیر دیا تاکہ تمہیں آزمائے۔ البتہ اب وہ تمہیں معاف کرچکا ہے، اور اللہ مومنوں پر بڑا فضل کرنے والا ہے۔
 </div>

@@ -3181,6 +3181,12 @@ Aey eman walo! Allah Taalaa kay shaaeer ki bey hurmati na kero na adab walay mah
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ae iman walo! Allah tala ke shaayer2 ki be-hurmati na karo na adab wale mahino ki na haram mein qurbani hone wale, aur patte pehnae gae janwaro ki, jo kaba ko jare rahe ho,aur na un logo ki jo baitullah ke qasd se apne rub tala ke fazal aur us ki raza joi ki niyyath se ja rahe ho,haan jab tum ehram utar dalo tuh shikar khel sakte ho,jin logo ne tumhe masjid haraam se ruka tha un ki dushmani tumhe is bath par amada na kare ke tum hudh se guzar jao,neki aur parhezagari mein ek dosre ki imdad karte raho aur gunah aur zulm wa zyadati mein madad na karo,aur Allah tala se darte raho,be’shak Allah tala saqth saza dene wala hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے ایمان والو ! نہ اللہ کی نشانیوں کی بےحرمتی کرو، نہ حرمت والے مہینے کی، نہ ان جانوروں کی جو قربانی کے لیے حرم لے جائے جائیں، نہ ان پٹوں کی جو ان کے گلے میں پڑے ہوں، اور نہ ان لوگوں کی جو اللہ کا فضل اور اس کی رضامندی حاصل کرنے کی خاطر بیت حرام کا ارادہ لے کر جارہے ہوں۔ اور جب تم احرام کھول دو تو شکار کرسکتے ہو۔ اور کسی قوم کے ساتھ تمہاری یہ دشمنی کہ انہوں نے تمہیں مسجد حرام سے روکا تھا تمہیں اس بات پر آمادہ نہ کرے کہ تم (ان پر) زیادتی کرنے لگو اور نیکی اور تقوی میں ایک دوسرے کے ساتھ تعاون کرو، اور گناہ اور ظلم میں تعاون نہ کرو، اور اللہ سے ڈرتے رہو۔ بیشک اللہ کا عذاب بڑا سخت ہے۔
 </div>

@@ -3181,6 +3181,12 @@ Aur hum ney insan ko apnay maa baap kay sath husn-e-salook kerney ka hukum diya 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aur hum ne insaan ko apne maa baap ke saath husn sulook karne ka hukm diya hai, us ki maa ne ose takleef jhel kar pet mein rakha aur takleef bardaaasht kar ke ose jana, us ke hamal ka aur us ke doodh chudaane ka zamaana tees mahine ka hai, yahaa tak ke jab wo apni puqtagi aur chaalees saal ki umr ko pahoncha to kehne laga aye mere parvardigaar! mujhe taufeeq de ke main teri us nemath ka shukr baja laao jo tu ne mujh par aur mere maa baap par in’aan ki hai aur ye ke main aise nek amal karo jin se tu khush ho jaaye aur tu meri aulaad bhi saaleh bana, main teri taraf rujo karta hoon aur main musalmaano mein se hoon
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور ہم نے انسان کو اپنے والدین سے اچھا برتاؤ کرنے کا حکم دیا ہے۔ اس کی ماں نے بڑی مشقت سے اسے (پیٹ میں) اٹھائے رکھا، اور بڑی مشقت سے اس کو جنا، اور اس کو اٹھائے رکھنے اور اس کے دودھ چھڑانے کی مدت تیس مہینے ہوتی ہے یہاں تک کہ جب وہ اپنی پوری توانائی کو پہنچ گیا، اور چالیس سال کی عمر تک پہنچا تو وہ کہتا ہے کہ یار رب ! مجھے توفیق دیجیے کہ میں آپ کی اس نعمت کا شکر ادا کروں جو آپ نے مجھے اور میرے ماں باپ کو عطا فرمائی، اور ایسے نیک عمل کروں جن سے آپ راضی ہوجائیں، اور میرے لیے میری اولاد کو بھی صلاحیت دے دیجیے، میں آپ کے حضور توبہ کرتا ہوں اور میں فرمانبرداروں میں شامل ہوں۔
 </div>

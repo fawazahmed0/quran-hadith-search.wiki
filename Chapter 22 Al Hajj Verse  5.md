@@ -3181,6 +3181,12 @@ Logo agar tumhen marney kay baad ji uthney mein shak hai to socho hum ney tumhen
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+logo! agar tumhe marne ke baadh ji uthne mein shak hai, to soncho hum ne tumhe mitthi se paida kiya, phir nutfe se, phir qoon basta se, phir gosh ke luthde se jo surath diya gaya tha aur be naqsha tha, ye hum tum par zaaher kar dete hai, aur hum jise chaahe ek tehraaye hoye waqt tak rehem maadar mein rakhte hai, phir tumhe bachpan ki haalath mein dunya mein laate hai, phir ta ke tum apni puri jawaani ko pahoncho, tum mein se baaz to wo hai jo fauth kar liye jaate hai aur baaz be-gharz umr ki taraf phir se lauta diye jaate hai, ke wo ek cheez se ba-qabar hone ke baadh, phir be qabar ho jaaye, tu dekhta hai ke zameen (banjar aur) khushk hai, phir jab hum us par baarishe barsaate hai, to wo ubharti hai aur phoolti hai aur har qism ki raunaq daar nabataat ugaati hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے لوگو ! اگر تمہیں دوبارہ زندہ ہونے کے بارے میں کچھ شک ہے تو (ذرا سوچو کہ) ہم نے تمہیں مٹی سے پیدا کیا۔ پھر نطفے سے، پھر ایک جمے ہوئے خون سے، پھر ایک گوشت کے لوتھڑے سے جو (کبھی) پورا بن جاتا ہے، اور (کبھی) پورا نہیں بنتا تاکہ ہم تمہارے لیے (تمہاری) حقیقت کھول کر بتادیں، اور ہم (تمہیں) ماؤں کے پیٹ میں جب تک چاہتے ہیں، ایک متعین مدت تک ٹھہرائے رکھتے ہیں، پھر تمہیں ایک بچے کی شکل میں باہر لاتے ہیں، پھر (تمہیں پالتے ہیں) تاکہ تم اپنی بھر پور عمر تک پہنچ جاؤ، اور تم میں سے بعض وہ ہیں جو (پہلے ہی) دنیا سے اٹھالیے جاتے ہیں اور تمہی میں سے بعض وہ ہوتے ہیں جن کو بدترین عمر (یعنی انتہائی بڑھاپے) تک لوٹا دیا جاتا ہے، یہاں تک کہ وہ سب کچھ جاننے کے بعد بھی کچھ نہیں جانتے۔ اور تم دیکھتے ہو کہ زمین مرجھائی ہوئی پڑی ہے، پھر جب ہم اس پر پانی برساتے ہیں تو وہ حرکت میں آتی ہے، اس میں بڑھوتری ہوتی ہے، اور وہ ہر قسم کی خوشنما چیزیں اگاتی ہے۔
 </div>

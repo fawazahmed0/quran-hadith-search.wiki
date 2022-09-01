@@ -3181,6 +3181,12 @@ Aap keh dijiye kay kiya hum Allah Taalaa kay siwa aisi cheez ko pukaren kay na w
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aap keh di jiye ke kya hum Allah ta’ala ke siva aisi cheez ko pukaare ke na wo hum ko nafa pahonchaaye aur na hum ko nuqsaan pahonchaaye aur kya hum ulte phir jaaye us ke baadh ke hum ko Allah ta’ala ne hidaayath kardi hai, jaise koyi shaqs ho ke us ko shitaano ne kahi jungle mein be-raah kar diya ho aur wo bhatakta phirta ho, us ke kuch saathi bhi ho ke wo us ko theek raaste ki taraf bola rahe ho ke hamaare paas aa, aap keh di jiye ke yaqini baath hai ke raahe raasth wo qaas Allah hee ki raah hai, aur hum ko ye hukm hoa hai ke hum parvardigaar aalam ke pure muti9 ho jaaye
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 (اے پیغمبر) ان سے کہو : کیا ہم اللہ کو چھوڑ کر ایسی چیزوں کو پکاریں جو ہمیں نہ کوئی فائدہ پہنچا سکتی ہیں، نہ نقصان اور جب اللہ ہمیں ہدایت دے چکا ہے تو کیا اس کے بعد بھی ہم الٹے پاؤں پھرجائیں ؟ (اور) اس شخص کی طرح (ہوجائیں) جسے شیطان بہکا کر صحرا میں لے گئے ہوں، اور وہ حیرانی کے عالم میں بھٹکتا پھرتا ہو، اس کے کچھ ساتھی ہوں جو اسے ٹھیک راستے کی طرف بلا رہے ہوں کہ ہمارے پاس آجاؤَ کہو کہ : اللہ کی دی ہوئی ہدایت ہی صحیح معنی میں ہدایت ہے، اور ہمیں یہ حکم دیا گیا ہے کہ ہم رب العالمین کے آگے جھک جائیں۔
 </div>

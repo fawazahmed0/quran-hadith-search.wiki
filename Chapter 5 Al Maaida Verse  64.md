@@ -3181,6 +3181,12 @@ Aur yahudiyon ney kaha Allah Taalaa kay haath bandhay huye hain aur inn kay iss 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aur yahodiyo ne kaha ke Allah ta’ala ke haath baandhe hoye hai, un hee ke haath baandhe hoye hai aur un ke is khaul ki wajeh se un par laanath ki gayi, balke Allah ta’ala ke duno haath khule hoye hai, jis taraah chaahta hai qarch karta hai aur jo kuch teri taraf tere rab ki jaanib se utaara jaata hai wo un mein se aksar ko to sarkashi aur kufr mein aur bada deta hai, aur hum ne un mein aapas mein hee qayaamath tak ke liye adaawath aur baghz daal diya hai,wo jab kabhi ladaayi ki aag ko bhadkaana chaahte hai to Allah ta’ala ose boja deta hai, ye mulk bhar mein shar wa fasaad machaate phirte hai aur Allah ta’ala fasaadiyo se muhabbath nahi karta
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور یہودی کہتے ہیں کہ : اللہ کے ہاتھ بندے ہوئے ہیں ہاتھ تو خود ان کے بندھے ہوئے ہیں اور جو بات انہوں نے کہی ہے اس کی وجہ سے ان پر لعنت الگ پڑی ہے، ورنہ اللہ کے دونوں ہاتھ پوری طرح کشادہ ہیں وہ جس طرح چاہتا ہے خرچ کرتا ہے۔ اور (اے پیغمبر) جو وحی تم پر نازل کی گئی ہے وہ ان میں سے بہت سوں کی سرکشی اور کفر میں مزید اضافہ کر کے رہے گی، اور ہم نے ان کے درمیان قیامت کے دن تک کے لیے عداوت اور بغض پیدا کردیا ہے۔ جب کبھی یہ جنگ کی آگ بھڑکاتے ہیں اللہ اس کو بجھا دیتا ہے اور یہ زمین میں فساد مچاتے پھرتے ہیں، جبکہ اللہ فساد مچانے والوں کو پسند نہیں کرتا۔
 </div>

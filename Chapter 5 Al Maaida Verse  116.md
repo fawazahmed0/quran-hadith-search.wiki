@@ -3181,6 +3181,12 @@ Aur woh waqt bhi qabil-e-ziker hai jab kay Allah Taalaa farmaye ga kay aey essa 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aur wo waqt bhi qaabil zikr hai jab ke Allah ta’ala farmaayega aye Isa bin Maryam kya tum ne in logo se keh diya tha ke mujh ko aur meri maa ko bhi alaawa Allah ke maboodh qaraar de lo! Isa arz karenge ke main to tujh ko munazzah23 samajhta hoon, mujh ko kisi tarah zeba na tha ke main aisi baath kehta jis ke kehne ka mujh ko koyi haq nahi, agar main ne kaha hoga to tujh ko us ka ilm hoga, tu to mere dil ke andar ki baath bhi jaanta hai aur main tere nafs mein jo kuch hai us ko nahi jaanta, tamaam ghaibo ka jaanne waala tu hee hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور (اس وقت کا بھی ذکر سنو) جب اللہ کہے گا کہ : اے عیسیٰ ابن مریم ! کیا تم نے لوگوں سے کہا تھا کہ مجھے اور میری ماں کو اللہ کے علاوہ دو معبود بناؤ ؟ وہ کہیں گے : ہم تو آپ کی ذات کو (شرک سے) پاک سمجھتے ہیں۔ میری مجال نہیں تھی کہ میں ایسی بات کہوں جس کا مجھے کوئی حق نہیں۔ اگر میں نے ایسا کہا ہوتا تو آپ کو یقینا معلوم ہوجاتا۔ آپ وہ باتیں جانتے ہیں جو میرے دل میں پوشیدہ ہی اور میں اور آپ کی پوشیدہ باتوں کو نہیں جانتا۔ یقینا آپ کو تمام چھپی ہوئی باتوں کا پورا پورا علم ہے۔
 </div>

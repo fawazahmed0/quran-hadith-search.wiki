@@ -3181,6 +3181,12 @@ Aur woh aisa hai jiss ney aasman say pani barsaya phir hum ney uss kay zariye sa
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aur wo aisa hai jis ne asmaan se paani barsaaya, phir hum ne us ke zariye se har qism ke nabaath ko nikala, phir hum ne us se sabz shaaq nikaali ke us se hum upar tale daane chade hoye nikaalte hai aur khajoor ke daraqto se, yaani un ke goppe mein se qooshe hai, jo niche ko latke jaate hai aur anguro ke baagh aur zaitoon aur anaar ke, baaz ek dosre se milte jhulte hote hai aur kuch ek dosre se milte jhulte nahi hote, har ek ke phal ko dekho jab wo phalta hai aur us ke pakne ko dekho, un mein dalaayel hai, un logo ke liye jo imaan rakhte hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اللہ وہی ہے جس نے تمہارے لیے آسمان سے پانی برسایا۔ پھر ہم نے اس کے ذریعے ہر قسم کی کونپلیں اگائیں۔ ان (کونپلوں) سے ہم نے سبزیاں پیدا کیں جن سے ہم تہہ بہ تہہ دانے نکالتے ہیں، اور کھجور کے گابھوں سے پھلوں کے وہ گچھے نکلتے ہیں جو (پھل کے بوجھ سے) جھکے جاتے ہیں، اور ہم نے انگوروں کے باغ اگائے، اور زیتون اور انار۔ جو ایک دوسرے سے ملتے جلتے بھی ہیں، اور ایک دوسرے سے مختلف بھی۔ جب یہ درخت پھل دیتے ہیں تو ان کے پھلوں اور ان کے پکنے کی کیفیت کو غور سے دیکھو۔ لوگو ! ان سب چیزوں میں بڑی نشانیاں ہیں (مگر) ان لوگوں کے لیے جو ایمان لائیں۔
 </div>

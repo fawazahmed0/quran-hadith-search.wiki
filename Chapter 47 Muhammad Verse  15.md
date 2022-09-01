@@ -3181,6 +3181,12 @@ Uss jannat ki sift jiss ka perhezgaron say wada kiya gaya hai yeh hai kay uss me
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+us jannath ki sifath jis ka parhezgaaro se waada kiya gaya hai, ye hai ke us mein paani ki nehre hai jo badhbo karne waala nahi aur doodh ki nehre hai jin ka maza nahi badhla aur sharaab ki nehre hai jin mein peene waalo ke liye badi lazzath hai aur nehre hai shahedh ki jo bahuth saaf hai aur un ke liye wahaa har qism ke mewe hai aur un ke rab ki taraf se maghfirath hai, kya ye misl is ke hai jo hamesha aag mein rehne waala hai? aur jinhe garam khaulta hoa paani pilaaya jayega jo un ki aantho ko tukde tukde kar dega
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 متقی لوگوں سے جس جنت کا وعدہ کیا گیا ہے، اس کا حال یہ ہے کہ اس میں ایسے پانی کی نہریں ہیں جو خراب ہونے والا نہیں، ایسے دودھ کی نہریں ہیں جس کا ذائقہ نہیں بدلے گا، ایسی شراب کی نہریں ہیں جو پینے والوں کے لیے سراپا لذت ہوگی، اور ایسے شہد کی نہریں ہیں جو نتھرا ہوا ہوگا، اور ان جنتیوں کے لیے وہاں ہر قسم کے پھل ہوں گے، اور ان کے پروردگار کی طرف سے مغفرت ! کیا یہ لوگ ان جیسے ہوسکتے ہیں جو ہمیشہ دوزخ میں رہیں گے، اور انہیں گرم پانی پلایا جائے گا، چنانچہ وہ ان کی آنتوں کو ٹکڑے ٹکڑے کردے گا ؟
 </div>

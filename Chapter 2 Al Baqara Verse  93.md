@@ -3181,6 +3181,12 @@ Jab hum ney tum say wada liya aur tum per toor ko khara ker diya (aur keh diya) 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+jab hum ne tum se waada liya aur tum par toor ko khada kar diya (aur keh diya) ke hamaari di hoyi cheez ko mazbooth thaamo aur suno! to unhone kaha hum ne suna aur nafarmaani ki aur un ke aur un ke dilo mein bachde ki muhabbath (goya) pila di gayi ba-sabab un ke kufr ke, un se keh di jiye ke tumhaara imaan tumhe bura hukm de raha hai, agar tum momin ho
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور وہ وقت یاد کرو جب ہم نے تم سے عہد لیا اور تمہارے اوپر طور کو بلند کردیا (اور یہ کہا کہ) جو کچھ ہم نے تم کو دیا ہے اس کو مضبوطی سے تھامو اور (جو کچھ کہا جائے اسے ہوش سے) سنو۔ کہنے لگے : ہم نے (پہلے بھی) سن لیا تھا، مگر عمل نہیں کیا تھا (اب بھی ایسا ہی کریں گے) اور (دراصل) ان کے کفر کی نحوست سے ان کے دلوں میں بچھڑا بسا ہوا تھا۔ آپ (ان سے) کہیے کہ اگر تم مومن ہو تو کتنی بری ہیں وہ باتیں جو تمہارا ایمان تمہیں تلقین کر رہا ہے۔
 </div>

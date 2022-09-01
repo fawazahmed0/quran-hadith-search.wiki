@@ -3181,6 +3181,12 @@ Bila shuba Allah Taalaa ney musalmanon say unn ki janon ko aur unn kay maalon ko
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+bilshuba Allah tala ne musalmano se un ki jano ko aur un ke malo ko us bath ke ewaz qarid liya hai ke un ko jannath milegi,wo log Allah ki rah mein ladte hai jis mein qatal karte hai aur qatl kiye jate hai,us par saccha wada kiya gaya hai taurath mein aur injeel mein aur Qur’an mein aur Allah se zyada apne ahad ko kaun pora karne wala hai,tuh tum log apni is bae17 par jis ka tum ne mamla tehraya hai khushi manao aur ye badi kamyabi hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 واقعہ یہ ہے کہ اللہ نے مومنوں سے ان کی جانیں اور ان کے مال اس بات کے بدلے خرید لیے ہیں کہ جنت انہی کی ہے۔ وہ اللہ کے راستے میں جنگ کرتے ہیں، جس کے نتیجے میں مارتے بھی ہیں، اور مرتے بھی ہیں۔ یہ ایک سچا وعدہ ہے جس کی ذمہ داری اللہ نے تورات اور انجیل میں بھی لی ہے، اور قرآن میں بھی۔ اور کون ہے جو اللہ سے زیادہ اپنے عہد کو پورا کرنے والا ہو ؟ لہذا اپنے اس سودے پر خوشی مناؤ جو تم نے اللہ سے کرلیا ہے۔ اور یہی بڑی زبردست کامیابی ہے۔
 </div>

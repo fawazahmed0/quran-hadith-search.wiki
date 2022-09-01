@@ -3181,6 +3181,12 @@ Jabb tum ghanimaten lenay janay lago gay to jhat say yeh peechay choray huye log
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+jab tum ghanimate lene jaane lagoge, to jhat se ye piche chohde hoye log kehne lagenge ke hamein bhi apne saath chalne ki ijaazath di jiye, wo chaahte hai ke Allah ta’ala ke kalaam ko badal de, aap keh dijiye! ke Allah pehle hee farma chuka hai ke tum hargiz hamaare saath nahi chaloge, wo us ka jawaab denge (nahi nahi) balke tum hum se hasadh karte ho (asal baath ye hai) ke wo log bahuth hee kam samajhte hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 (مسلمانو) جب تم غنیمت کے مال لینے کے لیے چلو گے تو یہ (حدیبیہ کے سفر سے) پیچھے رہنے والے تم سے کہیں گے کہ : ہمیں بھی اپنے ساتھ چلنے دو ۔ وہ چاہیں گے کہ اللہ کی بات کو بدل دیں۔ تم کہہ دینا کہ : تم ہرگز ہمارے ساتھ نہیں چلو گے۔ اللہ نے پہلے سے یوں ہی فرما رکھا ہے۔ اس پر وہ کہیں گے کہ : دراصل آپ لوگ ہم سے حسد رکھتے ہیں۔ نہیں ! بلکہ حقیقت یہ ہے کہ یہ لوگ خود ہی ایسے ہیں کہ بہت کم بات سمجھتے ہیں۔
 </div>

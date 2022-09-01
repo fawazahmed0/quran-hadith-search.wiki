@@ -3181,6 +3181,12 @@ Pus duniyawi zindagi ki halat to aisi hai jaisay hum ney aasman say pani barsaya
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+pus dunyawi zindagi ki halath tuh aisi hai jaise hum ne aasman se pani barsaya,phir us se zamin ki nabataath jin ko admi aur chau paaye khate hai qoob gunjaan2 ho kar nikli,yaha tak ke jab wo zamin apni raunakh ka pora hissa le chuki aur us ki qoob zebayesh3 ho gai aur us ke maliko ne samajh liya ke,ab hum is par bilkul qaabiz ho chuke,tuh din mein ya rath mein us par hamari taraf se koi hukm (azaab)aa pada,so hum ne us ko aisa saaf kar diya ke goya kal wo maujodh hee na thi,hum isi tarah ayaath ko saaf saaf bayan karte hai,aise logo ke liye jo sonchte hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 دنیوی زندگی کی مثال تو کچھ ایسی ہے جیسے ہم نے آسمان سے پانی برسایا جس کی وجہ سے زمین سے اگنے والی وہ چیزیں خوب گھنی ہوگئیں جو انسان اور مویشی کھاتے ہیں یہاں تک کہ جب زمین نے اپنا یہ زیور پہن لیا، اور سنگھار کر کے خوشنما ہوگئی اور اس کے مالک سمجھنے لگے کہ بس اب یہ پوری طرح ان کے قابو میں ہے، تو کسی رات یا دن کے وقت ہمارا حکم آگیا (کہ اس پر کوئی آفت آجائے) اور ہم نے اس کو کٹی ہوئی کھیتی کی سپاٹ زمین میں اس طرح تبدیل کردیا جیسے کل وہ تھی ہی نہیں۔ اسی طرح ہم نشانیوں کو ان لوگوں کے لیے کھول کھول کر بیان کرتے ہیں جو غور و فکر سے کام لیتے ہیں۔
 </div>

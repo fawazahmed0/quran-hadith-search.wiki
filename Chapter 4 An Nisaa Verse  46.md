@@ -3181,6 +3181,12 @@ Baaz yahud kalmaat ko unn ki theek jagah say hair pher ker detay hain aur kehtay
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+baaz yahood kalimaath ko un ki theek jagah se her pher kar dete hai aur kehte hai ke hum ne suna aur na-farmaani ki aur sun us ke baghair ke tu suna jaaye aur hamaari riaayath kar! (lekin us kehne mein) apni zabaan ko pech9 dete hai aur deen mein taana dete hai aur agar ye log kehte ke hum ne suna aur humne farma-bardaari ki aur aap suniye aur hamein dekhiye to ye un ke liye bahuth behtar aur nihaayath hee munaasib tha,lekin Allah ta’ala ne un ke kufr ki wajeh se unhe laanath ki hai, pas ye bahuth hee kam imaan laate hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 یہودیوں میں سے کچھ وہ ہیں جو (تورات) کے الفاظ کو ان کے موقع محل سے ہٹا ڈالتے ہیں، اور اپنی زبانوں کو توڑ مروڑ کر اور دین میں طعنہ زنی کرتے ہوئے کہتے ہیں : سمعنا وعصینا۔ اور اسمع غیر مسمع۔ اور راعنا۔ حالانکہ اگر وہ یہ کہتے کہ : سمعنا واطعنا اور اسمع وانظرنا۔ تو ان کے لیے بہتر اور راست بازی کا راستہ ہوتا لیکن ان کے کفر کی وجہ سے اللہ نے ان پر پھٹکار ڈال رکھی ہے، اس لیے تھوڑے سے لوگوں کے سوا وہ ایمان نہیں لاتے۔
 </div>

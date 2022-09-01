@@ -3181,6 +3181,12 @@ Tum kuch aur logon ko aisa bhi pao gay jin ki (ba zahir) chahat hai kay tum say 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+tum kuch aur logo ko aisa bhi paoge jin ki (ba-zaaher)chaahath hai ke tum se bhi aman mein rahe aur apni khaum se bhi aman mein rahe (lekin)jab kabhi fitna angezi ki taraf lautaaye jaate hai to aundhe mu us mein daal diye jaate hai,pas agar ye log tum se kinaara kashi na kare aur tum se sulah ka sil-sila jumbaani16 na kare aur apne haath na rokle to unhe pakdo aur maar daalo jahaan kahi bhi paalo! yahi wo hai jin par hum ne tumhe zaaher hujjath inaayath farmaayi hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 (منافقین میں) کچھ دوسرے لوگ تمہیں ایسے ملیں گے جو یہ چاہتے ہیں کہ وہ تم سے بھی محفوظ رہیں اور اپنی قوم سے بھی (مگر) جب کبھی ان کو فتنے کی طرف واپس بلایا جائے، وہ اس میں اوندھے منہ جاگرتے ہیں۔ چنانچہ اگر یہ لوگ تم سے (جنگ کرنے سے) علیحدگی اختیار نہ کریں، اور نہ تمہیں امن کی پیشکش کریں اور نہ اپنے ہاتھ روکیں تو ان کو بھی پکڑو، اور جہاں کہیں انہیں پاؤ، انہیں قتل کرو۔ ایسے لوگوں کے خلاف اللہ نے تم کو کھلا کھلا اختیار دے دیا ہے۔
 </div>

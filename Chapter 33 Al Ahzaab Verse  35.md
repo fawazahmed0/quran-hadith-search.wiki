@@ -3181,6 +3181,12 @@ Bey shak musalman mard aur musalman aurten momin mard aur momin aurten farman ba
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+beshak musalmaan mardh aur musalmaan aurte, momin mardh aur momin aurte, farma bardaari karne waale mardh aur farma bardaar aurte, raasth baaz mardh aur raasth baaz aurte, sabr karne waale mardh aur sabr karne waali aurte, aajizi karne waale mardh aur aajizi karne waali aurte, khayraath karne waale mardh aur khairaath karne waali aurte, roze rakhne waale mardh aur roze rakhne waali aurte, apni sharam gaah ki hifaazath karne waale mardh aur hifaazath karne waaliya, ba kasrath Allah ka zikr karne waale aur zikr karne waaliya, in (sab ke) liye Allah ta’ala ne (wasi) maghfirath aur bada sawaab tayyaar kar rakha hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 بیشک فرمانبردار مرد ہوں یا فرمانبردار عورتیں مومن مرد ہوں یا مومن عورتیں، عبادت گزار مرد ہوں یا عبادت گزار عورتیں، سچے مرد ہوں یا سچی عورتیں، صابر مرد ہوں یا صابر عورتیں، دل سے جھکنے والے مرد ہوں یا دل سے جھکنے والی عورتیں صدقہ کرنے والے مرد ہوں یا صدقہ کرنے والی عورتیں، روزہ دار مرد ہوں یا روزہ دار عورتیں، اپنی شرمگاہوں کی حفاظت کرنے والے مرد ہوں یا حفاظت کرنے والی عورتیں، اور اللہ کا کثرت سے ذکر کرنے والے مرد ہوں یا ذکر کرنے والی عورتیں، ان سب کے لیے اللہ نے مغفرت اور شاندار اجر تیار کر رکھا ہے۔
 </div>

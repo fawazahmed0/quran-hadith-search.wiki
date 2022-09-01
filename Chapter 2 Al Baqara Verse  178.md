@@ -3181,6 +3181,12 @@ Aey eman walon! Tum per maqtoolon ka qisass lena farz kiya gaya hai aazad aazad 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aye imaan waalo tum par maqtulo ka qisaas lena farz kiya gaya hai, azaad, azaad ke badle, ghulam, ghulam ke badle, aurath, aurath ke badle, haan jis kisi ko us ke bhai ki taraf se kuch maafi dedi jaaye, ose bhalaayi ki itteba karni chahiye, aur asaani ke saath diyath27 ada karni chaahiye,t umhaare rab ki taraf se ye taqfeef aur rehmath hai, is ke baadh bhi jo sarkashi kare ose dardnaak azaab hoga
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے ایمان والو ! جو لوگ (جان بوجھ کر ناحق) قتل کر دئیے جائیں ان کے بارے میں تم پر قصاص (کا حکم) فرض کردیا گیا ہے، آزاد کے بدلے آزاد، غلام کے بدلے غلام اور عورت کے بدلے عورت (ہی کو قتل کیا جائے) ، پھر اگر قاتل کو اس کے بھائی) یعنی مقتول کے وارث) کی طرف سے کچھ معافی دے دی جائے تو معروف طریقے کے مطابق (خوں بہا کا) مطالبہ کرنا (وارث کا) حق ہے، اور اسے خوش اسلوبی سے ادا کرنا (قاتل کا) فرض ہے۔ یہ تمہارے پروردگار کی طرف سے ایک آسانی پیدا کی گئی ہے اور ایک رحمت ہے، اس کے بعد بھی کوئی زیادتی کرے تو وہ دردناک عذاب کا مستحق ہے
 </div>

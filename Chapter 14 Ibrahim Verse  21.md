@@ -3181,6 +3181,12 @@ Sab kay sab Allah kay samney roo-baroo kharay hongay uss waqt kamzor log baraee 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+sab ke sab Allah ke saamne ru ba ru khade honge, us waqt kamzoor log badaai walo se kahenge ke hum to tumhaare taabedaar thein, to kya tum Allah ke azaabo mein se kuch azaab hum se door kar sakne wale ho? wo jawaab denge ke agar Allah hamein hidaayath deta to hum bhi zaroor tumhari rehnumaayi karte, ab to hum par be-qaraari karna aur sabr karna duno hee baraabar hai, hamare liye koi chutkara nahi
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور یہ سب لوگ اللہ کے آگے پیش ہوں گے۔ پھر جو لوگ (دنیا میں) کمزور تھے، وہ بڑائی بگھارنے والوں سے کہیں گے کہ : ہم تو تمہارے پیچھے چلنے والے لوگ تھے، تو کیا اب تم ہمیں اللہ کے عذاب سے بچا لو گے ؟ وہ کہیں گے : اگر اللہ نے ہمیں ہدایت دی ہوتی تو ہم بھی تمہیں ہدایت دے دیتے۔ چاہے ہم چیخیں چلائیں یا صبر کریں، دونوں صورتیں ہمارے لیے برابر ہیں، ہمارے لیے چھٹکارے کا کوئی راستہ نہیں۔
 </div>

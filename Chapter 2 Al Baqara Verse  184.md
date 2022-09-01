@@ -3181,6 +3181,12 @@ Ginti kay chand hi din hain lekin tum mein say jo shaks beemar ho ya safar mein 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ginte ke chand hee din hai lekin tum mein se jo shaqs bimaar ho ya safar mein ho to wo aur dino mein ginti ko pura karle aur us ki taaqath rakhne waale fidya mein ek miskeen ko khana de, phir jo shaqs neki mein sabqath kare wo osi ke liye behtar hai, lekin tumhaare haq mein behtar kaam roze rakhna hee hai agar tum ba ilm ho
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 گنتی کے چند دن روزے رکھنے ہیں، پھر بھی اگر تم میں سے کوئی شخص بیمار ہو یا سفر پر ہو تو وہ دوسرے دنوں میں اتنی ہی تعداد پوری کرلے۔ اور جو لوگ اس کی طاقت رکھتے ہوں وہ ایک مسکین کو کھانا کھلا کر (روزے کا) فدیہ ادا کردیں اس کے علاوہ اگر کوئی شخص اپنی خوشی سے کوئی نیکی کرے تو یہ اس کے حق میں بہتر ہے، اور اگر تم کو سمجھ ہو تو روزے رکھنے میں تمہارے لیے زیادہ بہتری ہے
 </div>

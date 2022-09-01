@@ -3181,6 +3181,12 @@ Aur yateem kay maal kay pass na jao magar aisay tareeqay say jo kay mustehsan ha
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aur yateem ke maal ke paas na jaao magar aise tariqe se jo ke mus-tahsan hai yaha tak ke wo apne sanne-rushdh23 ko pahonch jaaye aur naap tol puri puri karo insaaf ke saath, hum kisi shaqs ko us ki taaqath se zyaada takleef nahi dete aur jab tum baath karo to insaaf karo go wo shaqs qaraabat-daar hee ho aur Allah ta’ala se jo ahad kiya us ko pura karo, in ka Allah ta’ala ne tum ko taakidi hukm diya hai ta ke tum yaad rakho
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور یتیم جب تک پختگی کی عمر کو نہ پہنچ جائے، اس وقت تک اس کے مال کے قریب بھی نہ جاؤ، مگر ایسے طریقے سے جو (اس کے حق میں) بہترین ہو، اور ناپ تول انصاف کے ساتھ وپرا پورا کیا کرو، (البتہ) اللہ کسی بھی شخص کو اس کی طاقت سے زیادہ کی تکلیف نہیں دیتا۔ اور جب کوئی بات کہو تو انصاف سے کام لو، چاہے معاملہ اپنے قریبی رشتہ دار ہی کا ہو، اور اللہ کے عہد کو پورا کرو۔ لوگو ! یہ باتیں ہیں جن کی اللہ نے تاکید کی ہے، تاکہ تم نصیحت قبول کرو۔
 </div>

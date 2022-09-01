@@ -3181,6 +3181,12 @@ Aur apney takht per apney maa baap ko ooncha bithaya aur sab uss kay samney sajd
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aur apne taqt par apne maa baap ko ooncha bhitaya aur sub us ke saamne sajde mein gir gaye, tab kaha ke abba ji! ye mere pehle ke qwaab ki tabeer hai, mere rub ne ise saccha kar dikhaya, us ne mere saath bada ehsaan kiya, jab ke mujhe jail khaane se nikala aur aap logo ko sehraa se le aya, us eqtelaaf ke baadh jo shaitaan ne mujh mein aur mere bhaiyyo mein daal diya tha, mera rub jo chaahe us ke liye behetreen tadhbeer karne wala hai aur wo bahuth ilm wa hikmath wala hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور انہوں نے اپنے والدین کو تخت پر بٹھایا، اور وہ سب ان کے سامنے سجدے میں گرپڑے، اور یوسف نے کہا : ابا جان ! یہ میرے پرانے خواب کی تعبیر ہے جسے میرے پروردگار نے سچ کر دکھایا، اور اس نے مجھ پر بڑا احسان فرمایا کہ مجھے قید خانے سے نکال دیا، اور آپ لوگوں کو دیہات سے یہاں لے آیا۔ حالانکہ اس سے پہلے شیطان نے میرے اور میرے بھائیوں کے درمیان فساد ڈال دیا تھا، حقیقت یہ ہے کہ میرا پروردگار جو کچھ چاہتا ہے، اس کے لیے بڑی لطیف تدبیریں کرتا ہے۔ بیشک وہی ہے جس کا علم بھی کامل ہے، حکمت بھی کامل۔
 </div>

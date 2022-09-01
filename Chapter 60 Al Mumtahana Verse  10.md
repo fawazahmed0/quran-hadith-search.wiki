@@ -3181,6 +3181,12 @@ Aey eman walo! Jab tumharay pass momin aurten hijrat ker kay aayen to tum unn ka
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aye imaan waalo jab tumhaare paas momin aurte hijrath kar ke aaye to tum un ka imtehaan lo, dar asl un ke imaan ko ba qoobi jaanne waala to Allah hee hai, lekin agar wo tumhe imaan waaliya maloom ho, to ab tum unhe kaafiro ki taraf waapas na karo, ye un ke liye halaal nahi aur na wo un ke liye halaal hai aur jo qarch un kaafiro ka hoa ho, wo unhe adaa kardo, un aurto ko un ke meher de kar un se nikaah kar lene mein tum par koyi gunaah nahi, aur kaafir aurto ki naamoos1 apne qabze mein na rakho aur jo kuch tum ne qarch kiya ho, maang lo aur jo kuch un kaafiro ne qarch kiya ho wo bhi maang le, ye Allah ka faisla hai, jo tumhaare darmiyaan kar raha hai, Allah ta’ala bade ilm aur (hikmath waala hai)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے ایمان والو ! جب تمہارے پاس عورتیں ہجرت کر کے آئیں تو تم ان کو جانچ لیا کرو۔ اللہ ہی ان کے ایمان کے بارے میں بہتر جانتا ہے۔ پھر جب تمہیں یہ معلوم ہوجائے کہ وہ مومن عورتیں ہیں تو تم انہیں کافروں کے پاس واپس نہ بھیجنا۔ وہ ان کافروں کے لیے حلال نہیں ہیں، اور وہ کافر ان کے لیے حلال نہیں ہیں۔ اور ان کافروں نے جو کچھ (ان عورتوں پر مہر کی صورت میں) خرچ کیا ہو، وہ انہیں ادا کرو۔ اور تم پر ان عورتوں سے نکاح کرنے میں کوئی گناہ نہیں ہے، جب تک کہ تم نے ان کے مہر ادا نہیں کردیے ہوں۔ اور تم کافر عورتوں کی عصمتیں اپنے قبضے میں باقی نہ رکھو، اور جو کچھ تم نے (ان کافر بیویوں پر مہر کی صورت میں) خرچ کیا تھا، وہ تم (ان کے نئے شوہروں سے) مانگ لو۔ اور انہوں نے جو کچھ (اپنی مسلمان ہوجانے والی بیویوں پر) خرچ کیا تھا، وہ (ان کے نئے مسلمان شوہروں سے) مانگ لیں۔ یہ اللہ کا فیصلہ ہے، وہی تمہارے درمیان فیصلہ کرتا ہے، اور اللہ بڑے علم والا، بڑی حکمت والا ہے۔
 </div>

@@ -3181,6 +3181,12 @@ Aur yun kehney kay baees kay hum ney Allah kay rasool maseeh essa bin marium ko 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aur yo kehne ke baayes ke hum ne Allah ke rasool masih Isa bin Maryam ko qatl kar diya, halaan ke na to unhone ose qatl kiya na soli par chadaaya, balke un ke liye un (Isa) ka shabih bana diya gaya tha, yaqeen jaano ke hazrath Isa(alaihissalaam) ke baare mein eqtilaaf karne waale un ke baare mein shak mein hai, unhe us ka koi yaqeen nahi, ba-juz taqmini baatho par amal karne ke, itna yaqini hai ke unhone inhe qatl nahi kiya
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور یہ کہا کہ : ہم نے اللہ کے رسول مسیح ابن مریم کو قتل کردیا تھا، حالانکہ نہ انہوں نے عیسیٰ (علیہ السلام) کو قتل کیا تھا، نہ انہیں سولی دے پائے تھے، بلکہ انہیں اشتباہ ہوگیا تھا۔ اور حقیقت یہ ہے کہ جن لوگوں نے اس بارے میں اختلاف کیا ہے وہ اس سلسلے میں شک کا شکار ہیں، انہیں گمان کے پیچھے چلنے کے سوا اس بات کا کوئی علم حاصل نہیں ہے، اور یہ بالکل یقینی بات ہے کہ وہ عیسیٰ (علیہ السلام) کو قتل نہیں کر پائے۔
 </div>

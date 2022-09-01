@@ -3181,6 +3181,12 @@ Issi tarah hum ney unhen jaga ker utha diya kay aapas meinpooch gooch kerlen. Ai
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+isi tarah hum ne inhe jaga kar utha diya, ke aapas mein pooch gaj karle, ek kehne waale ne kaha ke kyo bhai tum kitni der tehre rahe? unhone jawaab diya ke ek din ya ek din se bhi kam, kehne lage ke tumhaare tehre rehne ka ba-qoobi ilm Allah ta’ala hee ko hai, ab to tum apne mein se kisi ko apni ye chaandi de kar shaher bhejo, wo qoob dekh bhaal le ke shaher ka kaun sa khaana pakiza tar hai, phir osi mein se tumhaare khaane ke liye le aaye, aur wo bahuth ehtiyaath aur narmi barte aur kisi ko tumhaari qabar na hone de
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور (جیسے ہم نے انہیں سلایا تھا) اسی طرح ہم نے انہیں اٹھا دیا تاکہ وہ آپس میں ایک دوسرے سے پوچھ گچھ کریں۔ ان میں سے ایک کہنے والے نے کہا : تم اس حالت میں کتنی دیر رہے ہوگے ؟ کچھ لوگوں نے کہا : ہم ایک دن یا ایک دن سے کچھ کم (نیند میں) رہے ہوں گے۔ دوسروں نے کہا : تمہارا رب ہی بہتر جانتا ہے کہ تم کتنی دیر اس حالت میں رہے ہو۔ اب اپنے میں سے کسی کو چاندی کا یہ سکہ دے کر شہر کی طرف بھیجو، وہ جاکر دیکھ بھال کرے کہ اس کے کون سے علاقے میں زیادہ پاکیزہ کھانا (مل سکتا) ہے۔ پھر تمہارے پاس وہاں سے کچھ کھانے کو لے آئے، اور اسے چاہیے کہ ہوشیاری سے کام کرے، اور کسی کو تمہاری خبر نہ ہونے دے۔
 </div>

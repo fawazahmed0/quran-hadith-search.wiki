@@ -3181,6 +3181,12 @@ Hum ney dozakh kay daroghy say farishtay rakhein hein aur hum ney unki tadad sir
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+hum ne dozakh ke daaroghe sirf farishte rakhe hai aur hum ne un ki tedaadh sirf kaafiro ki azmaayesh ke liye muqarrar ki hai, ta ke ahle kitaab yaqeen karle aur ahle imaan ke imaan mein izaafa ho jaaye aur ahle kitaab aur ahle imaan shak na kare aur jin ke dilo mein bimaari hai, wo aur kaafir kahe ke is bayaan se Allah ta’ala ki kya muraad hai? isi tarah Allah ta’ala jise chaahta hai gumraah karta hai aur jise chaahta hai hidaayath deta hai, tere rab ke lashkaro ko us ke siva koyi nahi jaanta, ye tawakkal bani aadam ke liye saraasar pandh wa nasihath hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور ہم نے دوزخ کے یہ کارندے کوئی اور نہیں، فرشتے مقرر کیے ہیں۔ اور ان کی جو تعداد مقرر کی ہے وہ صرف اس لیئے کہ اس کے ذریعے کافروں کی آزمائش ہو، تاکہ اہل کتاب کو یقین آجائے اور جو لوگ ایمان لاچکے ہیں ان کے ایمان میں اور اضافہ ہو، اور اہل کتاب اور مومن لوگ کسی شک میں نہ پڑیں، اور تاکہ وہ لوگ جن کے دلوں میں روگ ہے اور جو لوگ کافر ہیں، وہ یہ کہیں کہ بھلا اس عجیب سی بات سے اللہ کی کیا مراد ہے ؟ اسی طرح اللہ جس کو چاہتا ہے گمراہ کردیتا ہے اور جس کو چاہتا ہے ہدایت دیتا ہے، اور تمہارے پروردگار کے لشکروں کو اس کے سوا کوئی نہیں جانتا۔ اور یہ ساری بات تو نوع بشر کے لیے ایک یاد دہانی کرانے والی نصیحت ہے اور بس۔
 </div>

@@ -3181,6 +3181,12 @@ Aur hum ney samood ki taraf unn kay bhai saleh (alh-e-salam) ko bheja. Unhon ney
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aur hum ne samoodh ki taraf un ke bhai Saaleh (alaihissalaam) ko bheja, unhone farmaaya aye meri khaum! tum Allah ki ibaadath karo, us ke siva koyi tumhaara maboodh nahi, tumhaare paas tumhaare parvardigaar ki taraf se ek waazeh daleel aa chuki hai, ye oontni hai Allah ki jo tumhaare liye daleel hai, so us ko chohd do, ke Allah ta’ala ki zameen mein khaati phire aur us ko buraayi ke saath haath bhi math lagaana ke kahi tum ko dard-naak azaab aa pakde
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور ثمود کی طرف ہم نے ان کے بھائی صالح کو بھیجا۔ انہوں نے کہا : اے میری قوم کے لوگو ! اللہ کی عبادت کرو۔ اس کے سوا تمہارا کوئی معبود نہیں ہے۔ تمہارے پاس تمہارے رب کی طرف سے ایک روشن دلیل آچکی ہے۔ یہ اللہ کی اونٹنی ہے جو تمہارے لیے ایک نشانی بن کر آئی ہے۔ اس لیے اس کو آزاد چھوڑ دو کہ وہ اللہ کی زمین میں چرتی پھرے اور اسے کسی برائی کے ارادے سے چھونا بھی نہیں، کہیں ایسا نہ ہو کہ تمہیں ایک دکھ دینے والا عذاب آپکڑے۔
 </div>

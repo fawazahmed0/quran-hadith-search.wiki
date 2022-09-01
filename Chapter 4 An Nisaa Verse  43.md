@@ -3181,6 +3181,12 @@ Aey eman walo! Jab tum nashay mein mast ho namaz kay qarib bhi na jao jab tak ka
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ae imaan waalo! jab tum nashe mein masth ho, namaaz ke qareeb bhi na jaao, jab tak ke apni baath ko samajhne na lago aur janaabath ki haalath mein jab tak ke ghusul na karlo,haan agar raah chalte guzar jaane waale ho to aur baath hai,aur agar tum bimaar ho ya safar mein ho ya tum mein se koyi qaza haajath se aaya ho ya tum ne aurto se mubaasherath ki ho aur tumhe paani na mile to paak mitthi ka qasd8 karo aur apne muh aur apne haath mal lo,be-shak Allah ta’ala maaf karne waala baqshne waala hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے ایمان والو ! جب تم نشے کی حالت میں ہو تو اس وقت تک نماز کے قریب بھی نہ جانا جب تک تم جو کچھ کہہ رہے ہو اسے سمجھنے نہ لگو۔ اور جنابت کی حالت میں بھی جب تک غسل نہ کرلو، (نماز جائز نہیں) الا یہ کہ تم مسافر ہو (اور پانی نہ ملے تو تیمم کر کے نماز پڑھ سکتے ہو) اور اگر تم بیمار ہو یا سفر پر ہو یا تم میں سے کوئی قضائے حاجت کی جگہ سے آیا ہو یا تم نے عورتوں کو چھوا ہو، پھر تم کو پانی نہ ملے تو پاک مٹی سے تیمم کرلو، اور اپنے چہروں اور ہاتھوں کا (اس مٹی سے) مسح کرلو۔ بیشک اللہ بڑا معاف کرنے والا بڑا بخشنے والا ہے۔
 </div>

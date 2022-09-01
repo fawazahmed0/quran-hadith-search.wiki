@@ -3181,6 +3181,12 @@ Aur uss shaks say ziyada kaun zalim hoga jo Allah Taalaa per jhoot tohmar lagaye
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aur us shaqs se zyaada kaun zaalim hoga jo Allah ta’ala par jhoot tuhmath lagaaye ya yo kahe ke mujh par wahi aati hai, halaan ke us ke paas kisi baath ki bhi wahi nahi aayi, aur jo shaqs yo kahe jaisa kalaam Allah ne naazil kiya isi tarah ka main bhi laata hoon aur agar aap us waqth dekhe jab ke ye zaalim log mauth ki saqtiyo mein honge aur farishte apne haath bada rahe honge ke haan apni jaane nikaalo, aaj tum ko zillath ki saza di jayegi, us sabab se ke tum Allah ta’ala ke zimme jhooti baatein lagaate thein aur tum Allah ta’ala ki ayaath se takabbur karte thein
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اس شخص سے بڑا ظالم کون ہوگا جو اللہ پر جھوٹ باندھے، یا یہ کہے کہ مجھ پر وحی نازل کی گئی ہے، حالانکہ اس پر کوئی وحی نازل نہ کی گئی ہو، اور اسی طرح وہ جو یہ کہے کہ میں بھی ویسا ہی کلام نازل کردوں گا جیسا اللہ نے نازل کیا ہے ؟ اور اگر تم وہ وقت دیکھو (تو بڑا ہولناک منظر نظر آئے) جب ظالم لوگ موت کی سختیوں میں گرفتار ہوں گے، اور فرشتے اپنے ہاتھ پھیلائے ہوئے (کہہ رہے ہوں گے کہ) اپنی جانیں نکالو، آج تمہیں ذلت کا عذاب دیا جائے گا، اس لیے کہ تم جھوٹی باتیں اللہ کے ذمے لگاتے تھے، اور اس لئے کہ تم اس کی نشانیوں کے خلاف تکبرکا رویہ اختیار کرتے تھے۔
 </div>

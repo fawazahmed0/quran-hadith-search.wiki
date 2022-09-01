@@ -3181,6 +3181,12 @@ Kiya tumharay pass tum say pehlay kay logon ki khabren nahi aaen? Yani qom-e-noo
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+kya tumhare paas tum se pehle ke logo ki qabar nahi aayi? yani khaume nuh ki aur aadh wa samoodh ki aur un ke baadh walo ki jinhe sivaaye Allah ta’ala ke aur koi nahi jaanta, un ke paas un ke rasool maujize laaye lekin unhone apne haath apne mu mein daba liye aur saaf keh diya ke jo kuch tumhe de kar bheja gaya hai, hum us ke munkir hai aur jis cheez ki taraf tum hamein bula rahe ho, hamein to us mein bada bhaari shuba hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 (اے کفار مکہ) کیا تمہیں ان لوگوں کی خبر نہیں پہنچتی جو تم سے پہلے گزر چکے ہیں، قوم نوح، عاد، ثمود اور ان کے بعد آنے والی قومیں جنہیں اللہ کے سوا کوئی نہیں جانتا۔ ان سب کے پاس ان کے رسول کھلے کھلے دلائل لے کر آئے، تو انہوں نے ان کہ منہ پر اپنے ہاتھ رکھ دیے، اور کہا کہ : جو پیغام تمہیں دے کر بھیجا گیا ہے، ہم اس کو ماننے سے انکار کرتے ہیں، اور جس بات کی تم ہمیں دعوت دے رہے ہو، اس کے بارے میں ہمیں بڑا بھاری شک ہے۔
 </div>

@@ -3181,6 +3181,12 @@ Aur jo museebat ussay phonch chuki hai iss kay baad agar hum issay kissi rehmat 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aur jo musibath ose pahonch chuki hai, us ke baadh agar hum ose kisi rehmath ka maza chakaaye to, wo keh uthta hai ke is ka to main haqdaar hee tha aur main to qayaal nahi kar sakta ke qayaamath qaayam hogi aur agar main apne rab ke paas waapas kiya gaya to bhi yaqinan mere liye us ke paas bhi behetri hai, yaqinan hum un kuffaar ko un ke amaal se qabardaar karenge aur unhe saqth azaab ka maza chakayenge
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور جو تکلیف اسے پہنچتی تھی اگر اس کے بعد ہم اسے اپنی طرف سے کسی رحمت کا مزہ چکھا دیں تو وہ لازم یہ کہے گا کہ : یہ تو میرا حق تھا اور میں نہیں سمجھتا کہ قیامت آنے والی ہے، اور اگر مجھے اپنے رب کے پاس واپس بھیجا بھی گیا تو مجھے یقین ہے کہ اس کے پاس بھی مجھے خوش حالی ہی ضرور ملے گی۔ اب ہم ان کافروں کو یہ ضرور جتلائیں گے کہ انہوں نے کیا عمل کیے ہیں اور انہیں ایک سخت عذاب کا مزہ ضرور چکھائیں گے۔
 </div>

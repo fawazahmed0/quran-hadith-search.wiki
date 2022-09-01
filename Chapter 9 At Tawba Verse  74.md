@@ -3181,6 +3181,12 @@ Yeh Allah ki qasmen kha ker kehtay hain kay enhon ney nahi kaha halankay yaqeena
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ye Allah ki qasme kha kar kehte hai ke unhone nahi kaha,halan ke yaqinan kufr ka kalma un ki zaban se nikal chuka hai aur ye apne islam ke badh kafir ho gae hai aur unhone us kaam ka qasd bhi kiya jo pora na kar sa ke,ye sirf isi bath ka inteqam le rahe hai ke inhe Allah ne apne fazl se aur us ke rasol(saws) ne daulath mandh kar diya,agar ye ab bhi tauba karle tuh ye un ke haq mein behtar hai aur agar muh mude rahe tuh Allah tala unhe dunya wa aqirath mein dardnak azaab dega aur zamin bhar mein un ka koi himayati aur madadgar na khada hoga
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 یہ لوگ اللہ کی قسمیں کھا جاتے ہیں کہ انہوں نے فلاں بات نہیں کہی، حالانکہ انہوں نے کفر کی بات کہی ہے، اور اپنے اسلام لانے کے بعد انہوں نے کفر اختیار کیا ہے۔ انہوں نے وہ کام کرنے کا ارادہ کرلیا تھا جس میں یہ کامیابی حاصل نہ کرسکے۔ اور انہوں نے صرف اس بات کا بدلہ دیا کہ اللہ اور اس کے رسول نے انہیں اپنے فضل سے مال دار بنادیا ہے۔ اب اگر یہ توبہ کرلیں تو ان کے حق میں بہتر ہوگا، اور اگر یہ منہ موڑیں گے تو اللہ ان کو دنیا اور آخرت میں دردناک عذاب دے گا، اور روئے زمین پر ان کا نہ کوئی یار ہوگا نہ مددگار۔
 </div>

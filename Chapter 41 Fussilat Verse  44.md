@@ -3181,6 +3181,12 @@ Aur agar hum issay ajami zaban ka quran banatay to kehtay kay iss ki aayaten saa
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aur agar hum ose ajami zabaan ka Qur’aan banaate to, kehte ke is ki aayate saaf saaf bayaan kyo nahi ki gayi? ye kya ke ajami kitaab aur aap arabi rasool? aap keh dijiye! ke ye to imaan waalo ke liye hidaayath wa shifa hai aur jo imaan nahi laate, un ke kaano mein to (behrapan aur) boojh hai aur ye un par andha pan hai, ye log hai jo kisi bahuth door daraaz jageh se pukaare ja rahe hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اگر ہم اس (قرآن) کو عجمی قرآن بناتے تو یہ لوگ کہتے کہ : اس کی آیتیں کھول کھول کر کیوں نہیں بیان کی گئیں ؟ یہ کیا بات ہے کہ قرآن عجمی ہے اور پیغمبر عربی ؟ کہہ دو کہ جو لوگ ایمان لائیں، ان کے لیے یہ ہدایت اور شفا کا سامان ہے اور جو ایمان نہیں لاتے، ان کے کانوں میں ڈاٹ لگی ہوئی ہے اور یہ (قرآن) ان کے لیے اندھیرے میں بھٹکنے کا سامان ہے۔ ایسے لوگوں کو کسی دور دراز جگہ سے پکارا جا رہا ہے
 </div>

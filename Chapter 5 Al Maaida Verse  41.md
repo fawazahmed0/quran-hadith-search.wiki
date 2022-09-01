@@ -3181,6 +3181,12 @@ Aey rasool! Aap inn logon kay peechay na kurhiye jo kufur mein sabqat ker rahey 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ae rasol! aap un logo ke piche na khadiye, jo kufr mein sabqath kar rahe hai,qaah wo un (munafiqo) mein se ho, jo zabani tuh iman ka dawa karte hai lekin haqiqatan un ke dil ba-imaan nahi, aur yahodiyo mein se kuch log aise hai jo ghalath batein sunne ke aadi hai aur un logo ke jasoos hai jo ab tak aap ke pas nahi aae,wo kalmath ke asli mauqe ko chod kar unhe muta-ghayyar6 kar diya karte hai,kehte hai ke agar tum yahi hukm diye jao tuh qubol kar lena aur agar ye hukm na diye jao tuh alag thalag rehna, aur jis ka qaraab karna Allah ko manzor ho tuh aap us ke liye khudaayi hidaayath mein se kisi chiz ke muqtar nahi,Allah tala ka irada un ke dilo ko pak karne ka nahi,un ke liye dunya mein bhi badi zillath aur roswai hai aur aqirath mein bhi un ke liye badi saqth saza hai
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے پیغمبر ! جو لوگ کفر میں بڑی تیزی دکھا رہے ہیں وہ تمہیں غم میں مبتلا نہ کریں یعنی ایک تو وہ لوگ ہیں جنہوں نے زبان سے تو کہہ دیا ہے کہ ہم ایمان لے آئے ہیں، مگر ان کے دل ایمان نہیں لائے، اور دوسرے وہ لوگ ہیں جنہوں نے (کھلے بندوں) یہودیت کا دین اختیار کرلیا ہے۔ یہ لوگ جھوٹی باتیں کان لگا لگا کر سننے والے ہیں (اور تمہاری باتیں) ان لوگوں کی خاطر سنتے ہیں جو تمہارے پاس نہیں آئے جو (اللہ کی کتاب کے) الفاظ کا موقع محل طے ہوجانے کے بعد بھی ان میں تحریف کرتے ہیں۔ کہتے ہیں کہ اگر تمہیں یہ حکم دیا جائے تو اس کو قبول کرلینا اور اگر یہ حکم نہ دیا جائے تو بچ کر رہنا۔ اور جس شخص کو اللہ فتنے میں ڈالنے کا ارادہ کرلے تو اسے اللہ سے بچانے کے لیے تمہارا کوئی زور ہرگز نہیں چل سکتا۔ یہ وہ لوگ ہیں کہ (ان کی نافرمانی کی وجہ سے) اللہ نے ان کے دلوں کو پاک کرنے کا ارادہ نہیں کیا۔ ان کے لیے دنیا میں رسوائی ہے اور انہی کے لیے آخرت میں زبردست عذاب ہے۔
 </div>

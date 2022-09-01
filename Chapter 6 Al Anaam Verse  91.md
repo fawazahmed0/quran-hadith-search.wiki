@@ -3181,6 +3181,12 @@ Aur inn logon ney Allah ki jaisi qadar kerna wajib thi wesi qadar na ki jab kay 
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi</td></tr></tbody></table></div>
 
 
+<div dir="ltr" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+aur un logo ne Allah ki jaisi qadar karna waajib thi waisi qadar na ki, jab ke yo keh diya ke Allah ne kisi bashar par koyi cheez nazil nahi ki, aap ye kahiye ke wo kitaab kis ne naazil ki hai jis ko Mosa laaye thein, jis ki kaifiyath ye hai ke wo noor hai aur logo ke liye wo hidaayath hai jis ko tum ne un mutafarriq auraaq mein rakh choda hai, jin ko zaaher karte ho aur bahuth si baatho ko chupaate ho aur tum ko bahuth si aisi baatein bataayi gayi hai jin ko tum na jaante thein aur na tumhaare bade, aap keh di jiye ke Allah ne naazil faramaaya hai, phir un ko un ke qurafaath mein khelte rehne di jiye
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور ان (کافر) لوگوں نے جب یہ کہا کہ اللہ نے کسی انسان پر کچھ نازل نہیں کیا تو انہوں نے اللہ کی صحیح قدر نہیں پہچانی۔ (ان سے) کہو کہ : وہ کتاب کس نے نازل کی تھی جو موسیٰ لے کر آئے تھے، جو لوگوں کے لیے روشنی اور ہدایت تھی، اور جس کو تم نے متفرق کاغذوں کی شکل میں رکھا ہوا ہے۔ جن (میں سے کچھ) کو تم ظاہر کرتے ہو، اور بہت سے حصے چھپالیتے ہو، اور (جس کے ذریعے) تم کو ان باتوں کی تعلیم دی گئی تھی جو نہ تم جانتے تھے، نہ تمہارے باپ دادا ؟ (اے پیغمبر ! تم خود ہی اس سوال کے جواب میں) اتنا کہہ دو کہ : وہ کتاب اللہ نے نازل کی تھی۔ پھر ان کو ان کے حال پر چھوڑ دو کہ یہ اپنی بےہودہ گفتگو میں مشغول رہ کر دل لگی کرتے رہیں۔
 </div>
