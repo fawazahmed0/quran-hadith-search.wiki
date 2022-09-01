@@ -3182,6 +3182,12 @@ Yeh woh hain jinhen na-haq apnay gharon say nikala gaya sirf unn kay iss qol per
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+یہ وہ لوگ ہیں جنہیں صرف اتنی بات پر اپنے گھروں سے ناحق نکالا گیا ہے کہ انہوں نے یہ کہا تھا کہ ہمارا پروردگار اللہ ہے۔ اور اگر اللہ لوگوں کے ایک گروہ (کے شر) کو دوسرے کے ذریعے دفع نہ کرتا رہتا تو خانقاہیں اور کلیسا اور عبادت گا ہیں اور مسجدیں جن میں اللہ کا کثرت سے ذکر کیا جاتا ہے، سب مسمار کردی جاتیں۔ اور اللہ ضرور ان لوگوں کی مدد کرے گا جو اس (کے دین) کی مدد کریں گے۔ بلاشبہ اللہ بڑی قوت والا، بڑے اقتدار والا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 یہ وہ لوگ ہیں جو اپنے گھروں سے بلا کسی حق کے نکال دیئے گئے ہیں علاوہ اس کے کہ وہ یہ کہتے ہیں کہ ہمارا پروردگار اللہ ہے اور اگر خدا بعض لوگوں کو بعض کے ذریعہ نہ روکتا ہوتا تو تمام گرجے اور یہودیوں کے عبادت خانے اور مجوسیوں کے عبادت خانے اور مسجدیں سب منہدم کردی جاتیں اور اللہ اپنے مددگاروں کی یقینا مدد کرے گا کہ وہ یقینا صاحبِ قوت بھی ہے اور صاحبِ عزّت بھی ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

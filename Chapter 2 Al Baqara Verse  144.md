@@ -3182,6 +3182,12 @@ Hum aap kay chehray ko baar baar aasman ki taraf uthtay uthtay huye dekh rahey h
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+(اے پیغمبر) ہم تمہارے چہرے کو بار بار آسمان کی طرف اٹھتے ہوئے دیکھ رہے ہیں۔ چنانچہ ہم تمہارا رخ ضرور اس قبلے کی طرف پھیر دیں گے جو تمہیں پسند ہے لو اب اپنا رخ مسجد حرام کی سمت کرلو، اور (آئند ہ) جہاں کہیں تم ہو اپنے چہروں کا رخ (نماز پڑھتے ہوئے) اسی کی طرف رکھا کرو۔ اور جن لوگوں کو کتاب دی گئی ہے وہ خوب جانتے ہیں کہ یہی بات حق ہے جو ان کے پروردگار کی طرف سے آئی ہے اور جو کچھ یہ کر رہے ہیں اللہ اس سے غافل نہیں ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے رسول ہم آپ کی توجہ کو آسمان کی طرف دیکھ رہے ہیں تو ہم عنقریب آپ کو اس قبلہ کی طرف موڑ دیں گے جسے آپ پسند کرتے ہیں لہٰذا آپ اپنا رخ مسجدالحرام کی جہت کی طرف موڑ دیجئے اور جہاں بھی رہئے اسی طرف رخ کیجئے. اہلِ کتاب خوب جانتے ہیں کہ خدا کی طرف سے یہی برحق ہے اور اللہ ان لوگوں کے اعمال سے غافل نہیں ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

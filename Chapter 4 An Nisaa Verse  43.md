@@ -3182,6 +3182,12 @@ Aey eman walo! Jab tum nashay mein mast ho namaz kay qarib bhi na jao jab tak ka
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو ! جب تم نشے کی حالت میں ہو تو اس وقت تک نماز کے قریب بھی نہ جانا جب تک تم جو کچھ کہہ رہے ہو اسے سمجھنے نہ لگو۔ اور جنابت کی حالت میں بھی جب تک غسل نہ کرلو، (نماز جائز نہیں) الا یہ کہ تم مسافر ہو (اور پانی نہ ملے تو تیمم کر کے نماز پڑھ سکتے ہو) اور اگر تم بیمار ہو یا سفر پر ہو یا تم میں سے کوئی قضائے حاجت کی جگہ سے آیا ہو یا تم نے عورتوں کو چھوا ہو، پھر تم کو پانی نہ ملے تو پاک مٹی سے تیمم کرلو، اور اپنے چہروں اور ہاتھوں کا (اس مٹی سے) مسح کرلو۔ بیشک اللہ بڑا معاف کرنے والا بڑا بخشنے والا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ایمان والو خبر دار نشہ کی حالت میں نماز کے قریب بھی نہ جانا جب تک یہ ہوش نہ آجائے کہ تم کیا کہہ رہے ہو اور جنابت کی حالت میں بھی مگر یہ کہ راستہ سے گزر رہے ہو جب تک غسل نہ کرلو اور اگر بیمار ہو یا سفر کی حالت میں ہو اور کسی کے پیخانہ نکل آئے, یا عورتوں سے باہمی جنسی ربط قائم ہوجائے اور پانی نہ ملے تو پاک مٹی سے تمیم کرلو اس طرح کہ اپنے چہروں اور ہاتھوں پر مسح کرلو بیشک خدا بہت معاف کرنے والا اور بخشنے والا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

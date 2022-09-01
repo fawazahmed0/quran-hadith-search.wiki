@@ -3182,6 +3182,12 @@ Aey eman walo! Jab tum namaz kay liye utho to apney mun ko aur apney haathon ko 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو ! جب تم نماز کے لیے اٹھو تو اپنے چہرے، اور کہنیوں تک اپنے ہاتھ دھو لو، اور اپنے سروں کا مسح کرو، اور اپنے پاؤں (بھی) ٹخنوں تک (دھو لیا کرو) اور اگر تم جنابت کی حالت میں ہو تو سارے جسم کو (غسل کے ذریعے) خوب اچھی طرح پاک کرو۔ اور اگر تم بیمار ہو یا سفر پر ہو یا تم میں سے کوئی قضائے حاجت کر کے آیا ہو یا تم نے عورتوں سے جسمانی ملاپ کیا ہو اور تمہیں پانی نہ ملے تو پاک مٹی سے تیمم کرو اور اپنے چہروں اور ہاتھوں کا اس (مٹی) سے مسح کرلو۔ اللہ تم پر کوئی تنگی مسلط کرنا نہیں چاہتا، لیکن یہ چاہتا ہے کہ تم کو پاک صاف کرے، اور یہ کہ تم پر اپنی نعمت تمام کردے، تاکہ تم شکر گزار بنو۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ایمان والو جب بھی نماز کے لئے اٹھو تو پہلے اپنے چہروں کو اور کہنیوں تک اپنے ہاتھوںکو دھوؤ اور اپنے سر اور گٹّے تک پیروں کا مسح کرو اور اگر جنابت کی حالت میں ہو تو غسل کرو اور اگر مریض ہو یا سفر کے عالم میں ہو یا پیخانہ وغیرہ نکل آیا ہے یا عورتوں کو باہم لمس کیاہے اور پانی نہ ملے تو پاک مٹی سے تیمم کرلو -اس طرح کہ اپنے چہرے اور ہاتھوں کا مسح کرلو کہ خدا تمہارے لئے کسی طرح کی زحمت نہیں چاہتا. بلکہ یہ چاہتا ہے کہ تمہیں پاک و پاکیزہ بنا دے اور تم پر اپنی نعمت کو تمام کردے شاید تم اس طرح اس کے شکر گزار بندے بن جاؤ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

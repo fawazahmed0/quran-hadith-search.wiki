@@ -3182,6 +3182,12 @@ Kafiron kay ghol kay ghol jahannum ki taraf hankaye jayen gay jab woh uss kay pa
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور جن لوگوں نے کفر اپنایا تھا انہیں جہنم کی طرف گروہوں کی شکل میں ہانکا جائے گا، یہاں تک کہ جب وہ اس کے پاس پہنچ جائیں گے تو اس کے دروازے کھولے جائیں گے اور اس کے محافظ ان سے کہیں گے کہ کیا تمہارے پاس تمہارے اپنے لوگوں میں سے پیغمبر نہیں آئے تھے جو تمہیں تمہارے رب کی آیتیں پڑھ کر سناتے ہوں، اور تمہیں اس دن کا سامنا کرنے سے خبر دار کرتے ہوں ؟ وہ کہیں گے کہ بیشک آئے تھے، لیکن عذاب کی بات کافروں پر سچی ہو کر رہی۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور کفر اختیار کرنے والوں کو گروہ در گروہ جہّنم کی طرف ہنکایا جائے گا یہاں تک کہ اس کے سامنے پہنچ جائیں گے تو اس کے دروازے کھول دیئے جائیں گے اور اس کے خازن سوال کریں گے کیا تمہارے پاس رسول نہیں آئے تھے جو آیااُ رب کی تلاوت کرتے اور تمہیں آج کے دن کی ملاقات سے ڈراتے تو سب کہیں گے کہ بیشک رسول آئے تھے لیکن کافرین کے حق میں کلمئہ عذاب بہرحال ثابت ہوچکا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

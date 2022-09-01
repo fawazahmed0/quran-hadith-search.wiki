@@ -3182,6 +3182,12 @@ Aur hum ney unn ko baara khaandanon mein taqseem ker kay sab ki alag alag jamat 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور ہم نے ان کو (یعنی بنی اسرائیل کو) بارہ خاندانوں میں اس طرح تقسیم کردیا تھا کہ وہ الگ الگ (انتقامی) جماعتوں کی صورت اختیار کر گئے تھے۔ اور جب موسیٰ کی قوم نے ان سے پانی مانگا تو ہم نے ان کو وحی کے ذریعے حکم دیا کہ اپنی لاٹھی فلاں پتھر پر مارو۔ چنانچہ اس پتھر سے بارہ چشمے پھوٹ پڑے۔ ہر خاندان کو اپنی پانی پینے کی جگہ معلوم ہوگئی۔ اور ہم نے ان کو بادل کا سایہ دیا، اور ہم نے ان پر من وسلوی (یہ کہہ کر) اتارا کہ : کھاؤ وہ پاکیزہ رزق جو ہم نے تمہیں دیا ہے۔ اور (اس کے باوجود انہوں نے ناشکری کی تو) انہوں نے ہمارا کوئی نقصان نہیں کیا، بلکہ وہ خود اپنی جانوں پر ظلم کرتے رہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور ہم نے بنی اسرائیل کو یعقوب علیھ السّلام کی بارہ اولاد کے بارہ حصّو ں پر تقسیم کردیا اور موسٰی علیھ السّلام کی طرف وحی کی جب ان کی قوم نے پانی کا مطالبہ کیا کہ زمین پر عصا ماردو -انہوں نے عصا ماراتو بارہ چشمے جاری ہوگئے اس طرح کہ ہر گردہ نے اپنے گھاٹ کو پہچان لیا اور ہم نے ان کے سروں پر ابر کا سایہ کیااور ان پر من و سلوٰی جیسی نعمت نازل کی کہ ہمارے دیئے ہوئے پاکیزہ رزق کو کھاؤ اور ان لوگوں نے مخالفت کرکے ہمارے اوپر ظلم نہیں کیا بلکہ یہ اپنے ہی نفس پر ظلم کررہے تھے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

@@ -3182,6 +3182,12 @@ Issi waja say hum ney bani israeel per yeh likh diya kay jo shaks kissi ko bagha
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اسی وجہ سے ہم نے بنی اسرائیل کو یہ فرمان لکھ دیا تھا کہ جو کوئی کسی کو قتل کرے، جبکہ یہ قتل نہ کسی اور جان کا بدلہ لینے کے لیے ہو اور نہ کسی کے زمین میں فساد پھیلانے کی وجہ سے ہو، تو یہ ایسا ہے جیسے اس نے تمام انسانوں کو قتل کردیا اور جو شخص کسی کی جان بچالے تو یہ ایسا ہے جیسے اس نے تمام انسانوں کی جان بچالی۔ اور واقعہ یہ ہے کہ ہمارے پیغمبر ان کے پاس کھلی کھلی ہدایات لے کر آئے، مگر اس کے بعد بھی ان میں سے بہت سے لوگ زمین میں زیادتیاں ہی کرتے رہے ہیں۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اسی بنا پر ہم نے بنی اسرائیل پر لکھ دیا کہ جو شخص کسی نفس کو .... کسی نفس کے بدلے یا روئے زمین میں فساد کی سزا کے علاوہ قتل کرڈالے گا اس نے گویا سارے انسانوں کو قتل کردیا اور جس نے ایک نفس کو زندگی دے دی اس نے گویا سارے انسانوں کو زندگی دے دی اور بنی اسرائیل کے پاس ہمارے رسول کھلی ہوئی نشانیاں لے کر آئے مگر اس کے بعد بھی ان میں کے اکثر لوگ زمین میں زیادتیاں کرنے والے ہی رہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

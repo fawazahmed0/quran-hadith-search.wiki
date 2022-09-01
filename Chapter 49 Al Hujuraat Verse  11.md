@@ -3182,6 +3182,12 @@ Aey eman walo! Mard doosray mardon ka mazak na urayen mumkin hai kay yeh unn say
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو ! نہ تو مرد دوسرے مردوں کا مذاق اڑائیں، ہوسکتا ہے کہ وہ (جن کا مذاق اڑا رہے ہیں) خود ان سے بہتر ہوں، اور نہ دوسری عورتیں دوسری عورتوں کا مذاق اڑائیں، ہوسکتا ہے کہ وہ (جن کا مذاق اڑا رہی ہیں) خود ان سے بہتر ہوں۔ اور تم ایک دوسرے کو طعنہ نہ دیا کرو، اور نہ ایک دوسرے کو برے القاب سے پکارو۔ ایمان لانے کے بعد گناہ کا نام لگنا بہت بری بات ہے۔ اور جو لوگ ان باتوں سے باز نہ آئیں تو وہ ظالم لوگ ہیں۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ایمان والو خبردار کوئی قوم دوسری قوم کا مذاق نہ اڑائے کہ شاید وہ اس سے بہتر ہو اور عورتوں کی بھی کوئی جماعت دوسری جماعت کا مسخرہ نہ کرے کہ شاید وہی عورتیں ان سے بہتر ہوں اور آپس میں ایک دوسرے کو طعنے بھی نہ دینا اور اِرے اِرے القاب سے یاد بھی نہ کرنا کہ ایمان کے بعد بدکاریً کا نام ہی بہت اِرا ہے اور جو شخص بھی توبہ نہ کرے تو سمجھو کہ یہی لوگ درحقیقت ظالمین ہیں
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

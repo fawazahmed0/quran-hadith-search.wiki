@@ -3182,6 +3182,12 @@ Aap say yeh ehal-e-kitab darkhuast kertay hain kay aap inn kay pass koi aasmani 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+(اے پیغمبر) اہل کتاب تم سے (جو) مطالبہ کر رہے ہیں کہ تم ان پر آسمان سے کوئی کتاب نازل کرواؤ، تو (یہ کوئی نئی بات نہیں، کیونکہ) یہ لوگ تو موسیٰ اسے اس سے بھی بڑا مطالبہ کرچکے ہیں۔ چنانچہ انہوں نے (موسیٰ سے) کہا تھا کہ ہمیں اللہ کھلی آنکھوں دکھاؤ، چنانچہ ان کی سرکشی کی وجہ سے ان کو بجلی کے کڑکے نے آپکڑا تھا، پھر ان کے پاس جو کھلی کھلی نشانیاں آئیں، ان کے بعد بھی انہوں نے بچھڑے کو معبود بنا لیا تھا۔ اس پر بھی ہم نے انہیں معاف کردیا، اور ہم نے موسیٰ کو واضح اقتدار عطا کیا۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 پیغمبر یہ اہل هکتاب آپ سے مطالبہ کرتے ہیں کہ ان پر آسمان سے کوئی کتاب نازل کردیجئے تو انہوں نے موسٰی سے اس سے زیادہ سنگین سوال کیا تھا جب ان سے یہ کہا کہ ہمیں اللہ کو علی الاعلان دکھلا دیجئے تو ان کے ظلم کی بنا پر انہیں ایک بجلی نے اپنی گرفت میں لے لیا پھر انہوں نے ہماری نشانیوں کے آجانے کے باوجود گوسالہ بنالیا تو ہم نے اس سے بھی درگزر کیا اور موسٰی علیھ السّلام کو کھلی ہوئی دلیل عطا کردی
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

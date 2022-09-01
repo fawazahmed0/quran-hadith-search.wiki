@@ -3182,6 +3182,12 @@ Aur jab ibrahim (alh-e-salam) ney kaha aey meray perwerdigar! Mujhay dikha tu mu
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور (اس وقت کا تذکرہ سنو) جب ابراہیم نے کہا تھا کہ میرے پروردگار مجھے دکھایے کہ آپ مردوں کو کیسے زندہ کرتے ہیں ؟ اللہ نے کہا : کیا تمہیں یقین نہیں ؟ کہنے لگے : یقین کیوں نہ ہوتا ؟ مگر (یہ خواہش اس لیے کی ہے) تاکہ میرے دل کو پورا اطمینان حاصل ہوجائے۔ اللہ نے کہا : اچھا تو چار پرندے لو، اور انہیں اپنے سے مانوس کرلو، پھر (ان کو ذبح کر کے) ان کا ایک ایک حصہ ہر پہاڑ پر رکھ دو ، پھر ان کو بلاؤ، وہ چاروں تمہارے پاس دوڑے چلے آئیں گے۔ اور جان رکھو کہ اللہ پوری طرح صاحب اقتدار بھی ہے، اعلی درجے کی حکمت والا بھی۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اس موقع کو یاد کرو جب ابراہیم علیھ السّلامنے التجا کی کہ پروردگار مجھے یہ دکھا دے کہ تو مفِدوںکو کس طرح زندہ کرتا ہے . ارشاد ہوا کیا تمہارا ایمان نہیں ہے . عرض کی ایمان توہے لیکن اطمینان چاہتا ہوں . ارشاد ہوا کہ چار طائر پکڑلو اور انہیں اپنے سے مانوس بناؤ پھر ٹکڑے ٹکڑے کرکے ہر پہاڑ پر ایک حصّہ رکھ دو اور پھرآواز دو سب دوڑتے ہوئے آجائیں گے اور یاد رکھو کہ خدا صاحبِ عزّت بھی اور صاحبِ حکمت بھی
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

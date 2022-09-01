@@ -3182,6 +3182,12 @@ Koi bhi bojh uthaney wala doosray ka bojh nahi uthaye ga agar koi giran baar doo
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور کوئی بوجھ اٹھانے والا کسی دوسرے کا بوجھ نہیں اٹھائے گا اور جس کسی پر بڑا بوجھ لدا ہوا ہو، وہ اگر کسی اور کو اس کے اٹھانے کی دعوت دے گا تو اس میں سے کچھ بھی اٹھایا نہیں جائے گا، چاہے وہ (جسے بوجھ اٹھانے کی دعوت دی گئی تھی) کوئی قریبی رشتہ دار ہی کیوں نہ ہو۔ (اے پیغمبر) تم انہی لوگوں کو خبردار کرسکتے ہو جو اپنے پروردگار کو دیکھے بغیر اس سے ڈرتے ہوں۔ اور جنہوں نے نماز قائم کی ہو، اور جو شخص پاک ہوتا ہے وہ اپنے ہی فائدے کے لیے پاک ہوتا ہے۔ اور آخرکار سب کو اللہ ہی کی طرف لوٹ کر جانا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور کوئی شخص کسی دوسرے کے گناہوں کا بوجھ نہیں اٹھائے گا اور اگر کسی کو اٹھانے کے لئے بلایا بھی جائے گا تو اس میں سے کچھ بھی نہ اٹھایا جاسکے گا چاہے وہ قرابتدار ہی کیوں نہ ہو آپ صرف ان لوگوں کو ڈراسکتے ہیں جو ازغیب خدا سے ڈرنے والے ہیں اور نماز قائم کرنے والے ہیں اور جو بھی پاکیزگی اختیار کرے گا وہ اپنے فائدہ کے لئے کرے گا اور سب کی بازگشت خدا ہی کی طرف ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

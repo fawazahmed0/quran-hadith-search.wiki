@@ -3182,6 +3182,12 @@ Deewar ka qissa yeh hai kay iss shehar mein do yateem bachay hain jin ka khazana
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+رہی یہ دیوار، تو وہ اس شہر میں رہنے والے دو یتیم لڑکوں کی تھی، اور اس کے نیچے ان کا ایک خزانہ گڑا ہوا تھا، اور ان دونوں کا باپ ایک نیک آدمی تھا۔ اس لیے آپ کے پروردگار نے یہ چاہا کہ یہ دونوں لڑکے اپنی جوانی کی عمر کو پہنچیں، اور اپنا خزانہ نکال لیں۔ یہ سب کچھ آپ کے رب کی رحمت کی بنا پر ہوا ہے، اور میں نے کوئی کام اپنی رائے سے نہیں کیا۔ یہ تھا مقصد ان باتوں کا جن پر آپ سے صبر نہیں ہوسکا۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور یہ دیوار شہر کے دو یتیم بچوں کی تھی اور اس کے نیچے ان کا خزانہ دفن تھا اور ان کا باپ ایک نیک بندہ تھا تو آپ کے پروردگار نے چاہا کہ یہ دونوں طاقت و توانائی کی عمر تک پہنچ جائیں اور اپنے خزانے کو نکال لیں- یہ سب آپ کے پروردگار کی رحمت ہے اور میں نے اپنی طرف سے کچھ نہیں کیا ہے اور یہ ان باتوں کی تاویل ہے جن پر آپ صبر نہیں کرسکے ہیں
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

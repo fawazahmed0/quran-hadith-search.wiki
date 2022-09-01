@@ -3182,6 +3182,12 @@ Aur woh aisa hai jiss ney aasman say pani barsaya phir hum ney uss kay zariye sa
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور اللہ وہی ہے جس نے تمہارے لیے آسمان سے پانی برسایا۔ پھر ہم نے اس کے ذریعے ہر قسم کی کونپلیں اگائیں۔ ان (کونپلوں) سے ہم نے سبزیاں پیدا کیں جن سے ہم تہہ بہ تہہ دانے نکالتے ہیں، اور کھجور کے گابھوں سے پھلوں کے وہ گچھے نکلتے ہیں جو (پھل کے بوجھ سے) جھکے جاتے ہیں، اور ہم نے انگوروں کے باغ اگائے، اور زیتون اور انار۔ جو ایک دوسرے سے ملتے جلتے بھی ہیں، اور ایک دوسرے سے مختلف بھی۔ جب یہ درخت پھل دیتے ہیں تو ان کے پھلوں اور ان کے پکنے کی کیفیت کو غور سے دیکھو۔ لوگو ! ان سب چیزوں میں بڑی نشانیاں ہیں (مگر) ان لوگوں کے لیے جو ایمان لائیں۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وہی خدا وہ ہے جس نے آسمان سے پانی نازل کیا ہے پھر ہم نے ہر شے کے کوئے نکالے پھر ہری بھری شاخیں نکالیں جس سے ہم گتھے ہوئے دانے نکالتے ہیں اور کھجور کے شگوفے سے لٹکتے ہوئے گچھےّ پیدا کئے اور انگور و زیتون اور انار کے باغات پیدا کئے جو شکل میں ملتے جلتے اور مزہ میں بالکل الگ الگ ہیں -ذرا اس کے پھل اور اس کے پکنے کی طرف غور سے دیکھو کہ اس میں صاحبان هایمان کے لئے کتنی نشانیاں پائی جاتی ہیں
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

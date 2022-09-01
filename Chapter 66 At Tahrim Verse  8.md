@@ -3182,6 +3182,12 @@ Aey eman walo! Tum Allah kay samney sachi khalis tauba kero. Qareeb hai kay tumh
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو ! اللہ کے حضور سچی توبہ کرو، کچھ بعید نہیں کہ تمہارا پروردگار تمہاری برائیاں تم سے جھاڑ دے، اور تمہیں ایسے باغات میں داخل کردے جن کے نیچے نہریں بہتی ہیں، اس دن جب اللہ نبی کو اور جو لوگ ان کے ساتھ ایمان لائے ہیں ان کو رسوا نہیں کرے گا۔ ان کا نور ان کے آگے اور ان کی دائیں طرف دوڑ رہا ہوگا۔ وہ کہہ رہے ہوں گے کہ : اے ہمارے پروردگار ! ہمارے لیے اس نور کو مکمل کردیجیے اور ہماری مغفرت فرما دیجیے۔ یقینا آپ ہر چیز پر پوری قدرت رکھنے والے ہیں۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ایمان والو خلوص دل کے ساتھ توبہ کرو عنقریب تمہارا پروردگار تمہاری برائیوں کو مٹا دے گا اور تمہیں ان جنتوں میں داخل کردے گا جن کے نیچے نہریں جاری ہوں گی اس دن خدا اپنے نبی اور صاحبانِ ایمان کو رسوا نہیں ہونے دے گا ان کا نور ان کے آگے آگے اور داہنی طرف چل رہا ہوگا اور وہ کہیں گے کہ خدایا ہمارے لئے ہمارے نور کو مکمل کردے اور ہمیں بخش دے کہ تو یقینا ہر شے پر قدرت رکھنے والا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

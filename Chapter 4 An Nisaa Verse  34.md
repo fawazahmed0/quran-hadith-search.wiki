@@ -3182,6 +3182,12 @@ Mard aurton per haakim hain iss waja say kay Allah Taalaa ney aik ko doosray per
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+مرد و عورتوں کے نگران ہیں، کیونکہ اللہ نے ان میں سے ایک کو دوسرے پر فضیلت دی ہے، اور کیونکہ مردوں نے اپنے مال خرچ کیے ہیں۔ چنانچہ نیک عورتیں فرمانبردار ہوتی ہیں، مرد کی غیر موجودگی میں اللہ کی دی ہوئی حفاظت سے (اس کے حقوق کی) حفاظت کرتی ہیں۔ اور جن عورتوں سے تمہیں سرکشی کا اندیشہ ہو تو (پہلے) انہیں سمجھاؤ، اور (اگر اس سے کام نہ چلے تو) انہیں خواب گاہوں میں تنہا چھوڑ دو ، (اور اس سے بھی اصلاح نہ ہو تو) انہیں مار سکتے ہو۔ پھر اگر وہ تمہاری بات مان لیں تو ان کے خلاف کاروائی کا کوئی راستہ تلاش نہ کرو۔ یقین رکھو کہ اللہ سب کے اوپر، سب سے بڑا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 مرد عورتوں کے حاکم اور نگراں ہیں ان فضیلتوں کی بنا پر جو خد انے بعض کو بعض پر دی ہیں اور اس بنا پر کہ انہوں نے عورتوں پر اپنا مال خرچ کیا ہے- پس نیک عورتیں وہی ہیں جو شوہروں کی اطاعت کرنے والی اور ان کی غیبت میں ان چیزوں کی حفاظت کرنے والی ہیں جن کی خدا نے حفاظت چاہی ہے اور جن عورتوں کی نافرمانی کا خطرہ ہے انہیں موعظہ کرو- انہیں خواب گاہ میں الگ کردو اور مارو اور پھر اطاعت کرنے لگیں تو کوئی زیادتی کی راہ تلاش نہ کرو کہ خدا بہت بلند اور بزرگ ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

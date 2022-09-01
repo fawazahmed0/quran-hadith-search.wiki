@@ -3182,6 +3182,12 @@ Aur agar hum chahatay to uss ko inn aayaton ki badolat buland martaba ker detay 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور اگر ہم چاہتے تو ان آیتوں کی بدولت اسے سربلند کرتے، مگر وہ تو زمین ہی کی طرف جھک کر رہ گیا، اور اپنی خواہشات کے پیچھے پڑا رہا، اس لیے اس کی مثال اس کتے کی سی ہوگئی کہ اگر تم اس پر حملہ کرو تب بھی وہ زبان لٹکا کر ہانپے گا، اور اگر اسے (اس کے حال پر) چھوڑ دو تب بھی زبان لٹکا کر ہانپے گا۔ یہ ہے مثال ان لوگوں کی جنہوں نے ہماری آیتوں کو جھٹلایا ہے۔ لہذا تم یہ واقعات ان کو سناتے رہو، تاکہ یہ کچھ سوچیں۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اگر ہم چاہتے تو اسے ان ہی آیتوں کے سبب بلند کردیتے لیکن وہ خود زمین کی طرف جھک گیا اور اس نے خواہشات کی پیروی اختیار کرلی تو اب اس کی مثال کِتّے جیسی ہے کہ اس پر حملہ کرو توبھی زبان نکالے رہے اور چھوڑ دو تو بھی زبان نکالے رہے -یہ اس قوم کی مثال ہے جس نے ہماری آیات کی تکذیب کی تو اب آپ ان قصّوں کو بیان کریں کہ شاید یہ غور وفکر کرنے لگیں
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

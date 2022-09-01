@@ -3182,6 +3182,12 @@ Issi tarah hum ney unhen jaga ker utha diya kay aapas meinpooch gooch kerlen. Ai
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور (جیسے ہم نے انہیں سلایا تھا) اسی طرح ہم نے انہیں اٹھا دیا تاکہ وہ آپس میں ایک دوسرے سے پوچھ گچھ کریں۔ ان میں سے ایک کہنے والے نے کہا : تم اس حالت میں کتنی دیر رہے ہوگے ؟ کچھ لوگوں نے کہا : ہم ایک دن یا ایک دن سے کچھ کم (نیند میں) رہے ہوں گے۔ دوسروں نے کہا : تمہارا رب ہی بہتر جانتا ہے کہ تم کتنی دیر اس حالت میں رہے ہو۔ اب اپنے میں سے کسی کو چاندی کا یہ سکہ دے کر شہر کی طرف بھیجو، وہ جاکر دیکھ بھال کرے کہ اس کے کون سے علاقے میں زیادہ پاکیزہ کھانا (مل سکتا) ہے۔ پھر تمہارے پاس وہاں سے کچھ کھانے کو لے آئے، اور اسے چاہیے کہ ہوشیاری سے کام کرے، اور کسی کو تمہاری خبر نہ ہونے دے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اس طرح ہم نے انہیں دوبارہ زندہ کیا تاکہ آپس میں ایک دوسرے سے سوال کریں تو ایک نے کہا کہ تم نے کتنی مدت توقف کیا ہے تو سب نے کہا کہ ایک دن یا اس کا ایک حصہّ ان لوگوں نے کہا کہ تمہارا پروردگار اس مدّت سے بہتر باخبر ہے اب تم اپنے سکے دے کر کسی کو شہر کی طرف بھیجو وہ دیکھے کہ کون سا کھانا بہتر ہے اور پھر تمہارے لئے رزق کا سامان فراہم کرے اور وہ آہستہ جائے اورکسی کو تمہارے بارے میں خبر نہ ہونے پائے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

@@ -3182,6 +3182,12 @@ Hum ney toraat nazil farmaee hai jiss mein hidayat-o-noor hai yahudiyon mein iss
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+بیشک ہم نے تورات نازل کی تھی جس میں ہدایت تھی اور نور تھا۔ تمام نبی جو اللہ تعالیٰ کے فرمانبردار تھے، اسی کے مطابق یہودیوں کے معاملات کا فیصلہ کرتے تھے، اور تمام اللہ والے اور علماء بھی (اسی پر عمل کرتے رہے) کیونکہ ان کو اللہ کی کتاب کا محافظ بنایا گیا تھا، اور وہ اس کے گواہ تھے۔ لہذا (اے یہودیو) تم لوگوں سے نہ ڈرو، اور مجھ سے ڈرو، اور تھوڑی سی قیمت لینے کی خاطر میری آیتوں کا سودا نہ کیا کرو۔ اور جو لوگ اللہ کے نازل کیے ہوئے حکم کے مطابق فیصلہ نہ کریں، وہ لوگ کافر ہیں۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 بیشک ہم نے توریت کو نازل کیا ہے جس میں ہدایت اور نور ہے اور اس کے ذریعہ اطاعت گزار انبیائ یہودیوں کے لئے فیصلہ کرتے ہیں اور اللہ والے اور علمائے یہود اس چیز سے فیصلہ کرتے ہیں جس کا کتاب هخدا میں ان کو محافظ بنایا گیا ہے اور جس کے یہ گواہ بھی ہیں لہذا تم ان لوگوں سے نہ ڈرو صرف ہم سے ڈرو اور خبردار تھوڑی سی قیمت کے لئے ہماری آیات کا کاروبار نہ کرنا اور جو بھی ہمارے نازل کئے ہوئے قانون کے مطابق فیصلہ نہ کرے گا وہ سب کافر شمار ہوں گے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

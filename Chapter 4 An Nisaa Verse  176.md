@@ -3182,6 +3182,12 @@ Aap say fatwa poochtay hain aap keh dijiye kay Allah Taalaa (khud) tumhen kalala
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+(اے پیغمبر) لوگ تم سے) کلالہ کا حکم) پوچھتے ہیں۔ کہہ دو کہ اللہ تمہیں کلالہ کے بارے میں حکم بتاتا ہے، اگر کوئی شخص اس حال میں مرجائے کہ اس کی اولاد نہ ہو، اور اس کی ایک بہن ہو تو وہ اس کے ترکے میں سے آدھے کی حق دار ہوگی۔ اور اگر اس بہن کی اولاد نہ ہو (اور وہ مرجائے، اور اس کا بھائی زندہ ہو تو وہ اس بہن کا وارث ہوگا۔ اور اگر بہنیں دو ہوں تو بھائی کے ترکے سے وہ دو تہائی کی حق دار ہوں گی۔ اور اگر (مرنے والے کے) بھائی بھی ہوں اور بہنیں بھی تو ایک مرد کو دو عورتوں کے برابر حصہ ملے گا۔ اللہ تمہارے سامنے وضاحت کرتا ہے تاکہ تم گمراہ نہ ہو، اور اللہ ہر چیز کا پورا علم رکھتا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 پیغمبر یہ لوگ آپ سے فتوٰی دریافت کرتے ہیں تو آپ کہہ دیجئے کہ کلالہ (بھائی بہن)کے بارے میں خدا خود یہ حکم بیان کرتا ہے کہ اگر کوئی شخص مر جائے اور اس کی اولاد نہ ہو اور صرف بہن وارث ہو تو اسے ترکہ کا نصف ملے گا اور اسی طرح اگر بہن مر جائے اور اس کی اولاد نہ ہو تو بھائی اس کا وارث ہوگا -پھر اگر وارث دو بہنیں ہیں تو انہیں ترکہ کا دو تہائی ملے گا اور اگر بھائی بہن دونوں ہیں تو مرد کے لئے عورت کا رَہرا حصّہ ہوگا خدا یہ سب واضح کررہا ہے تاکہ تم بہکنے نہ پاؤ اور خدا ہر شے کا خوب جاننے والا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

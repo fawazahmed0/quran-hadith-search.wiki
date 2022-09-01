@@ -3182,6 +3182,12 @@ Inn kay baad phir bhi hum apney rasoolon ko pay-dar-pay bhejtay rahey aur inn ka
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+پھر ہم نے ان کے پیچھے انہی کے نقش قدم پر اپنے اور پیغمبر بھیجے، اور ان کے پیچھے عیسیٰ ابن مریم کو بھیجا اور انہیں انجیل عطا کی، اور جن لوگوں نے ان کی پیروی کی ان کے دلوں میں ہم نے شفقت اور رحم دلی پیدا کردی۔ اور جہاں تک رہبانیت کا تعلق ہے وہ انہوں نے خود ایجاد کرلی تھی، ہم نے اس کو ان کے ذمے واجب نہیں کیا تھا۔ لیکن انہوں نے اللہ کی خوشنودی حاصل کرنی چاہی، پھر اس کی ویسی رعایت نہ کرسکے جیسے اس کا حق تھا۔ غرض ان میں سے جو ایمان لائے تھے، ان کو ہم نے ان کا اجر دیا، اور ان میں سے بہت لوگ نافرمان ہی رہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 پھر ہم نے ان ہی کے نقش قدم پر دوسرے رسول بھیجے اور ان کے پیچھے عیسٰی علیھ السّلام بن مریم علیھ السّلام کو بھیجا اور انہیں انجیل عطا کردی اور ان کا اتباع کرنے والوں کے دلوں میں مہربانی اور محبت قرار دے دی اور جس رہبانیت کو ان لوگوں نے ازخود ایجاد کرلیا تھا اور اس سے رضائے خدا کے طلبگار تھے اسے ہم نے ان کے اوپر فرض نہیں قرار دیا تھا اور انہوں نے خود بھی اس کی مکمل پاسداری نہیں کی تو ہم نے ان میں سے واقعا ایمان لانے والوں کو اجر عطا کردیا اور ان میں سے بہت سے تو بالکل فاسق اور بدکردار تھے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

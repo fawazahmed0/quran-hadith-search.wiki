@@ -3182,6 +3182,12 @@ Yaqeenan woh log kafir hogaye jinhon ney kaha kay Allah hi maseeh ibn-e-mariyum 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+جن لوگوں نے یہ کہا ہے کہ اللہ ہی مسیح ابن مریم ہے وہ یقینا کافر ہوگئے ہیں۔ (اے نبی ! ان سے) کہہ دو کہ اگر اللہ مسیح ابن مریم کو اور ان کی ماں کو اور زمین میں جتنے لوگ ہیں ان سب کو ہلاک کرنا چاہے تو کون ہے جو اللہ کے مقابلے میں کچھ کرنے کی ذرا بھی طاقت رکھتا ہو ؟ تمام آسمانوں اور زمین پر اور ان کے درمیان جو کچھ موجود ہے اس پر تنہا ملکیت اللہ ہی کی ہے۔ وہ جو چیز چاہتا ہے پیدا کرتا ہے۔ اور اللہ ہر چیز پر پوری پوری قدرت رکھتا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 یقینا وہ لوگ کافر ہیں جن کا کہنا یہ ہے کہ مسیح علیھ السّلامابن مریم ہی اللہ ہیں -پیغمبر آپ ان سے کہئے کہ پھر خدا کے مقابلہ میں کون کسی امر کا صاحبِ اختیار ہوگا اگر وہ مسیح علیھ السّلام بن مریم اور ان کی ماں اور سارے اہل زمین کو مار ڈالنا چاہے اور اللہ ہی کے لئے زمین و آسمان اور ان کے درمیان کی کل حکومت ہے -وہ جسے بھی چاہتا ہے پیدا کرتا ہے اور وہ ہر شے پر قدرت رکھنے والا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

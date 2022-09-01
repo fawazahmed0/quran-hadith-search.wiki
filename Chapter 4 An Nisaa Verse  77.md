@@ -3182,6 +3182,12 @@ Kiya tum ney unhen nahi dekha jinhen hukum kiya gaya tha kay apney haathon ko ro
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+کیا تم نے ان لوگوں کو نہیں دیکھا جن سے (مکی زندگی میں) کہا جاتا تھا کہ اپنے ہاتھ روک کر رکھو، اور نماز قائم کیے جاؤ اور زکوٰۃ دیتے رہو۔ پھر جب ان پر جنگ فرض کی گئی تو ان میں سے ایک جماعت (دشمن) لوگوں سے ایسی ڈرنے لگی جیسے اللہ سے ڈرا جاتا ہے، یا اس سے بھی زیادہ ڈرنے لگی، اور ایسے لوگ کہنے لگے کہ : اے ہمارے پروردگار ! آپ نے ہم پر جنگ کیوں فرض کردی، تھوڑی مدت تک ہمیں مہلت کیوں نہیں دی ؟ کہہ دو کہ دنیا کا فائدہ تو تھوڑا سا ہے اور جو شخص تقوی اختیار کرے اس کے لیے آخرت کہیں زیادہ بہتر ہے، اور تم پر ایک تاگے کے برابر بھی ظلم نہیں ہوگا۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 کیا تم نے ان لوگوں کو نہیں دیکھا جن سے کہا گیا تھا کہ ہاتھ روکے رکھو اور نماز قائم کرو, زکوِٰادا کرو(تو بے چین ہوگئے) اور جب جہاد واجب کردیا گیا تو ایک گروہ لوگوں(دشمنوں) سے اس قدر ڈرتا تھا جیسے خدا سے ڈرتا ہو یا اس سے بھی کچھ زیادہ اور یہ کہتے ہیں کہ خدایا اتنی جلدی کیوں جہاد واجب کردیا کاش تھوڑی مدت تک اور ٹال دیاجاتا پیغمبرآپ کہہ دیجئے کہ دنیا کا سرمایہ بہت تھوڑا ہے اور آخرت صاحبانِ تقوٰی کے لئے بہترین جگہ ہے اور تم پر دھاگہ برابر بھی ظلم نہیں کیا جائے گا
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

@@ -3182,6 +3182,12 @@ Aap keh dijiye kay kiya hum Allah Taalaa kay siwa aisi cheez ko pukaren kay na w
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+(اے پیغمبر) ان سے کہو : کیا ہم اللہ کو چھوڑ کر ایسی چیزوں کو پکاریں جو ہمیں نہ کوئی فائدہ پہنچا سکتی ہیں، نہ نقصان اور جب اللہ ہمیں ہدایت دے چکا ہے تو کیا اس کے بعد بھی ہم الٹے پاؤں پھرجائیں ؟ (اور) اس شخص کی طرح (ہوجائیں) جسے شیطان بہکا کر صحرا میں لے گئے ہوں، اور وہ حیرانی کے عالم میں بھٹکتا پھرتا ہو، اس کے کچھ ساتھی ہوں جو اسے ٹھیک راستے کی طرف بلا رہے ہوں کہ ہمارے پاس آجاؤَ کہو کہ : اللہ کی دی ہوئی ہدایت ہی صحیح معنی میں ہدایت ہے، اور ہمیں یہ حکم دیا گیا ہے کہ ہم رب العالمین کے آگے جھک جائیں۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 پیغمبر آپ کہہ دیجئے کہ ہم خدا کو چھوڑ کر ان کو پکاریں جو نہ فائدہ پہنچاسکتے ہیں اور نہ نقصان اور اس طرح اللہ کے ہدایت دینے کے بعد اُلٹے پاؤں پلٹ جائیں جس طرح کہ کسی شخص کو شیطان نے روئے زمین پر بہکا دیا ہو اور وہ حیران و سرگرداں مارا مارا پھر رہا ہو اور اس کے کچھ اصحاب اسے ہدایت کی طرف پکار رہے ہوں کہ ادھر آجاؤ .... آپ کہہ دیجئے کہ ہدایت صرف اللہ کی ہدایت ہے اور ہمیں حکم دیا گیا ہے کہ ہم رب العالمین کی بارگاہ میں سراپا تسلیم رہیں
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

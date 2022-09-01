@@ -3182,6 +3182,12 @@ Tum apni taqat kay mutabiq jahan tum rehtay ho wahan inn (tallaq wali) aurton ko
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ان عورتوں کو اپنی حیثیت کے مطابق اسی جگہ رہائش مہیا کرو جہاں تم رہتے ہو اور انہیں تنگ کرنے کے لیے انہیں ستاؤ نہیں، اور اگر وہ حاملہ ہوں تو ان کو اس وقت تک نفقہ دیتے رہو جب تک وہ اپنے پیٹ کا بچہ جن لیں۔ پھر اگر وہ تمہارے لیے بچے کو دودھ پلائیں تو انہیں ان کی اجرت ادا کرو، اور (اجرت مقرر کرنے کے لیے) آپس میں بھلے طریقے سے بات طے کرلیا کرو، اور اگر تم ایک دوسرے کے لیے مشکل پیدا کرو گے تو اسے کوئی اور عورت دودھ پلائے گی۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور ان مطلقات کو سکونت دو جیسی طاقت تم رکھتے ہو اور انہیں اذیت مت دو کہ اس طرح ان پر تنگی کرو اور اگر حاملہ ہوں تو ان پر اس وقت تک انفاق کرو جب تک وضع حمل نہ ہوجائے پھر اگر وہ تمہارے بچوں کو دودھ پلائیں تو انہیں ان کی اجرت دو اور اسے آپس میں نیکی کے ساتھ طے کرو اور اگر آپس میں کشاکش ہوجائے تو دوسری عورت کو دودھ پلانے کا موقع دو
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

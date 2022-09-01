@@ -3182,6 +3182,12 @@ Allah Taalaa farmaye ga jo firqay tum say pehlay guzar chukay hain jinnaat mein 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اللہ فرمائے گا کہ : جاؤ، جنات اور انسانوں کے ان گروہوں کے ساتھ تم بھی دوزخ میں داخل ہوجاؤ جو تم سے پہلے گزر چکے ہیں۔ (اسی طرح) جب بھی کوئی گروہ دوزخ میں داخل ہوگا وہ اپنے جیسوں پر لعنت بھیجے گا یہاں تک کہ جب ایک کے بعد ایک، سب اس میں اکٹھے ہوجائیں گے تو ان میں سے جو لوگ بعد میں آئے تھے، وہ اپنے سے پہلے آنے والوں کے بارے میں کہیں گے کہ : اے ہمارے پروردگار ! انہوں نے ہمیں غلط راستے پر ڈالا تھا، اس لیے ان کو آگ کا دگنا عذاب دینا۔ اللہ فرمائے گا کہ : سبھی کا عذاب دگنا ہے، لیکن تمہیں (ابھی) پتہ نہیں ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ارشاد ہوگا کہ تم سے پہلے جو جن و انس کی مجرم جماعتیں گزر چکی ہیں تم بھی انہی کے ساتھ جہّنم میں داخل ہوجاؤ-حالت یہ ہوگی کہ ہر داخل ہونے والی جماعت دوسری پر لعنت کرے گی اور جب سب اکٹھا ہوجائیں گے تو بعد والے پہلے والوں کے بارے میں کہیں گے کہ پروردگار ا ن ہی نے ہمیں گمراہ کیا ہے لہٰذا ان کے عذاب کو دوگنا کردے -ارشاد ہوگا کہ سب کا عذاب دوگنا ہے صرف تمہیں معلوم نہیں ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

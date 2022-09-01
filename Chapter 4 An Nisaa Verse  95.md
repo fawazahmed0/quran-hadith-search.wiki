@@ -3182,6 +3182,12 @@ Apni janon aur maalon say Allah ki raah mein jihad kerney walay momin aur baghai
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+جن مسلمانوں کو کوئی معذوری لاحق نہ ہو اور وہ (جہاد میں جانے کے بجائے گھر میں) بیٹھ رہیں وہ اللہ کے راستے میں اپنے مال و جان سے جہاد کرنے والوں کے برابر نہیں ہیں۔ جو لوگ اپنے مال و جان سے جہاد کرتے ہیں ان کو اللہ نے بیٹھ رہنے والوں پر درجے میں فضیلت دی ہے۔ اور اللہ نے سب سے اچھائی کا وعدہ کر رکھا ہے۔ اور اللہ نے مجاہدین کو بیٹھ رہنے والوں پر فضیلت دے کر بڑا ثواب بخشا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اندھے بیمار اور معذور افراد کے علاوہ گھر بیٹھ رہنے والے صاحبانِ ایمان ہرگز ان لوگوں کے برابر نہیں ہوسکتے جو راسِ خدا میں اپنے جان و مال سے جہاد کرنے والے ہیں- اللہ نے اپنے مال اور جان سے جہاد کرنے والوں کو بیٹھ رہنے والوں پر امتیاز عنایت کئے ہیں اور ہر ایک سے نیکی کا وعدہ کیا ہے اور مجاہدین کو بیٹھ رہنے والوں کے مقابلہ میں اج» عظیم عطا کیا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

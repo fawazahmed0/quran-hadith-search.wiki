@@ -3182,6 +3182,12 @@ Aur jiss roz Allah Taalaa tamam khalaeeq ko jama keray ga (kahey ga) aey jamat j
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور (اس دن کا دھیان رکھو) جس دن اللہ ان سب کو گھیر کر اکٹھا کرے گا، اور (شیاطین جنات سے کہے گا کہ) اے جنات کے گروہ ! تم نے انسانوں کو بہت بڑھ چڑھ کر گمراہ کیا۔ اور انسانوں میں سے جو ان کے دوست ہوں گے، وہ کہیں گے : اے ہمارے پروردگار ! ہم ایک دوسرے سے خوب مزے لیتے رہے ہیں۔ اور اب اپنی اس میعاد کو پہنچ گئے ہیں جو آپ نے ہمارے لیے مقرر کی تھی۔ اللہ کہے گا ؛ (اب) آگ تم سب کا ٹھکانا ہے، جس میں تم ہمیشہ رہو گے، الا یہ کہ اللہ کچھ اور چاہے۔ یقین رکھو کہ تمہارے پروردگار کی حکمت بھی کامل ہے، علم بھی کامل۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور جس دن وہ سب کو محشور کرے گا تو کہے گا کہ اے گروہ هجناّت تم نے تو اپنے کوانسانوں سے زیادہ بنا لیا تھا اور انسانوں میں ان کے دوست کہیں گے کہ پروردگار ہم میں سب نے ایک دوسرے سے فائدہ اٹھایا ہے اور اب ہم اس مدّت کو پہنچ گئے ہیں جو تو نے ہماری مہلت کے واسطے معین کی تھی .ارشاد ہوگا تواب تمہارا ٹھکانہ جہّنم ہے جہاں ہمیشہ ہمیشہ رہنا ہے مگر یہ کہ خدا ہی آزادی چاہ لے -بیشک تمہارا پروردگار صاحب هحکمت بھی ہے اور جاننے والا بھی ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

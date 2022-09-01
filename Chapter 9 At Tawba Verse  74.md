@@ -3182,6 +3182,12 @@ Yeh Allah ki qasmen kha ker kehtay hain kay enhon ney nahi kaha halankay yaqeena
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+یہ لوگ اللہ کی قسمیں کھا جاتے ہیں کہ انہوں نے فلاں بات نہیں کہی، حالانکہ انہوں نے کفر کی بات کہی ہے، اور اپنے اسلام لانے کے بعد انہوں نے کفر اختیار کیا ہے۔ انہوں نے وہ کام کرنے کا ارادہ کرلیا تھا جس میں یہ کامیابی حاصل نہ کرسکے۔ اور انہوں نے صرف اس بات کا بدلہ دیا کہ اللہ اور اس کے رسول نے انہیں اپنے فضل سے مال دار بنادیا ہے۔ اب اگر یہ توبہ کرلیں تو ان کے حق میں بہتر ہوگا، اور اگر یہ منہ موڑیں گے تو اللہ ان کو دنیا اور آخرت میں دردناک عذاب دے گا، اور روئے زمین پر ان کا نہ کوئی یار ہوگا نہ مددگار۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 یہ اپنی باتوں پر اللہ کی قسم کھاتے ہیں کہ ایسا نہیں کہا حالانکہ انہوں نے کلمہ کفر کہا ہے اور اپنے اسلام کے بعد کافر ہوگئے ہیں اور وہ ارادہ کیا تھا جو حاصل نہیں کرسکے اور ان کا غصہّ صرف اس بات پر ہے کہ اللہ اور رسول نے اپنے فضل و کرم سے مسلمانوں کو نواز دیا ہے -بہرحال یہ اب بھی توبہ کرلیں تو ان کے حق میں بہتر ہے اور منہ پھیرلیں تو اللہ ان پر دنیا اور آخرت میں دردناک عذاب کرے گا اور روئے زمین پر کوئی ان کا سرپرست اور مددگار نہ ہوگا
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

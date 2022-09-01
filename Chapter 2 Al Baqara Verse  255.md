@@ -3182,6 +3182,12 @@ Allah Taalaa hi mabood-e-bar haq hai jiss kay siwa koi mabood nahi jo zinda aur 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اللہ وہ ہے جس کے سوا کوئی معبود نہیں جو سدا زندہ ہے جو پوری کائنات سنبھالے ہوئے ہے جس کو نہ کبھی اونگھ لگتی ہے، نہ نیند۔ آسمانوں میں جو کچھ ہے (وہ بھی) اور زمین میں جو کچھ ہے (وہ بھی) سب اسی کا ہے۔ کون ہے جو اس کے حضور اس کی اجازت کے بغیر کسی کی سفارش کرسکے ؟ وہ سارے بندوں کے تمام آگے پیچھے کے حالات کو خوب جانتا ہے، اور وہ لوگ اس کے علم کی کوئی بات اپنے علم کے دائرے میں نہیں لاسکتے، سوائے اس بات کے جسے وہ خود چاہے، اس کی کرسی نے سارے آسمانوں اور زمین کو گھیرا ہوا ہے، اور ان دونوں کی نگہبانی سے اسے ذرا بھی بوجھ نہیں ہوتا، اور وہ بڑا عالی مقام، صاحب عظمت ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اللہ جس کے علاوہ کوئی خدا نہیں ہے زندہ بھی ہے اوراسی سے کِل کائنات قائم ہے اسے نہ نیند آتی ہے نہ اُونگھ آسمانوں اور زمین میں جو کچھ بھی ہے سب اسی کا ہے. کون ہے جو اس کی بارگاہ میں اس کی اجازت کے بغیر سفارش کرسکے. وہ جو کچھ ان کے سامنے ہے اور جو پبُ پشت ہے سب کوجانتا ہے اور یہ اس کے علم کے ایک حّصہ کا بھی احاطہ نہیں کرسکتے مگر وہ جس قدر چاہے. اس کی کرس علم و اقتدار زمین و آسمان سے وسیع تر ہے اور اسے ا ن کے تحفظ میں کوئی تکلیف بھی نہیں ہوتی وہ عالی مرتبہ بھی ہے اور صاحبِ عظمت بھی
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

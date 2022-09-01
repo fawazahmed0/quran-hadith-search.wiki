@@ -3182,6 +3182,12 @@ Kaha aey meri qom! Dekho to agar mein apney rab ki taraf say roshan daleel liye 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+شعیب نے کہا : اے میری قوم کے لوگو ! ذرا مجھے یہ بتاؤ کہ اگر میں اپنے پروردگار کی طرف سے ایک روشن دلیل پر قائم ہوں، اور اس نے خاص اپنے پاس سے مجھے اچھا رزق عطا فرمایا ہے، (تو پھر میں تمہارے غلط طریقے پر کیوں چلوں ؟) اور میرا ایسا کوئی ارادہ نہیں ہے کہ میں جس بات سے تمہیں منع کر رہا ہوں، تمہارے پیچھے جاکر وہی کام خود کرنے لگوں۔ میرا مقصد اپنی استطاعت کی حد تک اصلاح کے سوا کچھ نہیں ہے، اور مجھے جو کچھ توفیق ہوتی ہے صرف اللہ کی مدد سے ہوتی ہے، اسی پر میں نے بھروسہ کر رکھا ہے اور اسی کی طرف میں (ہر معاملے میں) رجوع کرتا ہوں۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 شعیب نے کہا کہ اے قوم والو تمہارا کیا خیال ہے کہ اگر میں خدا کی طرف سے روشن دلیل رکھتا ہوں اور اس نے مجھے بہترین رزق عطا کردیا ہے اور میں یہ بھی نہیں چاہتا ہوں کہ جس چیز سے تم کو روکتا ہوں خود اسی کی خلاف ورزی کروں میں تو صرف اصلاح چاہتا ہوں جہاں تک میرے امکان میں ہو -میری توفیق صرف اللہ سے وابستہ ہے اسی پر میرا اعتماد ہے اور اسی کی طرف میں توجہ کررہا ہوں
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

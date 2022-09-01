@@ -3182,6 +3182,12 @@ Aur aisay logon say bilkul kinara kash rahen jinhon ney apney deen ko khel tamas
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور چھوڑ دو ان لوگوں کو جنہوں نے اپنے دین کو کھیل تماشا بنا رکھا ہے اور جن کو دنیوی زندگی نے دھوکے میں ڈال دیا ہے، اور اس (قرآن) کے ذریعے (لوگوں کو) نصیحت کرتے رہو، تاکہ ایسا نہ ہو کہ کوئی شخص اپنے اعمال کے سبب اس طرح گرفتار ہوجائے کہ اللہ (کے عذاب) سے بچانے کے لیے اللہ کو چھوڑ کر نہ کوئی اس کا یارومددگار بن سکے نہ سفارشی، اور اگر وہ (اپنی رہائی کے لیے) ہر طرح کا فدیہ بھی پیش کرنا چاہے تو اس سے وہ قبول نہ کیا جائے۔ (چنانچہ) یہی (دین کو کھیل تماشا بنانے والے) وہ لوگ ہیں جو اپنے کیے کی بدولت گرفتار ہوگئے ہیں۔ چونکہ انہوں نے کفر اپنا رکھا تھا، اس لیے ان کے لیے کھولتے ہوئے پانی کا مشروب اور ایک دکھ دینے والا عذاب (تیار) ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور ان لوگوں کو چھوڑ دو جنہوں نے اپنے دین کو کھیل تماشہ بنا رکھا ہے اور انہیں زندگانی دنیا نے دھوکہ میں مبتلا کردیا ہے اور ان کو یاد دہانی کراتے رہو کہ مبادا کوئی شخص اپنے کئے کی بنا پر ایسے عذاب میں مبتلا ہوجائے کہ اللہ کے علاوہ کوئی سفارش کرنے والا اور مدد کرنے والا نہ ہو اور سارے معاوضے اکٹھا بھی کردے تو اسے قبول نہ کیا جائے یہی وہ لوگ ہیں جنہیں ان کے کرتوت کی بنا پر بلاؤں میں مبتلا کیا گیا ہے کہ اب ان کے لئے گرم پانی کا مشروب ہے اور ان کے کفر کی بنا پر دردناک عذاب ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

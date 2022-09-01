@@ -3182,6 +3182,12 @@ Misil unn logon kay jo tum say pehlay thay tum mein say woh ziyada qooat walay t
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+(منافقو) تم انہی لوگوں کی طرح ہو جو تم سے پہلے ہوگزرے ہیں۔ وہ طاقت میں تم سے مضبوط تر اور مال اور اولاد میں تم سے کہیں زیادہ تھے۔ چنانچہ انہوں نے اپنے حصے کے مزے اڑا لیے، پھر تم نے اسی طرح اپنے حصے کے مزے اڑائے، جیسے تم سے پہلے لوگوں نے اپنے حصے کے مزے اڑائے تھے، اور تم بھی ویسی ہی بےہودہ باتوں میں پڑے جیسے وہ پڑے تھے۔ یہ وہ لوگ تھے جن کے اعمال دنیا اور آخرت میں غارت ہوگئے، اور یہی وہ لوگ تھے جنہوں نے خسارے کا سودا کیا۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 تمہاری مثال تم سے پہلے والوں کی ہے جو تم سے زیادہ طاقتور تھے اور تم سے زیادہ مالدار اور صاحب هاولاد بھی تھے -انہوں نے اپنے حصّہ سے خوب فائدہ اٹھایا اور تم نے بھی اسی طرح اپنے نصیب سے فائدہ اٹھایا جس طرح تم سے پہلے والوں نے اٹھایا تھا اور اسی طرح لغویات میں داخل ہوئے جس طرح وہ لوگ داخل ہوئے تھے حالانکہ وہی وہ لوگ ہیں جن کے اعمال دنیا اور آخرت میں برباد ہوگئے اور وہی وہ لوگ ہیں جو حقیقتا خسارہ والے ہیں
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

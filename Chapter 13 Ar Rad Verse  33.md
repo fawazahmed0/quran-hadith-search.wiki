@@ -3182,6 +3182,12 @@ Aaya woh Allah jo nigehbani kerney wala hai her shaks ki uss kay kiye huye aemaa
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+بھلا بتاؤ کہ ایک طرف وہ ذات ہے جو ہر ہر شخص کے ہر ہر کام کی نگرانی کر رہی ہے، اور دوسری طرف ان لوگوں نے اللہ کے ساتھ شریک مانے ہوئے ہیں ؟ کہو کہ : ذرا ان (خدا کے شریکوں) کے نام تو بتاؤ (اگر کوئی نام لو گے) تو کیا اللہ کو کسی ایسے وجود کی خبر دو گے جس کا دنیا بھر میں اللہ کو بھی پتہ نہیں ہے ؟ یا خالی زبان سے ایسے نام لے لو گے جن کے پیچھے کوئی حقیقت نہیں ؟ حقیقت تو یہ ہے کہ ان کافروں کو اپنی مکارانہ باتیں بڑی خوبصورت لگتی ہیں اور (اس طرح) ان کی ہدایت کے راستے میں رکاوٹ پیدا ہوگئی ہے۔ اور جسے اللہ گمراہی میں پڑا رہنے دے، اسے کوئی راہ پر لانے والا میسر نہیں آسکتا۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 کیا وہ ذات جو ہر نفس کے اعمال کی نگراں ہے اور انہوں نے اس کے لئے شریک فرض کرلئے ہیں تو کہئے کہ ذرا شرکائ کے نام تو بتاؤ تم خدا کو ان شرکائ کی خبر دے رہے ہو جن کی ساری زمین میں اسے بھی خبر نہیں ہے یا فقط یہ ظاہری الفاظ ہیں اور سچ تو یہ ہے کہ کافروں کے لئے ان کا مکر آراستہ ہوگیا ہے اور انہیں راہ حق سے روک دیا گیا ہے اور جسے خدا ہدایت نہ دے اس کا کوئی ہدایت کرنے والا نہیں ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

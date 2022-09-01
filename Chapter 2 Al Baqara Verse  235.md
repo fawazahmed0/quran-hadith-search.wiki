@@ -3182,6 +3182,12 @@ Tum per iss mein koi gunah nahi kay tum isharatan kanayatan inn aurton say nikka
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور (عدت کے دوران) اگر تم ان عورتوں کو اشارے کنائے میں نکاح کا پیغام دو یا (ان سے نکاح کا ارادہ) دل میں چھپائے رکھو تو تم پر کوئی گناہ نہیں ہے، اللہ جانتا ہے کہ تم ان (سے نکاح) کا خیال تو دل میں لاؤ گے، لیکن ان سے نکاح کا دو طرفہ وعدہ مت کرنا، الا یہ کہ مناسب طریقے سے کوئی بات کہہ دو اور نکاح کا عقد پکا کرنے کا اس وقت تک ارادہ بھی مت کرنا جب تک عدت کی مقررہ مدت اپنی میعاد کو نہ پہنچ جائے، اور یاد رکھو کہ جو کچھ تمہارے دلوں میں ہے اللہ اسے خوب جانتا ہے، لہذا اس سے ڈرتے رہو، اور یاد کھو کہ اللہ بہت بخشنے والا بڑا بردبار ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 تمہارے لئے نکاح کے پیغام کی پیشکش یا دل ہی دل میں پوشیدہ ارادہ میں کوئی حرج نہیں ہے. خدا کو معلوم ہے کہ تم بعد میں ان سے تذکرہ کرو گے لیکن فی الحال خفیہ وعدہ بھی نہ لو صرف کوئی نیک بات کہہ دو تو کوئی حرج نہیں ہے اور جب تک مقررہ مدّت پوری نہ ہوجائے عقد نکاح کا ارادہ نہ کرنا یہ یاد رکھو کہ خدا تمہارے دل کی باتیں خوب جانتا ہے لہذا اس سے ڈرتے رہو اور یہ جان لو کہ وہ غفور بھی ہے اور حلیم واِردبار بھی
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

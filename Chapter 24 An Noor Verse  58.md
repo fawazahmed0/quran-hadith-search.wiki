@@ -3182,6 +3182,12 @@ eman walo! Tum say tumhari milkiyat kay ghulamon ko aur unhen bhi jo tum mein sa
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو ! جو غلام لونڈیاں تمہاری ملکیت میں ہیں، اور تم میں سے جو بچے ابھی بلوغ تک نہیں پہنچے ان کو چاہیے کہ وہ تین اوقات میں (تمہارے پاس آنے کے لیے) تم سے اجازت لیا کریں۔ نماز فجر سے پہلے، اور جب تم دوپہر کے وقت اپنے کپڑے اتار کر رکھا کرتے ہو، اور نماز عشاء کے بعد یہ تین وقت تمہارے پردے کے اوقات ہیں۔ ان اوقات کے علاوہ نہ تم پر کوئی تنگی ہے، نہ ان پر۔ ان کا بھی تمہارے پاس آنا جانا لگا رہتا ہے، تمہارا بھی ایک دوسرے کے پاس۔ اللہ اسی طرح آیتوں کو تمہارے سامنے کھول کھول کر بیان کرتا ہے، اور اللہ علم کا بھی مالک ہے، حکمت کا بھی مالک۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ایمان والو تمہارے غلام و کنیز اور وہ بچے ّجو ابھی سن بلوغ کو نہیں پہنچے ہیں ان سب کو چاہئے کہ تمہارے پاس داخل ہونے کے لئے تین اوقات میں اجازت لیں نماز صبح سے پہلے اور دوپہر کے وقت جب تم کپڑے اتار کر آرام کرتے ہو اور نماز عشائ کے بعد یہ تین اوقات پردے کے ہیں اس کے بعد تمہارے لئے یا ان کے لئے کوئی حرج نہیں ہے کہ ایک دوسرے کے پاس چکر لگاتے رہیں کہ اللہ اسی طرح اپنی آیتوں کو واضح کرکے بیان کرتا ہے اور بیشک اللہ ہر شے کا جاننے والا اور صاحبِ حکمت ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

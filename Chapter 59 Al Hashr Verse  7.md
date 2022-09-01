@@ -3182,6 +3182,12 @@ Bastiyon walon ka jo (maal) Allah Taalaa tumharay laray bhiray baghair apney ras
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اللہ اپنے رسول کو (دوسری) بستیوں سے جو مال بھی فیئ کے طور پر دلوا دے، تو وہ اللہ کا حق ہے اور اس کے رسول کا، اور قرابت داروں کا، اور یتیموں، مسکینوں اور مسافروں کا، تاکہ وہ مال صرف انہی کے درمیان گردش کرتا نہ رہ جائے جو تم میں دولت مند لوگ ہیں۔ اور رسول تمہیں جو کچھ دیں، وہ لے لو، اور جس چیز سے منع کریں اس سے رک جاؤ، اور اللہ سے ڈرتے رہو۔ بیشک اللہ سخت سزا دینے و الا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 تو کچھ بھی اللہ نے اہل قریہ کی طرف سے اپنے رسول کو دلوایا ہے وہ سب اللہ ,رسول اور رسول کے قرابتدار, ایتام, مساکین اور مسافران غربت زدہ کے لئے ہے تاکہ سارا مال صرف مالداروں کے درمیان گھوم پھر کر نہ رہ جائے اور جو کچھ بھی رسول تمہیں دیدے اسے لے لو اور جس چیز سے منع کردے اس سے رک جاؤ اور اللہ سے ڈرو کہ اللہ سخت عذاب کرنے والا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

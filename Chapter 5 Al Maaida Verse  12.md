@@ -3182,6 +3182,12 @@ Aur Allah Taalaa ney bani israeel say ehad-o-paymaan liya aur unhi mein say baar
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور یقینا اللہ نے بنی اسرائیل سے عہد لیا تھا، اور ہم نے ان میں سے بارہ نگران مقرر کیے تھے اور اللہ نے کہا تھا کہ میں تمہارے ساتھ ہوں، اگر تم نے نماز قائم کی، زکوٰۃ ادا کی، میرے پیغمبروں پر ایمان لائے، عزت سے ان کا ساتھ دیا اور اللہ کو اچھا قرض دیا تو یقین جانو کہ میں تمہاری برائیوں کا کفارہ کردوں گا، اور تمہیں ان باغات میں داخل کروں گا جن کے نیچے نہریں بہتی ہوں گی، پھر اس کے بعد بھی تم میں سے جو شخص کفر اختیار کرے گا تو درحقیقت وہ سیدھی راہ سے بھٹک جائے گا
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور بے شک اللہ نے بنی اسرائیل سے عہد لیا اور ہم نے ان میں سے بارہ نقیب بھیجے اور خدا نے یہ بھی کہہ دیاکہ ہم تمہارے ساتھ ہیں اگر تم نے نماز قائم کی اور زکوِٰ ادا کی اور ہمارے رسولوں پر ایمان لے آئے اور ان کی مدد کی اور خدا کی راہ میں قرض حسنہ دیاتو ہم یقینا تمہاری برائیوں سے درگزر کریں گے اور تمہیں ان باغات میں داخل کریں گے جن کے نیچے نہریں جاری ہوں گی -پھر جو اس کے بعد کفر کرے گا تو وہ بہت اِرے راستہ کی طرف بہک گیا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

@@ -3182,6 +3182,12 @@ Pus jab yen aurten apni iddat poori kerney kay qarib phonch jayen to unhen ya to
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+پھر جب وہ عورتیں اپنی (عدت کی) میعاد کو پہنچنے لگیں تو تم یا تو انہیں بھلے طریقے پر (اپنے نکاح میں) روک رکھو، یا پھر بھلے طریقے سے ان کو الگ کردو، اور اپنے میں سے دو ایسے آدمیوں کو گواہ بنا لو جو عدل والے ہوں۔ اور اللہ کی خاطر سیدھی سیدھی گواہی دو ، لوگو ! یہ وہ بات ہے جس کی نصیحت اس شخص کو کی جارہی ہے جو اللہ پر اور یوم آخرت پر ایمان رکھتا ہو، اور جو کوئی اللہ سے ڈرے گا اللہ اس کے لیے مشکل سے نکلنے کا کوئی راستہ پیدا کردے گا۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 پھر جب وہ اپنی مدت کو پورا کرلیں تو انہیں نیکی کے ساتھ روک لو یا نیکی ہی کے ساتھ رخصت کردو اور طلاق کے لئے اپنے میں سے دو عادل افراد کو گواہ بناؤ اور گواہی کو صرف خدا کے لئے قائم کرو نصیحت ان لوگوں کو کی جارہی ہے جو خدا اور روز هآخرت پر ایمان رکھتے ہیں اور جو بھی اللہ سے ڈرتا ہے اللہ اس کے لئے نجات کی راہ پیدا کردیتا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

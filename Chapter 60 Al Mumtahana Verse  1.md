@@ -3182,6 +3182,12 @@ Aey woh logo jo eman laye ho! Meray aur (khud) apney dushmanon ko apna dost na b
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو ! اگر تم میرے راستے میں جہاد کرنے کی خاطر اور میری خوشنودی حاصل کرنے کے لیے (گھروں سے) نکلے ہو تو میرے دشمنوں اور اپنے دشمنوں کو ایسا دوست مت بناؤ کہ ان کو محبت کے پیغام بھیجنے لگو، حالانکہ تمہارے پاس جو حق آیا ہے، انہوں نے اس کو اتنا جھٹلایا ہے کہ وہ رسول کو بھی اور تمہیں بھی صرف اس وجہ سے (مکے سے) باہر نکالتے رہے ہیں کہ تم اپنے پروردگار اللہ پر ایمان لائے ہو۔ تم ان سے خفیہ طور پر دوستی کی بات کرتے ہو، حالانکہ جو کچھ تم خفیہ طور پر کرتے ہو، اور جو کچھ علانیہ کرتے ہو، میں اس سب کو پوری طرح جانتا ہے۔ اور تم میں سے کوئی بھی ایسا کرے، وہ راہ راست سے بھٹک گیا۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ایمان والو خبردار میرے اور اپنے دشمنوں کو دوست مت بنانا کہ تم ان کی طرف دوستی کی پیش کش کرو جب کہ انہوں نے اس حق کا انکار کردیا ہے جو تمہارے پاس آچکا ہے اور وہ رسول کو اور تم کو صرف اس بات پر نکال رہے ہیں کہ تم اپنے پروردگار (اللرُ) پر ایمان رکھتے ہو .... اگر تم واقعا ہماری راہ میں جہاد اور ہماری مرضی کی تلاش میں گھر سے نکلے ہو تو ان سے خفیہ دوستی کس طرح کررہے ہو جب کہ میں تمہارے ظاہر و باطن سب کو جانتا ہوں اور جو بھی تم میں سے ایسا اقدام کرے گا وہ یقینا سیدھے راستہ سے بہک گیا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

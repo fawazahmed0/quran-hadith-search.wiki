@@ -3182,6 +3182,12 @@ kertay' darasal aasmanon our zamin ke meeress ka malik (tanha) Allah hi hai tum 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور تمہارے لیے کونسی وجہ ہے کہ تم اللہ کے راستے میں خرچ نہ کرو، حالانکہ آسمانوں اور زمین کی ساری میراث اللہ ہی کے لیے ہے۔ تم میں سے جنہوں نے (مکہ کی) فتح سے پہلے خرچ کیا، اور لڑائی لڑی، وہ (بعد والوں کے) برابر نہیں ہیں۔ وہ درجے میں ان لوگوں سے بڑھے ہوئے ہیں جنہوں نے (فتح مکہ کے) بعد خرچ کیا، اور لڑائی لڑی۔ یوں اللہ نے بھلائی کا وعدہ ان سب سے کر رکھا ہے، اور تم جو کچھ کرتے ہو اللہ اس سے پوری طرح باخبر ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور تمہیں کیا ہوگیا ہے کہ تم راہ هخدا میں خرچ نہیں کرتے ہو جب کہ آسمان و زمین کی وراثت اسی کے لئے ہے اور تم میں سے فتح سے پہلے انفاق کرنے والا اور جہاد کرنے والا اس کے جیسا نہیں ہوسکتا ہے جو فتح کے بعد انفاق اور جہاد کرے - پہلے جہاد کرنے والے کا درجہ بہت بلند ہے اگرچہ خدا نے سب سے نیکی کا وعدہ کیا ہے اور وہ تمہارے جملہ اعمال سے باخبر ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

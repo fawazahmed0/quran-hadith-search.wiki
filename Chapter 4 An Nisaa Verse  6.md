@@ -3182,6 +3182,12 @@ Aur yateemon ko unn kay baligh ho janey tak sidhartay aur aazmatay raho phir aga
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور یتیموں کو جانچتے رہو، یہاں تک کہ جب وہ نکاح کے لائق عمر کو پہنچ جائیں، تو اگر تم یہ محسوس کرو کہ ان میں سمجھ داری آچکی ہے تو ان کے مال انہی کے حوالے کردو۔ اور یہ مال فضول خرچی کر کے اور یہ سوچ کر جلدی جلدی نہ کھا بیٹھو کہ وہ کہیں بڑے نہ ہوجائیں۔ اور (یتیموں کے سرپرستوں میں سے) جو خود مال دار ہو وہ تو اپنے آپ کو (یتیم کا مال کھانے سے) بالکل پاک رکھے، ہاں اگر وہ خود محتاج ہو تو معروف طریق کار کو ملحوظ رکھتے ہوئے کھالے۔ پھر جب تم ان کے مال انہیں دو تو ان پر گواہ بنا لو، اور اللہ حساب لینے کے لیے کافی ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور یتیموں کا امتحان لو اور جب وہ نکاح کے قابل ہوجائیں تو اگر ان میں رشید ہونے کا احساس کروتو ان کے اموال ان کے حوالے کردو اور زیادتی کے ساتھ یا اس خوف سے کہ کہیں وہ بڑے نہ ہوجائیں جلدی جلدی نہ کھاجاؤ ... اور تم میں جو غنی ہے وہ ان کے مال سے پرہیز کرے اور جو فقیر ہے وہ بھی صرف بقدر مناسب کھائے- پھر جب ان کے اموال ان کے حوالے کرو تو گواہ بنالو اور خدا تو حساب کے لئے خود ہی کافی ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

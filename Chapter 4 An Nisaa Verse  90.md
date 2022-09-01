@@ -3182,6 +3182,12 @@ Siwaye unn kay jo uss qom say talluq rakhtay hon jin say tumhara mohaeeda ho chu
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ہاں وہ لوگ اس حکم سے مستثنی ہیں جو کسی ایسی قوم سے جا ملیں جن کے اور تمہارے درمیان کوئی (صلح کا) معاہدہ ہے، یا وہ لوگ جو تمہارے پاس اس طرح آئیں کہ ان کے دل تمہارے خلاف جنگ کرنے سے بھی بیزار ہوں، اور اپنی قوم کے خلاف جنگ کرنے سے بھی اور اگر اللہ چاہتا تو انہیں تم پر مسلط کردیتا تو وہ تم سے ضرور جنگ کرتے۔ چنانچہ اگر وہ تم سے کنارہ کشی کرتے ہوئے تم سے جنگ نہ کریں، اور تم کو امن کی پیشکش کردیں تو اللہ نے تم کو ان کے خلاف کسی کاروائی کا کوئی حق نہیں دیا۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 علاوہ ان کے جو کسی ایسی قوم سے مل جائیں جن کے اور تمہارے درمیان معاہدہ ہو یا وہ تمہارے پاس دل تنگ ہوکر آجائیں کہ نہ تم سے جنگ کریں گے اور نہ اپنی قوم سے- اور اگر خدا چاہتا تو ان کو تمہارے اوپر مسلّط کردیتا اور وہ تم سے بھی جنگ کرتے لہذا اگر تم سے الگ رہیں اور جنگ نہ کریں اور صلح کا پیغام دیں تو خدا نے تمہارے لئے ان کے اوپر کوئی راہ نہیں قرار دی ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

@@ -3182,6 +3182,12 @@ Aur uss shaks say ziyada kaun zalim hoga jo Allah Taalaa per jhoot tohmar lagaye
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور اس شخص سے بڑا ظالم کون ہوگا جو اللہ پر جھوٹ باندھے، یا یہ کہے کہ مجھ پر وحی نازل کی گئی ہے، حالانکہ اس پر کوئی وحی نازل نہ کی گئی ہو، اور اسی طرح وہ جو یہ کہے کہ میں بھی ویسا ہی کلام نازل کردوں گا جیسا اللہ نے نازل کیا ہے ؟ اور اگر تم وہ وقت دیکھو (تو بڑا ہولناک منظر نظر آئے) جب ظالم لوگ موت کی سختیوں میں گرفتار ہوں گے، اور فرشتے اپنے ہاتھ پھیلائے ہوئے (کہہ رہے ہوں گے کہ) اپنی جانیں نکالو، آج تمہیں ذلت کا عذاب دیا جائے گا، اس لیے کہ تم جھوٹی باتیں اللہ کے ذمے لگاتے تھے، اور اس لئے کہ تم اس کی نشانیوں کے خلاف تکبرکا رویہ اختیار کرتے تھے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اس سے بڑا ظالم کون ہوگا جو خدا پر جھوٹا الزام لگائے یا اس کے نازل کئے بغیر یہ کہہ دے کہ مجھ پر وحی نازل ہوئی ہے اور جو یہ کہہ دے کہ میں بھی خدا کی طرح باتیں نازل کرسکتا ہوں اور اگر آپ دیکھتے کہ ظالم موت کی سختیوں میں ہیں اور ملائکہ اپنے ہاتھ بڑھائے ہوئے آواز دے رہے ہیں کہ اب اپنی جان نکال دو کہ آج تمہیں تمہارے جھوٹے بیانات اور الزامات پر رسوائی کا عذاب دیا جائے گا کہ تم آیات خدا سے انکار اور استکبار کررہے تھے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

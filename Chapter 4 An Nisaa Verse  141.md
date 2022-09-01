@@ -3182,6 +3182,12 @@ Yeh log tumharay anjam kaar ka intizar kertay rehtay hain phir agar tumhen Allah
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+(اے مسلمانو) یہ وہ لوگ ہیں جو تمہارے (انجام کے) انتظار میں بیٹھے رہتے ہیں۔ چنانچہ اگر تمہیں اللہ کی طرف سے فتح ملے تو (تم سے) کہتے ہیں کہ : کیا ہم تمہارے ساتھ نہ تھے ؟ اور اگر کافروں کو (فتح) نصیب ہو تو (ان سے) کہتے ہیں کہ : کیا ہم نے تم پر قابو نہیں پالیا تھا ؟ اور کیا (اس کے باوجود) ہم نے تمہیں مسلمانوں سے نہیں بچایا ؟ بس اب تو تو اللہ ہی قیامت کے دن تمہارے اور ان کے درمیان فیصلہ کرے گا، اور اللہ کافروں کے لیے مسلمانوں پر غالب آنے کا ہرگز کوئی راستہ نہیں رکھے گا۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 یہ منافقین تمہارے حالات کا انتظار کرتے رہتے ہیں کہ تمہیں خدا کی طرف سے فتح نصیب ہو تو کہیں گے کیا ہم تمہارے ساتھ نہیں تھے اور اگر کفاّر کو کوئی حصّہ مل جائے گا تو ان سے کہیں گے کہ کیا ہم تم پر غالب نہیں آگئے تھے اور تمہیں مومنین سے بچا نہیں لیا تھا تو اب خدا ہی قیامت کے دن تمہارے درمیان فیصلہ کرے گا اور خدا کفاّر کے لئے صاحبان هایمان کے خلاف کوئی راہ نہیں دے سکتا
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

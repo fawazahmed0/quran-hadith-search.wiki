@@ -3182,6 +3182,12 @@ Phir unn ki ehad shikni ki waja say hum ney unn per apni laanat nazil farma di a
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+پھر یہ ان کی عہد شکنی ہی تو تھی جس کی وجہ سے ہم نے ان کو اپنی رحمت سے دور کیا، اور ان کے دلوں کو سخت بنادیا۔ وہ باتوں کو اپنے موقع محل سے ہٹا دیتے ہیں۔ اور جس بات کی ان کو نصیحت کی گئی تھی اس کا ایک بڑا حصہ بھلا چکے ہیں اور ان میں سے کچھ لوگوں کو چھوڑ کر تمہیں آئے دن ان کی کسی نہ کسی خیانت کا پتہ چلتا رہتا ہے۔ لہذا (فی الحال) انہیں معاف کردو اور درگزر سے کام لو بیشک اللہ احسان کرنے والوں کو پسند کرتا ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 پھر ان کی عہد شکنی کی بنا پر ہم نے ان پر لعنت کی اور ان کے دلوں کو سخت بنا دیا وہ ہمارے کلمات کو ان کی جگہ سے ہٹا دیتے ہیں اور انہوں نے ہماری یاددہانی کا اکثر حصّہ فراموش کردیا ہے اور تم ان کی خیانتوں پر برابر مطلع ہوتے رہوگے علاوہ چند افراد کے لہذا ان سے درگزر کرو اور ان کی طرف سے کنارہ کشی کرو کہ اللہ احسان کرنے والوں کو دوست رکھتا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

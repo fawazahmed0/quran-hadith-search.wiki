@@ -3182,6 +3182,12 @@ Aey eman walo! Jab tum Allah ki raah mein jaa rahey ho to tehqeeq ker liya kero 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ٍاے ایمان والو ! جب تم اللہ کے راستے میں سفر کرو تو تحقیق سے کام لیا کرو، اور جو شخص تم کو سلام کرے تو دنیوی زندگی کا سامان حاصل کرنے کی خواہش میں اس کو یہ نہ کہو کہ : تم مومن نہیں ہو۔ کیونکہ اللہ کے پاس مال غنیمت کے بڑے ذخیرے ہیں۔ تم بھی تو پہلے ایسے ہی تھے۔ پھر اللہ نے تم پر فضل کیا۔ لہذا تحقیق سے کام لو، بیشک جو کچھ تم کرتے ہو اللہ اس سب سے پوری طرح باخبر ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ایمان والو جب تم راسِ خدا میں جہاد کے لئے سفر کرو تو پہلے تحقیق کرلو اور خبردار جو اسلام کی پیش کش کرے اس سے یہ نہ کہنا کہ تو مومن نہیں ہے کہ اس طرح تم زندگانی دنیا کا چند روزہ سرمایہ چاہتے ہو اور خدا کے پاس بکثرت فوائد پائے جاتے ہیں- آخر تم بھی تو پہلے ایسے ہی کافر تھے- خدا نے تم پر احسان کیا کہ تمہارے اسلام کو قبول کرلیا(اور دل چیرنے کی شرط نہیں لگائی) تو اب تم بھی اقدام سے پہلے تحقیق کرو کہ خدا تمہارے اعمال سے خوب باخبر ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

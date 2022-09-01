@@ -3182,6 +3182,12 @@ Aur siwaye tumharay deen per chalney walon kay aur kissi ka yaqeen na kero. Aap 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+مگر دل سے ان لوگوں کے سوا کسی کی نہ ماننا جو تمہارے دین کے متبع ہیں۔ آپ ان سے کہہ دیجیے کہ ہدایت تو وہی ہدایت ہے جو اللہ کی دی ہوئی ہو، یہ ساری باتیں تم اس ضد میں کر رہے ہو کہ کسی کو اس جیسی چیز (یعنی نبوت اور آسمانی کتاب) کیوں مل گئی جیسی کبھی تمہیں دی گئی تھی یا یہ (مسلمان) تمہارے رب کے آگے تم پر غالب کیوں آگئے۔ آپ کہہ دیجیے کہ فضیلت تمام تر اللہ کے ہاتھ میں ہے، وہ جس کو چاہتا ہے دے دیتا ہے، اور اللہ بڑی وسعت والا ہے، ہر چیز کا علم رکھتا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور خبردار ان لوگوں کے علاوہ کسی پر اعتبار نہ کرنا جو تمہارے دین کا اتباع کرتے ہیں.... پیغمبر آپ کہہ دیں کہ ہدایت صرف خدا کی ہدایت ہے اور ہرگز یہ نہ ماننا کہ خدا ویسی ہی فضیلت اور نبوت کسی اور کو بھی دے سکتا ہے جیسی تم کو دی ہے یا کوئی تم سے پیش پروردگار بحث بھی کرسکتا ہے پیغمبر آپ کہہ دیجئے کہ فضل و کرم خدا کے ہاتھ میں ہے وہ جسے چاہتا عطا کرتا ہے اور وہ صاحبِ وسعت بھی ہے اور صاحبِ علم بھی
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

@@ -3182,6 +3182,12 @@ Allah noor hai aasmanon ka aur zamin ka uss kay noor ki misal misil aik taaq kay
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اللہ تمام آسمانوں اور زمین کا نور ہے اس کے نور کی مثال کچھ یوں ہے جیسے ایک طاق ہو جس میں چراغ رکھا ہو چراغ ایک شیشے میں ہو، شیشہ ایسا ہو جیسے ایک ستارا، موتی کی طرح چمکتا ہوا، وہ چراغ ایسے برکت والے درخت یعنی زیتون سے روشن کیا جائے جو نہ (صرف) مشرقی ہو نہ (صرف) مغربی ایسا لگتا ہو کہ اس کا تیل خود ہی روشنی دیدے گا۔ چاہے اسے آگ بھی نہ لگے، نور بالائے نور، اللہ اپنے نور تک جسے چاہتا ہے، پہنچا دیتا ہے، اور اللہ لوگوں کے فائدے کے لیے تمثیلیں بیان کرتا ہے، اور اللہ ہر چیز کو خوب جاننے والا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اللرُ آسمانوں اور زمین کا نور ہے .اس کے نور کی مثال اس طاق کی ہے جس میں چراغ ہو اور چراغ شیشہ کی قندیل میں ہو اور قندیل ایک جگمگاتے ستارے کے مانند ہو جو زیتون کے بابرکت درخت سے روشن کیا جائے جو نہ مشرق والا ہو نہ مغرب والا اور قریب ہے کہ اس کا روغن بھڑک اٹھے چاہے اسے آگ مس بھی نہ کرے یہ نور بالائے نور ہے اور اللہ اپنے نور کے لئے جسے چاہتا ہے ہدایت دے دیتا ہے اور اسی طرح مثالیں بیان کرتا ہے اور وہ ہر شے کا جاننے والا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

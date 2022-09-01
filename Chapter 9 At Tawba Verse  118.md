@@ -3182,6 +3182,12 @@ Aur teen shakson kay haal per bhi jin ka moamla multawee chor diya gaya tha. Yah
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور ان تینوں پر بھی (اللہ نے رحمت کی نظر فرمائی ہے) جن کا فیصلہ ملتوی کردیا گیا تھا، یہاں تک کہ جب ان پر یہ زمین اپنی ساری وسعتوں کے باوجود تنگ ہوگئی، ان کی زندگیاں ان پر دو بھر ہوگئیں، اور انہوں نے سمجھ لیا کہ اللہ (کی پکڑ) سے خود اسی کی پناہ میں آئے بغیر کہیں اور پناہ نہیں مل سکتی، تو پھر اللہ نے ان پر رحم فرمایا، تاکہ وہ آئندہ اللہ ہی سے رجوع کیا کریں۔ یقین جانو اللہ بہت معاف کرنے والا، بڑا مہربان ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اوراللہ نے ان تینوں پر بھی رحم کیا جو جہاد سے پیچھے رہ گئے یہاں تک کہ زمین جب اپنی وسعتوں سمیت ان پر تنگ ہوگئی اور ان کے دم پر بن گئی اور انہوں نے یہ سمجھ لیا کہ ا ب اللہ کے علاوہ کوئی پناہ گاہ نہیں ہے تواللہ نے ان کی طرف توجہ فرمائی کہ وہ توبہ کرلیں اس لئے کہ وہ بڑا توبہ قبول کرنے والا اور مہربان ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

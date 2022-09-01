@@ -3182,6 +3182,12 @@ Sood khor log na kharay hongay magar ussi tarah jiss tarah woh khara hota hai ji
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+جو لوگ سود کھاتے ہیں وہ (قیامت میں) اٹھیں گے تو اس شخص کی طرح اٹھیں گے جسے شیطان نے چھوکر پاگل بنادیا ہو، یہ اس لیے ہوگا کہ انہوں نے کہا تھا کہ : بیع بھی تو سود ہی کی طرح ہوتی ہے۔ حالانکہ اللہ نے بیع کو حلال کیا ہے اور سود کو حرام قرار دیا ہے۔ لہذا جس شخص کے پاس اس کے پروردگار کی طرف سے نصیحت آگئی اور وہ (سودی معاملات سے) باز آگیا تو ماضی میں جو کچھ ہوا وہ اسی کا ہے۔ اور اس (کی باطنی کیفیت) کا معاملہ اللہ کے حوالے ہے۔ اور جس شخص نے لوٹ کر پھر وہی کام کیا تو ایسے لوگ دوزخی ہیں، وہ ہمیشہ اسی میں رہیں گے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 جو لوگ سود کھاتے ہیں وہ روزِ قیامت اس شخص کی طرح اُٹھیں گے جسے شیطان نے چھوکر مخبوط الحواس بنا دیا ہو اس لئے کہ انہوں نے یہ کہہ دیا ہے کہ تجارت بھی سود جیسی ہے جب کہ خدا نے تجارت کو حلال قرار دیا ہے اور سودکو حرام . اب جس کے پاس خدا کی طرف سے نصیحت آگئی اور اس نے سود کو ترک کردیاتو گزشتہ کاروبار کا معاملہ خداکے حوالے ہے اور جو اس کے بعد بھی سود لے تو وہ لوگ سب جہّنمی ہیں او ر وہیں ہمیشہ رہنے والے ہیں
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

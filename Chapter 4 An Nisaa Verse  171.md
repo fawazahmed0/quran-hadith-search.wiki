@@ -3182,6 +3182,12 @@ Aey ehal-e-kitab! Apney deen kay baray mein hadd say na guzar jao aur Allah per 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے اہل کتاب اپنے دین میں حد سے نہ بڑھو، اور اللہ کے بارے میں حق کے سوا کوئی بات نہ کہو۔ مسیح عیسیٰ ابن مریم تو محض اللہ کے رسول تھے اور اللہ کا ایک کلمہ تھا جو اس نے مریم تک پہنچایا، اور ایک روح تھی جو اسی کی طرف سے (پیدا ہوئی) تھی۔ لہذا اللہ اور اس کے رسولوں پر ایمان لاؤ اور یہ مت کہو کہ (خدا) تین ہیں۔ اس بات سے باز آجاؤ، کہ اسی میں تمہاری بہتری ہے، اللہ تو ایک ہی معبود ہے وہ اس بات سے بالکل پاک ہے کہ اس کا کوئی بیٹا ہو۔ آسمانوں اور زمین میں جو کچھ ہے اسی کا ہے، اور سب کی دیکھ بھال کے لیے اللہ کافی ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے اہل کتاب اپنے دین میں حد سے تجاوز نہ کرو اور خدا کے بارے میں حق کے علاوہ کچھ نہ کہو ---مسیح عیسٰی علیھ السّلام بن مریم صرف اللہ کے رسول اور اس کا کلمہ ہیں جسے مریم کی طرف القائ کیا گیا ہے اور وہ اس کی طرف سے ایک روح ہیں لہذا خدا اور مرسلین پر ایمان لے آؤ اور خبردار تین کا نام بھی نہ لو -اس سے باز آجاؤ کہ اسی میں بھلائی ہے -اللہ فقط خدائے واحد ہے اور وہ اس بات سے منزہ ہے کہ اس کا کوئی بیٹا ہو ,زمین و آسمان میں جو کچھ بھی ہے سب اسی کا ہے اور وہ کفالت و وکالت کے لئے کافی ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

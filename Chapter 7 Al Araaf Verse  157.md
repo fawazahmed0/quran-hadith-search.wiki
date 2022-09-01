@@ -3182,6 +3182,12 @@ Jo log aisay rasool nabi ummi ka ittabaa kertay hain jin ko woh log apney pass t
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+جو اس رسول یعنی نبی امی کے پیچھے چلیں جس کا ذکر وہ اپنے پاس تورات اور انجیل میں لکھا ہوا پائیں گے جو انہیں اچھی باتوں کا حکم دے گا، برائیوں سے روکے گا، اور ان کے لیے پاکیزہ چیزوں کو حلال اور گندی چیزوں کو حرام قرار دے گا، اور ان پر سے وہ بوجھ اور گلے کے وہ طوق اتار دے گا جو ان پر لدے ہوئے تھے۔ چنانچہ جو لوگ اس (نبی) پر ایمان لائیں گے اس کی تعظیم کریں گے اس کی مدد کریں گے، اور اس کے ساتھ جو نور اتارا گیا ہے اس کے پیچھے چلیں گے تو وہی لوگ فلاح پانے والے ہوں گے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 جو لوگ کہ رسولِ نبی امّی کا اتباع کرتے ہیں جس کا ذکر اپنے پاس توریت اور انجیل میں لکھا ہوا پاتے ہیں کہ وہ نیکیوں کا حکم دیتا ہے اور برائیوں سے روکتا ہے اور پاکیزہ چیزوں کو حلال قرار دیتاہے اور خبیث چیزوں کو حرام قرار دیتا ہے اور ان پر سے احکام کے سنگین بوجھ اور قیدوبند کو اٹھا دیتا ہے پس جو لوگ اس پر ایمان لائے اس کا احترام کیا اس کی امداد کی اور اس نور کا اتباع کیا جو اس کے ساتھ نازل ہوا ہے وہی درحقیقت فلاح یافتہ اور کامیاب ہیں
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

@@ -3182,6 +3182,12 @@ Kiya tu ney unn logon ko nahi dekha? Jinhen kaana phoosi say rok diya gaya tha w
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+کیا تم نے ان لوگوں کو نہیں دیکھا جنہیں سرگوشی کرنے سے منع کردیا گیا تھا، پھر بھی وہ وہی کام کرتے ہیں جس سے انہیں منع کیا گیا تھا ؟ اور وہ ایک دوسرے کے ساتھ ایسی سرگوشیاں کرتے ہیں جو گناہ، زیادتی اور رسول کی نافرمانی پر مشتمل ہوتی ہیں۔ اور (اے پیغمبر) جب وہ تمہارے پاس آتے ہیں تو تمہیں ایسے طریقے سے سلام کرتے ہیں جس سے اللہ نے تمہیں سلام نہیں کیا، اور اپنے دلوں میں کہتے ہیں کہ : ہم جو کچھ کہہ رہے ہیں اس پر اللہ ہمیں سزا کیوں نہیں دے دیتا ؟ جہنم ہی ان (کی خبر لینے) کے لیے کافی ہے، وہ اسی میں جا پہنچیں گے، اور وہ پہنچنے کی بہت بری جگہ ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 کیا تم نے ان لوگوں کو نہیں دیکھا جنہیں راز کی باتوں سے منع کیا گیا لیکن وہ پھر بھی ایسی باتیں کرتے ہیں اور گناہ اور ظلم اور رسول کی نافرمانی کے ساتھ راز کی باتیں کرتے ہیں اور جب تمہارے پاس آتے ہیں تو اس طرح مخاطب کرتے ہیں جس طرح خدا نے انہیں نہیں سکھایا ہے اور اپنے دل ہی دل میں کہتے ہیں کہ ہم غلطی پر ہیں تو خدا ہماری باتوں پر عذاب کیوں نہیں نازل کرتا - حالانکہ ان کے لئے جہنّم ہی کافی ہے جس میں انہیں جلنا ہے اور وہ بدترین انجام ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

@@ -3182,6 +3182,12 @@ Yehi woh log hain jinhon ney kufur kiya aur tumko masjid-e-haram say roka aur qu
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+یہی لوگ تو ہیں جنہوں نے کفر اختیار کیا، اور تمہیں مسجد حرام سے روکا، اور قربانی کے جانوروں کو جو ٹھہرے ہوئے کھڑے تھے، اپنی جگہ پہنچنے سے روک دیا، اور اگر کچھ مسلمان مرد اور مسلمان عورتیں (مکہ میں) نہ ہوتیں جن کے بارے میں تمہیں خبر بھی نہ ہوتی کہ تم انہیں پیس ڈالو گے، اور اس کی وجہ سے بیخبر ی میں تم کو نقصان پہنچ جاتا (تو ہم ان کافروں سے تمہاری صلح کے بجائے جنگ کروا دیتے، لیکن ہم نے جنگ کو اس لیے روکا) تاکہ اللہ جس کو چاہے، اپنی رحمت میں داخل کردے۔ (البتہ) اگر وہ مسلمان وہاں سے ہٹ جاتے تو ہم ان (اہل مکہ) میں سے جو کافر تھے، انہیں دردناک سزا دیتے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 یہی وہ لوگ ہیں جنہوں نے کفر اختیار کیا اور تم کو مسجد الحرام میں داخل ہونے سے روک دیا اور قربانی کے جانوروں کو روک دیا کہ وہ اپنی منزل پر پہنچنے سے رکے رہے اور اگر صاحبِ ایمان مرد اور باایمان عورتیں نہ ہوتیں جن کو تم نہیں جانتے تھے اور نادانستگی میں انہیں بھی پامال کر ڈالنے کا خطرہ تھا اور اس طرح تمہیں لاعلمی کی وجہ سے نقصان پہنچ جاتا تو تمہیں روکا بھی نہ جاتا - روکا اس لئے تاکہ خدا جسے چاہے اسے اپنی رحمت میں داخل کرلے کہ یہ لوگ الگ ہوجاتے تو ہم کفّار کو دردناک عذاب میں مبتلا کردیتے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

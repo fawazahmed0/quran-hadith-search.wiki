@@ -3182,6 +3182,12 @@ Aey eman walo! Tum mein say jo shaks apney deen say phir jaye to Allah Taalaa bo
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو ! اگر تم میں سے کوئی اپنے دین سے پھرجائے گا تو اللہ ایسے لوگ پیدا کردے گا جن سے وہ محبت کرتا ہوگا، اور وہ اس سے محبت کرتے ہوں گے جو مومنوں کے لیے نرم اور کافروں کے لیے سخت ہوں گے۔ اللہ کے راستے میں جہاد کریں گے، اور کسی ملامت کرنے والے کی ملامت سے نہیں ڈریں گے، یہ اللہ کا فضل ہے جو وہ جس کو چاہتا ہے عطا فرماتا ہے، اور اللہ بڑی وسعت والا، بڑے علم والا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ایمان والو تم میں سے جو بھی اپنے دین سے پلٹ جائے گا ...تو عنقریب خدا ایک قوم کو لے آئے گا جو اس کی محبوب اور اس سے محبت کرنے والی مومنین کے سامنے خاکسار اور کفار کے سامنے صاحبِ عزت, راسِ خدا میں جہاد کرنے والی اور کسی ملامت کرنے والے کی ملامت کی پرواہ نہ کرنے والی ہوگی -یہ فضلِ خدا ہے وہ جسے چاہتا ہے عطا کرتا ہے اور وہ صاحبِ وسعت اور علیم و دانا بھی ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

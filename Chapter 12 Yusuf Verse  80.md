@@ -3182,6 +3182,12 @@ Jab yeh iss say mayus hogaye to tanahee mein beth ker mashwara kerney lagay. Inn
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+چنانچہ جب وہ یوسف سے مایوس ہوگئے تو الگ ہو کر چپکے چپکے مشورہ کرنے لگے۔ ان سب میں جو بڑا تھا، اس نے کہا : کیا تمہیں معلوم نہیں کہ تمہارے والد نے تم سے اللہ کے نام پر عہد لیا تھا، اور اس سے پہلے تم یوسف کے معاملے میں جو قصور کرچکے ہو، (وہ بھی معلوم ہے) لہذا میں تو اس ملک سے اس وقت تک نہیں ٹلوں گا جب تک میرے والد مجھے اجازت نہ دیں، یا اللہ ہی میرے حق میں کوئی فیصلہ فرمادے۔ اور وہی سب سے بہتر فیصلہ کرنے والا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اب جب وہ لوگ یوسف کی طرف سے مایوس ہوگئے تو الگ جاکر مشورہ کرنے لگے تو سب سے بڑے نے کہا کہ کیا تمہیں نہیں معلوم کہ تمہارے باپ نے تم سے خدائی عہد لیا ہے اور اس سے پہلے بھی تم یوسف کے بارے میں کوتاہی کرحُکے ہو تو اب میں تو اس سرزمین کو نہ چھوڑوں گا یہاں تک کہ والد محترم اجازت دے دیں یا خدا میرے حق میں کوئی فیصلہ کردے کہ وہ بہترین فیصلہ کرنے والا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

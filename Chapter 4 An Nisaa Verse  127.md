@@ -3182,6 +3182,12 @@ Aap say aurton kay baray mein hukum daryaft kertay hain aap keh dijiye! Kay khud
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور (اے پیغمبر) لوگ تم سے عورتوں کے بارے میں شریعت کا حکم پوچھتے ہیں۔ کہہ دو کہ اللہ تم کو ان کے بارے میں حکم بتاتا ہے، اور اس کتاب (یعنی قرآن) کی جو آیتیں جو تم کو پڑھ کر سنائی جاتی ہیں وہ بھی ان یتیم عورتوں کے بارے میں (شرعی حکم بتاتی ہیں) جن کو تم ان کا مقرر شدہ حق نہیں دیتے، اور ان سے نکاح کرنا بھی چاہتے ہو نیز کمزور بچوں کے بارے میں بھی (حکم بتاتی ہیں) اور یہ تاکید کرتی ہیں کہ تم یتیموں کی خاطر انصاف قائم کرو۔ اور تم جو بھلائی کا کام کرو گے، اللہ کو اس کا پورا پورا علم ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 پیغمبر یہ لوگ آپ سے یتیم لڑکیوں کے بارے میں حکهِ خدا دریافت کرتے ہیں تو آپ کہہ دیجئے کہ ان کے بارے میں خدا اجازت دیتا ہے اور جو کتاب میں تمہارے سامنے حکم بیان کیا جاتا ہے وہ ان یتیم عورتوں کے بارے میں ہے جن کو تم ان کا حق میراث نہیں دیتے ہو اور چاہتے ہو کہ ان سے نکاح کرکے سارا مال روک لو اور ان کمزور بّچوں کے بارے میں ہے کہ یتیموں کے بارے میں انصاف کے ساتھ قیام کرو اور جو بھی تم کا»خیر کرو گے خدا اس کا بخوبی جاننے والا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

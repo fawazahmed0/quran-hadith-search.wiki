@@ -3182,6 +3182,12 @@ Ya yun na kaho kay agar hum per koi kitab nazil hoti to hum inn say bhi ziyada r
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+یا یہ کہو کہ اگر ہم لوگوں پر کتاب نازل ہوجاتی تو ہم ان (یہودیوں اور عیسائیوں) سے یقینا زیادہ ہدایت پر ہوتے۔ لو ! پھر تمہارے پاس تمہارے پروردگار کی طرف سے ایک روشن دلیل اور ہدایت و رحمت کا سامان آگیا ہے۔ اب اس سے بڑھ کر ظالم کون ہوگا جو اللہ کی آیتوں کو جھٹلائے اور ان سے منہ موڑ لے ؟ جو لوگ ہماری آیتوں سے منہ موڑ رہے ہیں، ان کو ہم بہت برا عذاب دیں گے۔ کیونکہ وہ برابر منہ موڑے ہی رہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 یا یہ کہو کہ ہمارے اوپر بھی کتاب نازل ہوتی تو ہم ان سے زیادہ ہدایت یافتہ ہوتے تو اب تمہارے پروردگار کی طرف سے واضح دلیل اور ہدایت و رحمت آچکی ہے پھر اس کے بعد اس سے بڑا ظالم کون ہوگا جو اللہ کی نشانیوں کو جھٹلائے اور ان سے اعراض کرے ...عنقریب ہم اپنی نشانیوں سے اعراض کرنے والوں پر بدترین عذاب کریں گے اور وہ ہماری آیتوں سے اعراض کرنے والے اور روکنے والے ہیں
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

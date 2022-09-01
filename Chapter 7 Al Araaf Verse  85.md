@@ -3182,6 +3182,12 @@ Aur hum ney madiyan ki taraf unn kay bhai shoaib (alh-e-salam) ko bheja. Unhon n
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور مدین کی طرف ہم نے ان کے بھائی شعیب کو بھیجا۔ انہوں نے کہا : اے میری قوم کے لوگو ! اللہ کی عبادت کرو۔ اس کے سوا تمہارا کوئی معبود نہیں ہے۔ تمہارے پاس تمہارے پروردگار کی طرف سے ایک روشن دلیل آچکی ہے۔ لہذا ناپ تول پورا پورا کیا کرو۔ اور جو چیزیں لوگوں کی ملکیت میں ہیں ان میں ان کی حق تلفی نہ کرو۔ اور زمین میں اس کی اصلاح کے بعد فساد برپا نہ کرو۔ لوگو ! یہی طریقہ تمہارے لیے بھلائی کا ہے، اگر تم میری بات مان لو۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور ہم نے قوم مدین کی طرف ان کے بھائی شعیب علیھ السّلامکو بھیجا تو انہوں نے کہا کہ اللہ کی عبادت کرو کہ اس کے علاوہ کوئی خدا نہیں ہے - تمہارے پاس پروردگار کی طرف سے دلیل آچکی ہے اب ناپ تول کو پورا پورا رکھو اور لوگوں کو چیزیں کم نہ دو اور اصلاح کے بعد زمین میں فساد برپا نہ کرو -یہی تمہارے حق میں بہتر ہے اگر تم ایمان لانے والے ہو
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

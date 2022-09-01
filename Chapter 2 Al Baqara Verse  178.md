@@ -3182,6 +3182,12 @@ Aey eman walon! Tum per maqtoolon ka qisass lena farz kiya gaya hai aazad aazad 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو ! جو لوگ (جان بوجھ کر ناحق) قتل کر دئیے جائیں ان کے بارے میں تم پر قصاص (کا حکم) فرض کردیا گیا ہے، آزاد کے بدلے آزاد، غلام کے بدلے غلام اور عورت کے بدلے عورت (ہی کو قتل کیا جائے) ، پھر اگر قاتل کو اس کے بھائی) یعنی مقتول کے وارث) کی طرف سے کچھ معافی دے دی جائے تو معروف طریقے کے مطابق (خوں بہا کا) مطالبہ کرنا (وارث کا) حق ہے، اور اسے خوش اسلوبی سے ادا کرنا (قاتل کا) فرض ہے۔ یہ تمہارے پروردگار کی طرف سے ایک آسانی پیدا کی گئی ہے اور ایک رحمت ہے، اس کے بعد بھی کوئی زیادتی کرے تو وہ دردناک عذاب کا مستحق ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ایمان والو! تمہارے اوپر مقتولین کے بارے میں قصاص لکھ دیا گیا ہے آزادکے بدلے آزاد اورغلام کے بدلے غلام اور عورت کے بدلے عورت. اب اگرکسی کو مقتول کے وارث کی طرف سے معافی مل جائے تو نیکی کا اتباع کرے اور احسان کے ساتھ اس کے حق کو ادا کردے. یہ پروردگار کی طرف سے تمہارے حق میں تخفیف اور رحمت ہے لیکن اب جو شخص زیادتی کرے گا اس کے لئے دردناک عذاب بھی ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

@@ -3182,6 +3182,12 @@ Phir bhi agar yeh aap say jhagren to aap keh den kay mein aur meray tabey daaron
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+پھر بھی اگر یہ تم سے جھگڑیں تو کہہ دو کہ : میں نے تو اپنا رخ اللہ کی طرف کرلیا ہے اور جنہوں نے میری اتباع کی ہے انہوں نے بھی، اور اہل کتاب سے اور (عرب کے) ان پڑھ (مشرکین) سے کہہ دو کہ کیا تم بھی اسلام لاتے ہو ؟ پھر اگر وہ اسلام لے آئیں تو ہدایت پاجائیں گے، اور اگر انہوں نے منہ موڑا تو تمہاری ذمہ داری صرف پیغام پہنچانے کی حد تک ہے اور اللہ تمام بندوں کو خود دیکھ رہا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے پیغمبر اگر یہ لوگ آپ سے کٹ حجتی کریں تو کہہ دیجئے کہ میرا رخ تمام تر اللہ کی طرف ہے اور میرے پیرو بھی ایسے ہی ہیں اور پھر اہلِ کتاب اور جاہل مشرکین سے پوچھئے کیا تم اسلام لے آئے- اگر وہ اسلام لے آئے تو گویا ہدایت پاگئے اور اگر منہ پھیر لیا تو آپ کا فرض صرف تبلیغ تھا اور اللہ اپنے بندوں کو خوب پہچانتا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

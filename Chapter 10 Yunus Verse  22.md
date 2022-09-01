@@ -3182,6 +3182,12 @@ Aur Allah aisa hai kay tum ko khushki aur darya mein chalata hai yahan tak kay j
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وہ اللہ ہی تو ہے جو تمہیں خشکی میں بھی اور سمندر میں بھی سفر کراتا ہے، یہاں تک کہ جب تم کشتیوں میں سوار ہوتے ہو، اور یہ کشتیاں لوگوں کو لے کر خوشگوار ہوا کے ساتھ پانی پر چلتی ہیں اور لوگ اس بات پر مگن ہوتے ہیں تو اچانک ان کے پاس ایک تیز آندھی آتی ہے اور ہر طرف سے ان پر موجیں اٹھتی ہیں اور وہ سمجھ لیتے ہیں کہ وہ ہر طرف سے گھر گئے۔ تو اس وقت وہ خلوص کے ساتھ صرف اللہ پر اعتقاد کر کے صرف اسی کو پکارتے ہیں (اور کہتے ہیں کہ) “ (یا اللہ !) اگر تو نے ہمیں اس (مصیبت سے) نجات دے دی تو ہم ضرور بالضرور شکر گزار لوگوں میں شامل ہوجائیں گے۔”
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وہ خدا وہ ہے جو تمہیں خشکی اور سمندر میں سیر کراتا ہے یہاں تک کہ جب تم کشتی میں تھے اور پاکیزہ ہوائیں چلیں اور سارے مسافر خوش ہوگئے تو اچانک ایک تیز ہوا چل گئی اور موجوں نے ہر طرف سے گھیرے میں لے لیا اور یہ خیال پیدا ہوگیا کہ چارں طرف سے کَھرگئے ہیں تو دین خالص کے ساتھ اللہ سے دعا کرنے لگے کہ اگر اس مصیبت سے نجات مل گئی تو ہم یقینا شکر گزاروں میں ہوجائیں گے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

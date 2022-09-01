@@ -3182,6 +3182,12 @@ Meheenon ka aagey peechay ker dena kufur ki ziyadti hai iss say woh log gumrahi 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور یہ نسیئ (یعنی مہینوں کو آگے پیچھے کردینا) تو کفر میں ایک مزید اضافہ ہے جس کے ذریعے کافروں کو گمراہ کیا جاتا ہے۔ یہ لوگ اس عمل کو ایک سال حلال کرلیتے ہیں، اور ایک سال حرام قرار دے دیتے ہیں، تاکہ اللہ نے جو مہینے حرام کیے ہیں ان کی بس گنتی پوری کرلیں، اور (اس طرح) جو بات اللہ نے حرام قرار دی تھی اسے حلال سمجھ لیں۔ ان کی بدعملی ان کی نگاہ میں خوشنما بنادی گئی ہے، اور اللہ ایسے کافر لوگوں کو ہدایت تک نہیں پہنچاتا۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 محترم مہینوں میں تقدیم و تاخیر کفر میں ایک قسم کی زیادتی ہے جس کے ذریعہ کفاّر کو گمراہ کیا جاتا ہے کہ وہ ایک سال اسے حلال بنالیتے ہیں اور دوسرے سال حرام کردیتے ہیں تاکہ اتنی تعداد برابر ہوجائے جتنی خدا نے حرام کی ہے اور حرام هخدا حلال بھی ہوجائے -ان کے بدترین اعمال کو ان کی نگاہ میں آراستہ کردیا گیا ہے اور اللہ کافر قوم کی ہدایت نہیں کرتا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

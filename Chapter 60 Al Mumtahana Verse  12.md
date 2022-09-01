@@ -3182,6 +3182,12 @@ Aey payghumbar! Jab musalman aurten aap say inn baaton per bait kerney aayen kay
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے نبی ! جب تمہارے پاس مسلمان عورتیں اس بات پر بیعت کرنے کے لیے آئیں کہ وہ اللہ کے ساتھ کسی بھی چیز کو شریک نہیں مانیں گی، اور چوری نہیں کریں گی، اور زنا نہیں کریں گی، اور اپنی اولاد کو قتل نہیں کریں گی، اور نہ کوئی ایسا بہتان باندھیں گی جو انہوں نے اپنے ہاتھوں اور پاؤں کے درمیان گھڑ لیا ہو، اور نہ کسی بھلے کام میں تمہاری نافرمانی کریں گی، تو تم ان کو بیعت کرلیا کرو، اور ان کے حق میں اللہ سے مغفرت کی دعا کیا کرو، یقینا اللہ بہت بخشنے والا، بہت مہربان ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 پیغمبر اگر ایمان لانے والی عورتیں آپ کے پاس اس امر پر بیعت کرنے کے لئے آئیں کہ کسی کو خدا کا شریک نہیں بنائیں گی اور چوری نہیں کریں گی - زنا نہیں کریں گی - اولاد کو قتل نہیں کریں گی اور اپنے ہاتھ پاؤں کے سامنے سے کوئی بہتان (لڑکا) لے کر نہیں آئیں گی اور کسی نیکی میں آپ کی مخالفت نہیں کریں گی تو آپ ان سے بیعت کا معاملہ کرلیں اور ان کے حق میں استغفار کریں کہ خدا بڑا بخشنے والا اور مہربان ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

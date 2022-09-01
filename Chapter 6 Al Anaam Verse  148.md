@@ -3182,6 +3182,12 @@ Yeh mushrikeen (yun) kahen gay kay agar Allah Taalaa ko manzoor hota to na hum s
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+جن لوگوں نے شرک اپنایا ہوا ہے وہ یہ کہیں گے کہ : اگر اللہ چاہتا تو نہ ہم شرک کرتے، نہ ہمارے باپ دادا، اور نہ ہم کسی بھی چیز کو حرام قرار دیتے، ان سے پہلے کے لوگوں نے بھی اسی طرح (رسولوں کو) جھٹلایا تھا، یہاں تک کہ انہوں نے ہمارے عذاب کا مزہ چکھ لیا۔ تم ان سے کہو کہ : کیا تمہارے پاس کوئی علم ہے جو ہمارے سامنے نکال کر پیش کرسکو ؟ تم تو جس چیز کے پیچھے چل رہے ہو وہ گمان کے سوا کچھ نہیں، اور تمہارا کام اس کے سوا کچھ نہیں کہ وہمی اندازے لگاتے رہو۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 عنقریب یہ مشرکین کہیں گے کہ اگر خدا چاہتا تو نہ ہم مشرک ہوتے نہ ہمارے باپ دادا اور نہ ہم کسی چیز کو حرام قرار دیتے -اسی طرح ان سے پہلے والوں نے رسولوں کی تکذیب کی تھی یہاں تک کہ ہمارے عذاب کا مزہ چکھ لیا -ان سے کہہ دیجئے کہ تمہارے پاس کوئی دلیل ہے تو ہمیں بھی بتاؤ -تم تو صرف خیالات کا اتباع کرتے ہو اور اندازوں کی باتیں کرتے ہو
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

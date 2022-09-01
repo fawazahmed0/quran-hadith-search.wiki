@@ -3182,6 +3182,12 @@ Aur inn logon ney Allah ki jaisi qadar kerna wajib thi wesi qadar na ki jab kay 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور ان (کافر) لوگوں نے جب یہ کہا کہ اللہ نے کسی انسان پر کچھ نازل نہیں کیا تو انہوں نے اللہ کی صحیح قدر نہیں پہچانی۔ (ان سے) کہو کہ : وہ کتاب کس نے نازل کی تھی جو موسیٰ لے کر آئے تھے، جو لوگوں کے لیے روشنی اور ہدایت تھی، اور جس کو تم نے متفرق کاغذوں کی شکل میں رکھا ہوا ہے۔ جن (میں سے کچھ) کو تم ظاہر کرتے ہو، اور بہت سے حصے چھپالیتے ہو، اور (جس کے ذریعے) تم کو ان باتوں کی تعلیم دی گئی تھی جو نہ تم جانتے تھے، نہ تمہارے باپ دادا ؟ (اے پیغمبر ! تم خود ہی اس سوال کے جواب میں) اتنا کہہ دو کہ : وہ کتاب اللہ نے نازل کی تھی۔ پھر ان کو ان کے حال پر چھوڑ دو کہ یہ اپنی بےہودہ گفتگو میں مشغول رہ کر دل لگی کرتے رہیں۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور ان لوگوں نے واقعی خدا کی قدر نہیں کی جب کہ یہ کہہ دیا کہ اللہ نے کسی بشر پر کچھ نہیں نازل کیا ہے تو ان سے پوچھئے کہ یہ کتاب جو موسٰی علیھ السّلاملے کر آئے تھے جو نور اور لوگوں کے لئے ہدایت تھی اور جسے تم نے چند کاغذات بنادیا ہے اور کچھ حصّہ ظاہر کیا اور کچھ چھپادیا حالانکہ اس کے ذریعہ تمہیں وہ سب بتادیا گیا تھا جو تمہارے باپ دادا کو بھی نہیں معلوم تھا یہ سب کس نے نازل کیا ہے اب آپ کہہ دیجئے کہ وہ وہی اللہ ہے اور پھر انہیں چھوڑ دیجئے یہ اپنی بکواس میں کھیلتے پھریں
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

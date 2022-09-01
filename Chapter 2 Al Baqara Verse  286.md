@@ -3182,6 +3182,12 @@ Allah Taalaa kissi jaan ko uss ki taqat say ziyada akleef nahi deta jo neki woh 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اللہ کسی بھی شخص کو اس کی وسعت سے زیادہ ذمہ داری نہیں سونپتا، اس کو فائدہ بھی اسی کام سے ہوگا جو وہ اپنے ارادے سے کرے، اور نقصان بھی اسی کام سے ہوگا جو اپنے ارادے سے کرے۔ (مسلمانو اللہ سے یہ دعا کیا کرو کہ) اے ہمارے پروردگار اگر ہم سے کوئی بھول چوک ہوجائے تو ہماری گرفت نہ فرمایئے۔ اور اے ہمارے پروردگار ہم پر اس طرح کا بوجھ نہ ڈالیے جیسا آپ نے ہم سے پہلے لوگوں پر ڈالا تھا۔ اور اے ہمارے پروردگار ہم پر ایسا بوجھ نہ ڈالیے جسے اٹھانے کی ہم میں طاقت نہ ہو، اور ہماری خطاؤں سے درگزر فرمایئے، ہمیں بخش دیجیے اور ہم پر رحم فرمایئے۔ آپ ہی ہمارے حامی و ناصر ہیں، اس لیے کافر لوگوں کے مقابلے میں ہمیں نصرت عطا فرمایئے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اللہ کس نفس کو اس کی وسعت سے زیادہ تکلیف نہیں دیتا . ہر نفس کے لئے اس کی حاصل کی ہوئی نیکیوں کا فائدہ بھی ہے اور اس کی کمائی ہوئی برائیوں کا مظلمہ بھی---- پروردگار! ہم جو کچھ بھول جائیں یا ہم سے غلطی ہوجائے اس کا ہم سے مواخذہ نہ کرنا . خدایا ہم پر ویسا بوجھ نہ ڈالنا جیسا پہلے والی امتوں پر ڈالا گیا ہے پروردگار ! ہم پر وہ بار نہ ڈالنا جس کی ہم میںطاقت نہ ہو . ہمیں معاف کردیناً ہمیں بخش دیناً ہم پر رحم کرنا توہمارا مولا اور مالک ہے اب کافروں کے مقابلہ میں ہماری مدد فرما
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

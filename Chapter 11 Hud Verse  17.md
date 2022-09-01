@@ -3182,6 +3182,12 @@ Kiya woh shaks jo apney rab kay pass ki daleel per ho aur uss kay sath Allah ki 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+بھلا بتاؤ کہ وہ شخص (ان کے برابر کیسے ہوسکتا ہے) جو اپنے رب کی طرف سے آئی ہوئی روشن ہدایت (یعنی قرآن) پر قائم ہو، جس کے پیچھے اس کی حقانیت کا ایک ثبوت تو خود اسی میں آیا ہے، اور اس سے پہلے موسیٰ کی کتاب بھی (اس کی حقانیت کا ثبوت ہے) جو لوگوں کے لیے قابل اتباع اور باعث رحمت تھی۔ ایسے لوگ اس (قرآن پر) ایمان رکھتے ہیں۔ اور ان گروہوں میں سے جو شخص اس کا انکار کرے، تو دوزخ ہی اس کی طے شدہ جگہ ہے۔ لہذا اس (قرآن) کے بارے میں شک میں نہ پڑو۔ یقین رکھو کہ یہ حق ہے جو تمہارے پروردگار کی طرف سے آیا ہے، لیکن اکثر لوگ ایمان نہیں لارہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 کیا جو شخص اپنے رب کی طرف سے کھلی دلیل رکھتا ہے اور اس کے پیچھے اس کا گواہ بھی ہے اور اس کے پہلے موسٰی کی کتاب گواہی دے رہی ہے جو قوم کے لئے پیشوا اور رحمت تھی -وہ افترا کرے گا بیشک صاحبانِ ایمان اسی پر ایمان رکھتے ہیں اور جو لوگ اس کا انکار کرتے ہیں ان کاٹھکانہ جہنم ّہے تو خبردار تم اس قرآن کی طرف سے شک میں مبتلا نہ ہونا -یہ خدا کی طرف سے برحق ہے اگرچہ اکثر لوگ اس پر ایمان نہیں لاتے ہیں
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

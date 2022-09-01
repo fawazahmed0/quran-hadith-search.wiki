@@ -3182,6 +3182,12 @@ Allah Taalaa ki rassi ko mill ker sab mazbooti say thaam lo aur phoot na dalo au
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور اللہ کی رسی کو سب ملکر مضبوطی سے تھامے رکھو، اور آپس میں پھوٹ نہ ڈالو، اور اللہ نے تم پر جو انعام کیا ہے اسے یاد رکھو کہ ایک وقت تھا جب تم ایک دوسرے کے دشمن تھے، پھر اللہ نے تمہارے دلوں کو جوڑ دیا اور تم اللہ کے فضل سے بھائی بھائی بن گئے، اور تم آگ کے گڑھے کے کنارے پر تھے، اللہ نے تمہیں اس سے نجات عطا فرمائی۔ اسی طرح اللہ تمہارے لیے اپنی نشانیاں کھول کھول کر واضح کرتا ہے، تاکہ تم راہ راست پر آجاؤ۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اللہ کی ر سّی کو مضبوطی سے پکڑے رہو اور آپس میں تفرقہ نہ پیدا کرو اور اللہ کی نعمت کو یاد کرو کہ تم لوگ آپس میں دشمن تھے اس نے تمہارے دلوں میں اُلفت پیدا کردی تو تم اس کی نعمت سے بھائی بھائی بن گئے اور تم جہّنم کے کنارے پر تھے تو اس نے تمہیں نکال لیا اور اللہ اسی طرح اپنی آیتیں بیان کرتا ہے کہ شاید تم ہدایت یافتہ بن جاؤ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

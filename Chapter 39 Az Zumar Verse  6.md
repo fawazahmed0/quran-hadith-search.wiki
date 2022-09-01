@@ -3182,6 +3182,12 @@ Uss ney tum sab ko aik hi jaan say peda kiya hai phir ussi say uss ka jora peda 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اس نے تم سب کو ایک شخص سے پیدا کیا پھر اسی سے اس کا جوڑ بنایا، اور تمہارے لیے مویشیوں میں سے آٹھ جوڑے پیدا کیے وہ تمہاری تخلیق تمہاری ماؤں کے پیٹ میں اس طرح کرتا ہے کہ تین اندھیریوں کے درمیان تم بناوٹ کے ایک مرحلے کے بعد دوسرے مرحلے سے گزرتے ہو۔ وہ ہے اللہ جو تمہارا پروردگار ہے۔ ساری بادشاہی اسی کی ہے، اس کے سوا کوئی عبادت کے لائق نہیں ہے۔ پھر بھی تمہارا منہ آخر کوئی کہاں سے موڑ دیتا ہے ؟
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اس نے تم سب کو ایک ہی نفس سے پیدا کیا ہے اور پھر اسی سے اس کا جوڑا قرار دیا ہے اور تمہارے لئے آٹھ قسم کے چوپائے نازل کئے ہیں. وہ تم کو تمہاری ماؤں کے شکم میں تخلیق کی مختلف منزلوں سے گزارتا ہے اور یہ سب تین تاریکیوں میں ہوتا ہے - وہی اللہ تمہارا پروردگار ہے اسی کے قبضہ میں ملک ہے اس کے علاوہ کوئی خدا نہیں ہے پھر تم کدھر پھرے جارہے ہو
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

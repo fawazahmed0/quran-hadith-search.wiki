@@ -3182,6 +3182,12 @@ Ba-emaan log to wohi hain jo Allah Taalaa per aur uss kay rasool per yaqeen rakh
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+مومن تو وہ لوگ ہیں جو اللہ اور اس کے رسول کو دل سے مانتے ہیں اور جب رسول کے ساتھ کسی اجتماعی کام میں شریک ہوتے ہیں تو ان سے اجازت لیے بغیر کہیں نہیں جاتے۔ (اے پیغمبر) جو لوگ تم سے اجازت لیتے ہیں، یہی وہ لوگ ہیں جو اللہ اور اس کے رسول کو دل سے مانتے ہیں۔ چنانچہ جب وہ اپنے کسی کام کے لیے تم سے اجازت مانگیں تو ان میں سے جن کو چاہو، اجازت دے دیا کرو، اور ان کے لیے اللہ سے مغفرت کی دعا کیا کرو۔ یقینا اللہ بہت بخشنے والا، بڑا مہربان ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 مومنین صرف وہ افراد ہیں جو خدا اور رسول پر ایمان رکھتے ہوں اور جب کسی اجتماعی کام میں مصروف ہوں تو اس وقت تک کہیں نہ جائیں جب تک اجازت حاصل نہ ہوجائے بیشک جو لوگ آپ سے اجازت حاصل کرتے ہیں وہی اللہ اور رسول پر ایمان رکھتے ہیں لہذا جب آپ سے کسی خاص حالت کے لئے اجازت طلب کریں تو آپ جس کو چاہیں اجازت دے دیں اور ان کے حق میں اللہ سے استغفار بھی کریں کہ اللہ بڑا غفور اور رحیم ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

@@ -3182,6 +3182,12 @@ Tum mein say unn logon say jo eman laye hain aur nek aemaal kiye hain Allah Taal
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+تم میں سے جو لوگ ایمان لے آئے ہیں اور جنہوں نے نیک عمل کیے ہیں، ان سے اللہ نے وعدہ کیا ہے کہ وہ انہیں ضرور زمین میں اپنا خلیفہ بنائے گا، جس طرح ان سے پہلے لوگوں کو بنایا تھا، اور ان کے لیے اس دین کو ضرور اقتدار بخشے گا جسے ان کے لیے پسند کیا ہے، اور ان کو جو خوف لاحق رہا ہے، اس کے بدلے انہیں ضرور امن عطا کرے گا۔ (بس) وہ میری عبادت کریں، میرے ساتھ کسی چیز کو شریک نہ ٹھہرائیں۔ اور جو لوگ اس کے بعد بھی ناشکری کریں گے تو ایسے لوگ نافرمان ہوں گے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اللرُ نے تم میں سے صاحبان هایمان و عمل صالح سے وعدہ کیا ہے کہ انہیں روئے زمین میں اسی طرح اپنا خلیفہ بنائے گا جس طرح پہلے والوں کو بنایا ہے اور ان کے لئے اس دین کو غالب بنائے گا جسے ان کے لئے پسندیدہ قرار دیا ہے اور ان کے خوف کو امن سے تبدیل کردے گا کہ وہ سب صرف میری عبادت کریں گے اور کسی طرح کا شرک نہ کریں گے اور اس کے بعد بھی کوئی کافر ہوجائے تو درحقیقت وہی لوگ فاسق اور بدکردار ہیں
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

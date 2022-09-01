@@ -3182,6 +3182,12 @@ Jabb tum ghanimaten lenay janay lago gay to jhat say yeh peechay choray huye log
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+(مسلمانو) جب تم غنیمت کے مال لینے کے لیے چلو گے تو یہ (حدیبیہ کے سفر سے) پیچھے رہنے والے تم سے کہیں گے کہ : ہمیں بھی اپنے ساتھ چلنے دو ۔ وہ چاہیں گے کہ اللہ کی بات کو بدل دیں۔ تم کہہ دینا کہ : تم ہرگز ہمارے ساتھ نہیں چلو گے۔ اللہ نے پہلے سے یوں ہی فرما رکھا ہے۔ اس پر وہ کہیں گے کہ : دراصل آپ لوگ ہم سے حسد رکھتے ہیں۔ نہیں ! بلکہ حقیقت یہ ہے کہ یہ لوگ خود ہی ایسے ہیں کہ بہت کم بات سمجھتے ہیں۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 عنقریب یہ پیچھے رہ جانے والے تم سے کہیں گے جب تم مال غنیمت لینے کے لئے جانے لگو گے کہ اجازت دو ہم بھی تمہارے ساتھ چلے چلیں یہ چاہتے ہیں کہ اللہ کے کلام کو تبدیل کر دیں تو تم کہہ دو کہ تم لو گ ہمارے ساتھ نہیں آسکتے ہو اللہ نے یہ بات پہلے سے طے کردی ہے پھر یہ کہیں گے کہ تم لوگ ہم سے حسد رکھتے ہو حالانکہ حقیقت یہ ہے کہ یہ لوگ بات کو بہت کم سمجھ پاتے ہیں
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

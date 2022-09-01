@@ -3182,6 +3182,12 @@ Yaad kar jabke teri behan chal rahi thi, phir jaa kar kehti hai, “main tumhein
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اس وقت کا تصور کرو جب تمہاری بہن گھر سے چلتی ہے، اور (فرعون کے کارندوں سے) یہ کہتی ہے کہ : کیا میں تمہیں اس (عورت) کا پتہ بتاؤں جو اس (بچے) کو پالے ؟ اس طرح ہم نے تمہیں تمہاری ماں کے پاس لوٹا دیا، تاکہ اس کی آنکھ ٹھنڈی رہے، اور وہ غمگین نہ ہو۔ اور تم نے ایک شخص کو مار ڈالا تھا، پھر ہم نے تمہیں اس گھٹن سے نجات دی، اور تمہیں کئی آزمائشوں سے گزارا۔ پھر تم کئی سال مدین والوں میں رہے، اس کے بعد اے موسیٰ ! تم ایک ایسے وقت پر یہاں آئے ہو جو پہلے سے مقدر تھا۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اس وقت کو یاد کرو جب تمہاری بہن جارہی تھیں کہ فرعون سے کہیں کہ کیا میں کسی ایسے کا پتہ بتاؤں جو اس کی کفالت کرسکے اور اس طرح ہم نے تم کو تمہاری ماں کی طرف پلٹا دیا تاکہ ان کی آنکھیں ٹھنڈی ہوجائیں اور وہ رنجیدہ نہ ہوں اور تم نے ایک شخص کو قتل کردیا تو ہم نے تمہیں غم سے نجات دے دی اور تمہارا باقاعدہ امتحان لے لیا پھر تم اہل مدین میں کئی برس تک رہے اس کے بعد تم ایک منزل پر آگئے اے موسٰی
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

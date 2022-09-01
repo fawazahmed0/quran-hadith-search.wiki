@@ -3182,6 +3182,12 @@ Aur jo museebat ussay phonch chuki hai iss kay baad agar hum issay kissi rehmat 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور جو تکلیف اسے پہنچتی تھی اگر اس کے بعد ہم اسے اپنی طرف سے کسی رحمت کا مزہ چکھا دیں تو وہ لازم یہ کہے گا کہ : یہ تو میرا حق تھا اور میں نہیں سمجھتا کہ قیامت آنے والی ہے، اور اگر مجھے اپنے رب کے پاس واپس بھیجا بھی گیا تو مجھے یقین ہے کہ اس کے پاس بھی مجھے خوش حالی ہی ضرور ملے گی۔ اب ہم ان کافروں کو یہ ضرور جتلائیں گے کہ انہوں نے کیا عمل کیے ہیں اور انہیں ایک سخت عذاب کا مزہ ضرور چکھائیں گے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اگر ہم اس تکلیف کے بعد پھر اسے رحمت کا مزہ چکھادیں تو فورا یہ کہہ دے گا کہ یہ تو میرا حق ہے اور مجھے تو خیال بھی نہیں ہے کہ قیامت قائم ہونے والی ہے اور اگر میں پروردگار کی طرف پلٹایا بھی گیا تو میرے لئے وہاں بھی نیکیاں ہی ہیں تو پھر ہم بھی کفار کو ضرور بتائیں گے کہ انہوں نے کیا کیا, کیا ہے اور انہیں سخت عذاب کا مزہ چکھائیں گے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

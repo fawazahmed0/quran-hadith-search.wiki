@@ -3182,6 +3182,12 @@ Wohi Allah Taalaa hai jiss ney tujh per kitab utari jiss mein wazeh mazboot aaya
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+(اے رسول) وہی اللہ ہے جس نے تم پر کتاب نازل کی ہے جس کی کچھ آیتیں تو محکم ہیں جن پر کتاب کی اصل بنیاد ہے اور کچھ دوسری آیتیں متشابہ ہیں۔ اب جن لوگوں کے دلوں میں ٹیڑھ ہے وہ ان متشابہ آیتوں کے پیچھے پڑے رہتے ہیں تاکہ فتنہ پیدا کریں اور ان آیتوں کی تاویلات تلاش کریں، حالانکہ ان آیتوں کا ٹھیک ٹھیک مطلب اللہ کے سوا کوئی نہیں جانتا، اور جن لوگوں کا علم پختہ ہے وہ یہ کہتے ہیں کہ : ہم اس (مطلب) پر ایمان لاتے ہیں (جو اللہ کو معلوم ہے) سب کچھ ہمارے پروردگار ہی کی طرف سے ہے، اور نصیحت وہی لوگ حاصل کرتے ہیں جو عقل والے ہیں۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اس نے آپ پروہ کتاب نازل کی ہے جس میں سے کچھ آیتیں لَحکم اور واضح ہیں جو اصل کتاب ہیں اور کچھ متشابہ ہیں - اب جن کے دلوں میں کجی ہے وہ ا ن ہی متشابہات کے پیچھے لگ جاتے ہیں تاکہ فتنہ برپا کریں اور من مانی تاویلیں کریں حالانکہ اس کی تاویل کا حکم صرف خدا کو ہے اور انہیں جو علم میں رسوخ رکھنے والے ہیں - جن کا کہنا یہ ہے کہ ہم اس کتاب پر ایمان رکھتے ہیں اور یہ سب کی سب محکم و متشابہ ہمارے پروردگار ہی کی طرف سے ہے اور یہ بات سوائے صاحبانِ عقل کے کوئی نہیں سمجھ سکتا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

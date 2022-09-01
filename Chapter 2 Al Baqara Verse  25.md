@@ -3182,6 +3182,12 @@ Aur eman walon aur nek amal kerney walon ko unn jannaton ki khushkhabriyan do ji
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور جو لوگ ایمان لائے ہیں اور انہوں نے نیک عمل کئے ہیں ان کو خوشخبری دے دو کہ ان کے لئے ایسے باغات (تیار) ہیں جن کے نیچے نہریں بہتی ہوں گی جب کبھی ان کو ان (باغات) میں سے کوئی پھل رزق کے طور پر دیا جائے گا تو وہ کہیں گے ” یہ تو وہی ہے جو ہمیں پہلے بھی دیا گیا تھا “ اور انہیں وہ رزق ایسا ہی دیا جائے گا جو دیکھنے میں ملتا جلتا ہوگا اور ان کے لئے وہاں پاکیزہ بیویاں ہوں گی اور وہ ان (باغات) میں ہمیشہ ہمیشہ رہیں گے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 پیغمبر آپ ایمان اور عمل صالح والوں کو بشارت دے دیں کہ ان کے لئے ایسے باغات ہیں جن کے نیچے نہریں جاری ہیں. انہیں جب بھی وہاںکوئی پھل دیا جائے گا تو وہ یہی کہیں گے کہ یہ تو ہمیں پہلے مل چکا ہے. حالانکہ وہ صرف اس کے مشابہ ہوگا اور ان کے لئے وہاں پاکیزہ بیویاں بھی ہوں گی اور انہیں اس میں ہمیشہ رہنا بھی ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

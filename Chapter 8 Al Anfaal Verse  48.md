@@ -3182,6 +3182,12 @@ Jabkay unn kay aemaal ko shetan zeenat daar dikha raha tha aur keh raha tha kay 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور وہ وقت (بھی قابل ذکر ہے) جب شیطان نے ان (کافروں) کو یہ سمجھایا تھا کہ ان کے اعمال بڑے خوشنما ہیں اور یہ کہا تھا کہ : آج انسانوں میں کوئی نہیں ہے جو تم پر غالب آسکے، اور میں تمہاری کوئی ذمہ داری نہیں لے سکتا، مجھے جو کچھ نظر آرہا ہے وہ تمہیں نظر نہیں آرہا۔ مجھے اللہ سے ڈر لگ رہا ہے اور اللہ کا عذاب بڑا سخت ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اس وقت کو یاد کرو جب شیطان نے ان کے لئے ان کے اعمال کو آراستہ کردیا اور کہا کہ آج کوئی تم پر غالب آنے والا نہیں ہے اور میں تمہارا مددگار ہوں -اس کے بعد جب دونوں گروہ آمنے سامنے آئے تو الٹے پاؤں بھاگ نکلا اور کہا کہ میں تم لوگوں سے بری ہوں میں وہ دیکھ رہا ہوں جو تم نہیں دیکھ رہے ہو اور میں اللہ سے ڈرتا ہوں کہ وہ سخت عذاب کرنے والا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

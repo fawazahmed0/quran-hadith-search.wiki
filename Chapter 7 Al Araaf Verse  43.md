@@ -3182,6 +3182,12 @@ Aur jo kuch inn kay dilon mein (keena) tha hum uss ko door ker den gay. Inn kay 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور ان کے سینوں میں (ایک دوسرے سے دنیا میں) جو کوئی رنجش رہی ہوگی، اسے ہم نکال باہر کریں گے، ان کے نیچے سے نہریں بہتی ہوں گی، اور وہ کہیں گے : تمام تر شکر اللہ کا ہے، جس نے ہمیں اس منزل تک پہنچایا، اگر اللہ ہمیں نہ پہنچاتا تو ہم کبھی منزل تک نہ پہنچتے۔ ہمارے پروردگار کے پیغمبر واقعی ہمارے پاس بالکل سچی بات لے کر آئے تھے۔ اور ان سے پکار کر کہا جائے گا کہ : لوگو ! یہ ہے جنت ! تم جو عمل کرتے رہے ہو ان کی بنا پر تمہیں اس کا وارث بنادیا گیا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور ہم نے ان کے سینوں سے ہر کینہ کو الگ کردیا. ان کے قدموں میں نہریں جاری ہوں گی اور وہ کہیں گے کہ طُکر ہے پروردگار کا کہ اس نے ہمیں یہاں تک آنے کا راستہ بتادیا ورنہ اس کی ہدایت نہ ہوتی تو ہم یہاں تک آنے کا راستہ بھی نہیں پاسکتے تھے -بیشک ہمارے رسول سب دینِ حق لے کر آئے تھے تو پھر انہیں آواز دی جائے گی کہ یہ وہ جّنتہے جس کا تمہیں تمہارے اعمال کی بنا پر وارث بنایا گیا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

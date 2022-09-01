@@ -3182,6 +3182,12 @@ Allah Taalaa ney tum say apna wada sacha ker dikhaya jabkay tum uss kay hukum sa
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور اللہ نے یقینا اس وقت اپنا وعدہ پورا کردیا تھا جب تم دشمنوں کو اسی کے حکم سے قتل کر رہے تھے، یہاں تک کہ جب تم نے کمزوری دکھائی اور حکم کے بارے میں باہم اختلاف کیا اور جب اللہ نے تمہاری پسندیدہ چیز تمہیں دکھائی تو تم نے (اپنے امیر کا) کہنا نہیں مانا تم میں سے کچھ لوگ وہ تھے جو دنیا چاہتے تھے، اور کچھ وہ تھے جو آخرت چاہتے تھے۔ پھر اللہ نے ان سے تمہارا رخ پھیر دیا تاکہ تمہیں آزمائے۔ البتہ اب وہ تمہیں معاف کرچکا ہے، اور اللہ مومنوں پر بڑا فضل کرنے والا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 خدا نے اپنا وعدہ اس وقت پورا کردیا جب تم اس کے حکم سے کفاّر کو قتل کررہے تھے یہاں تک کہ تم نے کمزوری کا مظاہرہ کیا اور آپس میں جھگڑا کرنے لگے اور اس وقت خدا کی نافرمانی کی جب اس نے تمہاری محبوب شے کو دکھلا دیا تھا تم میں کچھ دنیا کے طلب گار تھے اور کچھ آخرت کے- اس کے بعد تم کو ان کفاّر کی طرف سے پھیر دیا تاکہ تمہارا امتحان لیا جائے اور پھر اس نے تمہیں معاف بھی کردیا کہ وہ صاحبانِ ایمان پر بڑا فضل و کرم کرنے والا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

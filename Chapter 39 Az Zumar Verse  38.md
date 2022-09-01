@@ -3182,6 +3182,12 @@ Agar aap inn say poochen kay aasman-o-zamin ko kiss ney peda kiya hai? To yaqeen
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور اگر تم ان سے پوچھو کہ آسمانوں اور زمین کو کس نے پیدا کیا ہے ؟ تو وہ ضرور یہی کہیں گے کہ اللہ نے (ان سے) کہو کہ : ” ذرا مجھے یہ بتاؤ کہ تم اللہ کو چھوڑ کر جن (بتوں) کو پکارتے ہو، اگر اللہ مجھے کوئی نقصان پہنچانے کا ارادہ کرلے تو کیا یہ اس کے پہنچائے ہوئے نقصان کو دور کرسکتے ہیں ؟ یا اگر اللہ مجھ پر مہربانی فرمانا چاہے تو کیا یہ اس کی رحمت کو روک سکتے ہیں ؟ “ کہو کہ ” میرے لیے اللہ ہی کافی ہے۔ بھروسہ رکھنے والے اسی پر بھروسہ رکھتے ہیں۔ “
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اگر آپ ان سے سوال کریں گے کہ زمین و آسمان کو کس نے پیدا کیا ہے تو کہیں گے کہ اللہ ...._ تو کہہ دیجئے کہ کیا تم نے ان سب کا حال دیکھا ہے جن کی عبادت کرتے ہو کہ اگر خدا نقصان پہنچانے کا ارادہ کرلے تو کیا یہ اس نقصان کو روک سکتے ہیں یا اگر وہ رحمت کا ارادہ کرلے تو کیا یہ اس رحمت کو منع کرسکتے ہیں - آپ کہہ دیجئے کہ میرے لئے میرا خدا کافی ہے اور بھروسہ کرنے والے اسی پر بھروسہ کرتے ہیں
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

@@ -3182,6 +3182,12 @@ Maah-e-ramzan woh hai jiss mein quran utaara gaya jo logon ko hidayat kerney wal
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+رمضان کا مہینہ وہ ہے جس میں قرآن نازل کیا گیا جو لوگوں کے لئے سراپا ہدایت، اور ایسی روشن نشانیوں کا حامل ہے جو صحیح راستہ دکھاتی اور حق و باطل کے درمیان دو ٹوک فیصلہ کردیتی ہیں، لہذا تم میں سے جو شخص بھی یہ مہینہ پائے وہ اس میں ضرور روزہ رکھے، اور اگر کوئی شخص بیمار ہو یا سفر پر ہو تو وہ دوسرے دنوں میں اتنی ہی تعداد پوری کرلے، اللہ تمہارے ساتھ آسانی کا معاملہ کرنا چاہتا ہے اور تمہارے لئے مشکل پیدا کرنا نہیں چاہتا، تاکہ (تم روزوں کی) گنتی پوری کرلو، اور اللہ نے تمہیں جو راہ دکھائی اس پر اللہ کی تکبیر کہو اور تاکہ تم شکر گزار بنو۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ماسِ رمضان وہ مہینہ ہے جس میں قرآن نازل کیا گیا ہے جو لوگوں کے لئے ہدایت ہے اور اس میں ہدایت اور حق و باطل کے امتیاز کی واضح نشانیاں موجود ہیں لہٰذا جو شخص اس مہینہ میں حاضر رہے اس کا فرض ہے کہ روزہ رکھے اور جو مریض یا مسافر ہو وہ اتنے ہی دن دوسرے زمانہ میں رکھے. خدا تمہارے بارے میں آسانی چاہتا ہے زحمت نہیں چاہتا. اور اتنے ہی دن کا حکم اس لئے ہے کہ تم عدد پورے کردو اور اللہ تعالیٰ کی دی ہوئی ہدایت پر اس کی کبریائی کا اقرار کرو اور شاید تم اس طرح اس کے شکر گزار بندے بن جاؤ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

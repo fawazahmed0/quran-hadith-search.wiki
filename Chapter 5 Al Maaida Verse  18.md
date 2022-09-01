@@ -3182,6 +3182,12 @@ Yahud-o-nasaara kehtay hain kay hum Allah kay betay aur uss kay dost hain aap ke
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+یہود و نصاری کہتے ہیں کہ : ہم اللہ کے بیٹے اور اس کے چہیتے ہیں (ان سے) کہو کہ پھر اللہ تمہارے گناہوں کی وجہ سے تمہیں سزا کیوں دیتا ہے ؟ نہیں ! بلکہ تم انہی انسانوں کی طرح انسان ہو جو اس نے پیدا کیے ہیں۔ وہ جس کو چاہتا ہے بخش دیتا ہے اور جس کو چاہتا ہے عذاب دیتا ہے۔ آسمانوں اور زمین پر اور ان کے درمیان جو کچھ موجود ہے اس پر تنہا ملکیت اللہ ہی کی ہے، اور اسی کی طرف (سب کو) لوٹ کر جانا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور یہودیوں نے یہ کہنا شروع کردیا کہ ہم اللہ کے فرزند اور اس کے دوست ہیں تو پیغمبر آپ کہہ دیجئے کہ پھر خدا تم پر تمہارے گناہوں کی بنا پر عذاب کیوںکرتا ہے ... بلکہ تم اس کی مخلوقات میں سے بشر ہو اور وہ جس کو چاہتا ہے بخش دیتا ہے اور جس پر چاہتا ہے عذاب کرتا ہے اور اس کے لئے زمین و آسمان اور ان کے درمیان کی کل کائنات ہے اور اسی کی طرف سب کی بازگشت ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

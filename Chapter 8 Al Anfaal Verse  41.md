@@ -3182,6 +3182,12 @@ Jaan lo kay tum jiss qisam ki aur jo kuch ghanimat hasil kero uss mein say panch
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور (مسلمانو) یہ بات اپنے علم میں لے آؤ کہ تم جو کچھ مال غنیمت حاصل کرو اس کا پانچواں حصہ اللہ اور رسول اور ان کے قرابت داروں اور یتیموں اور مسکینوں اور مسافروں کا حق ہے (جس کی ادائیگی تم پر واجب ہے) اگر تم اللہ پر اور اس چیز پر ایمان رکھتے ہو جو ہم نے اپنے بندے پر فیصلے کے دن نازل کی تھی جس دن دو جماعتیں باہم ٹکرائی تھیں، اور اللہ ہر چیز پر قادر ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور یہ جان لو کہ تمہیں جس چیز سے بھی فائدہ حاصل ہو اس کا پانچواں حصہ اللہ , رسول ,رسول کے قرابتدار ,ایتام ,مساکین اور مسافران هغربت زدہ کے لئے ہے اگر تمہارا ایمان اللہ پر ہے اور اس نصرت پر ہے جو ہم نے اپنے بندے پر حق و باطل کے فیصلہ کے دن جب دو جماعتیں آپس میں ٹکرا رہی تھیں نازل کی تھی اور اللہ ہر شے پر قادر ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

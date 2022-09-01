@@ -3182,6 +3182,12 @@ Allah Taalaa ney tumharay liye wohi deen muqarrar ker diya hai jiss kay qaeem ke
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اس نے تمہارے لیے دین کا وہی طریقہ طے کیا ہے جس کا حکم اس نے نوح کو دیا تھا، اور جو (اے پیغمبر) ہم نے تمہارے پاس وحی کے ذریعے بھیجا ہے اور جس کا حکم ہم نے ابراہیم، موسیٰ اور عیسیٰ کو دیا تھا کہ تم دین کو قائم کرو، اور اس میں تفرقہ نہ ڈالنا۔ (پھر بھی) مشرکین کو وہ بات بہت گراں گزرتی ہے جس کی طرف تم انہیں دعوت دے رہے ہو۔ اللہ جس کو چاہتا ہے چن کر اپنی طرف کھینچ لیتا ہے اور جو کوئی اس سے لو لگاتا ہے اسے اپنے پاس پہنچا دیتا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اس نے تمہارے لئے دین میں وہ راستہ مقرر کیا ہے جس کی نصیحت نوح کو کی ہے اور جس کی وحی پیغمبر تمہاری طرف بھی کی ہے اور جس کی نصیحت ابراہیم علیھ السّلام, موسٰی علیھ السّلام اور عیسٰی علیھ السّلام کو بھی کی ہے کہ دین کو قائم کرو اور اس میں تفرقہ نہ پیدا ہونے پائے مشرکین کو وہ بات سخت گراں گزرتی ہے جس کی تم انہیں دعوت دے رہے ہو اللہ جس کو چاہتا ہے اپنی بارگاہ کے لئے چن لیتا ہے اور جو اس کی طرف رجوع کرتا ہے اسے ہدایت دے دیتا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

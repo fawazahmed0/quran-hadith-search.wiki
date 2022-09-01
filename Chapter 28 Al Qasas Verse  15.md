@@ -3182,6 +3182,12 @@ Aur musa (alh-e-salam) aik aisay waqt shehar mein aaye jabkay shehar kay log gha
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور (ایک دن) وہ شہر میں ایسے وقت داخل ہوئے جب اس کے باشندے غفلت میں تھے تو انہوں نے دیکھا کہ وہاں دو آمی لڑ رہے ہیں، ایک تو ان کی اپنی برادری کا تھا، اور دوسرا ان کی دشمن قوم کا۔ اب جو شخص ان کی برادری کا تھا، اس نے انہیں ان کی دشمن قوم کے آدمی کے مقابلے میں مدد کے لیے پکارا، اس پر موسیٰ نے اس کو ایک مکا مارا جس نے اس کا کام تمام کردیا۔ (پھر) انہوں نے (پچھتا کر) کہا کہ : یہ تو کوئی شیطان کی کاروائی ہے۔ حقیقت یہ ہے کہ وہ ایک کھلا دشمن ہے جو غلط راستے پر ڈال دیتا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور موسٰی شہر میں اس وقت داخل ہوئے جب لوگ غفلت کی نیند میں تھے تو انہوں نے دو آدمیوں کو لڑتے ہوئے دیکھا ایک ان کے شیعوں میں سے تھا اور ایک دشمنوں میں سے تو جو ان کے شیعوں میں سے تھا اس نے دشمن کے ظلم کی فریاد کی تو موسٰی نے اسے ایک گھونسہ مار کر اس کی زندگی کا فیصلہ کردیا اور کہا کہ یہ یقینا شیطان کے عمل سے تھا اور یقینا شیطان دشمن اور کھنَا ہوا گمراہ کرنے والا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

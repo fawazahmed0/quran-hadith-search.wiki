@@ -3182,6 +3182,12 @@ Kiya enhon ney zamin mein chal phir ker yeh nahi dekha kay inn say pehlay logon 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+کیا یہ لوگ زمین میں چلے پھرے نہیں ہیں، تاکہ وہ یہ دیکھتے کہ ان سے پہلے جو لوگ تھے ان کا انجام کیسا ہوا ؟ وہ طاقت میں ان سے زیادہ مضبوط تھے، اور انہوں نے زمین کو بھی جوتا تھا، اور جتنا ان لوگوں نے اسے آباد کیا ہے، اس سے زیادہ انہوں نے اس کو آباد کیا تھا، اور ان کے پاس ان کے پیغمبر کھلے کھلے دلائل لے کر آئے تھے، چنانچہ اللہ تو ایسا نہیں تھا کہ ان پر ظلم کرے، لیکن وہ خود اپنی جانوں پر ظلم کرتے رہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور کیا ان لوگوں نے زمین میں سیر نہیں کی ہے کہ دیکھتے کہ ان سے پہلے والوں کا کیا انجام ہوا ہے جو طاقت میں ان سے زیادہ مضبوط تھے اور انہوں نے زراعت کرکے زمین کو ان سے زیادہ آباد کرلیا تھا اور ان کے پاس ہمارے نمائندے زیادہ کِھلی ہوئی نشانیاں بھی لے کر آئے تھے یقینا خدا اپنے بندوں پر ظلم نہیں کرتا ہے بلکہ یہ لوگ خود ہی اپنے اوپر ظلم کرتے ہیں
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

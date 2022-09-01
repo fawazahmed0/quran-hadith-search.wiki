@@ -3182,6 +3182,12 @@ Yeh rasool hain jin mein say hum ney baaz ko baaz per fazilat di hai inn mein sa
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+یہ پیغبر جو ہم نے (مخلوق کی اصلاح کے لیے) بھیجے ہیں، ان کو ہم نے ایک دوسرے پر فضیلت عطا کی ہے، ان میں سے بعض وہ ہیں جن سے اللہ نے کلام فرمایا، اور ان میں سے بعض کو اس نے بدرجہا بلندی عطا کی اور ہم نے عیسیٰ ابن مریم کو کھلی نشانیاں دیں اور روح القدس سے ان کی مدد فرمائی اور اگر اللہ چاہتا تو ان کے بعد والے لوگ اپنے پاس روشن دلائل آجانے کے بعد آپس میں نہ لڑتے، لیکن انہوں نے خود اختلاف کیا، چنانچہ ان میں سے کچھ وہ تھے جو ایمان لائے اور کچھ وہ جنہوں نے کفر اپنایا۔ اور اگر اللہ چاہتا تو وہ آپس میں نہ لڑتے، لیکن اللہ وہی کرتا ہے جو وہ چاہتا ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 یہ سب رسول علیھ السّلاموہ ہیں جنہیں ہم نے بعض کو بعض پر فضیلت دی ہے. ان میں سے بعض وہ ہیں جن سے خدا نے کلام کیا ہے اور بعض کے درجات بلند کئے ہیں اور ہم نے عیسیٰ علیھ السّلام بن مریم کو کھلی ہوئی نشانیاںدی ہیں اور روح القدس کے ذریعہ ان کی تائید کی ہے. اگر خدا چاہتا تو ان رسولوں کے بعد والے ان واضح معجزات کے آجانے کے بعد آپس میں جھگڑا نہ کرتے لیکن ان لوگوں نے (خدا کے جبر نہ کرنے کی بنا پر) اختلاف کیا ہے . بعض ایمان لائے اور بعض کافر ہو گئے اور اگر خدا طے کر لیتا تو یہ جھگڑا نہ کرسکتے لیکن خدا جو چاہتا ہے وہی کرتا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

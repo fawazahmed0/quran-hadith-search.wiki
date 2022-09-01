@@ -3182,6 +3182,12 @@ Pus yousuf ney inn kay saman ki talash kerna shuroo ki apney bhai kay saman ki t
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+چنانچہ یوسف نے اپنے (سگے) بھائی کے تھیلے سے پہلے دوسرے بھائیوں کے تھیلوں کی تلاشی شروع کی، پھر اس پیالے کو اپنے (سگے) بھائی کے تھیلے میں سے برآمد کرلیا۔ اس طرح ہم نے یوسف کی خاطر یہ تدبیر کی۔ اللہ کی یہ مشیت نہ ہوتی تو یوسف کے لیے یہ ممکن نہیں تھا کہ وہ بادشاہ کے قانون کے مطابق اپنے بھائی کو اپنے پاس رکھ لیتے، اور ہم جس کو چاہتے ہیں، اس کے درجے بلند کردیتے ہیں، اور جتنے علم والے ہیں، ان سب کے اوپر ایک بڑا علم رکھنے والا موجود ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اس کے بعد بھائی کے سامان سے پہلے دوسرے بھائیوں کے سامان کی تلاشی لی اور آخر میں بھائی کے سامان میں سے پیالہ نکال لیا .... اور اس طرح ہم نے یوسف کے حق میں تدبیر کی کہ وہ بادشاہ کے قانون سے اپنے بھائی کو نہیں لے سکتے تھے مگر یہ کہ خدا خود چاہے ہم جس کو چاہتے ہیں اس کے درجات کو بلند کردیتے ہیں اور ہر صاحب هعلم سے برتر ایک صاحب هعلم ہوتا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

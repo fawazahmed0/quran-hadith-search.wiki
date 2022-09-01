@@ -3182,6 +3182,12 @@ Hum ney dozakh kay daroghy say farishtay rakhein hein aur hum ney unki tadad sir
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور ہم نے دوزخ کے یہ کارندے کوئی اور نہیں، فرشتے مقرر کیے ہیں۔ اور ان کی جو تعداد مقرر کی ہے وہ صرف اس لیئے کہ اس کے ذریعے کافروں کی آزمائش ہو، تاکہ اہل کتاب کو یقین آجائے اور جو لوگ ایمان لاچکے ہیں ان کے ایمان میں اور اضافہ ہو، اور اہل کتاب اور مومن لوگ کسی شک میں نہ پڑیں، اور تاکہ وہ لوگ جن کے دلوں میں روگ ہے اور جو لوگ کافر ہیں، وہ یہ کہیں کہ بھلا اس عجیب سی بات سے اللہ کی کیا مراد ہے ؟ اسی طرح اللہ جس کو چاہتا ہے گمراہ کردیتا ہے اور جس کو چاہتا ہے ہدایت دیتا ہے، اور تمہارے پروردگار کے لشکروں کو اس کے سوا کوئی نہیں جانتا۔ اور یہ ساری بات تو نوع بشر کے لیے ایک یاد دہانی کرانے والی نصیحت ہے اور بس۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور ہم نے جہنمّ کا نگہبان صرف فرشتوں کو قرار دیا ہے اور ان کی تعداد کو کفار کی آزمائش کا ذریعہ بنادیا ہے کہ اہل کتاب کو یقین حاصل ہوجائے اور ایمان والوں کے ایمان میں اضافہ ہوجائے اور اہل کتاب یا صاحبانِ ایمان اس کے بارے میں کسی طرح کا شک نہ کریں اور جن کے دلوں میں مرض ہے اور کفار یہ کہنے لگیں کہ آخر اس مثال کا مقصد کیا ہے اللہ اسی طرح جس کو چاہتا ہے گمراہی میں چھوڑ دیتا ہے اور جس کو چاہتا ہے ہدایت دے دیتا ہے اور اس کے لشکروں کو اس کے علاوہ کوئی نہیں جانتا ہے یہ تو صرف لوگوں کی نصیحت کا ایک ذریعہ ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

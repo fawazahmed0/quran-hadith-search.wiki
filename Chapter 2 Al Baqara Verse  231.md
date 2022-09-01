@@ -3182,6 +3182,12 @@ Jab tum aurton ko tallaq do aur woh apni iddat khatam kerney per aayen to abb en
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور جب تم نے عورتوں کو طلاق دے دی ہو اور وہ اپنی عدت کے قریب پہنچ جائیں، تو یا تو ان کو بھلائی کے ساتھ (اپنی زوجیت میں) روک رکھو، یا انہیں بھلائی کے ساتھ چھوڑ دو ، اور انہیں ستانے کی خاطر اس لیے روک کر نہ رکھو کہ ان پر ظلم کرسکو اور جو شخص ایسا کرے گا وہ خود اپنی جان پر ظلم کرے گا، اور اللہ کی آیتوں کو مذاق مت بناؤ اور اللہ نے تم پر جو انعام فرمایا ہے اسے اور تم پر جو کتاب اور حکمت کی باتیں تمہیں نصیحت کرنے کے لیے نازل کی ہیں انہیں یاد رکھو، اور اللہ سے ڈرتے رہو، اور جان رکھو کہ اللہ ہر چیز کو خوب جانتا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور جب تم عورتوں کو طلاق دو اور وہ مدّاُ عدت کے خاتمہ کے قریب پہنچ جائیں تو یا انہیں اصلاح اور حسنِ معاشرت کے ساتھ روک لو یا انہیں حسنِ سلوک کے ساتھ آزاد کردو اور خبردار نقصان پہنچانے کی غرض سے انہیں نہ روکنا کہ ان پر ظلم کرو کہ جو ایسا کرے گا وہ خود اپنے نفس پر ظلم کرے گا اور خبردار آیات الٰہی کو مذاق نہ بناؤ. خدا کی نعمت کو یاد کرو. اس نے کتاب و حکمت کو تمہاری نصیحت کےلئے نازل کیا ہے اور یاد رکھو کہ وہ ہر شے کا جاننے والا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

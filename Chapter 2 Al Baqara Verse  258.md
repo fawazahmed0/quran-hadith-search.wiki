@@ -3182,6 +3182,12 @@ Kiya tu ney ussay nahi dekha jo saltanat paa ker ibrahim (alh-e-salam) say uss k
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+کیا تم نے اس شخص (کے حال) پر غور کیا جس کو اللہ نے سلطنت کیا دے دی تھی کہ وہ اپنے پروردگار (کے وجود ہی) کے بارے میں ابراہیم سے بحث کرنے لگا ؟ جب ابراہیم نے کہا کہ : میرا پروردگار وہ ہے جو زندگی بھی دیتا ہے اور موت بھی، تو وہ کہنے لگا کہ : میں بھی زندگی دیتا ہوں اور موت دیتا ہوں۔ ابراہیم نے کہا : اچھا اللہ تو سورج کو مشرق سے نکالتا ہے، تم ذرا اسے مغرب سے تو نکال کر لاؤ، اس پر وہ کافر مبہوت ہو کر رہ گیا۔ اور اللہ ایسے ظالموں کو ہدایت نہیں دیا کرتا۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 کیا تم نے اس کے حال پر نظر نہیں کی جس نے ابراہیم علیھ السّلام سے پروردگار کے بارے میں بحث کی صرف اس بات پر کہ خدا نے اسے ملک دے دیا تھا جب ابرہیم علیھ السّلام نے یہ کہا کہ میرا خدا جلِتا بھی ہے اور مارتا بھی ہے تو اس نے کہا کہ یہ کام میں بھی کرسکتا ہوں تو ابراہیم علیھ السّلام نے کہا کہ میرا خدامشرق سے آفتاب نکالتا ہے تو مغرب سے نکال دے تو کافر حیران رہ گیا اور اللہ ظالم قوم کی ہدایت نہیں کرتا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

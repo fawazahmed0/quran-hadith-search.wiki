@@ -3182,6 +3182,12 @@ Tallaq wali aurten apney aap ko teen haiz tak rokay rakhen unhen halal nahi kay 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور جن عورتوں کو طلاق دے دی گئی ہو وہ تین مرتبہ حیض آنے تک اپنے آپ کو انتظار میں رکھیں اور اگر وہ اللہ پر اور آخرت کے دن پر ایمان رکھتی ہوں تو ان کے لیے حلال نہیں ہے کہ اللہ نے ان کے رحم میں جو کچھ (حمل یا حیض) پیدا کیا ہے اسے چھپائیں، اور اس مدت میں اگر ان کے شوہر حالات بہتر بنانا چاہیں تو ان کو حق ہے کہ وہ ان عورتوں کو (اپنی زوجیت) میں واپس لے لیں۔ اور ان عورتوں کو معروف طریقے کے مطابق ویسے ہی حقوق حاصل ہیں جیسے (مردوں کو) ان پر حاصل ہیں۔ ہاں مردوں کو ان پر ایک درجہ فوقیت ہے اور اللہ غالب اور حکمت والا ہے ،۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 مطلقہ عورتیں تین حیض تک انتظار کریں گی اور انہیں حق نہیں ہے کہ جو کچھ خدا نے ان کے رحم میں پیدا کیا ہے اس کی پردہ پوشی کریں اگر ان کا ایمان اللہ اور آخرت پر ہے. اورپھر ان کے شوہر اس مدّت میں انہیں واپس کرلینے کے زیادہ حقدار ہیں اگر اصلاح چاہتے ہیں .اور عورتوں کے لئے ویسے ہی حقوق بھی ہیں جیسی ذمہ داریاں ہیں اور مردوں کو ان پر ایک امتیاز حاصل ہے اور خدا صاحبِ عزّت و حکمت ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

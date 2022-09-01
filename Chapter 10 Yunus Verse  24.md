@@ -3182,6 +3182,12 @@ Pus duniyawi zindagi ki halat to aisi hai jaisay hum ney aasman say pani barsaya
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+دنیوی زندگی کی مثال تو کچھ ایسی ہے جیسے ہم نے آسمان سے پانی برسایا جس کی وجہ سے زمین سے اگنے والی وہ چیزیں خوب گھنی ہوگئیں جو انسان اور مویشی کھاتے ہیں یہاں تک کہ جب زمین نے اپنا یہ زیور پہن لیا، اور سنگھار کر کے خوشنما ہوگئی اور اس کے مالک سمجھنے لگے کہ بس اب یہ پوری طرح ان کے قابو میں ہے، تو کسی رات یا دن کے وقت ہمارا حکم آگیا (کہ اس پر کوئی آفت آجائے) اور ہم نے اس کو کٹی ہوئی کھیتی کی سپاٹ زمین میں اس طرح تبدیل کردیا جیسے کل وہ تھی ہی نہیں۔ اسی طرح ہم نشانیوں کو ان لوگوں کے لیے کھول کھول کر بیان کرتے ہیں جو غور و فکر سے کام لیتے ہیں۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 زندگانی دنیا کی مثال صرف اس بارش کی ہے جسے ہم نے آسمان سے نازل کیا پھر اس سے مل کر زمین سے وہ نباتات برآمد ہوئیں جن کو انسان اورجانور کھاتے ہیں یہاں تک کہ جب زمین نے سبزہ زار سے اپنے کو آراستہ کرلیا اور مالکوں نے خیال کرنا شروع کردیا کہ اب ہم اس زمین کے صاحب هاختیار ہیں تو اچانک ہمارا حکم رات یا دن کے وقت آگیا اور ہم نے اسے بالکل کٹا ہوا کھیت بنادیا گویا اس میں کل کچھ تھا ہی نہیں -ہم اسی طرح اپنی آیتوں کو مفصل طریقہ سے بیان کرتے ہیں اس قوم کے لئے جو صاحبِ فکر و نظر ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

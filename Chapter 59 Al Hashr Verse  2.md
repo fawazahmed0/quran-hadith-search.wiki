@@ -3182,6 +3182,12 @@ Wohi hai jiss ney ehal-e-kitab mein say kafiron ko unn kay gharon say pehlay has
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وہی ہے جس نے اہل کتاب میں سے کافر لوگوں کو ان کے گھروں سے پہلے اجتماع کے موقع پر نکال دیا۔ (مسلمانو) تمہیں یہ خیال بھی نہیں تھا کہ وہ نکلیں گے، اور وہ بھی یہ سمجھے ہوئے تھے کہ ان کے قلعے انہیں اللہ سے بچا لیں گے۔ پھر اللہ ان کے پاس ایسی جگہ سے آیا جہاں ان کا گمان بھی نہیں تھا، اور اللہ نے ان کے د لوں میں رعب ڈال دیا کہ وہ اپنے گھروں کو خود اپنے ہاتھوں سے بھی اور مسلمانوں کے ہاتھ سے بھی اجاڑ رہے تھے۔ لہذا اے آنکھوں والو ! عبرت حاصل کرو۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وہی وہ ہے جس نے اہل کتاب کے کافروں کو پہلے ہی حشر میں ان کے وطن سے نکال باہر کیا تم تو اس کا تصور بھی نہیں کررہے تھے کہ یہ نکل سکیں گے اور ان کا بھی یہی خیال تھا کہ ان کے قلعے انہیں خدا سے بچالیں گے لیکن خدا ایسے رخ سے پیش آیا جس کا انہیں وہم و گمان بھی نہیں تھا اور ان کے دلوں میں رعب پیدا کردیا کہ وہ اپنے گھروں کو خود اپنے ہاتھوں سے اور صاحبان هایمان کے ہاتھوں سے اجاڑنے لگے تو صاحبانِ نظر عبرت حاصل کرو
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

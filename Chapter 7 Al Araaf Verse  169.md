@@ -3182,6 +3182,12 @@ Phir inn kay baad aisay log inn kay janasheen huye kay kitab ko inn say hasil ki
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+پھر ان کے بعد ان کی جگہ ایسے جانشین آئے جو کتاب (یعنی تورات) کے وارث بنے، مگر ان کا حال یہ تھا کہ اس ذلیل دنیا کا سازو سامان (رشوت میں) لیتے، اور یہ کہتے کہ : ہماری بخشش ہوجائے گی۔ حالانکہ اگر اسی جیسا سازوسامان دوبارہ ان کے پاس آتا تو وہ اسے بھی (رشوت میں) لے لیتے۔ کیا ان سے کتاب میں مذکور یہ عہد نہیں لیا گیا تھا کہ وہ اللہ کی طرف حق کے سوا کوئی بات منسوب نہ کریں ؟ اور اس (کتاب) میں جو کچھ لکھا تھا وہ انہوں نے باقاعدہ پڑھا بھی تھا۔ اور آخرت والا گھر ان لوگوں کے لیے کہیں بہتر ہے جو تقوی اختیار کرتے ہیں۔ (اے یہود) کیا پھر بھی تم عقل سے کام نہیں لیتے ؟
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اس کے بعد ان میں ایک نسل پیدا ہوئی جو کتاب کی وراث تو بنی لیکن دنیا کا ہر مال لیتی رہی اور یہ کہتی رہی کہ عنقریب ہمیں بخش دیا جائے گا اور پھر ویسا ہی مال مل گیا تو پھر لے لیا تو کیا ان سے کتاب کا عہد نہیں لیا گیا کہ خبردار خدا کے بارے میں حق کے علاوہ کچھ نہ کہیں اور انہوں نے کتاب کو پڑھا بھی ہے اور دار آخرت ہی صاحبان هتقویٰ کے لئے بہترین ہے کیا تمھاری سمجھ میں نہیں آتا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

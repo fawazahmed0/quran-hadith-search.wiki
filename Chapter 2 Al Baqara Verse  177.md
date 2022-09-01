@@ -3182,6 +3182,12 @@ Sari achaee mashriq-o-maghrib ki taraf mun kerney mein hi nahi bulkay acha woh s
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+نیکی بس یہی تو نہیں ہے کہ اپنے چہرے مشرق یا مغرب کی طرف کرلو، بلکہ نیکی یہ ہے کہ لوگ اللہ پر، آخرت کے دن پر، فرشتوں پر اور اللہ کی کتابوں اور اس کے نبیوں پر ایمان لائیں، اور اللہ کی محبت میں اپنا مال رشتہ داروں، یتیموں، مسکینوں، مسافروں اور سائلوں کو دیں، اور غلاموں کو آزاد کرانے میں خڑچ کریں، اور نماز قائم کریں اور زکوٰۃ ادا کریں، اور جب کوئی عہد کرلیں تو اپنے عہد کو پورا کرنے کے عادی ہوں، اور تنگی اور تکلیف میں نیز جنگ کے وقت صبر و استقلال کے خوگر ہوں۔ ایسے لوگ ہیں جو سچے (کہلانے کے مستحق) ہیں، اور یہی لوگ ہیں جو متقی ہیں۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 نیکی یہ نہیں ہے کہ اپنا رخ مشرق اور مغرب کی طرف کرلو بلکہ نیکی اس شخص کا حصّہ ہے جو اللہ اور آخرت ملائکہ اور کتاب پر ایمان لے آئے اورمحبت خدا میں قرابتداروں ً یتیموںً مسکینوں ً غربت زدہ مسافروںً سوال کرنے والوں اور غلاموں کی آزادی کے لئے مال دے اور نماز قائم کرے اور زکوِٰ ادا کرے اور جو بھی عہد کرے اسے پوراکرے اور فقر وفاقہ میں اور پریشانیوں اور بیماریوں میں اور میدانِ جنگ کے حالات میں صبرکرنے والے ہوںتویہی لوگ اپنے دعوائے ایمان و احسان میں سچے ہیں اور یہی صاحبان تقویٰ اور پرہیزگار ہیں
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

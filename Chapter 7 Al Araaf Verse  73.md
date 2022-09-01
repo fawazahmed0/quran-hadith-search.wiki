@@ -3182,6 +3182,12 @@ Aur hum ney samood ki taraf unn kay bhai saleh (alh-e-salam) ko bheja. Unhon ney
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور ثمود کی طرف ہم نے ان کے بھائی صالح کو بھیجا۔ انہوں نے کہا : اے میری قوم کے لوگو ! اللہ کی عبادت کرو۔ اس کے سوا تمہارا کوئی معبود نہیں ہے۔ تمہارے پاس تمہارے رب کی طرف سے ایک روشن دلیل آچکی ہے۔ یہ اللہ کی اونٹنی ہے جو تمہارے لیے ایک نشانی بن کر آئی ہے۔ اس لیے اس کو آزاد چھوڑ دو کہ وہ اللہ کی زمین میں چرتی پھرے اور اسے کسی برائی کے ارادے سے چھونا بھی نہیں، کہیں ایسا نہ ہو کہ تمہیں ایک دکھ دینے والا عذاب آپکڑے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور ہم نے قوم ثمود علیھ السّلام کی طرف ان کے بھائی صالح علیھ السّلامکو بھیجا تو انہوں نے کہا کہ اے قوم والو اللہ کی عبادت کرو کہ اس کے علاوہ کوئی خدا نہیں ہے -تمہارے پاس پروردگار کی طرف سے دلیل آچکی ہے -یہ خدائی ناقہ ہے جو تمہارے لئے اس کی نشانی ہے -اسے آزاد چھوڑ دو کہ زمینِ خدا میں کھاتا پھرے اور خبردار اسے کوئی تکلیف نہ پہنچانا کہ تم کو عذاب الیم اپنی گرفت میں لے لے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

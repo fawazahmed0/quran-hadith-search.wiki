@@ -3182,6 +3182,12 @@ Aey eman walo! (wehshi) shikar ko qatal mat kero jabkay tum halat-e-ehraam mein 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو ! جب تم احرام کی حالت میں ہو تو کسی شکار کو قتل نہ کرو۔ اور اگر تم میں سے کوئی اسے جان بوجھ کر قتل کردے تو اس کا بدلہ دینا واجب ہوگا (جس کا طریقہ یہ ہوگا کہ) جو جانور اس نے قتل کیا ہے، اس جانور کے برابر چوپایوں میں سے کسی جانور کو جس کا فیصلہ تم میں سے دو دیانت دار تجربہ کار آدمی کریں گے، کعبہ پہنچا کر قربان کیا جائے، یا (اس کی قیمت کا) کفارہ مسکینوں کا کھانا کھلا کر ادا کیا جائے، یا اس کے برابر روزے رکھے جائیں، تاکہ وہ شخص اپنے کیے کا بدلہ چکھے۔ پہلے جو کچھ ہوچکا اللہ نے اسے معاف کردیا، اور جو شخص دوبارہ ایسا کرے گا تو اللہ اس سے بدلہ لے گا، اور اللہ اقتدار اور انتظام کا مالک ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ایمان والو حالاُ احرام میں شکار کو نہ مارو اور جو تم میں قصدا ایسا کرے گا اس کی سزا انہی جانوروں کے برابر ہے جنہیں قتل کیا ہے جس کا فیصلہ تم میں سے دو عادل افراد کریں اور اس قربانی کو کعبہ تک جانا چاہئے یا مساکین کے کھانے کی شکل میں کفارہ دیا جائے یا اس کے برابر روزے رکھے جائیں تاکہ اپنے کام کے انجام کا مزہ چکھیں -اللہ نے گزشتہ معاملات کو معاف کردیا ہے لیکن اب جو دوبارہ شکار کرے گا تو اس سے انتقام لے گا اور وہ سب پر غالب آنے والا اور بدلہ لینے والا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

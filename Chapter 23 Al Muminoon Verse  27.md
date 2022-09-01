@@ -3182,6 +3182,12 @@ To hum ney unn ki taraf wahee bheji kay tu humari aankhon kay samney humari wahe
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+چنانچہ ہم نے ان کے پاس وحی بھیجی کہ : تم ہماری نگرانی میں اور ہماری وحی کے مطابق کشتی بناؤ۔ پھر جب ہمارا حکم آجائے، اور تنور ابل پڑے۔ تو ہر قسم کے جانوروں میں سے ایک ایک جوڑا لے کر اسے بھی اس کشتی میں سوار کرلینا۔ اور اپنے گھر والوں کو بھی، سوائے ان کے جن کے خلاف پہلے ہی حکم صادر ہوچکا ہے۔ اور ان ظالموں کے بارے میں مجھ سے کوئی بات نہ کرنا، یہ بات طے ہے کہ یہ سب غرق کیے جائیں گے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 تو ہم نے ان کی طرف وحی کی کہ ہماری نگاہ کے سامنے اور ہمارے اشارہ کے مطابق کشتی بناؤ اور پھر جب ہمارا حکم آجائے اور تنور ابلنے لگے تو اسی کشتی میں ہر جوڑے میں سے دو دو کو لے لینا اور اپنے اہل کو لے کر روانہ ہوجانا علاوہ ان افراد کے جن کے بارے میں پہلے ہی ہمارا فیصلہ ہوچکا ہے اور مجھ سے ظلم کرنے والوں کے بارے میں گفتگو نہ کرنا کہ یہ سب غرق کردیئے جانے والے ہیں
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

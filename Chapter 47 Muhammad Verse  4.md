@@ -3182,6 +3182,12 @@ To jabb kafiron say tumhari mud-bher ho to gardano per war maro jabb unko achi t
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور جب ان لوگوں سے تمہارا مقابلہ ہو جنہوں نے کفر اختیار کر رکھا ہے، تو گردنیں مارو، یہاں تک کہ جب تم ان کی طاقت کچل چکے ہو، تو مضبوطی سے گرفتار کرلو، پھر چاہے احسان کر کے چھوڑ دو ، یا فدیہ لے کر یہاں تک کہ جنگ اپنے ہتھیار پھینک کر ختم ہوجائے۔ تمہیں تو یہی حکم ہے اور اگر اللہ چاہتا تو خود ان سے انتقام لے لیتا، لیکن (تمہیں یہ حکم اس لیے دیا ہے) تاکہ تمہارا ایک دوسرے کے ذریعے امتحان لے۔ اور جو لوگ اللہ کے راستے میں قتل ہوئے، اللہ ان کے اعمال کو ہرگز اکارت نہیں کرے گا۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 پس جب کفار سے مقابلہ ہو تو ان کی گردنیں اڑادو یہاں تک کہ جب زخموں سے چور ہوجائیں تو ان کی مشکیں باندھ لو پھر اس کے بعد چاہے احسان کرکے چھوڑ دیا جائے یا فدیہ لے لیا جائے یہاں تک کہ جنگ اپنے ہتھیار رکھ دے - یہ یاد رکھنا اور اگر خدا چاہتا تو خود ہی ان سے بدلہ لے لیتا لیکن وہ ایک کو دوسرے کے ذریعہ آزمانا چاہتا ہے اور جو لوگ اس کی راہ میں قتل ہوئے وہ ان کے اعمال کو ضائع نہیں کرسکتا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

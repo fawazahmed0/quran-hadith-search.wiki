@@ -3182,6 +3182,12 @@ Aur unhen unn kay nabi ney farmaya kay Allah Taalaa ney taloot ko tumahra badsha
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور ان کے نبی نے ان سے کہا کہ : اللہ نے تمہارے لیے طالوت کو بادشاہ بنا کر بھیجا ہے۔ کہنے لگے : بھلا اس کو ہم پر بادشاہت کرنے کا حق کہاں سے آگیا ؟ ہم اس کے مقابلے میں بادشاہت کے زیادہ مستحق ہیں، اور اس کو تو مالی وسعت بھی حاصل نہیں۔ نبی نے کہا : اللہ نے ان کو تم پر فضیلت دے کر چنا ہے اور انہیں علم اور جسم میں (تم سے) زیادہ وسعت عطا کی ہے، اور اللہ اپنا ملک جس کو چاہتا ہے دیتا ہے، اور اللہ بڑی وسعت اور بڑا علم رکھنے والا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ان کے پیغمبر علیھ السّلامنے کہا کہ اللہ نے تمہارے لئے طالوت کو حاکم مقرر کیا ہے. ان لوگوں نے کہا کہ یہ کس طرح حکومت کریں گے ان کے پاس تو مال کی فراوانی نہیں ہے ان سے زیادہ تو ہم ہی حقدار حکومت ہیں. نبی نے جواب دیا کہ انہیں اللہ نے تمہارے لئے منتخب کیا ہے اور علم و جسم میں وسعت عطا فرمائی ہے اور اللہ جسے چاہتا ہے اپنا ملک دے دیتا ہے کہ وہ صاحبِ وسعت بھی ہے اور صاحبِ علم بھی
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

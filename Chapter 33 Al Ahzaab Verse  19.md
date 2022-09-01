@@ -3182,6 +3182,12 @@ Tumhari madad mein (pooray) bakheel hain phir jab khof-o-dehshat ka moqa aajaye 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+(اور وہ بھی) تمہارے ساتھ لالچ رکھتے ہوئے چنانچہ جب خطرے کا موقع آجاتا ہے تو وہ تمہاری طرف چکرائی ہوئی آنکھوں سے اس طرح دیکھتے ہیں جیسے کسی پر موت کی غشی طاری ہورہی ہو۔ پھر جب خطرہ دور ہوجاتا ہے تو تمہارے سامنے مال کی حرص میں تیز تیز زبانیں چلاتے ہیں۔ یہ لوگ ہرگز ایمان نہیں لائے ہیں، اس لیے اللہ نے ان کے اعمال ضائع کردیے ہیں، اور یہ بات اللہ کے لیے بہت آسان ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 یہ تم سے جان چراتے ہیں اور جب خوف سامنے آجائے گا تو آپ دیکھیں گے کہ آپ کی طرف اس طرح دیکھیں گے کہ جیسے ان کی آنکھیں یوں پھر رہی ہیں جیسے موت کی غشی طاری ہو اور جب خوف چلا جائے گا تو آپ پر تیز تر زبانوں کے ساتھ حملہ کریں گے اور انہیں مال غنیمت کی حرص ہوگی یہ لوگ شروع ہی سے ایمان نہیں لائے ہیں لہٰذا خدا نے ان کے اعمال کو برباد کردیا ہے اور خدا کے لئے یہ کام بڑا آسان ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

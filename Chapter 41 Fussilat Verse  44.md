@@ -3182,6 +3182,12 @@ Aur agar hum issay ajami zaban ka quran banatay to kehtay kay iss ki aayaten saa
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور اگر ہم اس (قرآن) کو عجمی قرآن بناتے تو یہ لوگ کہتے کہ : اس کی آیتیں کھول کھول کر کیوں نہیں بیان کی گئیں ؟ یہ کیا بات ہے کہ قرآن عجمی ہے اور پیغمبر عربی ؟ کہہ دو کہ جو لوگ ایمان لائیں، ان کے لیے یہ ہدایت اور شفا کا سامان ہے اور جو ایمان نہیں لاتے، ان کے کانوں میں ڈاٹ لگی ہوئی ہے اور یہ (قرآن) ان کے لیے اندھیرے میں بھٹکنے کا سامان ہے۔ ایسے لوگوں کو کسی دور دراز جگہ سے پکارا جا رہا ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اگر ہم اس قرآن کو عجمی زبان میں نازل کردیتے تو یہ کہتے کہ اس کی آیتیں واضح کیوں نہیں ہیں اور یہ عجمی کتاب اور عربی انسان کا ربط کیا ہے. تو آپ کہہ دیجئے کہ یہ کتاب صاحبان ه ایمان کے لئے شفا اور ہدایت ہے اور جو لوگ ایمان نہیں رکھتے ہیں ان کے کانوں میں بہرا پن ہے اور وہ ان کو نظر بھی نہیں آرہا ہے اور ان لوگوں کو بہت دور سے پکارا جائے گا
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

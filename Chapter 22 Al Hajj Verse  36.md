@@ -3182,6 +3182,12 @@ Qurbani kay oont hum ney tumharay liye Allah Taalaa ki nishaniyan muqarrar ker d
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور قربانی کے اونٹ اور گائے کو ہم نے تمہارے لیے اللہ کے شعائر میں شامل کیا ہے، تمہارے لیے ان میں بھلائی ہے۔ چنانچہ جب وہ ایک قطار میں کھڑے ہوں، ان پر اللہ کا نام لو، پھر جب (ذبح ہوکر) ان کے پہلو زمین پر گرجائیں تو ان (کے گوشت) میں سے خود بھی کھاؤ، اور ان محتاجوں کو بھی کھلاؤ جو صبر سے بیٹھے ہوں، اور ان کو بھی جو اپنی حاجت ظاہر کریں۔ اور ان جانوروں کو ہم نے اسی طرح تابع بنادیا ہے تاکہ تم شکر گزار بنو۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور ہم نے قربانیوں کے اونٹ کو بھی اپنی نشانیوں میں سے قرار دیا ہے اس میں تمہارے لئے خیر ہے لہذا اس پر کھڑے ہونے کی حالت ہی میں نام خدا کا ذکر کرو اور اس کے بعد جب اس کے تمام پہلو گر جائیں تو اس میں سے خود بھی کھاؤ اور قناعت کرنے والے اور مانگنے والے سب غریبوں کو کھلاؤ کہ ہم نے انہیں تمہارے لئے لَسّخر کردیا ہے تاکہ تم شکر گزار بندے بن جاؤ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

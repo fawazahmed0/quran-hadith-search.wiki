@@ -3182,6 +3182,12 @@ Aur unn logon ko pak daman rehna chahaye jo apna nikah kerney ka maqdoor nahi ra
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور جن لوگوں کو نکاح کے مواقع میسر نہ ہوں، وہ پاک دامنی کے ساتھ رہیں، یہاں تک کہ اللہ اپنے فضل سے انہیں بےنیاز کردے۔ اور تمہاری ملکیت کے غلام باندیوں میں سے جو مکاتبت کا معاہدہ کرنا چاہیں، اگر ان میں بھلائی دیکھو تو ان سے مکاتبت کا معاہدہ کرلیا کرو اور (مسلمانو) اللہ نے تمہیں جو مال دے رکھا ہے اس میں سے ایسے غلام باندیوں کو بھی دیا کرو، اور اپنی باندیوں کو دنیوی زندگی کا سازوسامان حاصل کرنے کے لیے بدکاری پر مجبور نہ کرو جبکہ وہ پاک دامنی چاہتی ہوں، اور جو کوئی انہیں مجبور کرے گا تو ان کو مجبور کرنے کے بعد اللہ (ان باندیوں کو) بہت بخشنے والا، بڑا مہربان ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور جو لوگ نکاح کی وسعت نہیں رکھتے ہیں وہ بھی اپنی عفت کا تحفظ کریں یہاں تک کہ خدا اپنے فضل سے انہیں غنی بنا دے اور جو غلام و کنیز مکاتبت کے طلبگار ہیں ان میں خیر دیکھو تو ان سے مکاتبت کرلو بلکہ جو مال خدا نے تمہیں دے رکھا ہے اس میں سے کچھ انہیں بھی دے دو اور خبردار اپنی کنیزوں کو اگر وہ پاکدامنی کی خواہشمند ہیں تو زنا پر مجبور نہ کرنا کہ ان سے زندگانی دنیا کا فائدہ حاصل کرنا چاہو کہ جو بھی انہیں مجبور کرے گا خدا مجبوری کے بعد ان عورتوں کے حق میں بہت زیادہ بخشنے والا اور مہربان ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

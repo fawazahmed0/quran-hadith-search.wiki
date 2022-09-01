@@ -3182,6 +3182,12 @@ Yeh log aap say qayamat kay mutalliq sawal kertay hain kay iss ka waqoo kabb hog
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+(اے رسول) لوگ تم سے قیامت کے بارے میں پوچھتے ہیں کہ وہ کب برپا ہوگی ؟ کہہ دو کہ : اس کا علم تو صرف میرے رب کے پاس ہے۔ وہی اسے اپنے وقت پر کھول کر دکھائے گا، کوئی اور نہیں۔ وہ آسمانوں اور زمین میں بڑی بھاری چیز ہے، جب آئے گی تو تمہارے پاس اچانک آجائے گی۔ یہ لوگ تم سے اس طرح پوچھتے ہیں جیسے تم نے اس کی پوری تحقیق کر رکھی ہے۔ کہہ دو کہ : اس کا علم صرف اللہ کے پاس ہے، لیکن اکثر لوگ (اس بات کو) نہیں جانتے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 پیغمبر !یہ آپ سے قیامت کے بارے میں سوال کرتے ہیں کہ اس کا ٹھکانا کب ہے تو کہہ دیجئے کہ اس کا علم میرے پروردگار کے پاس ہے وہی اس کو بروقت ظاہر کرے گا یہ قیامت زمین و آسمان دونوں کے لئے بہت گراں ہے اور تمہارے پاس اچانک آنے والی ہے یہ لوگ آپ سے اس طرح سوال کرتے ہیں گویا آپ کو اس کی مکمل فکر ہے تو کہہ دیجئے کہ اس کا علم اللہ کے پاس ہے لیکن اکثر لوگوں کو اس کا علم بھی نہیں ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

@@ -3182,6 +3182,12 @@ Kiya aap ney (hazrat) musa kay baad wali bani israeel ki jamat ko nahi dekha jab
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+کیا تمہیں موسیٰ کے بعد بنی اسرائیل کے گروہ کے اس واقعے کا علم نہیں ہوا جب انہوں نے اپنے ایک نبی سے کہا تھا کہ ہمارا ایک بادشاہ مقرر کردیجیے تاکہ (اس کے جھنڈے تلے) ہم اللہ کے راستے میں جنگ کرسکیں۔ نبی نے کہا : کیا تم لوگوں سے یہ بات کچھ بعید ہے کہ جب تم پر جنگ فرض کی جائے تو تم نہ لڑو ؟ انہوں نے کہا : بھلا ہمیں کیا ہوجائے گا جو ہم اللہ کے راستے میں جنگ نہ کریں گے حالانکہ ہمیں اپنے گھروں اور اپنے بچوں کے پاس سے نکال باہر کیا گیا ہے۔ پھر (ہوا یہی کہ) جب ان پر جنگ فرض کی گئی تو ان میں سے تھوڑے لوگوں کو چھوڑ کر باقی سب پیٹھ پھیر گئے، اور اللہ ظالموں کو خوب جانتا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 کیا تم نے موسیٰ علیھ السّلامکے بعد بنی اسرائیل کی اس جماعت کونہیں دیکھا جس نے اپنے نبی سے کہا کہ ہمارے واسطے ایک بادشاہ مقرر کیجئے تاکہ ہم راسِ خدا میں جہاد کریں. نبی نے فرمایا کہ اندیشہ یہ ہے کہ تم پر جہادواجب ہوجائے توتم جہاد نہ کرو. ان لوگوں نے کہا کہ ہم کیوںکر جہاد نہ کریں گے جب کہ ہمیں ہمارے گھروں اور بال بّچوںسے الگ نکال باہر کردیا گیا ہے. اس کے بعد جب جہاد واجب کردیا گیا تو تھوڑے سے افراد کے علاوہ سب منحرف ہوگئے اور اللہ ظالمین کو خوب جانتا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

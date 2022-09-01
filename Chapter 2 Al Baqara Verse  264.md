@@ -3182,6 +3182,12 @@ Aey eman walon apni kheyraat ko ehsan jata ker aur ezza phoncha ker barbad na ke
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو اپنے صدقات کو احسان جتلا کر اور تکلیف پہنچا کر اس شخص کی طرح ضائع مت کرو جو اپنا مال لوگوں کو دکھانے کے لیے خرچ کرتا ہے اور اللہ اور یوم آخرت پر ایمان نہیں رکھتا۔ چنانچہ اس کی مثال ایسی ہے جیسے ایک چکنی چٹان پر مٹی جمی ہو، پھر اس پر زور کی بارش پڑے اور اس (مٹی کو بہا کر چٹان) کو (دوبارہ) چکنی بنا چھوڑے۔ ایسے لوگوں نے جو کمائی کی ہوتی ہے وہ ذرا بھی ان کے ہاتھ نہیں لگتی، اور اللہ (ایسے) کافروں کو ہدایت تک نہیں پہنچاتا۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ایمان والو اپنے صدقات کو منّت گزاری اور اذیت سے برباد نہ کرو اس شخص کی طرح جو اپنے مال کو دنیا دکھانے کے لئے صرف کرتاہے اور اس کا ایمان نہ خدا پر ہے اور نہ آخرت پر اس کی مثال اس صاف چٹان کی ہے جس پر گرد جم گئی ہو کہ تیز بارش کے آتے ہی بالکل صاف ہوجائے یہ لوگ اپنی کمائی پر بھی اختیار نہیں رکھتے اور اللہ کافروں کی ہدایت بھی نہیں کرتا
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

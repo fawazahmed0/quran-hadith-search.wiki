@@ -3182,6 +3182,12 @@ Maheenon ki ginti Allah kay nazdeek kitab Allah mein baara ki hai ussi din say j
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+حقیقت یہ ہے کہ اللہ کے نزدیک مہینوں کی تعداد بارہ مہینے ہے۔ جو اللہ کی کتاب (یعنی لوح محفوظ) کے مطابق اس دن سے نافذ چلی آتی ہے جس دن اللہ نے آسمانوں اور زمین کو پیدا کیا تھا۔ ان (بارہ مہینوں) میں سے چار حرمت والے مہینے ہیں، یہی دین (کا) سیدھا سادہ (تقاضا) ہے، لہذا ان مہینوں کے معاملے میں اپنی جانوں پر ظلم نہ کرو، اور تم سب ملکر مشرکوں سے اسی طرح لڑو جیسے وہ سب تم سے لڑتے ہیں، اور یقین رکھو کہ اللہ متقی لوگوں کے ساتھ ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 بیشک مہینوں کی تعداد اللہ کے نزدیک کتابِ خدا میں اس دن سے بارہ ہے جس دن اس نے آسمانوں اور زمین کو پیدا کیا ہے -ان میں سے چار مہینے محترم ہیں اور یہی سیدھا اور مستحکم دین ہے لہٰذا خبردار ان مہینوں میں اپنے اوپر ظلم نہ کرنا اور تمام مشرکین سے اسی طرح جہاد کرنا جس طرح وہ تم سے جنگ کرتے ہیں اور یہ یاد رکھنا کہ خدا صرف متقی اور پرہیزگار لوگوں کے ساتھ ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

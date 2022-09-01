@@ -3182,6 +3182,12 @@ Aap say daryaft kertay hain kay unn kay liye kiya kuch halal hai? Aap keh dijiye
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+لوگ تم سے پوچھتے ہیں کہ ان کے لیے کون سی چیزیں حلال ہیں ؟ کہہ دو کہ : تمہارے لیے تمام پاکیزہ چیزیں حلال کی گئی ہیں۔ اور جن شکاری جانوروں کو تم نے اللہ کے بتائے ہوئے طریقے کے مطابق سکھا سکھا کر (شکار کے لیے) سدھا لیا ہو، وہ جس جانور کو (شکار کر کے) تمہارے لیے روک رکھیں، اس میں سے تم کھا سکتے ہو، اور اس پر اللہ کا نام لیا کرو، اور اللہ سے ڈرتے رہو، اللہ جلد حساب لینے والا ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 پیغمبر یہ تم سے سوال کرتے ہیں کہ ان کے لئے کیا حلال کیا گیا ہے تو کہہ دیجئے کہ تمہارے لئے تمام پاکیزہ چیزیں حلال ہیں اور جو کچھ تم نے شکاری کتوں کو سکھا رکھا ہے اور خدائی تعلیم میں سے کچھ ان کے حوالہ کر دیاہے تو جو کچھ وہ پکڑ کے لائیں اسے کھالو اور اس پر نام خدا ضرور لو اور اللہ سے ڈرو کہ وہ بہت جلد حساب کرنے والا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

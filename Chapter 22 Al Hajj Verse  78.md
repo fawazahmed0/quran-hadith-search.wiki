@@ -3182,6 +3182,12 @@ Aur Allah ki raah mein wesa hi jihad kero jesay jihad ka haq hai ussi ney tumhen
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور اللہ کے راستے میں جہاد کرو، جیسا کہ جہاد کا حق ہے۔ اس نے تمہیں (اپنے دین کے لیے) منتخب کرلیا ہے، اور تم پر دین کے معاملے میں کوئی تنگی نہیں رکھی۔ اپنے باپ ابراہیم کے دین کو مضبوطی سے تھام لو، اس نے پہلے بھی تمہارا نام مسلم رکھا تھا، اور اس (قرآن) میں بھی، تاکہ یہ رسول تمہارے لیے گواہ بنیں، اور تم دوسرے لوگوں کے لیے گواہ بنو۔ لہذا نماز قائم کرو، اور زکوٰۃ ادا کرو، اور اللہ کو مضبوطی سے تھامے رکھو، وہ تمہارا رکھوالا ہے، دیکھو، کتنا اچھا رکھوالا، اور کتنا اچھا مددگار۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اللہ کے بارے میں اس طرح جہاد کرو جو جہاد کرنے کا حق ہے کہ اس نے تمہیں منتخب کیا ہے اور دین میں کوئی زحمت نہیں قرار دی ہے یہی تمہارے بابا ابراہیم علیھ السّلام کا دین ہے اس نے تمہارا نام پہلے بھی اور اس قرآن میں بھی مسلم اور اطاعت گزار رکھا ہے تاکہ رسول تمہارے اوپر گواہ رہے اور تم لوگوں کے اعمال کے گواہ رہو لہذا اب تم نماز قائم کرو زکوِٰ اداکرو اور اللہ سے باقاعدہ طور پر وابستہ ہوجاؤ کہ وہی تمہارا مولا ہے اور وہی بہترین مولا اور بہترین مددگار ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

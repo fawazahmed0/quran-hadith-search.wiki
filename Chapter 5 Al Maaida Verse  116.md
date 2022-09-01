@@ -3182,6 +3182,12 @@ Aur woh waqt bhi qabil-e-ziker hai jab kay Allah Taalaa farmaye ga kay aey essa 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور (اس وقت کا بھی ذکر سنو) جب اللہ کہے گا کہ : اے عیسیٰ ابن مریم ! کیا تم نے لوگوں سے کہا تھا کہ مجھے اور میری ماں کو اللہ کے علاوہ دو معبود بناؤ ؟ وہ کہیں گے : ہم تو آپ کی ذات کو (شرک سے) پاک سمجھتے ہیں۔ میری مجال نہیں تھی کہ میں ایسی بات کہوں جس کا مجھے کوئی حق نہیں۔ اگر میں نے ایسا کہا ہوتا تو آپ کو یقینا معلوم ہوجاتا۔ آپ وہ باتیں جانتے ہیں جو میرے دل میں پوشیدہ ہی اور میں اور آپ کی پوشیدہ باتوں کو نہیں جانتا۔ یقینا آپ کو تمام چھپی ہوئی باتوں کا پورا پورا علم ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور جب اللہ نے کہا کہ اے عیسٰی بن مریم کیا تم نے لوگوں سے یہ کہہ دیا ہے کہ اللہ کو چھوڑ کو مجھے اور میری ماں کو خدا مان لو .... تو عیسٰی نے عرض کی کہ تیری ذات بے نیاز ہے میں ایسی بات کیسے کہوں گا جس کا مجھے کوئی حق نہیں ہے اور اگر میں نے کہا تھا تو تجھے تو معلوم ہی ہے کہ تو میرے دل کا حال جانتا ہے اور میں تیرے اسرار نہیں جانتا ہوں -تو ,تو غیب کا جاننے والا بھی ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

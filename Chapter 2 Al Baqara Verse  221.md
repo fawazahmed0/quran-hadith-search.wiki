@@ -3182,6 +3182,12 @@ Aur shirk kerney wali aurton say tawaqt-e-kay woh eman na layen tum nikkah na ke
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور مشرک عورتوں سے اس وقت تک نکاح نہ کرو جب تک وہ ایمان نہ لے آئیں۔ یقینا ایک مومن باندی کسی بھی مشرک عورت سے بہتر ہے، خواہ وہ مشرک عورت تمہیں پسند آرہی ہو، اور اپنی عورتوں کا نکاح مشرک مردوں سے نہ کراؤ جب تک وہ ایمان نہ لے آئیں۔ اور یقینا ایک مومن غلام کسی بھی مشرک مرد سے بہتر ہے خواہ وہ مشرک مرد تمہیں پسند آرہا ہو۔ یہ سب دوزخ کی طرف بلاتے ہیں جبکہ اللہ اپنے حکم سے جنت اور مغفرت کی طرف بلاتا ہے، اور اپنے احکام لوگوں کے سامنے صاف صاف بیان کرتا ہے تاکہ وہ نصیحت حاصل کریں۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 خبردار مشرک عورتوں سے اس وقت تک نکاح نہ کرنا جب تک ایمان نہ لے آئیں کہ ایک مومن کنیز مشرک آزاد عورت سے بہتر ہے چاہے وہ تمہیں کتنی ہی بھلی معلوم ہو اورمشرکین کو بھی لڑکیاں نہ دینا جب تک مسلمان نہ ہوجائیں کہ مسلمان غلام آزاد مشرک سے بہتر ہے چاہے وہ تمہیں کتنا ہی اچھا کیوں نہ معلوم ہو. یہ مشرکین تمہیں جہّنم کی دعوت دیتے ہیں اور خدا اپنے حکم سے جنّت اورمغفرت کی دعوت دیتا ہے اور اپنی آیتوں کو واضح کرکے بیان کرتاہے کہ شاید یہ لوگ سمجھ سکیں
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

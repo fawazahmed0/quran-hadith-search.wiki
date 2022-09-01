@@ -3182,6 +3182,12 @@ Agar tum inn (nabi PBUH) ki madad na kero yo Allah hi ney inn ki madad ki uss wa
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اگر تم ان کی (یعنی نبی کریم (صلی اللہ علیہ وآلہ وسلم) کی) مدد نہیں کرو گے تو (ان کا کچھ نقصان نہیں، کیونکہ) اللہ ان کی مدد اس وقت کرچکا ہے جب ان کو کافر لوگوں نے ایسے وقت (مکہ سے) نکالا تھا جب وہ دو آدمیوں میں سے دوسرے تھے، جب وہ دونوں غار میں تھے، جب وہ اپنے ساتھی سے کہہ رہے تھے کہ : غم نہ کرو اللہ ہمارے ساتھی ہے۔ چنانچہ اللہ نے ان پر اپنی طرف سے تسکین نازل فرمائی، اور ان کی ایسے لشکروں سے مدد کی جو تمہیں نظر نہیں آئے، اور کافر لوگوں کا بول نیچا کر دکھایا، اور بول تو اللہ ہی کا بالا ہے، اور اللہ اقتدار کا بھی مالک ہے، حکمت کا بھی مالک۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اگر تم پیغمبر کی مدد نہ کرو گے تو ان کی مدد خدا نے کی ہے اس وقت جب کفاّر نے انہیں وطن سے باہر نکال دیا اور وہ ایک شخص کے ساتھ نکلے اور دونوں غار میں تھے تو وہ اپنے ساتھی سے کہہ رہے تھے کہ رنج نہ کرو خدا ہمارے ساتھ ہے پھر خدا نے اپنی طرف سے اپنے پیغمبر پر سکون نازل کردیا اور ان کی تائید ان لشکروں سے کردی جنہیں تم نہ دیکھ سکے اور اللہ ہی نے کفاّر کے کلمہ کو پست بنادیا ہے اور اللہ کا کلمہ درحقیقت بہت بلند ہے کہ وہ صاحب هعزت و غلبہ بھی ہے اور صاحب هحکمت بھی ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

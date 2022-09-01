@@ -3182,6 +3182,12 @@ Aey eman walo! Tumharay aapas mein do shaks ka gawah hona munasib hai jabkay tum
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو ! جب تم میں سے کوئی مرنے کے قریب ہو تو وصیت کرتے وقت آپس کے معاملات طے کرنے کے لیے گواہ بنانے کا طریقہ یہ ہے کہ تم میں سے دو دیانت دار آدمی ہوں (جو تمہاری وصیت کے گواہ بنیں) یا اگر تم زمین میں سفر کر رہے ہو، اور وہیں تمہیں موت کی مصیبت پیش آجائے تو غیروں (یعنی غیر مسلموں) میں سے دو شخص ہوجائیں۔ پھر اگر تمہیں کوئی شک پڑجائے تو ان دو گواہوں کو نماز کے بعد روک سکتے ہو، اور وہ اللہ کی قسم کھا کر کہیں کہ ہم اس گواہی کے بدلے کوئی مالی فائدہ لینا نہیں چاہتے، چاہے معاملہ ہمارے کسی رشتہ دار ہی کا کیوں نہ ہو، اور اللہ نے ہم پر جس گواہی کی ذمہ داری ڈالی ہے، اس کو ہم نہیں چھپائیں گے، ورنہ ہم گنہگاروں میں شمار ہوں گے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ایمان والو جب تم میں سے کسی کی موت سامنے آجائے تو گواہی کا خیال رکھنا کہ وصیت کے وقت دو عادل گواہ تم میں سے ہوں یا پھر تمہارے غیر میں سے ہوں اگر تم سفر کی حالت میں ہو اور وہیں موت کی مصیبت نازل ہوجائے ان دونوں کو نماز کے بعد روک کر رکھو پھر اگر تمہیں شک ہو تو یہ خدا کی قسم کھائیں کہ ہم اس گواہی سے کسی طرح کا فائدہ نہیں چاہتے ہیں چاہے قرابتدار ہی کا معاملہ کیوں نہ ہو اور نہ خدائی شہادت کو چھپاتے ہیں کہ اس طرح ہم یقینا گناہگاروں میں شمار ہوجائیں گے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

@@ -3182,6 +3182,12 @@ Tum kuch aur logon ko aisa bhi pao gay jin ki (ba zahir) chahat hai kay tum say 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+(منافقین میں) کچھ دوسرے لوگ تمہیں ایسے ملیں گے جو یہ چاہتے ہیں کہ وہ تم سے بھی محفوظ رہیں اور اپنی قوم سے بھی (مگر) جب کبھی ان کو فتنے کی طرف واپس بلایا جائے، وہ اس میں اوندھے منہ جاگرتے ہیں۔ چنانچہ اگر یہ لوگ تم سے (جنگ کرنے سے) علیحدگی اختیار نہ کریں، اور نہ تمہیں امن کی پیشکش کریں اور نہ اپنے ہاتھ روکیں تو ان کو بھی پکڑو، اور جہاں کہیں انہیں پاؤ، انہیں قتل کرو۔ ایسے لوگوں کے خلاف اللہ نے تم کو کھلا کھلا اختیار دے دیا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 عنقریب تم ایک اور جماعت کو پاؤ گے جو چاہتے ہیں کہ تم سے بھی محفوظ رہیں اور اپنی قوم سے بھی- یہ جب بھی فتنہ کی طرف بلائے جاتے ہیں الٹے اس میں اوندھے منہ گر پڑتے ہیں لہذا یہ اگر تم سے الگ نہ ہوں اور صلح کا پیغام نہ دیں اور ہاتھ نہ روکیں تو انہیں گرفتار کرلو اور جہاں پاؤ قتل کردو یہی وہ ہیں کہ جن پر تمہیں کھلا غلبہ عطا کیا گیا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

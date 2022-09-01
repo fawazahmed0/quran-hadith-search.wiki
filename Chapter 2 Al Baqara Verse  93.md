@@ -3182,6 +3182,12 @@ Jab hum ney tum say wada liya aur tum per toor ko khara ker diya (aur keh diya) 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور وہ وقت یاد کرو جب ہم نے تم سے عہد لیا اور تمہارے اوپر طور کو بلند کردیا (اور یہ کہا کہ) جو کچھ ہم نے تم کو دیا ہے اس کو مضبوطی سے تھامو اور (جو کچھ کہا جائے اسے ہوش سے) سنو۔ کہنے لگے : ہم نے (پہلے بھی) سن لیا تھا، مگر عمل نہیں کیا تھا (اب بھی ایسا ہی کریں گے) اور (دراصل) ان کے کفر کی نحوست سے ان کے دلوں میں بچھڑا بسا ہوا تھا۔ آپ (ان سے) کہیے کہ اگر تم مومن ہو تو کتنی بری ہیں وہ باتیں جو تمہارا ایمان تمہیں تلقین کر رہا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اس وقت کو یاد کرو جب ہم نے تم سے توریت پر عمل کرنے کا عہد لیا اور تمہارے سروں پر کوسِ طور کو معلق کردیا کہ توریت کو مضبوطی سئے پکڑلو تو انہوں نے ڈر کے مارے فورا اقرار کرلیا کہ ہم نے سن تو لیا لیکن پھر نافرمانی بھی کریں گے کہ ان کے دلوں میں گو سالہ کی محبت گھول کر پلادی گئی ہے. پیغمبر ان سے کہہ دو کہ اگر تم ایماندار ہو تو تمہارا ایمان بہت برے احکام دیتا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

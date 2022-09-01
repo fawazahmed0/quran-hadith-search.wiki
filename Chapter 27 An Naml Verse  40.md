@@ -3182,6 +3182,12 @@ Jiss kay pass kitab ka ilm tha woh bol utha kay aap palak jhapkayen uss say bhi 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+جس کے پاس کتاب کا علم تھا، وہ بول اٹھا : میں آپ کی آنکھ جھپکنے سے پہلے ہی اسے آپ کے پاس لے آتا ہوں۔ چنانچہ جب سلیمان نے وہ تخت اپنے پاس رکھا ہوا دیکھا تو کہا : یہ میرے پروردگار کا فضل ہے، تاکہ وہ مجھے آزمائے کہ میں شکر کرتا ہوں یا ناشکری ؟ اور جو کوئی شکر کرتا ہے تو اپنے ہی فائدے کے لیے شکر کرتا ہے، اور اگر کوئی ناشکری کرے تو میرا پروردگار بےنیاز ہے، کریم ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور ایک شخص نے جس کے پاس کتاب کا ایک حصہّ علم تھا اس نے کہا کہ میں اتنی جلدی لے آؤں گا کہ آپ کی پلک بھی نہ جھپکنے پائے اس کے بعد سلیمان نے تخت کو اپنے سامنے حاضر دیکھا تو کہنے لگے یہ میرے پروردگار کا فضل و کرم ہے وہ میرا امتحان لینا چاہتا ہے کہ میں شکریہ ادا کرتا ہوں یا کفرانِ نعمت کرتا ہوں اور جو شکریہ ادا کرے گا وہ اپنے ہی فائدہ کے لئے کرے گا اور جو کفران هنعمت کرے گا اس کی طرف سے میرا پروردگار بے نیاز اور کریم ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

@@ -3182,6 +3182,12 @@ Aur apney takht per apney maa baap ko ooncha bithaya aur sab uss kay samney sajd
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور انہوں نے اپنے والدین کو تخت پر بٹھایا، اور وہ سب ان کے سامنے سجدے میں گرپڑے، اور یوسف نے کہا : ابا جان ! یہ میرے پرانے خواب کی تعبیر ہے جسے میرے پروردگار نے سچ کر دکھایا، اور اس نے مجھ پر بڑا احسان فرمایا کہ مجھے قید خانے سے نکال دیا، اور آپ لوگوں کو دیہات سے یہاں لے آیا۔ حالانکہ اس سے پہلے شیطان نے میرے اور میرے بھائیوں کے درمیان فساد ڈال دیا تھا، حقیقت یہ ہے کہ میرا پروردگار جو کچھ چاہتا ہے، اس کے لیے بڑی لطیف تدبیریں کرتا ہے۔ بیشک وہی ہے جس کا علم بھی کامل ہے، حکمت بھی کامل۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور انہوں نے والدین کو بلند مقام پر تخت پر جگہ دی اور سب لوگ یوسف کے سامنے سجدہ میں گر پڑے یوسف نے کہا کہ بابا یہ میرے پہلے خواب کی تعبیر ہے جسے میرے پروردگار نے سچ کر دکھایا ہے اور اس نے میرے ساتھ احسان کیا ہے کہ مجھے قید خانہ سے نکال لیا اور آپ لوگوں کو گاؤں سے نکال کر مصر میں لے آیا جب کہ شیطان میرے اور میرے بھائیوں کے درمیان فساد پیدا کرچکا تھا -بیشک میرا پروردگار اپنے ارادوں کی بہترین تدبیر کرنے والا اور صاحب هعلم اور صاحب هحکمت ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

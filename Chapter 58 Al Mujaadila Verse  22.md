@@ -3182,6 +3182,12 @@ Allah Taalaa per aur qayamat kay din per eman rakhney walon ko aap Allah aur uss
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+جو لوگ اللہ اور آخرت کے دن پر ایمان رکھتے ہیں، ان کو تم ایسا نہیں پاؤ گے کہ وہ ان سے دوستی رکھتے ہوں، جنہوں نے اللہ اور اس کے رسول کی مخالفت کی ہے، چاہے وہ ان کے باپ ہوں، یا ان کے بیٹے یا ان کے بھائی یا ان کے خاندان والے۔ یہ وہ لوگ ہیں جن کے د لوں میں اللہ نے ایمان نقش کردیا ہے، اور اپنی روح سے ان کی مدد کی ہے، اور انہیں وہ ایسے باغوں میں داخل کرے گا جن کے نیچے نہریں بہتی ہوں گی، جہاں وہ ہمیشہ رہیں گے۔ اللہ ان سے راضی ہوگیا ہے اور وہ اللہ سے راضی ہوگئے ہیں۔ یہ اللہ کا گروہ ہے۔ یاد رکھو کہ اللہ کا گروہ ہی فلاح پانے والا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 آپ کبھی نہ دیکھیں گے کہ جو قوم اللہ اور روزِ آخرت پر ایمان رکھنے والی ہے وہ ان لوگوں سے دوستی کررہی ہے جو اللہ اور اس کے رسول سے دشمنی کرنے والے ہیں چاہے وہ ان کے باپ دادا یا اولاد یا برادران یا عشیرہ اور قبیلہ والے ہی کیوں نہ ہوں - اللرُنے صاحبان هایمان کے دلوں میں ایمان لکھ دیا ہے اور ان کی اپنی خاص روح کے ذریعہ تائید کی ہے اور وہ انہیں ان جنّتوں میں داخل کرے گا جن کے نیچے نہریں جاری ہوں گی اور وہ ا ن ہی میں ہمیشہ رہنے والے ہوں گے - خدا ان سے راضی ہوگا اور وہ خدا سے راضی ہوں گے یہی لوگ اللہ کا گروہ ہیں اور آگاہ ہوجاؤ کہ اللہ کا گروہ ہی نجات پانے والا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

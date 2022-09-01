@@ -3182,6 +3182,12 @@ Allah Taalaa tumhari qasmon mein laghv qasam per tum say moaakhiza nahi farmata 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اللہ تمہاری لغو قسموں پر تمہاری پکڑ نہیں کرے گا لیکن جو قسمیں تم نے پختگی کے ساتھ کھائی ہوں، ان پر تمہاری پکڑ کرے گا۔ چنانچہ اس کا کفارہ یہ ہے کہ دس مسکینوں کو وہ اوسط درجے کا کھانا کھلاؤ جو تم اپنے گھر والوں کو کھلایا کرتے ہو، یا ان کو کپڑے دو ، یا ایک غلام آزاد کرو۔ ہاں اگر کسی کے پاس (ان چیزوں میں سے) کچھ نہ ہو تو وہ تین دن روزے رکھے۔ یہ تمہاری قسموں کا کفارہ ہے جب تم نے کوئی قسم کھالی ہو (اور اسے توڑ دیا ہو) اور اپنی قسموں کی حفاظت کیا کرو۔ اسی طرح اللہ اپنی آیتیں کھول کھول کر تمہارے سامنے واضح کرتا ہے، تاکہ تم شکر ادا کرو۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 خدا تم سے بے مقصد قسمیں کھانے پر مواخذہ نہیں کرتا ہے لیکن جن قسموں کی گرہ دل نے باندھ لی ہے ان کی مخالفت کا کفارہ دس مسکینوں کے لئے اوسط درجہ کا کھانا ہے جو اپنے گھر والوں کو کھلاتے ہو یا ان کا کپڑا یا ایک غلام کی آزادی ہے .... پھر اگر یہ سب ناممکن ہو تو تین روزے رکھو ...._ کہ یہ تمہاری قسموں کا کفارہ ہے جب بھی تم قسم کھا کر اس کی مخالفت کرو اپنی قسموں کا تحفظ کرو کہ خدا اس طرح اپنی آیات کو واضح کرکے بیان کرتا ہے کہ شاید تم اس کے شکر گزار بندے بن جاؤ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

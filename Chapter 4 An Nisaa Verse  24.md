@@ -3182,6 +3182,12 @@ Aur (haram ki gaeen) shoher wali aurten magar woh jo tumhari milkiyat mein aajay
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+نیز وہ عورتیں (تم پر حرام ہیں) جو دوسرے شوہروں کے نکاح میں ہوں، البتہ جو کنیزیں تمہاری ملکیت میں آجائیں (وہ مستثنی ہیں) اللہ نے یہ احکام تم پر فرض کردیئے ہیں۔ ان عورتوں کو چھوڑ کر تمام عورتوں کے بارے میں یہ حلال کردیا گیا ہے کہ تم اپنا مال (بطور مہر) خرچ کر کے انہیں (اپنے نکاح میں لانا) چاہو، بشرطیکہ تم ان سے باقاعدہ نکاح کا رشتہ قائم کر کے عفت حاصل کرو، صرف شہوت نکالنا مقصود نہ ہو۔ چنانچہ جن عورتوں سے (نکاح کر کے) تم نے لطف اٹھایا ہو، ان کو ان کا وہ مہر ادا کرو جو مقرر کیا گیا ہو۔ البتہ مہر مقرر کرنے کے بعد بھی جس (کمی بیشی) پر تم آپس میں راضی ہوجاؤ، اس میں تم پر کوئی گناہ نہیں۔ یقین رکھو کہ اللہ ہر بات کا علم بھی رکھتا ہے، حکمت کا بھی مالک ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اورتم پر حرام ہیں شادی شدہ عورتیں- علاوہ ان کے جو تمہاری کنیزیں بن جائیں- یہ خدا کا کھلا ہوا قانون ہے اور ان سب عورتوں کے علاوہ تمہارے لئے حلال ہے کہ اپنے اموال کے ذریعہ عورتوں سے رشتہ پیدا کرو عفت و پاک دامنی کے ساتھً سفاح و زنا کے ساتھ نہیں پس جو بھی ان عورتوں سے تمتع کرے ان کی اجرت انہیں بطور فریضہ دے دے اور فریضہ کے بعد آپس میں رضا مندی ہوجائے تو کوئی حرج نہیں ہے بیشک اللہ علیم بھی ہے اور حکیم بھی ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

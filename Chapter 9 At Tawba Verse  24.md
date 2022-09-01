@@ -3182,6 +3182,12 @@ Aap keh dijiye kay agar tumharay baap aur tumharay larkay aur tumharay bhai aur 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+(اے پیغمبر ! مسلمانوں سے) کہہ دو کہ : اگر تمہارے باپ، تمہارے بیٹے، تمہارے بھائی، تمہاری بیویاں، اور تمہارا خاندان، اور وہ مال و دولت جو تم نے کمایا ہے اور وہ کاروبار جس کے مندا ہونے کا تمہیں اندیشہ ہے، اور وہ رہائشی مکان جو تمہیں پسند ہیں، تمہیں اللہ اور اس کے رسول سے، اور اس کے راستے میں جہاد کرنے سے زیادہ محبوب ہیں۔ تو انتظار کرو، یہاں تک کہ اللہ اپنا فیصلہ صادر فرما دے۔ اور اللہ نافرمان لوگوں کو منزل تک نہیں پہنچاتا۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 پیغمبرآپ کہہ دیجئے کہ اگر تمہارے باپ داداً اولادً برادران ,ازواج ,عشیرہ و قبیلہ اور وہ اموال جنہیں تم نے جمع کیا ہے اور وہ تجارت جس کے خسارہ کی طرف سے فکرمند رہتے ہو اور وہ مکانات جنہیں پسند کرتے ہو تمہاری نگاہ میں اللہ ًاس کے رسول اور راہ هخدا میں جہاد سے زیادہ محبوب ہیں تو وقت کا انتظار کرو یہاں تک کہ امر الہی آجائے اور اللہ فاسق قوم کی ہدایت نہیں کرتا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

@@ -3182,6 +3182,12 @@ Kiya tu ney nahi dekha kay Allah aasmanon ki aur zamin ki her cheez say waqif ha
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+کیا تم نے نہیں دیکھا کہ آسمانوں اور زمین میں جو کچھ ہے اللہ اسے جانتا ہے ؟ کبھی تین آدمیوں میں کوئی سرگوشی ایسی نہیں ہوتی جس میں چوتھا وہ نہ ہو، اور نہ پانچ آدمیوں کی کوئی سرگوشی ایسی ہوتی ہے جس میں چھٹا وہ نہ ہو، اور چاہے سرگوشی کرنے والے اس سے کم ہوں یا زیادہ، وہ جہاں بھی ہوں، اللہ ان کے ساتھ ہوتا ہے۔ پھر وہ قیامت کے دن انہیں بتائے گا کہ انہوں نے کیا کچھ کیا تھا۔ بیشک اللہ ہر چیز کو جاننے والا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 کیا تم نہیں دیکھتے ہو کہ اللہ زمین و آسمان کی ہر شے سے باخبر ہے .کہیں بھی تین آدمیوں کے درمیان راز کی بات نہیں ہوتی ہے مگر یہ کہ وہ ان کا چوتھا ہوتا ہے اور پانچ کی راز داری ہوتی ہے تو وہ ان کا چھٹا ہوتا ہے اور کم و بیش بھی کوئی رازداری ہوتی ہے تو وہ ان کے ساتھ ضرور رہتا ہے چاہے وہ کہیں بھی رہیں اس کے بعد روز هقیامت انہیں باخبر کرے گا کہ انہوں نے کیا کیا ہے کہ بیشک وہ ہر شے کا جاننے والا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

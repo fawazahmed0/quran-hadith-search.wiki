@@ -3182,6 +3182,12 @@ Aur yateem kay maal kay pass na jao magar aisay tareeqay say jo kay mustehsan ha
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور یتیم جب تک پختگی کی عمر کو نہ پہنچ جائے، اس وقت تک اس کے مال کے قریب بھی نہ جاؤ، مگر ایسے طریقے سے جو (اس کے حق میں) بہترین ہو، اور ناپ تول انصاف کے ساتھ وپرا پورا کیا کرو، (البتہ) اللہ کسی بھی شخص کو اس کی طاقت سے زیادہ کی تکلیف نہیں دیتا۔ اور جب کوئی بات کہو تو انصاف سے کام لو، چاہے معاملہ اپنے قریبی رشتہ دار ہی کا ہو، اور اللہ کے عہد کو پورا کرو۔ لوگو ! یہ باتیں ہیں جن کی اللہ نے تاکید کی ہے، تاکہ تم نصیحت قبول کرو۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور خبردار مال هیتیم کے قریب بھی نہ جانا مگر اس طریقہ سے جو بہترین طریقہ ہو یہاں تک کہ وہ توانائی کی عمر تک پہنچ جائیں اور ناپ تول میں انصاف سے پورا پورا دینا -ہم کسی نفس کو اس کی وسعت سے زیادہ تکلیف نہیں دیتے ہیں اور جب بات کرو تو انصاف کے ساتھ چاہے اپنی اقرباہی کے خلاف کیوں نہ ہو اور عہد خدا کو پورا کرو کہ اس کی پروردگار نے تمہیں وصیت کی ہے کہ شاید تم عبرت حاصل کرسکو
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

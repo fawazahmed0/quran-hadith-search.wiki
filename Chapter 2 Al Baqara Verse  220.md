@@ -3182,6 +3182,12 @@ Duniya aur aakhirat kay umoor ko. Aur tujh say yateemon kay baray mein bhi sawal
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+دنیا کے بارے میں بھی اور آخرت کے بارے میں بھی۔ اور لوگ آپ سے یتیموں کے بارے میں پوچھتے ہیں، آپ کہہ دیجیے کہ ان کی بھلائی چاہنا نیک کام ہے، اور اگر تم ان کے ساتھ مل جل کر رہو تو (کچھ حرج نہیں کیونکہ) وہ تمہارے بھائی ہی تو ہیں، اور اللہ خوب جانتا ہے کہ کون معاملات بگاڑنے والا ہے اور کون سنوارنے والا، اور اگر اللہ چاہتا تو تمہیں مشکل میں ڈال دیتا۔ یقینا اللہ کا اقتدار بھی کامل ہے، حکمت بھی کامل۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 دنیا میں بھی اور آخرت میں بھی---- اور یہ لوگ تم سے یتیموں کے بارے میں سوال کرتے ہیں تو کہہ دو کہ ان کے حال کی اصلاح بہترین بات ہے اور اگر ان سے مل چُل کر رہو تو یہ بھی تمہارے بھائی ہیں اور اللہ بہتر جانتاہے کہ مصلح کون ہے اور مفسدکون ہے اگر وہ چاہتا تو تمہیں مصیبت میں ڈال دیتا لیکن وہ صاحبِ عزّت بھی ہے اور صاحبِ حکمت بھی ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

@@ -3182,6 +3182,12 @@ Aap kahiye kay sab say bari cheez gawahi denay kay liye kaun hai aap kahiye kay 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+کہو : کون سی چیز ایسی ہے جو (کسی بات کی) گواہی دینے کے لیے سب سے اعلی درجے کی ہو ؟ کہو : اللہ (اور وہی) میرے اور تمہارے درمیان گواہ ہے۔ اور مجھ پر یہ قرآن وحی کے طور پر اس لیے نازل کیا گیا ہے تاکہ اس کے ذریعے میں تمہیں ڈراؤں، اور ان سب کو بھی جنہیں یہ قرآن پہنچے۔ کیا سچ مچ تم یہ گواہی دے سکتے ہو کہ اللہ کے ساتھ اور بھی معبود ہیں ؟ کہہ دو کہ : میں تو ایسی گواہی نہیں دوں گا۔ کہہ دو کہ : وہ تو صرف ایک خدا ہے اور جن جن چیزوں کو تم اس کی خدائی میں شریک ٹھہراتے ہو، میں ان سب سے بیزار ہوں۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 آپ کہہ دیجئے کہ گواہی کے لئے سب سے بڑی چیز کیا ہے اور بتادیجئے کہ خدا ہمارے اور تمہارے درمیان گواہ ہے اور میری طرف اس قرآن کی وحی کی گئی ہے تاکہ اس کے ذریعہ میں تمہیں اور جہاں تک یہ پیغام پہنچے سب کو ڈراؤں کیا تم لوگ گواہی دیتے ہو کہ خدا کے ساتھ کوئی اور خدا بھی ہے تو آپ کہہ دیجئے کہ میں اس کی گواہی نہیں دے سکتا اور بتادیجئے کہ خدا صرف خدائے واحد ہے اور میں تمہارے شرک سے بیزار ہوں
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

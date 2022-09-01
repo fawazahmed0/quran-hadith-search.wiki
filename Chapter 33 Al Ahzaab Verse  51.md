@@ -3182,6 +3182,12 @@ Inn mein say jissay tu chahaye door rakh day aur jissay chahaye apnay pass rakh 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ان بیویوں میں سے تم جس کی باری چاہو ملتوی کردو، اور جس کو چاہو، اپنے پاس رکھو، اور جن کو تم نے الگ کردیا ہو ان میں سے اگر کسی کو واپس بلانا چاہو تو اس میں بھی تمہارے لیے کوئی گناہ نہیں ہے۔ اس طریقے میں اس بات کی زیادہ توقع ہے کہ ان سب کی آنکھیں ٹھنڈی رہیں گی، اور انہیں رنج نہیں ہوگا اور تم انہیں جو کچھ دے دو گے اس پر وہ سب کی سب راضی رہیں گی۔ اور اللہ ان سب باتوں کو جانتا ہے جو تمہارے دلوں میں ہیں اور اللہ علم اور حلم کا مالک ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ان میں سے جس کو آپ چاہیں الگ کرلیں اور جس کو چاہیں اپنی پناہ میں رکھیں اور جن کو الگ کردیا ہے ان میں سے بھی کسی کو چاہیں تو کوئی حرج نہیں ہے - یہ سب اس لئے ہے تاکہ ان کی آنکھیں ٹھنڈی رہیں اور یہ رنجیدہ نہ ہوں اور جو کچھ آپ نے دیدیا ہے اس سے خوش رہیں اوراللہ تمہارے دلوں کا حال خوب جانتا ہے اور وہ ہر شے کا جاننے والا اور صاحبِ حکمت ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

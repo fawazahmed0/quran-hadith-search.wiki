@@ -3182,6 +3182,12 @@ Kiya yeh log sirf iss amar kay muntazir hain kay inn kay pass farishtay aayen ya
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+یہ (ایمان لانے کے لیے) اس کے سوا کس بات کا انتظار کر رہے ہیں کہ ان کے پاس فرشتے آئیں، یا تمہارا پروردگار خود آئے، یا تمہارے پروردگار کی کچھ نشانیاں آجائیں ؟ (حالانکہ) جس دن تمہارے پروردگار کی کوئی نشانی آگئی، اس دن کسی ایسے شخص کا ایمان اس کے لیے کار آمد نہیں ہوگا جو پہلے ایمان نہ لایا ہو، یا جس نے اپنے ایمان کے ساتھ کسی نیک عمل کی کمائی نہ کی ہو۔ (لہذا ان لوگوں سے) کہہ دو کہ : اچھا، انتظار کرو، ہم بھی انتظار کر رہے ہیں۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 یہ صرف اس بات کے منتظر ہیں کہ ان کے پاس ملائکہ آجائیں یا خود پروردگار آجائے یا اس کی بعض نشانیاں آجائیں تو جس دن اس کی بعض نشانیاں آجائیں گی اس دن جو نفس پہلے سے ایمان نہیں لایا ہے یا اس نے ایمان لانے کے بعد کوئی بھلائی نہیں کی ہے اس کے ایمان کا کوئی فائدہ نہ ہوگا تو اب کہہ دیجئے کہ تم لوگ بھی انتظار کرو اور میں بھی انتظار کررہا ہوں
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

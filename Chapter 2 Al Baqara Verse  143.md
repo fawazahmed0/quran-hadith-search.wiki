@@ -3182,6 +3182,12 @@ Hum ney issi tarah tumhen aadil ummat banaya hai takay tum logon per gawah hojao
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور (مسلمانو) اسی طرح تو ہم نے تم کو ایک معتدل امت بنایا ہے تاکہ تم دوسرے لوگوں پر گواہ بنو، اور رسول تم پر گواہ بنے اور جس قبلے پر تم پہلے کار بند تھے، اسے ہم نے کسی اور وجہ سے نہیں، بلکہ صرف یہ دیکھنے کے لیے مقرر کیا تھا کہ کون رسول کا حکم مانتا ہے اور کون الٹے پاؤں پھرجاتا ہے ؟ اور اس میں شک نہیں کہ یہ بات تھی بڑی مشکل، لیکن ان لوگوں کے لیے (ذرا بھی مشکل نہ ہوئی) جن کو اللہ نے ہدایت دے دی تھی۔ اور اللہ تعالیٰ ایسا نہیں کہ تمہارے ایمان کو ضائع کردے۔ درحقیقت اللہ لوگوں پر بہت شفقت کرنے والا، بڑا مہربان ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور تحویل قبلہ کی طرح ہم نے تم کو درمیانی اُمت قرار دیا ہے تاکہ تم لوگوںکے اعمال کے گواہ رہو اور پیغمبر تمہارے اعمال کے گواہ رہیں اور ہم نے پہلے قبلہ کو صرف اس لئے قبلہ بنایا تھا کہ ہم یہ دیکھیں کہ کون رسول کا اتباع کرتاہے اور کون پچھلے پاؤں پلٹ جاتا ہے. اگرچہ یہ قبلہ ان لوگوںکے علاوہ سب پر گراں ہے جن کی اللہ نے ہدایت کردی ہے اور خدا تمہارے ایمان کو ضائع نہیں کرنا چاہتا. وہ بندوں کے حال پر مہربان اور رحم کرنے والا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

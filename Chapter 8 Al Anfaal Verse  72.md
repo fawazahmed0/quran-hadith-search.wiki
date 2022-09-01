@@ -3182,6 +3182,12 @@ Jo log eman laye aur hijrat ki aur apney maalon aur janon say Allah ki raah mein
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+جو لوگ ایمان لائے ہیں اور انہوں نے ہجرت کی ہے اور اپنے مالوں اور جانوں سے اللہ کے راستے میں جہاد کیا ہے، وہ اور جنہوں نے ان کو (مدینہ میں) آباد کیا اور ان کی مدد کی، یہ سب لوگ آپس میں ایک دوسرے کے ولی وارث ہیں۔ اور جو لوگ ایمان لے آئے ہیں، (مگر) انہوں نے ہجرت نہیں کی، جب تک وہ ہجرت نہ کرلیں (اے مسلمانو) تمہارا ان سے وراثت کا کوئی رشتہ نہیں ہے۔ ہاں اگر دین کی وجہ سے وہ تم سے کوئی مدد مانگیں تو تم پر ان کی مدد واجب ہے سوائے اس صورت کے جبکہ وہ مدد کسی ایسی قوم کے خلاف ہو جس کے ساتھ تمہارا کوئی معاہدہ ہے۔ اور جو کچھ تم کرتے ہو اللہ اسے اچھی طرح دیکھتا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 بیشک جو لوگ ایمان لائے اور انہوں نے ہجرت کی اور راسِ خدا میں اپنے جان و مال سے جہاد کیا اور جنہوں نے پناہ دی اور مدد کی یہ سب آپس میں ایک دوسرے کے ولی ہیں اور جن لوگوں نے ایمان اختیار کرکے ہجرت نہیں کی ان کی ولایت سے آپ کا کوئی تعلق نہیں ہے جب تک ہجرت نہ کریں اور اگر دین کے معاملہ میں تم سے مدد مانگیں تو تمہارا فرض ہے کہ مدد کردو علاوہ اس قوم کے مقابلہ کے جس سے تمہارا معاہدہ ہوچکا ہے کہ اللہ تمہارے اعمال کو خوب دیکھنے والا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

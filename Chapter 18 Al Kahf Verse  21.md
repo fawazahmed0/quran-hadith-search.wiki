@@ -3182,6 +3182,12 @@ Hum ney iss tarah logon ko unn kay haal say aagah ker diya kay woh jaan len kay 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور یوں ہم نے ان کی خبر لوگوں تک پہنچا دی، تاکہ وہ یقین سے جان لیں کہ اللہ کا وعدہ سچا ہے، نیز یہ کہ قیامت کی گھڑی آنے والی ہے، اس میں کوئی شک نہیں۔ (پھر وہ وقت بھی آیا) جب لوگ ان کے بارے میں آپس میں جھگڑ رہے تھے، چنانچہ کچھ لوگوں نے کہا کہ ان پر ایک عمارت بنادو ۔ ان کا رب ہی ان کے معاملے کو بہتر جانتا ہے۔ (آخر کار) جن لوگوں کو ان کے معاملات پر غلبہ حاصل تھا انہوں نے کہا کہ : ہم تو ان کے اوپر ایک مسجد ضرور بنائیں گے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اس طرح ہم نے قوم کو ان کے حالات پر مطلع کردیا تاکہ انہیں معلوم ہوجائے کہ اللہ کا وعدہ سچاّ ہے اور قیامت میں کسی طرح کا شبہ نہیں ہے جب یہ لوگ آپس میں ان کے بارے میں جھگڑا کررہے تھے اور یہ طے کررہے تھے کہ ان کے غار پر ایک عمارت بنادی جائے-خدا ان کے بارے میں بہتر جانتا ہے اور جو لوگ دوسروں کی رائے پر غالب آئے انہوں نے کہا کہ ہم ان پر مسجد بنائیں گے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

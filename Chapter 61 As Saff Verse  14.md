@@ -3182,6 +3182,12 @@ Aey eman walo! Tum Allah key madadgar bann jao. Jiss tarah hazrat marium kay bet
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو ! تم اللہ (کے دین) کے مددگار بن جاؤ، اسی طرح جیسے عیسیٰ بن مریم (علیہ السلام) نے حواریوں سے کہا تھا کہ : وہ کون ہیں جو اللہ کے واسطے میرے مددگار بنیں ؟ حواریوں نے کہا : ہم اللہ کے (دین کے) مددگار ہیں۔ پھر بنی اسرائیل کا ایک گروہ ایمان لے آیا، اور ایک گروہ نے کفر اختیار کیا، چنانچہ جو لوگ ایمان لائے تھے ہم نے ان کے دشمنوں کے خلاف ان کی مدد کی، نتیجہ یہ ہوا کہ وہ غالب آئے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ایمان والو اللہ کے مددگار بن جاؤ جس طرح عیسٰی بن مریم علیھ السّلام نے اپنے حواریین سے کہا تھا کہ اللہ کی راہ میں میرا مددگار کون ہے تو حواریین نے کہا کہ ہم اللہ کے ناصر ہیں لیکن پھربنی اسرائیل میں سے ایک گروہ ایمان لے آیا اور ایک گروہ کافر ہوگیا تو ہم نے صاحبان هایمان کی دشمن کے مقابلہ میں مدد کردی تو وہ غالب آکر رہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

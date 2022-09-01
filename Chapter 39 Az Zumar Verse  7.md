@@ -3182,6 +3182,12 @@ Agar tum na-shukri kero to (yaad rakho kay) Allah Taalaa tum (sab say) be-niyaz 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اگر تم کفر اختیار کرو گے تو یقین رکھو کہ اللہ تم سے بےنیاز ہے، اور وہ اپنے بندوں کے لیے کفر پسند نہیں کرتا، اور اگر تم شکر کرو گے تو وہ اسے تمہارے لیے پسند کرے گا، اور کوئی بوجھ اٹھانے والا کسی دوسرے کا بوجھ نہیں اٹھائے گا، پھر تم سب کو اپنے پروردگار ہی کے پاس لوٹ کر جانا ہے، اس وقت وہ تمہیں بتائے گا کہ تم کیا کچھ کیا کرتے تھے۔ یقینا وہ دلوں کی باتیں بھی خوب جانتا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اگر تم کافر بھی ہوجاؤ گے تو خدا تم سے بے نیاز ہے اور وہ اپنے بندوں کے لئے کفر کو پسند نہیں کرتا ہے اور اگر تم اس کا شکریہ ادا کرو گے تو وہ اس بات کو پسند کرتا ہے اور کوئی شخص دوسرے کے گناہوں کا بوجھ اٹھانے والا نہیں ہے اس کے بعد تم سب کی بازگشت تمہارے پروردگار کی طرف ہے پھر وہ تمہیں بتائے گا کہ تم دنیا میں کیا کررہے تھے وہ دلوں کے حُھپے ہوئے رازوں سے بھی باخبر ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

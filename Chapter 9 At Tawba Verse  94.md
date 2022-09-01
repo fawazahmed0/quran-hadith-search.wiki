@@ -3182,6 +3182,12 @@ Yeh log tumharay samney uzur paish keren gay jab tum inn kay pass wapis jaogay. 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+(مسلمانو) جب تم لوگ (تبوک سے) واپس ان (منافقوں) کے پاس جاؤ گے، تو یہ تمہارے سامنے (طرح طرح کے) عذر پیش کریں گے۔ (اے پیغمبر) ان سے کہہ دینا کہ : تم عذر پیش نہ کرو ہم ہرگز تمہاری بات کا یقین نہیں کریں گے۔ اللہ نے ہمیں تمہارے حالات سے اچھی طرح باخبر کردیا ہے۔ اور آئندہ اللہ بھی تمہارا طرز عمل دیکھے گا، اور اس کا رسول بھی، پھر تمہیں لوٹا کر اس ذات کے سامنے پیش کیا جائے گا جس کو چھپی اور کھلی تمام باتوں کا پورا علم ہے، پھر وہ تمہیں بتائے گا کہ تم کیا کچھ کرتے رہے ہو۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 یہ تخلف کرنے والے منافقین تم لوگوں کی واپسی پر طرح طرح کے عذر بیان کریں گے تو آپ کہہ دیجئے کہ تم لوگ عذر نہ بیان کرنے والے نہیں ہیں اللہ نے ہمیں تمہارے حالات بتادئیے ہیں -وہ یقیناتمہارے اعمال کو دیکھ رہا ہے اور رسول بھی دیکھ رہا ہے اس کے بعد تم حاضر و غیب کے عالم خدا کی بارگاہ میں واپس کئے جاؤ گے اور وہ تمہیں تمہارے اعمال سے باخبر کرے گا
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

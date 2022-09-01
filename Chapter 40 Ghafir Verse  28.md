@@ -3182,6 +3182,12 @@ Aur aik momin shaks ney ji firaon kay khandan mein say tha aur apna eman chupaye
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور فرعون کے خاندان میں سے ایک مومن شخص جو ابھی تک اپنا ایمان چھپائے ہوئے تھا بول اٹھا کہ کیا تم ایک شخص کو صرف اس لیے قتل کر رہے ہو کہ وہ کہتا ہے میرا پروردگار اللہ ہے ؟ حالانکہ وہ تمہارے پاس تمہارے پروردگار کی طرف سے روشن دلیلیں لے کر آیا ہے۔ اور اگر وہ جھوٹا ہی ہو تو اس کا جھوٹ اسی پر پڑے گا اور اگر سچا ہو تو جس چیز سے وہ تمہیں ڈرا رہا ہے اس میں کچھ تو تم پر آ ہی پڑے گی اللہ کسی ایسے شخص کو ہدایت نہیں دیتا جو حد سے گذر جانے والا (اور) جھوٹ بولنے کا عادی ہو۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور فرعون والوں میں سے ایک مرد مومن نے جو اپنے ایمان کو حُھپائے ہوئے تھا یہ کہا کہ کیا تم لوگ کسی شخص کو صرف اس بات پر قتل کررہے ہو کہ وہ کہتا ہے کہ میرا پروردگار اللہ ہے اور وہ تمہارے رب کی طرف سے کھلی ہوئی دلیلیں بھی لے کر آیا ہے اور اگر جھوٹا ہے تو اس کے جھوٹ کا عذاب اس کے سر ہوگا اور اگر سچا نکل آیا تو جن باتوں سے ڈرا رہا ہے وہ مصیبتیں تم پر نازل بھی ہوسکتی ہیں - بیشک اللہ کسی زیادتی کرنے والے اور جھوٹے کی رہنمائی نہیں کرتا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

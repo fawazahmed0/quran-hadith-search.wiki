@@ -3182,6 +3182,12 @@ Kiya tum mein say koi yeh bhi chahata hai kay uss ka khujooron aur angooron ka b
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+کیا تم میں سے کوئی یہ پسند کرے گا کہ اس کا کھجوروں اور انگوروں کا ایک باغ ہو جس کے نیچے نہریں بہتی ہوں (اور) اس کو اس باغ میں اور بھی ہر طرح کے پھل حاصل ہوں، اور بڑھاپے نے اسے آپکڑا ہو، اور اس کے بچے ابھی کمزور ہوں، اتنے میں ایک آگ سے بھرا بگولا آکر اس کو اپنی زد میں لے لے اور پورا باغ جل کر رہ جائے ؟ اسی طرح اللہ تمہارے لیے اپنی آیتیں کھول کھول کر بیان کرتا ہے تاکہ تم غور کرو۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 کیا تم میں سے کوئی یہ پسند کرتا ہے کہ اس کے پاس کھجور اور انگور کے باغ ہوں. ان کے نیچے نہریں جاری ہوں ان میں ہر طرح کے پھل ہوں--- اور آدمی بوڑھاہوجائے . اس کے کمزور بچے ہوں اور پھراچانک تیز گرم ہوا جس میں آگ بھری ہو چل جائے اور سب جل کر خاک ہوجائے . خداا سی طرح اپنی آیات کو واضح کرکے بیان کرتا ہے کہ شاید تم فکر کرسکو
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

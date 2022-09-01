@@ -3182,6 +3182,12 @@ Baaz ehal-e-kitab to aisay hain kay agar tu enhen khazaney ka amin bana dey to b
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اہل کتاب میں کچھ لوگ تو ایسے ہیں کہ اگر تم ان کے پاس دولت کا ایک ڈھیر بھی امانت کے طور پر رکھوا دو تو وہ تمہیں واپس کردیں گے، اور انہی میں سے کچھ ایسے ہیں کہ اگر ایک دینار کی امانت بھی ان کے پاس رکھواؤ تو وہ تمہیں واپس نہیں دیں گے، الا یہ کہ تم ان کے سر پر کھڑے رہو۔ ان کا یہ طرز عمل اس لیے ہے کہ انہوں نے یہ کہہ رکھا ہے کہ : امیوں (یعنی غیر یہودی عربوں) کے ساتھ معاملہ کرنے میں ہماری کوئی پکڑ نہیں ہوگی۔ اور (اس طرح) وہ اللہ پر جان بوجھ کر جھوٹ باندھتے ہیں۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اہلِ کتاب میں سے کچھ ایسے بھی ہیں جن کے پاس ڈھیر بھر مال بھی امانت رکھ دیا جائے تو واپس کردیں گے اور کچھ ایسے بھی ہیں کہ ایک دینار بھی امانت رکھ دی جائے تو اس وقت تک واپس نہ کریں گے جب تک ان کے سر پر کھڑے نہ رہو- یہ اس لئے کہ ان کا کہنا یہ ہے کہ عربوں کی طرف سے ہمارے اوپر کوئی ذمہ داری نہیں ہے یہ خدا کے خلاف جھوٹ بولتے ہیں اور جانتے بھی ہیں کہ جھوٹے ہیں
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

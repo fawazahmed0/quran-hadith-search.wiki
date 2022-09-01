@@ -3182,6 +3182,12 @@ Aur woh bani isareel ki taraf rasool hoga kay mein tumharay pass tumharay rab ki
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور اسے بنی اسرائیل کے پاس رسول بنا کر بھیجے گا (جو لوگوں سے یہ کہے گا) کہ : میں تمہارے پاس تمہارے رب کی طرف سے ایک نشانی لے کر آیا ہوں، (اور وہ نشانی یہ ہے) کہ میں تمہارے سامنے گارے سے پرندے جیسی ایک شکل بناتا ہوں، پھر اس میں پھونک مارتا ہوں، تو وہ اللہ کے حکم سے پرندہ بن جاتا ہے، اور میں اللہ کے حکم سے مادر زاد اندھے اور کوڑھی کو تندرست کردیتا ہوں، اور مردوں کو زندہ کردیتا ہوں، اور تم لوگ جو کچھ اپنے گھروں میں کھاتے یا ذخیرہ کر کے رکھتے ہو میں وہ سب بتادیتا ہوں۔ اگر تم ایمان لانے والے ہو تو ان تمام باتوں میں تمہارے لیے (کافی) نشانی ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اسے بنی اسرائیل کی طرف رسول بنائے گا اور وہ ان سے کہے گا کہ میں تمھارے پاس تمہارے پروردگار کی طرف سے نشانی لے کر آیا ہوں کہ میں تمہارے لئے مٹی سے پرندہ کی شکل بناؤں گا اور اس میں کچھ دم کردوں گا تو وہ حکهِ خدا سے پرندہ بن جائے گا اور میں پیدائشی اندھے اور َمبروص کا علاج کروں گا اور حکهِ خدا سے مفِدوں کو زندہ کروں گا اور تمہیں اس بات کی خبردوں گا کہ تم کیا کھاتے ہو اور کیا گھر میں ذخیرہ کرتے ہو- ان سب میں تمہارے لئے نشانیاں ہیں اگر تم صاحبانِ ایمان ہو
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

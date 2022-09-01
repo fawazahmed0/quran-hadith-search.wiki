@@ -3182,6 +3182,12 @@ Aur yahudiyon ney kaha Allah Taalaa kay haath bandhay huye hain aur inn kay iss 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور یہودی کہتے ہیں کہ : اللہ کے ہاتھ بندے ہوئے ہیں ہاتھ تو خود ان کے بندھے ہوئے ہیں اور جو بات انہوں نے کہی ہے اس کی وجہ سے ان پر لعنت الگ پڑی ہے، ورنہ اللہ کے دونوں ہاتھ پوری طرح کشادہ ہیں وہ جس طرح چاہتا ہے خرچ کرتا ہے۔ اور (اے پیغمبر) جو وحی تم پر نازل کی گئی ہے وہ ان میں سے بہت سوں کی سرکشی اور کفر میں مزید اضافہ کر کے رہے گی، اور ہم نے ان کے درمیان قیامت کے دن تک کے لیے عداوت اور بغض پیدا کردیا ہے۔ جب کبھی یہ جنگ کی آگ بھڑکاتے ہیں اللہ اس کو بجھا دیتا ہے اور یہ زمین میں فساد مچاتے پھرتے ہیں، جبکہ اللہ فساد مچانے والوں کو پسند نہیں کرتا۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور یہودی کہتے ہیں کہ خدا کے ہاتھ بندھے ہوئے ہیں جب کہ اصل میں ان ہی کے ہاتھ بندھے ہوئے ہیں اور یہ اپنے قول کی بنا پر ملعون ہیں اور خدا کے دونوں ہاتھ کھلے ہوئے ہیں اور وہ جس طرح چاہتا ہے خرچ کرتاہے اور جو کچھ آپ پر پروردگار کی طرف سے نازل ہوا ہے اس کا انکار ان میں سے بہت سوں کے کفر اور ان کی سرکشی کو اور بڑھادے گا اور ہم نے ان کے درمیان قیامت تک کے لئے عداوت اور بغض پیدا کردیا ہے کہ جب بھی جنگ کی آگ بھڑکانا چاہیں گے خدا بجھا دے گا اور یہ زمین میں فساد کی کوشش کررہے ہیں اور خدا مفسدوں کو دوست نہیں رکھتا
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

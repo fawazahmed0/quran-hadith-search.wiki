@@ -3182,6 +3182,12 @@ Uss jannat ki sift jiss ka perhezgaron say wada kiya gaya hai yeh hai kay uss me
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+متقی لوگوں سے جس جنت کا وعدہ کیا گیا ہے، اس کا حال یہ ہے کہ اس میں ایسے پانی کی نہریں ہیں جو خراب ہونے والا نہیں، ایسے دودھ کی نہریں ہیں جس کا ذائقہ نہیں بدلے گا، ایسی شراب کی نہریں ہیں جو پینے والوں کے لیے سراپا لذت ہوگی، اور ایسے شہد کی نہریں ہیں جو نتھرا ہوا ہوگا، اور ان جنتیوں کے لیے وہاں ہر قسم کے پھل ہوں گے، اور ان کے پروردگار کی طرف سے مغفرت ! کیا یہ لوگ ان جیسے ہوسکتے ہیں جو ہمیشہ دوزخ میں رہیں گے، اور انہیں گرم پانی پلایا جائے گا، چنانچہ وہ ان کی آنتوں کو ٹکڑے ٹکڑے کردے گا ؟
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اس جنّت کی صفت جس کا صاحبانِ تقویٰ سے وعدہ کیا گیا ہے یہ ہے کہ اس میں ایسے پانی کی نہریں ہیں جس میں کسی طرح کی بو نہیں ہے اور کچھ نہریں دودھ کی بھی ہیں جن کا مزہ بدلتا ہی نہیں ہے اور کچھ نہریں شراب کی بھی ہیں جن میں پینے والوں کے لئے لذّت ہے اور کچھ نہریں صاف و شفاف شہد کی ہیں اور ان کے لئے ہر طرح کے میوے بھی ہیں اور پروردگار کی طرف سے مغفرت بھی ہے تو کیا یہ متقی افراد ان کے جیسے ہوسکتے ہیں جو ہمیشہ جہّنم میں رہنے والے ہیں اور جنہیں گرما گرم پانی پلایا جائے گا جس سے آنتیں ٹکڑے ٹکڑے ہوجائیں گی
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

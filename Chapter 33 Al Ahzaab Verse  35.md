@@ -3182,6 +3182,12 @@ Bey shak musalman mard aur musalman aurten momin mard aur momin aurten farman ba
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+بیشک فرمانبردار مرد ہوں یا فرمانبردار عورتیں مومن مرد ہوں یا مومن عورتیں، عبادت گزار مرد ہوں یا عبادت گزار عورتیں، سچے مرد ہوں یا سچی عورتیں، صابر مرد ہوں یا صابر عورتیں، دل سے جھکنے والے مرد ہوں یا دل سے جھکنے والی عورتیں صدقہ کرنے والے مرد ہوں یا صدقہ کرنے والی عورتیں، روزہ دار مرد ہوں یا روزہ دار عورتیں، اپنی شرمگاہوں کی حفاظت کرنے والے مرد ہوں یا حفاظت کرنے والی عورتیں، اور اللہ کا کثرت سے ذکر کرنے والے مرد ہوں یا ذکر کرنے والی عورتیں، ان سب کے لیے اللہ نے مغفرت اور شاندار اجر تیار کر رکھا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 بیشک مسلمان مرد اور مسلمان عورتیں اور مومن مرد اور مومن عورتیں اور اطاعت گزار مرد اور اطاعت گزار عورتیں اور سچے مرد اور سچی عورتیں اور صابر مرد اور صابر عورتیں اور فروتنی کرنے والے مرد اور فروتنی کرنے والی عورتیں اور صدقہ دینے والے مرد اور صدقہ دینے والی عورتیں روزہ رکھنے والے مرد اور روزہ رکھنے والی عورتیں اور اپنی عفّت کی حفاظت کرنے والے مرد اور عورتیں اور خدا کا بکثرت ذکر کرنے والے مرد اور عورتیں.اللہ نے ان سب کے لئے مغفرت اور عظیم اجر مہّیاکررکھا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

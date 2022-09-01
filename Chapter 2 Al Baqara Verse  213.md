@@ -3182,6 +3182,12 @@ Dar-asal log aik hi giroh thay Allah Taalaa ney nabiyon ko khushkhabri denay aur
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+(شروع میں) سارے انسان ایک ہی دین کے پیرو تھے، پھر (جب ان میں اختلاف ہوا تو) اللہ نے نبی بھیجے جو (حق والوں کو) خوشخبری سناتے، اور (باطل والوں کو) ڈراتے تھے، اور ان کے ساتھ حق پر مشتمل کتاب نازل کی، تاکہ وہ لوگوں کے درمیان ان باتوں کا فیصلہ کرے جن میں ان کا اختلاف تھا۔ اور (افسوس کی بات یہ ہے کہ) کسی اور نے نہیں بلکہ خود انہوں نے جن کو وہ کتاب دی گئی تھی، روشن دلائل آجانے کے بعد بھی، صرف باہمی ضد کی وجہ سے اسی (کتاب) میں اختلاف نکال لیا، پھر جو لوگ ایمان لائے اللہ نے انہیں اپنے حکم سے حق کی ان باتوں میں راہ راست تک پہنچایا جن میں انہوں نے اختلاف کیا تھا، اور اللہ جسے چاہتا ہے راہ راست تک پہنچا دیتا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 (فطری اعتبار سے) سارے انسان ایک قوم تھے . پھر اللہ نے بشارت دینے والے اور ڈرانے والے انبیائ بھیجے اور ان کے ساتھ برحق کتاب نازل کی تاکہ لوگوں کے اختلافات کا فیصلہ کریں اور اصل اختلاف ان ہی لوگوں نے کیا جنہیں کتاب مل گئی ہے اور ان پر آیات واضح ہوگئیں صرف بغاوت اور تعدی کی بنا پر----- تو خدا نے ایمان والوں کو ہدایت دے دی اور انہوں نے اختلافات میں حکم الٰہی سے حق دریافت کرلیا اور وہ تو جس کو چاہتا ہے صراظُ مستقیم کی ہدایت دے دیتا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

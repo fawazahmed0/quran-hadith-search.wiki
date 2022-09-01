@@ -3182,6 +3182,12 @@ Madinay kay rehney walon ko aur jo dehaati unn kay gird-o-paish mein hain unn ko
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+مدینہ کے باشندوں اور ان کے ارد گرد کے دیہات میں رہنے والوں کے لیے یہ جائز نہیں تھا کہ وہ اللہ کے رسول (کا ساتھ دینے سے) پیچھے رہیں، اور نہ یہ جائز تھا کہ وہ بس اپنی جان پیاری سمجھ کر ان کی (یعنی رسول اللہ (صلی اللہ علیہ وآلہ وسلم) کی) جان سے بےفکر ہوبیٹھیں۔ یہ اس لیے کہ ان (مجاہدین) کو جب کبھی اللہ کے راستے میں پیاس لگتی ہے، یا تھکن ہوتی ہے، یا بھوک ستاتی ہے، یا وہ کوئی ایسا قدم اٹھاتے ہیں جو کافروں کو گھٹن میں ڈالے، یا دشمن کے مقابلے میں کوئی کامیابی حاصل کرتے ہیں تو ان کے اعمال نامے میں (ہر ایسے کام کے وقت) ایک نیک عمل ضرور لکھا جاتا ہے۔ یقین جانو کہ اللہ نیک لوگوں کے کسی عمل کو بیکار جانے نہیں دیتا۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اہل مدینہ یا اس کے اطراف کے دیہاتیوں کو یہ حق نہیں ہے کہ وہ رسول خدا سے الگ ہوجائیں یا اپنے نفس کو ان کے نفس سے زیادہ عزیز سمجھیں اس لئے کہ انہیں کوئی پیاسً تھکن یا بھوک راہ هخدا میں نہیں لگتی ہے اور نہ وہ کّفار کے دل رَکھانے والا کوئی قدم اٹھاتے ہیں نہ کسی بھی دشمن سے کچھ حاصل کرتے ہیں مگر یہ کہ ان کے عمل نیک کو لکھ لیا جاتا ہے کہ خدا کسی بھی نیک عمل کرنے والے کے اجر و ثواب کو ضائع نہیں کرتا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

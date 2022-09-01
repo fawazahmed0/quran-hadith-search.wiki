@@ -3182,6 +3182,12 @@ Aasmanon aur zamin ki pedaeesh raat din ka hair pher kashtiyon ka logon ko nafa 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+بیشک آسمان اور زمین کی تخلیق میں رات دن کے لگاتار آنے جانے میں اور ان کشتیوں میں جو لوگوں کے فائدے کا سامان لیکر سمندر میں تیرتی ہیں اس پانی میں جو اللہ نے آسمان سے اتارا اور اس کے ذریعے زمین کو اس کے مردہ ہوجانے کے بعد زندگی بخشی اور اس میں ہر قسم کے جانور پھیلا دیئے، اور ہواؤں کی گردش میں اور ان بادلوں میں جو آسمان اور زمین کے درمیان تابع دار بن کر کام میں لگے ہوئے ہیں، ان لوگوں کے لیے نشانیاں ہی نشانیاں ہیں جو اپنی عقل سے کام لیتے ہیں
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 بیشک زمین و آسمان کی خلقت روز و شب کی رفت وآمد. ان کشتیوں میں جو دریاؤں میں لوگوں کے فائدہ کے لئے چلتی ہیں اور اس پانی میں جسے خدا نے آسمان سے نازل کرکے اس کے ذریعہ مفِدہ زمینوںکو زندہ کردیا ہے اور اس میں طرح طرح کے چوپائے پھیلا دیئے ہیںاور ہواؤں کے چلانے میں اور آسمان و زمین کے درمیان لَسخر کئے جانے والے بادل میں صاحبانِ عقل کے لئے اللہ کی نشانیاں پائی جاتی ہیں
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

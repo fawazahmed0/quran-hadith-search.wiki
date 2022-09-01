@@ -3182,6 +3182,12 @@ Aap keh dijiye kay jo kuch ehkaam ba-zariya wahee meray pass aaye hain unn mein 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+(اے پیغمبر ! ان سے) کہو کہ : جو وحی مجھ پر نازل کی گئی ہے اس میں تو میں کوئی ایسی چیز نہیں پاتا جس کا کھانا کسی کھانے والے کے لیے حرام ہو الا یہ کہ وہ مردار ہو، یا بہتا ہوا خون ہو، یا سور کا گوشت ہو، کیونکہ وہ ناپاک ہے، یا جو ایسا گناہ کا جانور ہو جس پر اللہ کے سوا کسی اور کا نام پکارا گیا ہو۔ ہاں جو شخص (ان چیزوں میں سے کسی کے کھانے پر) انتہائی مجبور ہوجائے جبکہ وہ نہ لذت حاصل کرنے کی غرض سے ایسا کر رہا ہو، اور نہ ضرورت کی حد سے آگے بڑھے، تو بیشک اللہ بہت بخشنے والا، بڑا مہربان ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 آپ کہہ دیجئے کہ میں اپنی طرف آنے والی وحی میں کسی بھی کھانے والے کے لئے کوئی حرام نہیں پاتا مگر یہ کہ مفِدار ہو یا بہایا ہوا خون یا سور کا گوشت ہوکہ یہ سب نجس اور گندگی ہے یا وہ نافرمانی ہو جسے غیر خد اکے نام پر ذبح کیا گیا ہو .... اس کے بعد بھی کوئی مجبور ہوجائے اور نہ سرکش ہو نہ حد سے تجاوز کرنے والا تو پروردگار بڑا بخشنے والا مہربان ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

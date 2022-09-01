@@ -3182,6 +3182,12 @@ Aur munafiqon bhi maloom kerley jin say kaha gaya kay aao Allah ki raah mein jih
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور منافقین کو بھی دیکھ لے، اور ان (منافقوں) سے کہا گیا تھا کہ آؤ اللہ کے راستے میں جنگ کرو یاد فاع کرو، تو انہوں نے کہا تھا کہ : اگر ہم دیکھتے کہ (جنگ کی طرح) جنگ ہوگی تو ہم ضرور آپ کے پیچھے چلتے۔ اس دن (جب وہ یہ بات کہہ رہے تھے) وہ ایمان کی بہ نسبت کفر سے زیادہ قریب تھے۔ وہ اپنے منہ سے وہ بات کہتے ہیں جو ان کے دلوں میں نہیں ہوتی اور جو کچھ یہ چھپاتے ہیں اللہ اسے خوب جانتا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور منافقین کو بھی دیکھنا چاہتا تھا .ان منافقین سے کہا گیا کہ آؤ راسِ خدا میں جہاد کرو یا اپنے نفس سے دفاع کرو تو انہوں نے کہا کہ ہم کو معلوم ہوتا کہ واقعی جنگ ہوگی تو تمہارے ساتھ ضرور آتے.. یہ ایمان کی نسبت کفر سے زیادہ قریب تر ہیں اور زبان سے وہ کہتے ہیں جو دل میں نہیں ہوتا اور اللہ ان کے پوشیدہ امور سے باخبر ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

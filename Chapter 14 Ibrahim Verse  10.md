@@ -3182,6 +3182,12 @@ Unn kay rasoolon ney unhen kaha kay kiya haq taalaa kay baray mein tumhen shak h
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ان کے پیغمبروں نے ان سے کہا : کیا اللہ کے بارے میں شک ہے جو سارے آسمانوں اور زمین کا خالق ہے ؟ وہ تمہیں بلا رہا ہے کہ تمہاری خاطر تمہارے گناہ معاف کردے، اور تمہیں ایک مقررہ مدت تک مہلت دے۔ انہوں نے کہا کہ : تمہاری حقیقت اس کے سوا کچھ بھی نہیں کہ تم ایسے ہی انسان ہو جیسے ہم ہیں۔ تم یہ چاہتے ہو کہ ہمارے باپ دادا جن کی عبادت کرتے آئے ہیں ان سے ہمیں روک دو ، لہذا کوئی صاف صاف معجزہ لاکر دکھاؤ۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 تو رسولوں نے کہا کہ کیا تمہیں اللہ کے بارے میں بھی شک ہے جو زمین و آسمان کا پیدا کرنے والا ہے اور تمہیں اس لئے بلاتا ہے کہ تمہارے گناہوں کو معاف کردے اور ایک معینہ مدّت تک زمین میں چین سے رہنے دے ....تو ان لوگوں نے جواب دیا کہ تم سب بھی ہمارے ہی جیسے بشر ہو اور چاہتے ہو کہ ہمیں ان چیزوں سے روک دو جن کی ہمارے باپ دادا عبادت کیا کرتے تھے تو اب کوئی کھلی ہوئی دلیل لے آؤ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

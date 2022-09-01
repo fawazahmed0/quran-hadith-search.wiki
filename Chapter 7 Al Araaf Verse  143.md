@@ -3182,6 +3182,12 @@ Aur jab musa (alh-e-salam) humaray waqt per aaye aur unn kay rab ney unn say baa
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور جب موسیٰ ہمارے مقررہ وقت پر پہنچے اور ان کا رب ان سے ہم کلام ہوا تو وہ کہنے لگے : میرے پروردگار ! مجھے دیدار کرا دیجیے کہ میں آپ کو دیکھ لوں۔ فرمایا : تم مجھے ہرگز نہیں دیکھ سکو گے، البتہ پہاڑ کی طرف نظر اٹھاؤ، اس کے بعد اگر وہ اپنی جگہ برقرار رہا تو تم مجھے دیکھ لو گے۔ پھر جب ان کے رب نے پہاڑ پر تجلی فرمائی تو اس کو ریزہ ریزہ کردیا، اور موسیٰ بےہوش ہو کر گرپڑے۔ بعد میں جب انہیں ہوش آیا تو انہوں نے کہا : پاک ہے آپ کی ذات۔ میں آپ کے حضور توبہ کرتا ہوں اور (آپ کی اس بات پر کہ دنیا میں کوئی آپ کو نہیں دیکھ سکتا) میں سب سے پہلے ایمان لاتا ہوں۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 تو اس کے بعد جب موسٰی علیھ السّلامہمارا وعدہ پورا کرنے کے لئے آئے اور ان کے رب نے ان سے کلام کیا تو انہوں نے کہا کہ پروردگار مجھے اپنا جلوہ دکھادے ارشاد ہوا تم ہرگز مجھے نہیں دیکھ سکتے ہو البتہ پہاڑ کی طرف دیکھو اگر یہ اپنی جگہ پر قائم رہ گیا تو پھر مجھے دیکھ سکتے ہو .اس کے بعد جب پہاڑ پر پروردگار کی تجلی ہوئی تو پہاڑ چور چور ہوگیا اور موسٰی علیھ السّلام بیہوش ہوکر گر پڑے پھر جب انہیں ہوش آیا تو کہنے لگے کہ پروردگار تو پاک و پاکیزہ ہے میں تیری بارگاہ میں توبہ کرتا ہوں اور میں سب سے پہلا ایمان لانے والا ہوں
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

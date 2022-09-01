@@ -3182,6 +3182,12 @@ Jab Allah Taalaa ney nabiyon say ehad liya kay jo kuch mein tumhen kitab-o-hikma
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور (ان کو وہ وقت یاد دلاؤ) جب اللہ نے پیغمبروں سے عہد لیا تھا کہ : اگر میں تم کو کتاب اور حکمت عطا کروں، پھر تمہارے پاس کوئی رسول آئے جو اس (کتاب) کی تصدیق کرے جو تمہارے پاس ہے، تو تم اس پر ضرور ایمان لاؤ گے، اور ضرور اس کی مدد کرو گے۔ اللہ نے (ان پیغمبروں سے) کہا تھا کہ : کیا تم اس بات کا اقرار کرتے ہو اور میری طرف سے دی ہوئی یہ ذمہ داری اٹھاتے ہو ؟ انہوں نے کہا تھا : ہم اقرار کرتے ہیں۔ اللہ نے کہا : تو پھر (ایک دوسرے کے اقرار کے) گواہ بن جاؤ، اور میں بھی تمہارے ساتھ گواہی میں شامل ہوں۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اس وقت کو یاد کرو جب خدا نے تمام انبیائ سے عہد لیا کہ ہم تم کو جو کتاب و حکمت دے رہے ہیں اس کے بعد جب وہ رسول آجائے جو تمہاری کتابوں کی تصدیق کرنے والا ہے تو تم سب اس پر ایمان لے آنا اور اس کی مدد کرنا .اور پھر پوچھا کیا تم نے ان باتوں کا اقرار کرلیا اور ہمارے عہد کو قبول کرلیا تو سب نے کہا بیشک ہم نے اقرار کرلیا- ارشاد ہوا کہ اب تم سب گواہ بھی رہنا اور میں بھی تمہارے ساتھ گواہوں میں ہوں
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

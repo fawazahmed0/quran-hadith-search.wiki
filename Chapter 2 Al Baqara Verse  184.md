@@ -3182,6 +3182,12 @@ Ginti kay chand hi din hain lekin tum mein say jo shaks beemar ho ya safar mein 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+گنتی کے چند دن روزے رکھنے ہیں، پھر بھی اگر تم میں سے کوئی شخص بیمار ہو یا سفر پر ہو تو وہ دوسرے دنوں میں اتنی ہی تعداد پوری کرلے۔ اور جو لوگ اس کی طاقت رکھتے ہوں وہ ایک مسکین کو کھانا کھلا کر (روزے کا) فدیہ ادا کردیں اس کے علاوہ اگر کوئی شخص اپنی خوشی سے کوئی نیکی کرے تو یہ اس کے حق میں بہتر ہے، اور اگر تم کو سمجھ ہو تو روزے رکھنے میں تمہارے لیے زیادہ بہتری ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 یہ روزے صرف چند دن کے ہیںلیکن اس کے بعد بھی کوئی شخص مریض ہے یا سفر میں ہے تو اتنے ہی دن دوسرے زمانے میں رکھ لے گا اور جو لوگ صرف شدت اور مشقت کی بنائ پر روزے نہیں رکھ سکتے ہیں وہ ایک مسکین کو کھانا کھلا دیں اور اگراپنی طرف سے زیادہ نیکی کردیں تو اور بہتر ہے--- لیکن روزہ رکھنا بہرحال تمہارے حق میں بہتر ہے اگر تم صاحبانِ علم و خبر ہو
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

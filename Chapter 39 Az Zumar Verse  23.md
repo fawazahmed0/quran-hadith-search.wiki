@@ -3182,6 +3182,12 @@ Allah Taalaa ney behtareen kalam nazil farmaya hai jo aisi kitab hai kay aapas m
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اللہ نے بہترین کلام نازل فرمایا ہے، ایک ایسی کتاب جس کے مضامین ایک دوسرے سے ملتے جلتے ہیں، جس کی باتیں بار بار دہرائی گئی ہیں۔ وہ لوگ جن کے دلوں میں اپنے پروردگار کا رعب ہے ان کی کھالیں اس سے کانپ اٹھتی ہیں، پھر ان کے جسم اور ان کے دل نرم ہو کر اللہ کی یاد کی طرف متوجہ ہوجاتے ہیں۔ یہ اللہ کی ہدایت ہے جس کے ذریعے وہ جس کو چاہتا ہے راہ راست پر لے آتا ہے، اور جسے اللہ راستے سے بھٹکا دے، اسے کوئی راستے پر لانے والا نہیں۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اللہ نے بہترین کلام اس کتاب کی شکل میں نازل کیا ہے جس کی آیتیں آپس میں ملتی جلتی ہیں اور بار بار دہرائی گئی ہیں کہ ان سے خوف خدا رکھنے والوں کے رونگٹے کھڑے ہوجاتے ہیں اس کے بعد ان کے جسم اور دل یاد خدا کے لئے نرم ہوجاتے ہیں یہی اللہ کی واقعی ہدایت ہے وہ جس کو چاہتا ہے عطا فرمادیتا ہے اور جس کو وہ گمراہی میں چھوڑ دے اس کا کوئی ہدایت کرنے والا نہیں ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

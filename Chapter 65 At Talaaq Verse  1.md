@@ -3182,6 +3182,12 @@ Aey nabi! (apni ummat say kaho kay) jab tum apni biwiyon ko tallaq dena chahao t
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے نبی ! جب تم لوگ عورتوں کو طلاق دینے لگو تو انہیں ان کی عدت کے وقت طلاق دو ، اور عدت کو اچھی طرح شمار کرو اور اللہ سے ڈرو جو تمہارا پروردگار ہے، ان عورتوں کو ان کے گھروں سے نہ نکالو، اور نہ وہ خود نکلیں الا یہ کہ وہ کسی کھلی بےحیائی کا ارتکاب کریں، اور یہ اللہ کی (مقرر کی ہوئی) حدود ہیں اور جو کوئی اللہ کی (مقرر کی ہوئی) حدود سے آگے نکلے، اس نے خود اپنی جان پر ظلم کیا، تم نہیں جانتے، شاید اللہ اس کے بعد کوئی نئی بات پیدا کردے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے پیغمبر ! جب تم لوگ عورتوں کو طلاق دو تو انہیں عدت کے حساب سے طلاق دو اور پھر عدت کا حساب رکھو اور اللہ سے ڈرتے رہو کہ وہ تمہارا پروردگار ہے اور خبردار انہیں ان کے گھروں سے مت نکالنا اور نہ وہ خود نکلیں جب تک کوئی کِھلا ہوا گناہ نہ کریں - یہ خدائی حدود ہیں اور جو خدائی حدود سے تجاوز کرے گا اس نے اپنے ہی نفس پر ظلم کیا ہے تمہیں نہیں معلوم کہ شاید خدا اس کے بعد کوئی نئی بات ایجاد کردے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

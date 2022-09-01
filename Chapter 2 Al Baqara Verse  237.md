@@ -3182,6 +3182,12 @@ Aur agar tum aurton ko iss say pehlay tallaq dey do kay tum ney unhen haath laga
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور اگر تم نے انہیں چھونے سے پہلے ہی اس حالت میں طلاق دی ہو جبکہ ان کے لیے (نکاح کے وقت) کوئی مہر مقرر کرلیا تھا تو جتنا مہر تم نے مقرر کیا تھا اس کا آدھا دینا (واجب ہے) الا یہ کہ وہ عورتیں رعایت کردیں (اور آدھے مہر کا بھی مطالبہ نہ کریں) یا وہ (شوہر) جس کے ہاتھ میں نکاح کی گرہ ہے، رعایت کرے ا (اور پورا مہر دیدے) اور اگر تم رعایت کرو تو یہ تقوی کے زیادہ قریب ہے، اور آپس میں فراخ دلی کا برتاؤ کرنا مت بھولو۔ جو عمل بھی تم کرتے ہو، اللہ یقینا اسے دیکھ رہا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اگر تم نے ان کو چھونے سے پہلے طلاق دے دی اور ان کے لئے مہر معین کر چکے تھے تو معین مہر کا نصف دینا ہوگا مگر یہ کہ وہ خود معاف کردیں یا ان کا ولی معاف کر دے اور معاف کردینا تقویٰ سے زیادہ قریب تر ہے اور آپس میں بزرگی کو فراموش نہ کرو. خدا تمہارے اعمال کو خوب دیکھ رہا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

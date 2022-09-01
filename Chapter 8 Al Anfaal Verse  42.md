@@ -3182,6 +3182,12 @@ Jabkay tumharay pass walay kinaray per thay aur woh door walay kinaray per thay 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وہ وقت یاد کرو جب تم لوگ وادی کے قریب والے کنارے پر تھے اور وہ لوگ دور والے کنارے پر، اور قافلہ تم سے نیچے کی طرف۔ اور اگر تم پہلے سے (لڑائی کا) وقت آپس میں طے کرتے تو وقت طے کرنے میں تمہارے درمیان ضرور اختلاف ہوجاتا، لیکن یہ واقعہ (کہ پہلے سے طے کیے بغیر لشکر ٹکرا گئے) اس لیے ہوا کہ جو کام ہو کر رہنا تھا، اللہ اسے پورا کر دکھائے، تاکہ جسے برباد ہونا ہو، وہ واضح دلیل دیکھ کر برباد ہو، اور جسے زندہ رہنا ہو وہ واضح دلیل دیکھ کر زندہ رہے، اور اللہ ہر بات سننے والا، ہر چیز جاننے والا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 جب کہ تم وادی کے قریبی محاذ پر تھے اور وہ لوگ دور والے محاذ پر تھے اور قافلہ تم سے نشیب میں تھا اور اگر تم پہلے سے جہاد کے وعدہ پر نکلتے تو یقینا اس کے خلاف کرتے لیکن خدا ہونے والے امر کا فیصلہ کرنا چاہتا تھا تاکہ جو ہلاک ہو وہ دلیل کے ساتھ اور جو زندہ رہے وہ بھی دلیل کے ساتھ اور اللہ سب کی سننے والا اور سب کے حال هدل کا جاننے والا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

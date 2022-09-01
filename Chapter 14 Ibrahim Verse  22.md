@@ -3182,6 +3182,12 @@ Jab aur kaam ka faisla ker diya hayega to shetan kahey ga kay Allah ney to tumhe
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور جب ہر بات کا فیصلہ ہوجائے گا تو شیطان (اپنے ماننے والوں سے) کہے گا : حقیقت یہ ہے کہ اللہ نے تم سے سچا وعدہ کیا تھا اور میں نے تم سے وعدہ کیا تو اس کی خلاف ورزی کی۔ اور مجھے تم پر اس سے زیادہ کوئی اختیار حاصل نہیں تھا کہ میں نے تمہیں (اللہ کی نافرمانی کی) دعوت دی تو تم نے میری بات مان لی۔ لہذا اب مجھے ملامت نہ کرو۔ بلکہ خود اپنے آپ کو ملامت کرو۔ نہ تمہاری فریاد پر میں تمہاری مدد کرسکتا ہوں، اور نہ میری فریاد پر تم میری مدد کرسکتے ہو۔ تم نے اس سے پہلے مجھے اللہ کا جو شریک مان لیا تھا، (آج) میں نے اس کا انکار کردیا ہے۔ جن لوگوں نے یہ ظلم کیا تھا، ان کے حصے میں تو اب دردناک عذاب ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور شیطان تمام امور کا فیصلہ ہوجانے کے بعد کہے گا کہ اللہ نے تم سے بالکل برحق وعدہ کیا تھا اور میں نے بھی ایک وعدہ کیا تھا پھر میں نے اپنے وعدہ کی مخالفت کی اور میرا تمہارے اوپر کوئی زور بھی نہیں تھا سوائے اس کے کہ میں نے تمہیں دعوت دی اور تم نے اسے قبول کرلیا تو اب تم میری ملامت نہ کرو بلکہ اپنے نفس کی ملامت کرو کہ نہ میں تمہاری فریاد رسی کرسکتا ہوں نہ تم میری فریاد کو پہنچ سکتے ہو میں تو پہلے ہی سے اس بات سے بیزار ہوں کہ تم نے مجھے اس کا شریک بنا دیا اور بیشک ظالمین کے لئے بہت بڑا دردناک عذاب ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

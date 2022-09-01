@@ -3182,6 +3182,12 @@ Khoob jaan rakho kay duniya ki zindagi sirf khel tamasha zeenat aor aapas main f
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+خوب سمجھ لو کہ اس دنیا والی زندگی کی حقیقت بس یہ ہے کہ وہ نام ہے کھیل کود کا، ظاہری سجاوٹ کا، تمہارے ایک دوسرے پر فخر جتانے کا، اور مال اور اولاد میں ایک دوسرے سے بڑھنے کی کوشش کرنے کا۔ اس کی مثال ایسی ہے جیسے ایک بارش جس سے اگنے والی چیزیں کسانوں کو بہت اچھی لگتی ہیں، پھر وہ اپنا زور دکھاتی ہیں، پھر تم اس کو دیکھتے ہو کہ زرد پڑگئی ہے، پھر وہ چورا چورا ہوجاتی ہے۔ اور آخرت میں (ایک تو) سخت عذاب ہے، اور (دوسرے) اللہ کی طرف سے بخشش ہے، اور خوشنودی، او دنیا والی زندگی دھکے کے سامان کے سوا کچھ بھی نہیں ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 یاد رکھو کہ زندگی دنیا صرف ایک کھیل, تماشہ, آرائش, باہمی تفاخراور اموال و اولاد کی کثرت کا مقابلہ ہے اور بس جیسے کوئی بارش ہو جس کی قوت نامیہ کسان کو خوش کردے اور اس کے بعد وہ کھیتی خشک ہوجائے پھر تم اسے زرد دیکھو اور آخر میں وہ ریزہ ریزہ ہوجائے اور آخرت میں شدید عذاب بھی ہے اور مغفرت اور رضائے الۤہیبھی ہے اور زندگانی دنیا تو بس ایک دھوکہ کا سرمایہ ہے اور کچھ نہیں ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

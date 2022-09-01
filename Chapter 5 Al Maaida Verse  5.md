@@ -3182,6 +3182,12 @@ Kul pakeezah cheezen aaj tumharay liye halal ki gaeen aur ehal-e-kitab ka zabeeh
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+آج تمہارے لئے پاکیزہ چیزیں حلال کردی گئی ہیں، اور جن لوگوں کو (تم سے پہلے) کتاب دی گئی تھی، ان کا کھانا بھی تمہارے لیے حلال ہے اور تمہارا کھانا ان کے لیے حلال ہے نیز مومنوں میں سے پاک دامن عورتیں بھی اور ان لوگوں میں سے پاک دامن عورتیں بھی تمہارے لیے حلال ہیں جن کو تم سے پہلے کتاب دی گئی تھی جبکہ تم نے ان کو نکاح کی حفاظت میں لانے کے لیے ان کے مہر دے دیے ہوں، نہ تو (بغیر نکاح کے) صرف ہوس نکالنا مقصود ہو اور نہ خفیہ آشنائی پیدا کرنا۔ اور جو شخص ایمان سے انکار کرے اس کا سارا کیا دھراغارت ہوجائے گا اور آخرت میں اس کا شمار خسارہ اٹھانے والوں میں ہوگا۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 آج تمہارے لئے تمام پاکیزہ چیزیں حلال کردی گئی ہیں اور اہلِ کتاب کا طعام بھی تمہارے لئے حلال ہے اور تمہارا طعام ان کے لئے حلال ہے اور اہلِ ایمان کی آزاد اور پاک دامن عورتیں یا ان کی آزاد عورتیں جن کو تم سے پہلے کتاب دی گئی ہے تمہارے لئے حلال ہے بشرطیکہ تم ان کی اجرت دے دو پاکیزگی کے ساتھ -نہ کھّلم کھلاّ زنا کی اجرت کے طور پر اور نہ پوشیدہ طور پر دوستی کے انداز سے اور جو بھی ایمان سے انکار کرے گا اس کے اعمال یقینا برباد ہوجائیں گے اور وہ آخرت میں گھاٹا اُٹھانے والوں میں ہوگا
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

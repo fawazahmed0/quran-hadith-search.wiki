@@ -3182,6 +3182,12 @@ Aey eman walo! Adal-o-insaf per mazbooti say jamm janey walay aur khushnoodi-e-m
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو ! انصاف قائم کرنے والے بنو، اللہ کی خاطر گواہی دینے والے، چاہے وہ گواہی تمہارے اپنے خلاف پڑتی ہو، یا والدین اور قریبی رشتہ داروں کے خلاف۔ وہ شخص (جس کے خلاف گواہی دینے کا حکم دیا جا رہا ہے) چاہے امیر ہو یا غریب، اللہ دونوں قسم کے لوگوں کا (تم سے) زیادہ خیر خواہ ہے، لہذا ایسی نفسانی خواہش کے پیچھے نہ چلنا جو تمہیں انصاف کرنے سے روکتی ہو۔ اور اگر تم توڑ مروڑ کرو گے (یعنی غلط گواہی دو گے) یا (سچی گواہی دینے سے) پہلو بچاؤ گے تو (یاد رکھنا کہ) اللہ تمہارے کاموں سے پوری طرح باخبر ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے ایمان والو! عدل و انصاف کے ساتھ قیام کرو اور اللہ کے لئے گواہ بنو چاہے اپنی ذات یا اپنے والدین اور اقربا ہی کے خلاف کیوں نہ ہو- جس کے لئے گواہی دینا ہے وہ غنی ہو یا فقیر اللہ دونوں کے لئے تم سے اولیٰ ہے لہذا خبردار خواہشات کا اتباع نہ کرنا تاکہ انصاف کرسکو اور اگر توڑ مروڑ سے کام لیا یا بالکل کنارہ کشی کرلی تو یاد رکھو کہ اللہ تمہارے اعمال سے خوب باخبر ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

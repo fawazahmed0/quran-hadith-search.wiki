@@ -3182,6 +3182,12 @@ yaqeenan hum ney apney payghambaron ko khuli doleelen dey ker bheja our unkay sa
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+حقیقت یہ ہے کہ ہم نے اپنے پیغمبروں کو کھلی ہوئی نشانیاں دے کر بھیجا، اور ان کے ساتھ کتاب بھی اتاری، اور ترازو بھی، تاکہ لوگ انصاف پر قائم رہیں، اور ہم نے لوہا اتارا جس میں جنگی طاقت بھی ہے اور لوگوں کے لیے دوسرے فائدے بھی، اور یہ اس لیے تاکہ اللہ جان لے کہ کون ہے جو اس کو دیکھے بغیر اس (کے دین) کی اور اس کے پیغمبروں کی مدد کرتا ہے۔ یقین رکھو کہ اللہ بڑی قوت کا، بڑے اقتدار کا مالک ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 بیشک ہم نے اپنے رسولوں کو واضح دلائل کے ساتھ بھیجا ہے اور ان کے ساتھ کتاب اور میزان کو نازل کیا ہے تاکہ لوگ انصاف کے ساتھ قیام کریں اور ہم نے لوہے کو بھی نازل کیا ہے جس میں شدید جنگ کا سامان اور بہت سے دوسرے منافع بھی ہیں اور اس لئے کہ خدا یہ دیکھے کہ کون ہے جو بغیر دیکھے اس کی اور اس کے رسول کی مدد کرتا ہے اور یقینا اللہ بڑا صاحبِ قوت اور صاحبِ عزت ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

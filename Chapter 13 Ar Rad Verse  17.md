@@ -3182,6 +3182,12 @@ Ussi ney aasman say pani barsaya phir apni apni wusat kay mutabiq nalay beh nikl
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اسی نے آسمان سے پانی برسایا جس سے ندی نالے اپنی اپنی بشاط کے مطابق بہہ پڑے، پھر پانی کے ریلے نے پھولے ہوئے جھاگ کو اوپر اٹھا لیا، اور اسی قسم کا جھاگ اس وقت بھی اٹھتا ہے جب لوگ زیور یا برتن بنانے کے لیے دھاتوں کو آگ پر تپاتے ہیں۔ اللہ حق اور باطل کی مثال اسی طرح بیان کر رہا ہے کہ (دونوں قسم کا) جو جھاگ ہوتا ہے وہ تو باہر گر کر ضائع ہوجاتا ہے، لیکن وہ چیز جو لوگوں کے لیے فائدہ مند ہوتی ہے وہ زمین میں ٹھہر جاتی ہے۔ اسی قسم کی تمثیلیں ہیں جو اللہ بیان کرتا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اس نے آسمان سے پانی برسایا تو وادیوں میں بقدر ظرف بہنے لگا اور سیلاب میں جوش کھا کر جھاگ آگیا اور اس دھات سے بھی جھاگ پیدا ہوگیا جسے آگ پر زیور یا کوئی دوسرا سامان بنانے کے لئے پگھلاتے ہیں. اسی طرح پروردگار حق و باطل کی مثال بیان کرتا ہے کہ جھاگ خشک ہوکر فنا ہوجاتا ہے اور جو لوگوں کو فائدہ پہنچانے والا ہے وہ زمین میں باقی رہ جاتا ہے اور خدا اسی طرح مثالیں بیان کرتا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

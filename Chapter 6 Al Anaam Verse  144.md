@@ -3182,6 +3182,12 @@ Aur oont mein do qisam aur gaye mein do qisam aap kahiye kay kiya Allah Taalaa n
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور اسی طرح اونٹوں کی بھی دو صنفیں (نر اور مادہ اللہ نے) پیدا کی ہیں، اور گائے کی بھی دو صنفیں۔ ان سے کہو کہ : کیا دونوں نروں کو اللہ نے حرام کیا ہے، یا دونوں مادہ کو ؟ یا ہر اس بچے کو جو دونوں نسلوں کی مادہ کے پیٹ میں موجود ہو ؟ کیا تم اس وقت خود حاضر تھے جب اللہ نے تمہیں اس کا حکم دیا تھا ؟ (اگر نہیں، اور یقینا نہیں) تو پھر اس شخص سے بڑھ کر ظالم کون ہوگا جو اللہ پر اس لیے جھوٹ باندھے تاکہ کسی علمی بنیاد کے بغیر لوگوں کو گمراہ کرسکے ؟ حقیقت یہ ہے کہ اللہ ظالم لوگوں کو ہدایت تک نہیں پہنچاتا۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اونٹ میں سے دو اور گائے میں سے دو .... ان سے کہیے کہ خدا نے نروں کو حرام قرار دیا ہے یا مادینوں کو یا ان کو جو مادینوں کے شکم میں ہیں .... کیا تم لوگ اس وقت حاضر تھے جب خدا ان کو حرام کرنے کی وصیت کررہا تھا -پھر اس سے بڑا ظالم کون ہے جو خدا پر جھوٹا الزام لگائے تاکہ لوگوں کو بغیر جانے بوجھے گمراہ کرے -یقینا اللہ ظالم قوم کو ہدایت نہیں دیتا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

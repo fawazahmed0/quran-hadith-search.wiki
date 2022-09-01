@@ -3182,6 +3182,12 @@ Iss ney jab unn ki iss pur fareb gheebat ka haal suna to unhen bulwa bheja aur u
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+چنانچہ جب اس (عزیز کی بیوی) نے ان عورتوں کے مکر کی یہ بات سنی تو اس نے پیغام بھیج کر انہیں (اپنے گھر) بلوا لیا۔ اور ان کے لیے ایک تکیوں والی نشست تیار کی، اور ان میں سے ہر ایک کے ہاتھ میں ایک چاقو دے دیا۔ اور (یوسف سے) کہا کہ : ذرا باہر نکل کر ان کے سامنے آجاؤ، اب جو ان عورتوں نے یوسف کو دیکھا تو انہیں حیرت انگیز (حد تک حسین) پایا، اور (ان کے حسن سے مبہوت ہوکر) اپنے ہاتھ کاٹ ڈالے، اور بول اٹھیں کہ : حاشا للہ ! یہ شخص کوئی انسان نہیں ہے، ایک قابل تکریم فرشتے کے سوا یہ کچھ اور نہیں ہوسکتا۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 پھر جب زلیخا نے ان عورتوں کی مکاری اور تشہیر کا حال سنا تو بلا بھیجا اور ان کے لئے پرتکلف دعوت کا انتطام کرکے مسند لگادی اور سب کو ایک ایک چھری دے دی اور یوسف سے کہا کہ تم ان کے سامنے سے نکل جاؤ پھر جیسے ہی ان لوگوں نے دیکھا تو بڑا حسین و جمیل پایا اور اپنے ہاتھ کاٹ ڈالے اور کہا کہ ماشائ اللہ یہ تو آدمی نہیں ہے بلکہ کوئی محترم فرشتہ ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

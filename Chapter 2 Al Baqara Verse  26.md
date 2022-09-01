@@ -3182,6 +3182,12 @@ Yaqeenan Allah Taalaa kissi misal kay biyan kerney say nahi sharmata khuwa macha
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+بیشک اللہ اس بات سے نہیں شرماتا کہ وہ (کسی بات کو واضح کرنے کے لئے) کوئی بھی مثال دے، چاہے وہ مچھر (جیسی معمولی چیز) کی ہو، یا کسی ایسی چیز کی جو مچھر سے بھی زیادہ (معمولی) ہو اب جو لوگ مومن ہیں وہ خوب جانتے ہیں کہ یہ مثال ایک حق بات ہے جو ان کے پروردگار کی طرف سے آئی ہے۔ البتہ جو لوگ کافر ہیں وہ یہی کہتے ہیں کہ بھلا اس (حقیر) مثال سے اللہ کا کیا مطلب ہے ؟ (اس طرح) اللہ اس مثال سے بہت سے لوگوں کو گمراہی میں مبتلا کرتا ہے اور بہت سوں کو ہدایت دیتا ہے (مگر) وہ گمراہ انہی کو کرتا ہے جو نافرمان ہیں
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اللہ اس بات میں کوئی شرم نہیں محسوس کرتا کہ وہ مچھر یا اس سے بھی کمتر کی مثال بیان کرے. اب جو صاحبانِ ایمان ہیں وہ جانتے ہیں کہ یہ سب پروردگار کی طرف سے بر حق ہے اور جنہوں نے کفر اختیار کیا ہے وہ یہی کہتے ہیں کہ آخر ان مثالوں سے خدا کا مقصد کیا ہے. خدا اسی طرح بہت سے لوگوں کو گمراہی میں چھوڑ دیتا ہے اور بہت سوں کو ہدایت دے دیتا ہے اور گمراہی صرف انہیں کا حصّہ ہے جو فاسق ہیں
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

@@ -3182,6 +3182,12 @@ Dehatiyon mein say jo log peechay chor diyey gaye thay woh abb tujh say kahen ga
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وہ دیہاتی جو (حدیبیہ کے سفر میں) پیچھے رہ گئے تھے، اب وہ تم سے ضرور یہ کہیں گے کہ : ہمارے مال و دولت اور ہمارے اہل و عیال نے ہمیں مشغول کرلیا تھا، اس لیے ہمارے لیے مغفرت کی دعا کردیجیے۔ وہ اپنی زبانوں سے وہ باتیں کہتے ہیں جو ان کے دلوں میں نہیں ہوتیں۔ (ان سے) کہو کہ : اچھا تو اگر اللہ تمہیں کوئی نقصان پہنچانا چاہے یا فائدہ پہنچانا چاہے تو کون ہے جو اللہ کے سامنے تمہارے معاملے میں کچھ بھی کرنے کی طاقت رکھتا ہو ؟ بلکہ جو کچھ تم کرتے ہو، اللہ اس سے پوری طرح باخبر ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 عنقریب یہ پیچھے رہ جانے والے گنوار آپ سے کہیں گے کہ ہمارے اموال اور اولاد نے مصروف کرلیا تھا لہٰذا آپ ہمارے حق میں استغفار کردیں. یہ اپنی زبان سے وہ کہہ رہے ہیں جو یقینا ان کے دل میں نہیں ہے تو آپ کہہ دیجئے کہ اگر خدا تمہیں نقصان پہنچانا چاہے یا فائدہ ہی پہنچانا چاہے تو کون ہے جو اس کے مقابلہ میں تمہارے امور کا اختیار رکھتا ہے .حقیقت یہ ہے کہ اللہ تمہارے اعمال سے خوب باخبر ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

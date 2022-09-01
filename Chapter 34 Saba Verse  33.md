@@ -3182,6 +3182,12 @@ Woh dabay huey log un baday banne walon se kahenge, ‘Nahin, balke shab-o-roz k
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور جنہیں کمزور سمجھا گیا تھا وہ ان سے کہیں گے جو بڑے بنے ہوئے تھے کہ : نہیں، یہ تمہاری رات دن کی مکاری ہی تو تھی (جس نے ہمیں روکا تھا) جب تم ہمیں تاکید کرتے تھے کہ ہم اللہ سے کفر کا معاملہ کریں، اور اس کے ساتھ (دوسروں کو) شریک مانیں۔ اور یہ سب جب عذاب کو دیکھ لیں گے تو اپنا پچھتاوا چھپا رہے ہوں گے۔ اور جن جن لوگوں نے کفر اختیار کیا تھا ہم ان سب کے گلوں میں طوق ڈال دیں گے۔ ان کو کسی اور بات کا نہیں، انہی اعمال کا بدلہ دیا جائے گا جو وہ کیا کرتے تھے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور کمزور لوگ بڑے لوگوں سے کہیں گے کہ یہ تمہاری دن رات کی مکاری کا اثر ہے جب تم ہمیں حکم دیتے تھے کہ خدا کا انکار کریں اور اس کے لئے مثل قرار دیں اور عذاب دیکھنے کے بعد لوگ اپنے دل ہی دل میں شرمندہ بھی ہوں گے اور ہم کفر اختیار کرنے والوں کی گردن میں طوق بھی ڈال دیں گے کیا ان کو اس کے علاوہ کوئی بدلہ دیا جائے گا جو اعمال یہ کرتے رہے ہیں
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

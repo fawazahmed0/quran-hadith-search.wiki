@@ -3182,6 +3182,12 @@ Eman walo! Tumhen halal nahi kay zabardasti aurton ko virsay mein ley betho unhe
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو ! یہ بات تمہارے لیے حلال نہیں ہے کہ تم زبردستی عورتوں کے مالک بن بیٹھو، اور ان کو اس غرض سے مقید مت کرو کہ تم نے جو کچھ ان کو دیا ہے اس کا کچھ حصہ لے اڑو، الا یہ کہ وہ کھلی بےحیائی کا ارتکاب کریں، اور ان کے ساتھ بھلے انداز میں زندگی بسر کرو، اور اگر تم انہیں پسند نہ کرتے ہو تو یہ عین ممکن ہے کہ تم کسی چیز کو ناپسند کرتے ہو اور اللہ نے اس میں بہت کچھ بھلائی رکھ دی ہو۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے ایمان والو تمہارے لئے جائز نہیں ہے کہ جبرا عورتوں کے وارث بن جاؤ اور خبردار انہیں منع بھی نہ کرو کہ جو کچھ ان کو دے دیا ہے اس کا کچھ حصہّ لے لو مگر یہ کہ واضح طور پر بدکاری کریں اور ان کے ساتھ نیک برتاؤ کرو اب اگر تم انہیں ناپسند بھی کرتے ہو تو ہوسکتا ہے کہ تم کسی چیز کو ناپسند کرتے ہو اور خدا اسی میں خیر کثیر قرار دے دے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

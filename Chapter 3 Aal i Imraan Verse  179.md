@@ -3182,6 +3182,12 @@ Jiss haal per tum ho ussi per Allah eman walon ko na chor dey ga jab tak kay pak
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اللہ ایسا نہیں کرسکتا کہ مومنوں کو اس حالت پر چھوڑ رکھے جس پر تم لوگ اس وقت ہو، جب تک وہ ناپاک کو پاک سے الگ نہ کردے، اور (دوسری طرف) وہ ایسا بھی نہیں کرسکتا کہ تم کو (براہ راست) غیب کی باتیں بتادے۔ ہاں وہ (جتنا بتانا مناسب سمجھتا ہے اس کے لیے) اپنے پیغمبروں میں سے جس کو چاہتا ہے چن لیتا ہے۔ لہذا تم اللہ اور اس کے رسولوں پر ایمان رکھو، اور اگر ایمان رکھو گے اور تقوی اختیار کرو گے تو زبردست ثواب کے مستحق ہوگے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 خدا صاحبان هایمان کو ان ہی حالات میں نہیں چھوڑ سکتا جب تک خبیث اور طیّب کو الگ الگ نہ کردے اور وہ تم کو غیب پر مطلع بھی نہیں کرنا چاہتا ہاں اپنے نمائندوں میں سے کچھ لوگوں کو اس کام کے لئے منتخب کرلیتا ہے لہذا تم خدا اور رسول پر ایمان رکھو اور اگر ایمان و تقوٰی اختیار کرو گے تو تمہارے لئے اجر عظیم ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

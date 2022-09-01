@@ -3182,6 +3182,12 @@ Aur aap inn ko nooh (alh-e-salam) ka qissa parh ker sunaiye jab kay unhon ney ap
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور (اے پیغمبر) ان کے سامنے نوح کا واقعہ پڑھ کر سناؤ، جب انہوں نے اپنی قوم سے کہا تھا کہ : میری قوم کے لوگو ! اگر تمہارے درمیان میرا رہنا، اور اللہ کی آیات کے ذریعے خبردار کرنا تمہیں بھاری معلوم ہورہا ہے تو میں نے تو اللہ ہی پر بھروسہ کر رکھا ہے، اب تم اپنے شریکوں کو ساتھ ملا کر (میرے خلاف) اپنی تدبیروں کو خوب پختہ کرلو، پھر جو تدبیر تم کرو وہ تمہارے دل میں کسی گھٹن کا باعث نہ بنے، بلکہ میرے خلاف جو فیصلہ تم نے کیا ہو، اسے (دل کھول کر) کر گزرو، اور مجھے ذرا مہلت نہ دو ۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 آپ ان کّفار کے سامنے نوح علیھ السّلام کا واقعہ بیان کریں کہ انہوں نے اپنی قوم سے کہا کہ اگر تمہارے لئے میرا قیام اور آیات الٰہٰیہ کا یاد دلانا سخت ہے تو میرا اعتماد اللہ پر ہے. تم بھی اپناارادہ پختہ کرلو اور اپنے شریکوں کو بلالو اور تمہاری کوئی بات تمہارے اوپر مخفی بھی نہ رہے -پھر جو جی چاہے کر گزرو اور مجھے کسی طرح کی مہلت نہ دو
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

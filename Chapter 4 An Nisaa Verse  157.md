@@ -3182,6 +3182,12 @@ Aur yun kehney kay baees kay hum ney Allah kay rasool maseeh essa bin marium ko 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور یہ کہا کہ : ہم نے اللہ کے رسول مسیح ابن مریم کو قتل کردیا تھا، حالانکہ نہ انہوں نے عیسیٰ (علیہ السلام) کو قتل کیا تھا، نہ انہیں سولی دے پائے تھے، بلکہ انہیں اشتباہ ہوگیا تھا۔ اور حقیقت یہ ہے کہ جن لوگوں نے اس بارے میں اختلاف کیا ہے وہ اس سلسلے میں شک کا شکار ہیں، انہیں گمان کے پیچھے چلنے کے سوا اس بات کا کوئی علم حاصل نہیں ہے، اور یہ بالکل یقینی بات ہے کہ وہ عیسیٰ (علیہ السلام) کو قتل نہیں کر پائے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور یہ کہنے کی بنا پر کہ ہم نے مسیح عیسٰی علیھ السّلام بن مریم رسول اللہ کو قتل کردیا ہے حالانکہ انہوں نے نہ انہیں قتل کیا ہے اور نہ سولی دی ہے بلکہ دوسرے کو ان کی شبہیہ بنا دیا گیا تھا اور جن لوگوں نے عیسٰی علیھ السّلام کے بارے میں اختلاف کیا ہے وہ سب منزل ه شک میں ہیں اور کسی کو گمان کی پیروی کے علاوہ کوئی علم نہیں ہے اور انہوں نے یقینا انہیں قتل نہیں کیا ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

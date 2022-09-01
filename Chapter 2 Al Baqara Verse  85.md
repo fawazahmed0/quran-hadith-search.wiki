@@ -3182,6 +3182,12 @@ Lekin phir bhi tum ney aapas mein qatal kiya aur aapas kay aik firqay ko jila wa
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اس کے بعد (آج) تم ہی وہ لوگ ہو کہ اپنے ہی آدمیوں کو قتل کرتے ہو، اور اپنے ہی میں سے کچھ لوگوں کو ان کے گھروں سے نکال باہر کرتے ہو، اور ان کے خلاف گناہ اور زیادتی کا ارتکاب کر کے (ان کے دشمنوں کی) مدد کرتے ہو، اور اگر وہ (دشمنوں کے) قیدی بن کر تمہارے پاس آجاتے ہیں تو تم ان کو فدیہ دے کر چھڑا لیتے ہو، حالانکہ ان کو (گھر سے) نکالنا ہی تمہارے لیے حرام تھا۔ تو کیا تم کتاب (تورات) کے کچھ حصے پر تو ایمان رکھتے ہو اور کچھ کا انکار کرتے ہو ؟ اب بتاؤ کہ جو شخص ایسا کرے اس کی سزا اس کے سوا کیا ہے کہ دنیوی زندگی میں اس کی رسوائی ہو ؟ اور قیامت کے دن ایسے لوگوں کو سخت ترین عذاب کی طرف بھیج دیا جائے گا۔ اور جو کچھ تم عمل کرتے ہو اللہ اس سے غافل نہیں ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 لیکن اس کے بعد تم نے قتل و خون شروع کردیا. لوگوں کو علاقہ سے باہر نکالنے لگے اور گناہ وتعدی میں ظالموںکی مدد کرنے لگے حالانکہ کوئی قیدی بن کر آتا ہے تو فدیہ دے کر آزاد بھی کرالیتے ہو جبکہ شروع سے ان کا نکالنا ہی حرام تھا. کیا تم کتاب کے ایک حصّہ پر ایمان رکھتے ہو اور ایک کا انکار کردیتے ہو. ایسا کرنے والوں کی کیا سزاہے سوائے اس کے کہ زندگانی دنیا میں ذلیل ہوں اور قیامت کے دن سخت ترین عذاب کی طرف پلٹاد یئے جائیں گے . اور اللہ تمہارے کرتوت سے بے خبر نہیں ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

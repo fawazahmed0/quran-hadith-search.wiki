@@ -3182,6 +3182,12 @@ Sab kay sab Allah kay samney roo-baroo kharay hongay uss waqt kamzor log baraee 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور یہ سب لوگ اللہ کے آگے پیش ہوں گے۔ پھر جو لوگ (دنیا میں) کمزور تھے، وہ بڑائی بگھارنے والوں سے کہیں گے کہ : ہم تو تمہارے پیچھے چلنے والے لوگ تھے، تو کیا اب تم ہمیں اللہ کے عذاب سے بچا لو گے ؟ وہ کہیں گے : اگر اللہ نے ہمیں ہدایت دی ہوتی تو ہم بھی تمہیں ہدایت دے دیتے۔ چاہے ہم چیخیں چلائیں یا صبر کریں، دونوں صورتیں ہمارے لیے برابر ہیں، ہمارے لیے چھٹکارے کا کوئی راستہ نہیں۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور قیامت کے دن سب اللہ کے سامنے حاضر ہوں گے تو کمزور لوگ مستکبرین سے کہیں گے کہ ہم تو آپ کے پیروکار تھے تو کیا آپ عذاب الٰہی کے مقابلہ میں ہمارے کچھ کام آسکتے ہیں تو وہ جواب دیں گے کہ اگر خدا ہمیں ہدایت دے دیتا تو ہم بھی تمہیں ہدایت دے دیتے -اب تو ہمارے لئے سب ہی برابر ہے چاہے فریاد کریں یا صبر کریں کہ اب کوئی چھٹکارا ملنے والا نہیں ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

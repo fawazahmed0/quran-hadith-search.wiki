@@ -3182,6 +3182,12 @@ Kiya tumharay pass tum say pehlay kay logon ki khabren nahi aaen? Yani qom-e-noo
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+(اے کفار مکہ) کیا تمہیں ان لوگوں کی خبر نہیں پہنچتی جو تم سے پہلے گزر چکے ہیں، قوم نوح، عاد، ثمود اور ان کے بعد آنے والی قومیں جنہیں اللہ کے سوا کوئی نہیں جانتا۔ ان سب کے پاس ان کے رسول کھلے کھلے دلائل لے کر آئے، تو انہوں نے ان کہ منہ پر اپنے ہاتھ رکھ دیے، اور کہا کہ : جو پیغام تمہیں دے کر بھیجا گیا ہے، ہم اس کو ماننے سے انکار کرتے ہیں، اور جس بات کی تم ہمیں دعوت دے رہے ہو، اس کے بارے میں ہمیں بڑا بھاری شک ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 کیا تمہارے پاس اپنے سے پہلے والوں قوم نوح اور قوم عاد و ثمود اور جو ان کے بعد گزرے ہیں اور جنہیں خدا کے علاوہ کوئی نہیں جانتا ہے کی خبر نہیں آئی ہے کہ ان کے پاس اللہ کے رسول معجزات لے کر آئے اور انہوں نے ان کے ہاتھوں کو ان ہی کے منہ کی طرف پلٹا دیا اور صاف کہہ دیا کہ ہم تمہارے لائے ہوئے پیغام کے منکر ہیں اور ہمیں اس بات کے بارے میں واضح شک ہے جس کی طرف تم ہمیں دعوت دے رہے ہو
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

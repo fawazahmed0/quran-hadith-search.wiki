@@ -3182,6 +3182,12 @@ Aur jiss jagah say aap niklen apna mun masjid-e-haram ki taraf pher len aur jaha
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور جہاں سے بھی تم نکلو، اپنا منہ مسجد حرام کی طرف کرو، اور تم جہاں کہیں ہو اپنے چہرے اسی کی طرف رکھو تاکہ لوگوں کو تمہارے خلاف حجت بازی کا موقع نہ ملے البتہ ان میں جو لوگ ظلم کے خوگر ہیں (وہ کبھی خاموش نہ ہوں گے) سو ان کا کچھ خوف نہ رکھو، ہاں میرا خوف رکھو اور تاکہ میں تم پر اپنا انعام مکمل کردوں اور تاکہ تم ہدایت حاصل کرلو۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور آپ جہاں سے بھی نکلیں اپنا رخ خانئہ کعبہ کی طرف رکھیں اور پھر تم سب جہاں رہو تم سب بھی اپنا رخ ادھر ہی رکھو تاکہ لوگوں کے لئے تمہارے اوپر کوئی حجت نہ رہ جائے سوائے ان لوگوں کے کہ جو ظالم ہیں تو ان کا خوف نہ کرو بلکہ اللہ سے ڈرو کہ ہم تم پر اپنی نعمت تمام کردینا چاہتے ہیں کہ شاید تم ہدایت یافتہ ہوجاؤ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

@@ -3182,6 +3182,12 @@ Pus unn kay rab ney unn ki dua qabool farma li kay tum say kissi kaam kerney wal
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+چنانچہ ان کے پروردگار نے ان کی دعا قبول کی (اور کہا) کہ : میں تم میں سے کسی کا عمل ضائع نہیں کروں گا، خواہ وہ مرد ہو یا عورت۔ تم سب آپس میں ایک جیسے ہو۔ لہذا جن لوگوں نے ہجرت کی، اور انہیں ان کے گھروں سے نکالا گیا، اور میرے راستے میں تکلیفیں دی گئیں، اور جنہوں نے (دین کی خاطر) لڑائی لڑی اور قتل ہوئے، میں ان سب کی برائیوں کا ضرور کفارہ کردوں گا، اور انہیں ضرور بالضرور ایسے باغات میں داخل کروں گا جن کے نیچے نہریں بہتی ہوں گی۔ یہ سب کچھ اللہ کی طرف سے انعام ہوگا، اور اللہ ہی ہے جس کے پاس بہترین انعام ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 پس خدا نے ان کی دعا کوقبول کیا کہ میں تم میںسے کسی بھی عمل کرنے والے کے عمل کو ضائع نہیں کروں گا چاہے وہ مرد ہو یا عورت- تم میں بعض بعض سے ہیں- پس جن لوگوں نے ہجرت کی اور اپنے وطن سے نکالے گئے اور میری راہ میں ستائے گئے اور انہوں نے جہاد کیا اور قتل ہوگئے تو میں ان کی برائیوں کی پردہ پوشی کروں گا اور انہیں ان جنتوں میں داخل کروں گا جن کے نیچے نہریں جاری ہوں گی- یہ خدا کی طرف سے ثواب ہے اور اس کے پاس بہترین ثواب ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

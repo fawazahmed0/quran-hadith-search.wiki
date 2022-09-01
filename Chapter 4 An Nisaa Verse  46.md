@@ -3182,6 +3182,12 @@ Baaz yahud kalmaat ko unn ki theek jagah say hair pher ker detay hain aur kehtay
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+یہودیوں میں سے کچھ وہ ہیں جو (تورات) کے الفاظ کو ان کے موقع محل سے ہٹا ڈالتے ہیں، اور اپنی زبانوں کو توڑ مروڑ کر اور دین میں طعنہ زنی کرتے ہوئے کہتے ہیں : سمعنا وعصینا۔ اور اسمع غیر مسمع۔ اور راعنا۔ حالانکہ اگر وہ یہ کہتے کہ : سمعنا واطعنا اور اسمع وانظرنا۔ تو ان کے لیے بہتر اور راست بازی کا راستہ ہوتا لیکن ان کے کفر کی وجہ سے اللہ نے ان پر پھٹکار ڈال رکھی ہے، اس لیے تھوڑے سے لوگوں کے سوا وہ ایمان نہیں لاتے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 یہودیوں میں وہ لوگ بھی ہیں جو کلمات الٰہٰیہ کو ان کی جگہ سے ہٹا دیتے ہیں اور کہتے ہیں کہ ہم نے بات سنی اور نافرمانی کی اور تم بھی سنو مگر تمہاری بات نہ سنی جائے گی یہ سب زبان کے توڑ مروڑ اور دین میں طعنُہ زنی کی بنا پر ہوتا ہے حالانکہ اگر یہ لوگ یہ کہتے کہ ہم نے سنا اور اطاعت کی آپ بھی سنئے اور نظ» کرم کیجئے تو ان کے حق میں بہتر اور مناسب تھا لیکن خدا نے ان کے کفر کی بنا پر ان پر لعنت کی ہے تو یہ ایمان نہ لائیں گے مگر بہت قلیل تعداد میں
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>

@@ -3182,6 +3182,12 @@ Jab kay Allah Taalaa irshad farmaye ga kay aey essa bin marium mera inam yaad ke
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+(یہ واقعہ اس دن ہوگا) جب اللہ کہے گا : اے عیسیٰ ابن مریم میرا انعام یاد کرو جو میں نے تم پر اور تمہاری والدہ پر کیا تھا، جب میں نے روح القدس کے ذریعے تمہاری مدد کی تھی۔ تم لوگوں سے گہوارے میں بھی بات کرتے تھے، اور بڑی عمر میں بھی۔ اور جب میں نے تمہیں کتاب و حکمت اور تورات و انجیل کی تعلیم دی تھی، اور جب تم میرے حکم سے گارا لے کر اس سے پرندے کی جیسی شکل بناتے تھے، پھر اس میں پھونک مارتے تھے تو وہ میرے حکم سے (سچ مچ کا) پرندہ بن جاتا تھا، اور تم مادرزاد اندھے اور کوڑھی کو میرے حکم سے اچھا کردیتے تھے، اور جب تم میرے حکم سے مردوں کو (زندہ) نکال کھڑا کرتے تھے، اور جب میں نے بنی اسرائیل کو اس وقت تم سے دور رکھا جب تم ان کے پاس کھلی نشانیاں لے کر آئے تھے، اور ان میں سے جو کافر تھے انہوں نے کہا تھا کہ یہ کھلے جادو کے سوا کچھ نہیں۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Taqi Usmani</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور جب اللہ نے کہا کہ اے عیسٰی بن مریم کیا تم نے لوگوں سے یہ کہہ دیا ہے کہ اللہ کو چھوڑ کو مجھے اور میری ماں کو خدا مان لو .... تو عیسٰی نے عرض کی کہ تیری ذات بے نیاز ہے میں ایسی بات کیسے کہوں گا جس کا مجھے کوئی حق نہیں ہے اور اگر میں نے کہا تھا تو تجھے تو معلوم ہی ہے کہ تو میرے دل کا حال جانتا ہے اور میں تیرے اسرار نہیں جانتا ہوں -تو ,تو غیب کا جاننے والا بھی ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Syed Zeeshan Haider Jawadi</td></tr></tbody></table></div>
