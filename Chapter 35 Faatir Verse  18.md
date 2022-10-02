@@ -716,6 +716,12 @@ Nikoĭ sŭgreshil ne shte nosi grekha na drug. I ako nyakoĭ natovaren s breme
 
 
 <div dir="ltr" lang="my" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+စင်စစ်သော်ကား ထိုသို့ဖြစ်စေတော်မူရန် (လူသားတို့အား ဂုဏ်ဩဇာများချီးမြှင့်တော်မူလျက် အရှင့်ဘုန်းတန်ခိုးဖြင့် နိုင်နင်းလွှမ်းမိုးတော်မူသော) အလ္လာဟ်အရှင်မြတ်အပေါ်၌ ခဲယဉ်းစရာအကြောင်း မရှိ ပေ။
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Alin U Yin</td></tr></tbody></table></div>
+
+
+<div dir="ltr" lang="my" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ၁၈။	ထို့အပြင်မိမိဝန်ထုပ်ဝန်ပိုးကို ထမ်းရွက်နေရသူသည် သူတပါး၏အထုပ်အပိုးကို မထမ်းနိုင်ချေ၊ အကယ်၍ မိမိဝန်ထုပ်သည် လေးလံသဖြင့် အကူအညီဟစ်အော်တောင်းလျှင် မိမိ၏ဆွေမျိုးရင်းချာထံမှ တောင်းငြားသော် လည်း ထိုလူ၏ အထုပ်ကို စိုးစဉ်းမျှကူရွက်မည်မဟုတ်ချေ၊ သင်တမန်တော်သည် မိမိတို့၏ အရှင်သခင်အား စိတ်နှလုံးဝယ်လျှို့ဝှက်၍ ကြောက်ရွံ့ရိုသေပြီးလျှင် ဆွလားသ်ဝတ်ပြုကြသူတို့ကိုသာလျှင် ဆုံးမပဲ့ပြင်သတိပေး နိုင်၏၊ အကြင်သူသည် ကုသိုလ်ကောင်းမှုပွားများအ့ံ၊ ထိုသူသည် မိမိအကျိုးအတွက်သာ ကောင်းမှုပွားများ၏၊ အလ္လာဟ်အရှင်မြတ်အထံတော်သို့သာ ခရီးရှိ၏။
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Ba Sein</td></tr></tbody></table></div>

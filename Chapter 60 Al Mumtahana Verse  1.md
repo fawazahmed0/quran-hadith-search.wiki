@@ -716,6 +716,12 @@ O, vyarvashti, ne vzimaĭte za blizhni Moite vragove i vashite vragove! Vie se 
 
 
 <div dir="ltr" lang="my" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+အရာခပ်သိမ်းအပေါ် အစဉ် ကရုဏာထားတော်မူသော အနန္တကရုဏာရှင်၊ အားလုံးအပေါ်မပြတ်မစဲ သနားညှာတာတော်မူသော အကြင်နာရှင်၊ (ဖြစ်တော်မူသည့်) အလ္လာဟ်အရှင်မြတ်၏ဂုဏ်တော်၊ နာမတော်ဖြင့်။
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Alin U Yin</td></tr></tbody></table></div>
+
+
+<div dir="ltr" lang="my" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ၁။ အို-ယုံကြည်သူအပေါင်းတို့၊ သင်တို့သည် ငါ၏ရန်သူနှင့်သော်လည်းကောင်း၊ သင်တို့၏ ရန်သူနှင့်သော် လည်းကောင်း၊ မိတ်မဖွဲ့ကြလင့်၊ သင်တို့၏ အရှင်သခင် အလ္လာဟ်အရှင်မြတ်အား ယုံကြည်သောကြောင့် တမန်တော်နှင့် သင်တို့ကို နှင်ထုတ်သောသူများအား သူတို့သည် သင်တို့ထံသို့ ကျရောက်လာသောတရားတော် ကို မယုံကြည်ပဲလျက် သင်တို့မိတ်ဖွဲ့ကြသလော၊ သင်တို့သည် ငါ၏လမ်းတော်၌ ကြိုးစားအားထုတ်ရန်နှင့် ငါ၏ နှစ်သက်တော်မူခြင်းကို ရှာမီးရန် ထွက်လာခဲ့ကြလျှင်၊ သူတို့နှင့်မိတ်မဖွဲ့ကြလင့်၊ လျှို့ဝှက်ထားသော အရာနှင့် ဖွင့်ပြောသောအရာများကို ငါအသိဆုံး ဖြစ်တော်မူလျက် သင်တို့သည် သူတို့နှင့် တိတ်တဆိတ်ပေါင်းသင်း ဆက်ဆြံကသလော၊ သင်တို့အနက် အကြင်သူသည် ယင်းသြိ့ုပုအံ၊့ ထိုသူသည် လမ်းမှန်မှ အမှန်ပင် တိမ်း စောင်း သွားပြီ။
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Ba Sein</td></tr></tbody></table></div>

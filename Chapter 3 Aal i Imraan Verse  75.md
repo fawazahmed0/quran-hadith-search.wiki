@@ -716,6 +716,12 @@ Sred khorata na Pisanieto ima i takiva, na koito i sŭkrovishte da poverish, sht
 
 
 <div dir="ltr" lang="my" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+အရှင့်ဆန္ဒတော်၏စည်းမျဉ်းတော်များနှင့်အညီ အလိုရှိတော်မူသောသူတို့အား အရှင့်ကရုဏာတော်ဖြင့် (တမန်တော် ဖြစ်စေခြင်းနှင့်အခြားသော ဂုဏ်သိက္ခာများ ပေးအပ်တော်မူရန်အတွက်) သီးသန့် ရွေးချယ်တော်မူ၏။ အလ္လာဟ်အရှင်မြတ်သည် မြင့်မြတ်ကြီးကျယ်သော ကျေးဇူးတော်နှင့်ရက်ရောမှုအလုံးစုံကို ပိုင်ဆိုင်တော်မူသောအရှင် ဖြစ်တော်မူ၏။
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Alin U Yin</td></tr></tbody></table></div>
+
+
+<div dir="ltr" lang="my" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ၇၅။	ရှေးကျမ်းတော်ရရှိသူများအနက် ယုံကြည်ရသူလည်းရှိ၏။ သူအား သင်ရွှေငွေရတနာ အမြောက် အများကို အပ်နှံလျှင် ထိုသူသည် သင်အား ထိုပစ္စည်းဥစ္စာကို ပြန်ပေးမည်။ သူတို့အနက် မယုံကြည် ရသူလည်းရှိ၏။ ထိုသူအား သင်သည် ရွှေစကလေးကို အပ်နှံထားသော် သူသည် ၎င်းအား သင် စောင့်ကြည့်မနေလျှင် ထိုရွှေကို သင့်အားပြန်ပေးမည်မဟုတ်ပေ။ သူတို့က ယင်းသို့ပြုကျင့်သည့် အကြောင်းကား ရဟူဒီလူမျိုးမဟုတ် သူတို့အပေါ်တွင် အကျွနု်ပ်တို့၏ ဝတ္တရားမရှိပေဟု ပြောဆိုခြင်း ကြောင့်ဖြစ်၏။ သူတို့သည်သိလျက်နှင့် အလ္လာဟ်အသျှင်မြတ်နှင့် စပ်လျဉ်း၍ မဟုတ်မလျား ပြောဆိုကြ၏။
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Ba Sein</td></tr></tbody></table></div>

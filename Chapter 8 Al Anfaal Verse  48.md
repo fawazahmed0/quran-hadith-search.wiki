@@ -716,6 +716,12 @@ I razkrasi pred tyakh delata im satanata, i reche: “Nyama koĭ da vi nadvie d
 
 
 <div dir="ltr" lang="my" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+လူသားတို့အား ပြစားရန်နှင့် (လူတို့အား) အလ္လာဟ်အရှင်မြတ်၏လမ်းစဉ်တော်မှ ဟန့်တားပိတ်ပင်တား ဆီးကြရန် သူတို့၏အိမ်များမှ ဝင့်ကြွားစွာ ထွက်ခွါလာခဲ့ကြသော (မယုံကြည်) သူများကဲ့သို့ မဖြစ်ကြလေနှင့်။ အလ္လာဟ်အရှင်မြတ်သည် သူတို့ပြုမူကျင့်ကြံသမျှတို့ကို (အရှင့်ဉာဏ်တော်အနန္တနှင့်တန်ခိုးတော်အားဖြင့်) လုံးလုံးလျားလျား ဝိုင်းဝန်းထားတော်မူ၏။
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Alin U Yin</td></tr></tbody></table></div>
+
+
+<div dir="ltr" lang="my" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ၄၈။	ရှိုင်တန်မာရ်နတ်သည် ထိုသူတို့အား သူတို့၏ပြုကျင့်မှုများကို မင်္ဂလာရှိသည်ဟု ထင်မှတ်စေ၍ ဟယ်-အဆွေတို့ အကျွနု်ပ်သည် သင်တို့ကို ကာကွယ်စောင့်ရှောက်သူဖြစ်၍ သင်တို့ကို လူသား တစ်စုံတစ်ယောက်မျှ ယနေ့ မနိုင်နင်းနိုင်ဟု ပြောဆို၏။ သို့သော် စစ်သည်များ တစ်ဖက်က တစ်ဖက်ကို မြင်ရသောအခါ ရှိုင်တန်သည် အကျွနု်ပ်သည် သင်တို့မှ အမှန်ကင်းလွတ်၏။ အကျွနု်ပ်သည် သင်တို့မမြင်သောအရာကို ဧကန်မြင်၏။ အကျွနု်ပ်သည် အလ္လာဟ်အသျှင်မြတ်အား မုချကြောက်ရွံ့၏။ အလ္လာဟ်အသျှင်သည် အပြစ်ဒဏ်ခတ်ရာ၌ အမှန် ခက်ထန်ပြင်းပြတော်မူ၏ဟု ပြောဆိုပြီးလျှင် ထွက်ပြေး၏။
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Ba Sein</td></tr></tbody></table></div>

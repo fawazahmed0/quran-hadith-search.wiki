@@ -716,6 +716,12 @@ Nima ochakvat drugo osven neĭnoto tŭlkuvane? V Denya, kogato doĭde neĭnot
 
 
 <div dir="ltr" lang="my" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ဧကန်ပင်၊ ငါအရှင်မြတ်သည် ဉာဏ်ပညာပေါ်အခြေခံ၍ (ငါအရှင်ကိုယ်တိုင်) အသေးစိတ်ရှင်းပြထားသော သက်ဝင်ယုံကြည်သော လူမျိုးအတွက် လမ်းညွှန်တော်နှင့်ကရုဏာတော်ဖြစ်သော ကျမ်းတစ်စောင်ကို သူတို့ထံ ရောက်စေတော်မူခဲ့၏။
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Alin U Yin</td></tr></tbody></table></div>
+
+
+<div dir="ltr" lang="my" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ၅၃။	သူတို့သည် တရားစီရင်တော်မူသောနေ့တော်ကြီးကိုသာလျှင် စောင့်ဆိုင်းနေကြသလော။ ထိုနေ့တော်ကြီးဆိုက်ရောက်လာသောအခါ ရှေ့က ထိုနေ့တော်ကြီးကို မေ့လျော့နေသောသူတို့သည် အကျွနု်ပ်တို့၏ ကျေးဇူးတော်သခင်၏ တမန်တော်တို့သည် သစ္စာတရားတော်ကို ယူဆောင်လာခဲ့၏။ အကျွနု်ပ်တို့ကို တောင်းပန်ကယ်နှုတ်မည့်သူ တစ်စုံတစ်ယောက်ရှိပါသလော။ သို့မဟုတ် အကျွနု်ပ် တို့သည် ကမ္ဘာမြေကြီးသို့ ပြန်ကြရပါမည်လော။ အကယ်၍ ပြန်ရပါလျှင် အကျွနု်ပ်တို့သည် ရှေးအလေ့အကျင့်ကို စွန့်ပစ်၍ ကောင်းမှုကိုသာလျှင် ပြုကျင့်ပါမည်ဟု ညည်းညူမြည်တမ်းကြ၏။ သူတို့သည် သူတို့၏ဝိညာဉ်ကို ဆုံးရှုံးကြပြီ။ သူတို့ဖန်တီးသောအရာများသည် သူတို့စွန့်ပစ်ကြပြီ။
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Ba Sein</td></tr></tbody></table></div>

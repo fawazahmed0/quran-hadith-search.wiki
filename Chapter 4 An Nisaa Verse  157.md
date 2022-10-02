@@ -716,6 +716,12 @@ i izrichakha: “Nie ubikhme Mesiyata Isa, sina na Mariam, pratenika na Allakh.�
 
 
 <div dir="ltr" lang="my" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ထိုမျှမက သူတို့သည် သူတို့၏မယုံကြည်မှု (နှင့်အမှန်တရားကို ဖီဆန်ငြင်းပယ်မှုဆိုင်ရာ အယူအဆများ) နှင့်သူတို့၏အပြောအဆိုများဖြင့် မရ်ယမ်အပေါ်တွင်လည်း ကြီးကျယ်သော စွပ်စွဲမှုကို (မတော်မတရား စွပ်စွဲ) ကျူးလွန်ခဲ့ကြ၏။
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Alin U Yin</td></tr></tbody></table></div>
+
+
+<div dir="ltr" lang="my" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ၁၅၇။	တဖန် သူတို့က အကျွနု််သည် မရယမ်၏သား အလ္လာဟ်အသျှင်မြတ်၏ တမန်တော်အီဆာကို သတ်ဖြတ်ကြသည်ဟုဆိုမှုကြောင့် သူတို့သည် သူ့အားမသတ်ကြချေ။ လက်ဝါးကပ်တိုင်တင်၍လည်း မသတ်ကြချေ။ သို့သော် ယင်းသို့ပြုသကဲ့သို့သူတို့စိတ်တွင် ထင်ပေါ်လာခြင်းသာဖြစ်၏။ မှတ်သားကြ လော့။ ၎င်းအကြောင်းနှင့်ပတ်သက်၍ သဘောကွဲလွဲသူတို့သည် ယုံမှားသံသယဖြစ်ကြ၏။ သူတို့သည် စိတ်ထင်ရာပြောကြားခြင်းမှတစ်ပါး ထိုအကြောင်းကို မသိကြပေ။ သူတို့သည် တမန်တော် အီဆာကို အမှန်ပင်မသတ်ဖြတ်ပေ။
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Ba Sein</td></tr></tbody></table></div>

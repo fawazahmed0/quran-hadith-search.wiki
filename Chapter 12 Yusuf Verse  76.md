@@ -716,6 +716,12 @@ I zapochna [Yusuf] s tekhnite veshti predi veshtite na brat si. Posle ya izvadi 
 
 
 <div dir="ltr" lang="my" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+သူတို့က “မည်သူမဆို (ထိုခွက်ကို) သူ့အိတ်ထဲ၌ ဝှက်ထားကြောင်း ရှာတွေ့ခဲ့လျှင် ထိုသူသည် ယင်းအတွက် (အရေးယူခံရ၍) အလျှော်အစားပေးရမည့်သူ ဖြစ်၍ ထိုသူသည်သာ ယင်း၏အလျှော်အစားအတွက် တာဝန်ရှိသည်။” ဟု ပြောဆိုခဲ့ကြ၏။ ထိုကဲ့သို့ပင် ငါအရှင်မြတ်သည် အရှင့်စည်းမျဉ်းတော်များကို ချိုးဖောက်ကျူးလွန်၍ မဟုတ်မတရား မမှန်မကန် ပြုကျင့်သူတို့အား (လုပ်ရပ်တိုင်း၏ပေးဆပ်မှုကို အစား ပေးစေတော်မူ၏။)
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Alin U Yin</td></tr></tbody></table></div>
+
+
+<div dir="ltr" lang="my" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ၇၆။	ထိုအခါယူစွတ်(ဖ်)ည် နောင်တော်တို့၏ အိတ်များကို စတင်ရှာဖွေ၏။ ထို့နောက်သူ့ညီ၏ အိတ်တွင် ရှာဖွေ၍ ဖလားကို ထုတ်ပြ၏။ ငါအရှင်မြတ်သည် ယူစွတ်(ဖ်)အတွက် ယင်းကဲ့သို့စီရင်ပေးတော်မူ၏။ အလ္လာဟ်အရှင်မြတ် အလိုတော်မရှိပဲ သူသည် မိမိညီကို ရှင်ဘုရင်၏ တရားဥပဒေအရ မသိမ်းဆည်းထားနိုင်ချေ။ ငါအရှင်မြတ်သည် အလိုတော်ရှိသူတို့အား အဆင့်အတန်းအားဖြင့် မြှောက်စားတော်မူ၏။ ပညာရှင်သုခမိန်တိုင်းအပေါ်တွင် သူတို့ ထက်သာ၍ ပညာရှိသောအရှင်ရှိတော်မူ၏။
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Ba Sein</td></tr></tbody></table></div>

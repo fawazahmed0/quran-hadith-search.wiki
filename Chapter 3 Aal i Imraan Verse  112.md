@@ -716,6 +716,12 @@ Belyazani sa te s unizhenieto, kŭdeto i da se namirat, osven ako sa pod zakrila
 
 
 <div dir="ltr" lang="my" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+သူတို့က သင်တို့ကို (မတရားစွပ်စွဲ၍ ဝေဖန်ပြောဆိုရေးသားခြင်းဖြင့်) စိတ်ထိခိုက်စေခြင်းမှ မည်သည့်အခါမျှ အန္တရာယ်ပြုနိုင်ကြမည် မဟုတ်ပေ။ အကယ်၍ သူတို့က သင်တို့နှင့်စစ်မက်ပြိုင်တိုက်ခိုက်ကြလျှင်လည်း ကျောခိုင်း၍ ထွက်ပြေးရုံသာ ရှိ၏။ ထို့နောက် သူတို့အား ကူညီခြင်းလည်း ခံကြရလိမ့်မည်မဟုတ်ပေ။
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Alin U Yin</td></tr></tbody></table></div>
+
+
+<div dir="ltr" lang="my" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ၁၁၂။	အလ္လာဟ်အသျှင်မြတ်အထံတော်မှသော်လည်းကောင်း၊ လူသားများထံမှသော်လည်းကောင်း ကာကွယ်စောင့်ရှောက်မည်ဟု ပဋိညာဉ်ရရှိသူတို့မှတစ်ပါး သူတို့အနက် အခြားသူတို့ သူသည် သွားလေရာတိုင်း၌ပင် အရှက်တကွဲဖြစ်ကြရမည်။သူတို့သည် မိမိတို့အသျှင်သခင်၏ အမျက်တော်ရှခြင်းကိုခံရပြီး သူတို့သည် အတိဒုက္ခဆင်းရဲခံကြရ၏။ ယင်းသို့့ဖြစ်ရခြင်း၏ မူလ အကြောင်းရင်းကား သူတို့သည် အလ္လာဟ်အသျှင်မြတ်၏ ဗျာဒိတ်တော်များကို မယုံကြည်ခြင်း၊ မိမိတို့တမန်တော်တို့ကို မတရားသတ်ဖြတ်ခြင်းတို့ကြောင့်ဖြစ်၏။ သူတို့သည် ထောက်ထားခြားနား ခြင်း၍ တရားတော် ကျူးလွန်ချိုးဖောက်သောကြောင့်လည်းဖြစ်၏။
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Ba Sein</td></tr></tbody></table></div>

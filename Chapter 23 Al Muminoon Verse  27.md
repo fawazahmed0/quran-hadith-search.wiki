@@ -716,6 +716,12 @@ I mu razkrikhme: “Napravi Kovchega pred Nashite Ochi i s Nasheto otkrovenie! I
 
 
 <div dir="ltr" lang="my" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+(ထိုစဉ် တမန်တော်) နူဟ်းက “အို၊ ကျွန်တော်မျိုးအား ဖွဲ့စည်းဖြစ်တည်စေတော်မူ၍ ပြုစုပျိုးထောင်စေ တော်မူသောအရှင်မြတ်အရှင်မြတ်၊ သူတို့သည် ကျွန်ုပ်အား မဟုတ်မမှန် လိမ်လည်စွပ်စွဲ၍ ငြင်းပယ်ကြ သောကြောင့် အရှင်မြတ်သည် ကျွန်ုပ်အား ကူညီစောင်မတော်မူပါ။” ဟု လျှောက်ထားပန်ကြားလေ၏။
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Alin U Yin</td></tr></tbody></table></div>
+
+
+<div dir="ltr" lang="my" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ၂၇။	ထိုအခါငါသည် သူ၏စိတ်နှလုံးတွင် ဤဗျာဒိတ်တော်ကို ထင်ရှားစေတော်မူ၏၊ သင်သည် ငါ၏ရှေ့တော်ဝယ် ငါ၏ဗျာဒိတ်တော်အတိုင်း သင်္ဘောကြီးတည်လုပ်လော့၊ ထို့နောက်ငါ၏အမိန့်တော်ကျရောက်လာ၍ ပေါင်းဖိုမှ ရေပန်းထွက်လာသောအခါ ထိုသင်္ဘောပေါ်သို့ တိရိစ္ဆာန်အမျိုးမျိုးကို ဖိုမတစ်စုံစီတင်လော့၊ သင်၏ အိမ်သူ အိမ်သားတို့ကိုလည်း မတင်ယူလင့်၊ သို့သော်ငါအပြစ်ဒဏ်ခတ်ရန် ချမှတ်တော်မူပြီးသောသူတို့ကို မတင်ယူလင့်၊ ထို့အပြင်ဒုစရိုက်ပြစ်မှုကျူးလွန်သူများအတွက် ငါ့အထံတော်၌ သင်မလျှောက်လဲမတောင်းပန်လင့်၊ မှတ်သား လော့၊ ထိုသူတို့သည် ရေတွင်နစ်မြုပ်၍ သေရမည်ဖြစ်၏။
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Ba Sein</td></tr></tbody></table></div>

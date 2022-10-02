@@ -716,6 +716,12 @@ Pitat te za Chasa: “Koga shte nastŭpi?” Kazhi: “Znanieto za nego e samo p
 
 
 <div dir="ltr" lang="my" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+အလ္လာဟ်အရှင်မြတ်သည် (လူ့စိတ်ဆန္ဒက လိုလားနေသည့်အတိုင်း) လမ်းမှားရောက်စေတော်မူသောသူအတွက် လမ်းညွှန်မည့်သူ အလျှင်း မရှိချေ။ သူတို့၏ အာခံဖီဆန်လိုသော ဖောက်ဖျက်ကျူးလွန်မှု၌ပင် သူတို့အား (အကန်းလမ်းပျောက်ပမာ) တဝေ့လည်လည်ဖြစ်စေလျက် လွှတ်ထားတော်မူလိမ့်မည်။
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Alin U Yin</td></tr></tbody></table></div>
+
+
+<div dir="ltr" lang="my" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ၁၈၇။	သူတို့သည် သင့်အား တရားစီရင်တော်မူသောနေ့တော်ကြီး ဘယ်သောအခါရောက်မည်နည်းဟု မေးကြ၏။ ဟောကြေားလော့။ ဟယ်-အချင်းတို့ ထိုအကြေင်းအရာကို အကျွနု်ပ်၏အသက်သခင် ကျေးဇူးရှင်သာလျှင် သိတော်မူ၏။ အသျှင်မြတ်သာလျှင် ထိုနေ့တော်ကြီးကို သင့်တော်သောအချိန် တွင် ထင်ရှားစေတော်မူလိမ့်မည်။ ထိုနေ့တော်ကြီးသည် မိုးကောင်းကင်နှင့် ကမ္ဘာမြေပေါ်၌ အလွန် အရေးကြီးလှ၏။ သင်သည် ထိုအကြောင်းအရာကို ကောင်းစွာသိသကဲ့သို့ သင့်ကို သူတို့မေးမြန်း ကြ၏။ ဟောကြားလော့။ ထိုနေ့တော်ကြီးအကြောင်းကို အလ္လာဟ်အသျှင်မြတ်သာလျှင် သိတော်မူ ၏။ သို့သော် လူသားအမြောက်အများတို့သည် မသိကြပေ။
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Ba Sein</td></tr></tbody></table></div>

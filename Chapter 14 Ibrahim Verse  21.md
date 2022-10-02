@@ -716,6 +716,12 @@ Vsichki shte izlyazat pred Allakh, togava slabite shte rekat na onezi, koito se 
 
 
 <div dir="ltr" lang="my" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ထိုသို့ဖွဲ့စည်းဖြစ်တည်စေတော်မူခြင်း၌ အရာခပ်သိမ်းအပေါ်တွင် အရှင့်ဘုန်းတန်ခိုးဖြင့် နိုင်နင်းလွှမ်းမိုးတော်မူသော အလ္လာဟ်အရှင်မြတ်အတွက် မည်သို့မျှ အပန်းကြီး ခဲယဉ်းလှသည် မဟုတ်ပေ။
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Alin U Yin</td></tr></tbody></table></div>
+
+
+<div dir="ltr" lang="my" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ၂၁။	သူတို့အားလုံးသည် သူတို့၏ အရှင်သခင်အထံတော်သို့ လာကြ၏။ ထိုအခါမထီလေးစားအပြုခံရသူတို့က မထီလေးစားပြုသူတို့အား အကျွနု်ပ်တို့သည် သင်တို့၏ တပည့်နောက်လိုက်များဖြစ်လေကြ၏။ ယခုသင်တို့သည် အကျွနု်ပ်တို့ထံမှ အလ္လာဟ်အရှင်မြတ်၏ အပြစ်ဒဏ်တော်တစုံတခုကို လွှဲဖယ်နိုင်ကြသလောဟု မေးကြ၏။ သူတို့က အကယ်၍ အလ္လာဟ်အရှင်မြတ်သည် ငါတို့အား လမ်းညွှန်ပြသတော်မူခဲ့ပါလျှင်၊ ငါတို့လည်း သင်တို့အား လမ်းမှန်ကို ပြခဲ့ချေမည်။ ယခုမူကား အကျွနု်ပ်တို့သည် အမျက်ထွက်သည်သော်လည်းကောင်း၊ သို့မဟုတ် အောင့်အည်းသည်းခံသည်သော်လည်းကောင်း၊ မထူးခြားချေ။ အတူတူပင်ဖြစ်၏။ အကျွနု်ပ်တို့မှာ ခိုလှုံရာမရှိချေ ဟု ပြန်ပြောကြ၏။
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Ba Sein</td></tr></tbody></table></div>

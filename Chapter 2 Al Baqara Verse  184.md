@@ -716,6 +716,12 @@ v opredeleni dni. A koĭto ot vas e bolen ili na pŭt - da se izdŭlzhi v drugi
 
 
 <div dir="ltr" lang="my" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+အို၊ ယုံကြည်သူအပေါင်းတို့၊ သင်တို့သည် မွတ္တကီ (ခေါ် အရှင့်စည်းမျဉ်းတော်များအား အရှင့်ကို သိစိတ်ဖြင့် မြဲမြံစွာ လိုက်နာကျင့်သုံးသူ) များဖြစ်လာကြရန်အလို့ငှာ သင်တို့မတိုင်မီ ရှိနှင့်ခဲ့ကြသူများအတွက် ချမှတ်ပြဌာန်းသကဲ့သို့ သင်တို့အတွက်လည်း (မဖြစ်မနေစောင့်ထိန်းရမည့် စည်းမျဉ်းတစ်ခုအဖြစ်) ဆွီယာမ် (ဥပုသ်ဆောက် တည်ခြင်း) ကို ပြဋ္ဌာန်းတော်မူခဲ့ပြီ။
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Alin U Yin</td></tr></tbody></table></div>
+
+
+<div dir="ltr" lang="my" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ၁၈၄။	သင်တို့သည် သတ်မှတ်ထားသောနေ့ရက်များ၌ ဥပုသ်စောင့်ရမည်။ အကြင်သူသည် နာမကျန်း ဖြစ်၍သော်လည်းကောင်း၊ ခရီးသွားရ၍သော်လည်းကောင်း၊ ဥပုသ်မစောင့်နိုင်လျှင် ပျက်ကွက်သော နေ့များကို အခြားနေ့များနှင့် ဖြည့်စွက်ရမည်။ သို့သော် အကြင်သူသည် မိမိအလိုအလျောက် ကောင်းမှုပြု၏။ ထိုကောင်းမှုသည် ထိုသူအတွက် သာလွန်မွန်မြတ်၏။ ထို့ပြင် သင်တို့ကိုယ်တိုင် ဥပုသ်စောင့်ခြင်းသည် သင်တို့အတွက် သာလွန်ကောင်းမွန်၏။ သင်တို့သိကြလျှင် ကောင်းလေစွ။
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Ba Sein</td></tr></tbody></table></div>

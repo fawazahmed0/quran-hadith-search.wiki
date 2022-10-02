@@ -716,6 +716,12 @@ I kogato priekhme vashiya obet, i vŭzdignakhme nad vas Planinata [vi rekokhme]:
 
 
 <div dir="ltr" lang="my" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+(တမန်တော်) မူဆာသည် အမှန်တရားကို သိမြင်စေသည့် ထင်ရှားသော သက်သေခံလက္ခဏာများနှင့်အတူ သူတို့ထံသို့ မုချပင် ရောက်လာခဲ့၏။ သို့သော် မကြာမီမှာပင် သူ့နောက်ကွယ်၌ သင်တို့က နွားငယ်ကို အယူထား ကိုးကွယ်ကြသောကြောင့် သင်တို့သည် အရှင့်စည်းမျဉ်းတော်များကို ဖောက်ဖျက်ကျူးလွန်သူများ ဖြစ်လာကြ၏။
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Alin U Yin</td></tr></tbody></table></div>
+
+
+<div dir="ltr" lang="my" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ၉၃။	ငါအရှင်မြတ်သည် သင်တို့နှင့်ပဋိညာဉ်ပြုတော်မူ၍ တောင်သို့ သင်တို့အပေါ်၌ မိုးထားတော်မူပြီး လျှင် ငါပေးသနားတော်မူသော ကျမ်းတော်ကိုမြဲမြံဏွာဆုပ်ထားကြလော့။ ငါ၏ နှုတ်ကပတ်တော်ကို နားစွင့်ကြလော့ဟု သင်တို့အား ဗျာဒိတ်ပေးတော်မူသောအခါ သူတို့က အကျွန်ုပ်တို့သည် ကြားနာ ပြီးလျှင် ထောင်ထားခြားနားကြ၏ဟု ဆိုကြ၏။ သူတို့သည် ပဋိညာဉ်စာချုပ်ကိုအတည်မပြုဘဲ ဖောက်ချိုးသောကြောင့် နွားကလေးဆင်းတုရုပ်ကို ကိုးကွယ်သည့် အယူဝါဒသည် သူတို့၏ စိတ်နှလုံး အတွင်းသို့ ဝင်ရောက်ခြင်းခံရကြ၏။ သူတို့အား ဟောကြားလော့။ သင်တို့၌ အယူဝါဒရှိလျှင် သင်တို့ အယူဝါဒသည် သင်တို့ကို မကောင်းမှုပြုလုပ်ရန် ဆင့်ဆို၏။
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Ba Sein</td></tr></tbody></table></div>

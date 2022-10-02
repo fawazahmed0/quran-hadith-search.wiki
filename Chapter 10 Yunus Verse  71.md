@@ -716,6 +716,12 @@ I im procheti vestta za Nukh! Kogato kaza na svoya narod: “O, narode moĭ, ak
 
 
 <div dir="ltr" lang="my" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+လောကီဘဝသက်တမ်း၌ စိတ်ဖြေစရာ အကျိုးခံစားခွင့် (အနည်းငယ်) ရရှိပြီးနောက် ငါအရှင်မြတ်ထံ သို့သာ ပြန်လည်ဦးလှည့်ရောက်ရှိစရာရှိ၏။ ထို့နောက် ငါအရှင်မြတ်သည် သူတို့၏မယုံကြည်ဖီဆန်ငြင်းပယ်မှုကြောင့် ပြင်းထန်သော ပြစ်ဒဏ်ကို မြည်းစမ်းစေတော်မူမည်။
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Alin U Yin</td></tr></tbody></table></div>
+
+
+<div dir="ltr" lang="my" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ၇၁။	သူတို့အား တမန်တော်နူဟို၏ ရာဇဝင်ကို ဟောကြားလော့၊ နူဟိုသည် သူ၏ အမျိုးသားတို့အား ဟယ်- အချင်းတို့၊ အကျွနု်ပ်သည် ဤအရပ်၌ နေထိုင်ခြင်းနှင့် သင်တို့အား အလ္လာဟ်အရှင်မြတ်၏ နှုတ်ကပတ်တော် များအားဖြင့် ဆုံးမသြဝဝါဒပေးခြင်းတို့သည် သင်တို့အား စိတ်ဆိုးစေလျှင် သင်တို့နှင့် သင်တို့၏ ဖက်စပ်သူတို့ သည် မည်သို့ပြုလုပ်မည်ကို ဆုံးဖြတ်ကြလော့။ အကျွနု်ပ်သည် အလ္လာဟ်၌သာ ယုံကြည်ကိုးစား၏။ သင်တို့ ပြုလုပ်မည့်လမ်းစဉ်သည် သင်တို့အတွက် သံသယမရှိစေလင့်၊ သင်တို့သည် အကျွနု်ပ်ကို တိုက်ခိုက်ကြလော့၊ အနားမပေးကြလင့်။
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Ba Sein</td></tr></tbody></table></div>

@@ -716,6 +716,12 @@ A dadem li mu da vkusi milost ot Nas podir beda, koyato go e zasegnala, kazva: �
 
 
 <div dir="ltr" lang="my" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+လူသားသည် ကောင်းကျိုးချမ်းသာကို ဆုတောင်းပန်ထွာခြင်းမှ ငြီးငွေ့သည်ဟူ၍ မရှိပေ။ သို့ရာတွင် အကယ်၍ ဆိုးကျိုးဘေးအန္တရာယ် တစ်စုံတစ်ရာသက်ရောက်ခဲ့သည်ရှိသော် ထိုအခါ စိတ်ပျက်လက်ပျက်ဖြစ် လျက် မျှော်လင့်ချက် လုံးဝ ကင်းသူ ဖြစ်လာလေ၏။
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Alin U Yin</td></tr></tbody></table></div>
+
+
+<div dir="ltr" lang="my" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ၅ဝ။	ငါသည် လူသားအား ဘေးဒုက္ခထိပြီးနောက် ကောင်းကြီးမင်္ဂလာတော်ကို မြည်းစေတော်မူသောအခါ သူသည် မုချဧကန်ဤသို့ဆိုလတ့ံ၊ ဤအရာသည် ငါ့အစွမ်းကြောင့်ဖြစ်၏၊ အချိန်တော်ကြီးမရှိဟု ငါထင်သည်၊ သို့သော် အကယ်၍ ငါ၏ အရှင်သခင်အထံတော်သို့ ငါ့အား ပြန်ပို့လျှင်လည်း ငါ့မှာ အရှင်မြတ်ရှေ့တော်ဝယ် သာ၍ ချမ်းသာမည်တည်း၊ သို့သော်ငါအရှင်မြတ်သည် မယုံကြည်သူတို့အား သူတို့ပြုကျင့်သမျှအလုံးစုံကို မိန့်တော် မူလတ့ံ၊ ပြင်းပြသောအပြစ်ဒဏ်ကို မြည်းစေတော်မူလတ့ံ။
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Ba Sein</td></tr></tbody></table></div>
