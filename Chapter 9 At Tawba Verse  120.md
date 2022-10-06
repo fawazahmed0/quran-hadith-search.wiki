@@ -436,6 +436,12 @@ Mā Kāna Li'hli Al-Madīnati Wa Man Ĥawlahum Mina Al-'A'rābi 'An Yatakhallaf�
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+مَا كَانَ لِأَهْلِ الْمَدِينَةِ وَمَنْ حَوْلَهُمْ مِنَ الْأَعْرَابِ أَنْ يَتَخَلَّفُوا عَنْ رَسُولِ اللَّهِ وَلَا يَرْغَبُوا بِأَنْفُسِهِمْ عَنْ نَفْسِهِ ۚ ذَٰلِكَ بِأَنَّهُمْ لَا يُصِيبُهُمْ ظَمَأٌ وَلَا نَصَبٌ وَلَا مَخْمَصَةٌ فِي سَبِيلِ اللَّهِ وَلَا يَطَئُونَ مَوْطِئًا يَغِيظُ الْكُفَّارَ وَلَا يَنَالُونَ مِنْ عَدُوٍّ نَيْلًا إِلَّا كُتِبَ لَهُمْ بِهِ عَمَلٌ صَالِحٌ ۚ إِنَّ اللَّهَ لَا يُضِيعُ أَجْرَ الْمُحْسِنِينَ
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Simple</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 مَا كَانَ لِأَهۡلِ اِ۬لۡمَدِينَةِ وَمَنۡ حَوۡلَهُم مِّنَ اَ۬لۡأَعۡرَابِ أَن يَتَخَلَّفُواْ عَن رَّسُولِ اِ۬للَّهِ وَلَا يَرۡغَبُواْ بِأَنفُسِهِمۡ عَن نَّفۡسِهِۦۚ ذَٰلِكَ بِأَنَّهُمۡ لَا يُصِيبُهُمۡ ظَمَأ ࣱ وَلَا نَصَب ࣱ وَلَا مَخۡمَصَة ࣱ فِي سَبِيلِ اِ۬للَّهِ وَلَا يَطَـُٔونَ مَوۡطِئ ࣰ ا يَغِيظُ اُ۬لۡكُفَّارَ وَلَا يَنَالُونَ مِنۡ عَدُوّ ࣲ نَّيۡلًا إِلَّا كُتِبَ لَهُم بِهِۦ عَمَل ࣱ صَٰلِحٌۚ إِنَّ اَ۬للَّهَ لَا يُضِيعُ أَجۡرَ اَ۬لۡمُحۡسِنِينَ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Soosi</td></tr></tbody></table></div>

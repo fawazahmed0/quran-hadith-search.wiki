@@ -436,6 +436,12 @@ Wa 'Adhānun Mina Allāhi Wa Rasūlihi 'Ilá An-Nāsi Yawma Al-Ĥajji Al-'Akbari
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وَأَذَانٌ مِنَ اللَّهِ وَرَسُولِهِ إِلَى النَّاسِ يَوْمَ الْحَجِّ الْأَكْبَرِ أَنَّ اللَّهَ بَرِيءٌ مِنَ الْمُشْرِكِينَ ۙ وَرَسُولُهُ ۚ فَإِنْ تُبْتُمْ فَهُوَ خَيْرٌ لَكُمْ ۖ وَإِنْ تَوَلَّيْتُمْ فَاعْلَمُوا أَنَّكُمْ غَيْرُ مُعْجِزِي اللَّهِ ۗ وَبَشِّرِ الَّذِينَ كَفَرُوا بِعَذَابٍ أَلِيمٍ
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Simple</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَأَذَٰن ࣱ مِّنَ اَ۬للَّهِ وَرَسُولِهِۦ إِلَى اَ۬لنَّاسِ يَوۡمَ اَ۬لۡحَجِّ اِ۬لۡأَكۡبَرِ أَنَّ اَ۬للَّهَ بَرِيٓء ࣱ مِّنَ اَ۬لۡمُشۡرِكِينَ وَرَسُولُهُۥۚ فَإِن تُبۡتُمۡ فَهۡوَ خَيۡر ࣱ لَّكُمۡۖ وَإِن تَوَلَّيۡتُمۡ فَاَعۡلَمُواْ أَنَّكُمۡ غَيۡرُ مُعۡجِزِي اِ۬للَّهِۗ وَبَشِّرِ اِ۬لَّذِينَ كَفَرُواْ بِعَذَابٍ أَلِيمٍ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Soosi</td></tr></tbody></table></div>

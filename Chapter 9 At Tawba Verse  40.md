@@ -436,6 +436,12 @@ Illā Tanşurūhu Faqad Naşarahu Allāhu 'Idh 'Akhrajahu Al-Ladhīna Kafarū Th
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+إِلَّا تَنْصُرُوهُ فَقَدْ نَصَرَهُ اللَّهُ إِذْ أَخْرَجَهُ الَّذِينَ كَفَرُوا ثَانِيَ اثْنَيْنِ إِذْ هُمَا فِي الْغَارِ إِذْ يَقُولُ لِصَاحِبِهِ لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا ۖ فَأَنْزَلَ اللَّهُ سَكِينَتَهُ عَلَيْهِ وَأَيَّدَهُ بِجُنُودٍ لَمْ تَرَوْهَا وَجَعَلَ كَلِمَةَ الَّذِينَ كَفَرُوا السُّفْلَىٰ ۗ وَكَلِمَةُ اللَّهِ هِيَ الْعُلْيَا ۗ وَاللَّهُ عَزِيزٌ حَكِيمٌ
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Simple</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ۞إِلَّا تَنصُرُوهُ فَقَدۡ نَصَرَهُ اُ۬للَّهُ إِذۡ أَخۡرَجَهُ اُ۬لَّذِينَ كَفَرُواْ ثَانِيَ اَ۪ثۡنَيۡنِ إِذۡ هُمَا فِي اِ۬لۡغ۪ارِ إِذۡ يَقُول لِّصَٰحِبِهِۦ لَا تَحۡزَنۡ إِنَّ اَ۬للَّهَ مَعَنَاۖ فَأَنزَلَ اَ۬للَّهُ سَكِينَتَهُۥ عَلَيۡهِ وَأَيَّدَهُۥ بِجُنُود ࣲ لَّمۡ تَرَوۡهَا وَجَعَلَ كَلِمَةَ اَ۬لَّذِينَ كَفَرُواْ اُ۬لسُّفۡل ٜ يٰۗ وَكَلِمَةُ اُ۬للَّه هِّيَ اَ۬لۡعُلۡي ٜ اۗ وَاَللَّهُ عَزِيزٌ حَكِيمٌ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Soosi</td></tr></tbody></table></div>

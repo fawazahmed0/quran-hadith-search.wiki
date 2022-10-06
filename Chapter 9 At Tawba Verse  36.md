@@ -436,6 +436,12 @@ Inna 'Iddata Ash-Shuhūri 'Inda Allāhi Athnā 'Ashara Shahrāan Fī Kitābi All
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+إِنَّ عِدَّةَ الشُّهُورِ عِنْدَ اللَّهِ اثْنَا عَشَرَ شَهْرًا فِي كِتَابِ اللَّهِ يَوْمَ خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ مِنْهَا أَرْبَعَةٌ حُرُمٌ ۚ ذَٰلِكَ الدِّينُ الْقَيِّمُ ۚ فَلَا تَظْلِمُوا فِيهِنَّ أَنْفُسَكُمْ ۚ وَقَاتِلُوا الْمُشْرِكِينَ كَافَّةً كَمَا يُقَاتِلُونَكُمْ كَافَّةً ۚ وَاعْلَمُوا أَنَّ اللَّهَ مَعَ الْمُتَّقِينَ
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Simple</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 إِنَّ عِدَّةَ اَ۬لشُّهُورِ عِندَ اَ۬للَّهِ اِ۪ثۡنَا عَشَرَ شَهۡر ࣰ ا فِي كِتَٰبِ اِ۬للَّهِ يَوۡمَ خَلَقَ اَ۬لسَّمَٰوَٰتِ وَاَلۡأَرۡضَ مِنۡهَا أَرۡبَعَةٌ حُرُم ࣱ ۚ ذَٰلِكَ اَ۬لدِّينُ اُ۬لۡقَيِّمُۚ فَلَا تَظۡلِمُواْ فِيهِنَّ أَنفُسَكُمۡۚ وَقَٰتِلُواْ اُ۬لۡمُشۡرِكِينَ كَآفَّة ࣰ كَمَا يُقَٰتِلُونَكُمۡ كَآفَّة ࣰ ۚ وَاَعۡلَمُواْ أَنَّ اَ۬للَّهَ مَعَ اَ۬لۡمُتَّقِينَ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Soosi</td></tr></tbody></table></div>

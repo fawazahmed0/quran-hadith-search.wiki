@@ -436,6 +436,12 @@ Kālladhīna Min Qablikum Kānū 'Ashadda Minkum Qūwatan Wa 'Akthara 'Amwālāa
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+كَالَّذِينَ مِنْ قَبْلِكُمْ كَانُوا أَشَدَّ مِنْكُمْ قُوَّةً وَأَكْثَرَ أَمْوَالًا وَأَوْلَادًا فَاسْتَمْتَعُوا بِخَلَاقِهِمْ فَاسْتَمْتَعْتُمْ بِخَلَاقِكُمْ كَمَا اسْتَمْتَعَ الَّذِينَ مِنْ قَبْلِكُمْ بِخَلَاقِهِمْ وَخُضْتُمْ كَالَّذِي خَاضُوا ۚ أُولَٰئِكَ حَبِطَتْ أَعْمَالُهُمْ فِي الدُّنْيَا وَالْآخِرَةِ ۖ وَأُولَٰئِكَ هُمُ الْخَاسِرُونَ
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Simple</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 كَاَلَّذِينَ مِن قَبۡلِكُمۡ كَانُواْ أَشَدَّ مِنكُمۡ قُوَّة ࣰ وَأَكۡثَرَ أَمۡوَٰل ࣰ ا وَأَوۡلَٰد ࣰ ا فَاَسۡتَمۡتَعُواْ بِخَلَٰقِهِمۡ فَاَسۡتَمۡتَعۡتُم بِخَلَٰقِكُمۡ كَمَا اَ۪سۡتَمۡتَعَ اَ۬لَّذِينَ مِن قَبۡلِكُم بِخَلَٰقِهِمۡ وَخُضۡتُمۡ كَاَلَّذِي خَاضُواْۚ أُوْلَٰٓئِكَ حَبِطَتۡ أَعۡمَٰلُهُمۡ فِي اِ۬لدُّنۡي ٜ ا وَاَلۡأٓخِرَةِۖ وَأُوْلَٰٓئِكَ هُمُ اُ۬لۡخَٰسِرُونَ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Soosi</td></tr></tbody></table></div>

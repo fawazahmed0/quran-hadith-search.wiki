@@ -436,6 +436,12 @@ Innamā An-Nasī'u Ziyādatun Fī Al-Kufri Yuđallu Bihi Al-Ladhīna Kafarū Yu�
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+إِنَّمَا النَّسِيءُ زِيَادَةٌ فِي الْكُفْرِ ۖ يُضَلُّ بِهِ الَّذِينَ كَفَرُوا يُحِلُّونَهُ عَامًا وَيُحَرِّمُونَهُ عَامًا لِيُوَاطِئُوا عِدَّةَ مَا حَرَّمَ اللَّهُ فَيُحِلُّوا مَا حَرَّمَ اللَّهُ ۚ زُيِّنَ لَهُمْ سُوءُ أَعْمَالِهِمْ ۗ وَاللَّهُ لَا يَهْدِي الْقَوْمَ الْكَافِرِينَ
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Simple</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 إِنَّمَا اَ۬لنَّسِيٓءُ زِيَادَة ࣱ فِي اِ۬لۡكُفۡرِۖ يَضِلُّ بِهِ اِ۬لَّذِينَ كَفَرُواْ يُحِلُّونَهُۥ عَام ࣰ ا وَيُحَرِّمُونَهُۥ عَام ࣰ ا لِّيُوَاطِـُٔواْ عِدَّةَ مَا حَرَّمَ اَ۬للَّهُ فَيُحِلُّواْ مَا حَرَّمَ اَ۬للَّهُۚ زُيِّن لَّهُمۡ سُوٓءُ اَ۬عۡمَٰلِهِمۡۗ وَاَللَّهُ لَا يَهۡدِي اِ۬لۡقَوۡمَ اَ۬لۡكٰ۪فِرِينَ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Soosi</td></tr></tbody></table></div>

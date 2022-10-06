@@ -436,6 +436,12 @@ Wa 'Alá Ath-Thalāthati Al-Ladhīna Khullifū Ĥattá 'Idhā Đāqat 'Alayhimu 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وَعَلَى الثَّلَاثَةِ الَّذِينَ خُلِّفُوا حَتَّىٰ إِذَا ضَاقَتْ عَلَيْهِمُ الْأَرْضُ بِمَا رَحُبَتْ وَضَاقَتْ عَلَيْهِمْ أَنْفُسُهُمْ وَظَنُّوا أَنْ لَا مَلْجَأَ مِنَ اللَّهِ إِلَّا إِلَيْهِ ثُمَّ تَابَ عَلَيْهِمْ لِيَتُوبُوا ۚ إِنَّ اللَّهَ هُوَ التَّوَّابُ الرَّحِيمُ
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Simple</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَعَلَى اَ۬لثَّلَٰثَةِ اِ۬لَّذِينَ خُلِّفُواْ حَتَّىٰ إِذَا ضَاقَتۡ عَلَيۡهِمِ اِ۬لۡأَرۡضُ بِمَا رَحُبَتۡ وَضَاقَتۡ عَلَيۡهِمۡ أَنفُسُهُمۡ وَظَنُّواْ أَن لَّا مَلۡجَأَ مِنَ اَ۬للَّهِ إِلَّا إِلَيۡهِ ثُمَّ تَابَ عَلَيۡهِمۡ لِيَتُوبُواْۚ إِنَّ اَ۬للَّه هُّوَ اَ۬لتَّوَّابُ اُ۬لرَّحِيمُ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Soosi</td></tr></tbody></table></div>
