@@ -3176,6 +3176,12 @@ Kya tumhein un qaumon ke halaat nahin pahunche jo tumse pehle guzar chuki hain? 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+کیا نہیں پہنچی تم کو خبر ان لوگوں کی جو پہلے تھے تم سے قوم نوح کی اور عاد اور ثمود اور جو ان سے پیچھے ہوئے کسی کو انکی خبر نہیں مگر اللہ کو [۱۳] آئے انکے پاس انکے رسول نشانیاں لے کر پھر لوٹائے (الٹے دے لئے) انہوں نے اپنے ہاتھ اپنے منہ میں [۱۴] اور بولے ہم نہیں مانتے جو تم کو دے کر بھیجا اور ہم کو تو شبہ ہے اس راہ میں جسکی طرف تم ہم کو بلاتے ہو خلجان میں ڈالنے والا
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 کیا تمہیں ان لوگوں کی خبر نہیں پہنچی جو تم سے پہلے گزر چکے (یعنی) قومِ نوح(ع) اور عاد و ثمود(ع) اور وہ لوگ جو ان کے بعد ہوئے ہیں جنہیں اللہ کے سوا کوئی نہیں جانتا کہ جب ان کے رسول ان کے پاس روشن دلیلیں (معجزے) لے کر آئے تو انہوں نے اپنے ہاتھ اپنے منہ میں دبا لئے اور کہا کہ جس پیغام کے ساتھ تم بھیجے گئے ہو ہم اس کا انکار کرتے ہیں اور تم جس (دین) کی طرف ہمیں دعوت دیتے ہو ہم اس کی طرف سے تردد آمیز شک میں ہیں۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Kiya tumharay pass tum say pehlay kay logon ki khabren nahi aaen? Yani qom-e-noo
 kya tumhare paas tum se pehle ke logo ki qabar nahi aayi? yani khaume nuh ki aur aadh wa samoodh ki aur un ke baadh walo ki jinhe sivaaye Allah ta’ala ke aur koi nahi jaanta, un ke paas un ke rasool maujize laaye lekin unhone apne haath apne mu mein daba liye aur saaf keh diya ke jo kuch tumhe de kar bheja gaya hai, hum us ke munkir hai aur jis cheez ki taraf tum hamein bula rahe ho, hamein to us mein bada bhaari shuba hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+جو تذبذب میں ڈالنے والا ہے انکے پیغمبروں نے پوچھا کیا (تمھیں) اللہ تعالیٰ کے متعلق شک ہے جو پیدا فمانے واال ہے آسمانوں اور زمین کا جو (اتنا کریم ہے کہ ) بلاتا ہے تمھیں تاکہ بخش دے تمھارے گناہ اور جو (اتنا مہربان کہ پیہم نافرمانی کے باوجود) تمھیں مہلت دیتا ہے ایک مقررہ میعاد تک ان (نادانوں نے ) جواب دیا نہیں ہو تم مگر بشر ہماری طرح تم یہ چاہتے ہو کہ روک دہ ہمیں ان (بتوں) سے جن کی پوجا ہمارے باپ دادا کیا کرتے تھے ۔ پس لے آؤ ہمارے پاس کوئی روشن دلیل
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

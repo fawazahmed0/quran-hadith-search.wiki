@@ -3176,6 +3176,12 @@ Tykh, yaki ne uviruvaly, povedutʹ do heyeny natovpamy. Koly vony pryydutʹ tudy
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور ہانکے جائیں جو منکر تھے دوزخ کی طرف گروہ گروہ [۸۸] یہاں تک کہ جب پہنچ جائیں اس پر کھولے جائیں اسکے دروازے [۸۹] اور کہنے لگیں انکو اسکے داروغہ [۹۰] کیا نہ پہنچے تھے تمہارے پاس رسول تم میں کے [۹۱] پڑھتے تھے تم پرباتیں تمہارے رب کی اور ڈراتے تھے تم کو اس تمہارے دن کی ملاقات سے بولیں کیوں نہیں پر ثابت ہوا حکم عذاب کا منکروں پر [۹۲]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور جن لوگوں نے کفر اختیار کیا وہ (اس خدائی فیصلہ کے بعد) جہنم کی طرف گروہ در گروہ ہانکے جائیں گے یہاں تک کہ جب وہ اس کے پاس پہنچیں گے تو اس کے دروازے کھول دیئے جائیں گے اور اس کے داروغے ان سے کہیں گے کہ کیا تمہارے پاس تمہی میں سے کچھ رسول(ع) نہیں آئے تھے جو تمہیں تمہارے پروردگار کی آیتیں پڑھ کر سناتے تھے اور تمہیں اس دن کے پیش آنے سے ڈراتے تھے وہ (جواب میں) کہیں گے کہ ہاں (آئے تو تھے) لیکن (ہم نے نہ مانا کیونکہ) کافروں پر عذاب کا فیصلہ ہو چکا تھا۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Kafiron kay ghol kay ghol jahannum ki taraf hankaye jayen gay jab woh uss kay pa
 kaafiro ke ghaul ke ghaul jahannam ki taraf hankaaye jayenge, jab wo us ke paas pahonch jayenge, us ke darwaaze un ke liye khol diye jayenge aur wahaan ke nigehbaan un se sawaal karenge ke, kya tumhaare paas tum mein se rasool nahi aaye thein? jo tum par tumhaare rab ki aayate padte thein aur tumhe is din ki mulaqaath se daraate thein? ye jawaab denge ke haan durusth hai lekin azaab ka hukm kaafiro par saabith ho gaya
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور ہانکے جائیں گے کفار جہنم کی طرف گروہ در گروہ جب اس کے پاس آئیں گے تو کھول دیے جائیں گے اس کے دروازے اور پوچھیں گے ان سے دوزخ کے پہرے دار کیا نہیں آئے تھے تمہارے پاس پیغمبر تم میں سے جو پڑھ کر سناتے تمہیں تمہارے رب کی آیتیں اور ڈراتے تمہیں اس دن کی ملاقات سے ۔ کہیں گے بیشک آئے تھے لیکن ثبت ہو چکا تھا (لوح محفوظ میں) عذاب کا حکم کفار پر
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

@@ -3176,6 +3176,12 @@ Yaad karo woh waqt jabke tum waadi ke is janib thay aur woh dusri janib padao(en
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+جس وقت تم تھے ورلے کنارہ پر اور وہ پرلے کنارہ پر [۴۴] اور قافلہ نیچے اتر گیا تھا تم سے [۴۵] اور اگر تم آپس میں وعدہ کرتےتو نہ پہنچتے وعدہ پر ایک ساتھ [۴۶] لیکن اللہ کو کر ڈالنا تھا ایک کام کو جو مقرر ہو چکا تھا تاکہ مرے جس کو مرنا ہے قیام حجت کےبعد اور جیوے جس کو جینا ہے قیام حجت کے بعد [۴۷] اور بیشک اللہ سننے والا جاننے والا ہے [۴۸]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 جس وقت تم قریب کے ناکہ پر تھے اور وہ دور کے ناکہ پر اور قافلہ تم سے ادھر نیچے (ساحل سمندر پر) تھا اگر تم ایک دوسرے سے وقت مقرر بھی کر لیتے تو بھی تم میں اختلاف ہو جاتا۔ لیکن خدا نے تو اس بات کو پورا کرنا تھا جو (مڈبھیڑ) ہونے والی تھی۔ تاکہ جو ہلاک ہو وہ اتمامِ حجت کے بعد ہلاک ہو اور جو زندہ رہے تو وہ بھی اتمام حجت کے بعد زندہ رہے بے شک اللہ بڑا سننے والا، بڑا جاننے والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Jabkay tumharay pass walay kinaray per thay aur woh door walay kinaray per thay 
 jab ke tum paas wale kinare par thein aur wo door wale kinare par thein aur qafila tum se niche tha, agar tum aapas mein wade karte tuh yaqinan tum waqte mu-ayyan par pahochne mein muqtalif ho jate,lekin Allah ko tuh ek kam kar hee dalna tha jo muqarrar ho chuka tha,ta ke jo halak ho wo dalil par(yani yaqin jan kar)halak ho, aur jo zinda rahe wo bhi dalil par(haq pehchan kar) zinda rahe,beshak Allah bahuth sunne wala qoob janne wala hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+جب تم وادی کے نزدیک والے کنارے پر تھے اور (لشکر کفار) دور والے کنارہ پر تھا۔ اور (تجارتی) قافلہ نیچے کی طرف تھا تم سے اور اگر تم لڑائی کے لیے وقت مقرر کرتے تو پیچھے رہ جاتے وقت مقرر سے لیکن (یہ بلاارادہ جنگ اس لیے تھی) تاکہ کردکھائے اللہ تعالیٰ وہ کان جو ہوکر رہنا تھا تاکہ ہلاک ہو جسے ہلاک ہونا ہے دلیل سے اور زندہ رہے جسے زندہ رہنا ہے دلیل سے اور بیشک اللہ تعالیٰ خوب سننے والا ، جاننے والا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

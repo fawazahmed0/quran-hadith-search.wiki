@@ -3176,6 +3176,12 @@ Yeh munafiq tumhare maamale mein intezar kar rahey hain (ke ount kis karwat bait
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وہ منافق جو تمہاری تاک میں ہیں پھر اگر تم کو فتح ملے اللہ کی طرف سے تو کہیں کیا ہم نہ تھےتمہارے ساتھ اور اگر نصیب ہو کافروں کو تو کہیں کیا ہم نےگھیر نہ لیا تھا تم کو اور بچا دیا تم کو مسلمانوں سے [۲۰۲] سو اللہ فیصلہ کرے گا تم میں قیامت کےدن اور ہرگز نہ دے گا اللہ کافروں کو مسلمانوں پر غلبہ کی راہ [۲۰۳]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 یہ وہ لوگ ہیں جو تمہارے (انجام) کے منتظر رہتے ہیں۔ پھر اگر تمہیں اللہ کی طرف سے فتح و فیروزی حاصل ہوگئی تو کہتے ہیں کیا ہم تمہارے ساتھ نہ تھے؟ اور اگر کافروں کو (فتح کا) کچھ حصہ مل گیا تو (کافروں سے) کہتے ہیں۔ کیا ہم تم پر غالب نہیں آنے لگے تھے؟ اور کیا ہم نے تمہیں مسلمانوں سے نہیں بچایا؟ اب اللہ ہی قیامت کے دن تمہارے درمیان فیصلہ کرے گا۔ اور اللہ کبھی کافروں کے لیے مسلمانوں پر غالب آنے کا کوئی راستہ نہیں رکھے گا۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Yeh log tumharay anjam kaar ka intizar kertay rehtay hain phir agar tumhen Allah
 ye log tumhaare anjaame kaar ka intezaar karte rehte hai, phir agar tumhe Allah fatah de, to ye kehte hai ke kya hum tumhaare saathi nahi aur agar kaafiro ko thuda sa ghalba mil jaaye to (un se) kehte hai ke hum tum par ghaalib na aane lage thein aur kya hum ne tumhe musalmaano ke haatho se na bachaya tha? pas qayaamath mein khud Allah ta’ala tumhaare darmiyaan faisla karega aur Allah ta’ala kaafiro ko imaan waalo par har-giz raah na dega
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وہ جو انتظار کررہے ہیں تمہارے (انجام ) کا ۔ تو اگر ہوجائے تمھیں فتح اللہ کی طرف سے (تو) کہتے ہیں کیا نہیں تھے ہم بھی تمہارے ساتھ اور اگر ہو کافروں کے لیے کچھ حصہ (کامیابی سے) کہتے ہیں کیا نہیں غالب آگئے تھے ہم تم پر اور (اس کے باوجود) کیا نہیں بچایا تھا ہم نے تم کو مومنوں سے پس (اے اہل نفاق) اللہ فیصلہ کرے گا تمہارے درمیان قیامت کے دن۔ اور ہرگز نہیں بنائے گا اللہ تعالیٰ کافروں کے لیے مسلمانوں پر (غالب آنے کا ) راستہ ۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

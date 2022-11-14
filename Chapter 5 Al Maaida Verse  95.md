@@ -3176,6 +3176,12 @@ Aey logon jo iman laye ho! Ehram ki halat mein shikar na maaro, aur agar tum mei
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو نہ مارو شکار جس وقت تم ہو احرام میں [۲۳۰] اور جو کوئی تم میں اس کو مارے جان کر [۲۳۱] تو اس پر بدلا ہے اس مارے ہوئے کے برابر مویشی میں سے جو تجویز کریں دو آدمی معتبر تم میں سے اس طرح سے کہ وہ جانور بدلے کا بطور نیاز پہنچایا جاوے کعبہ تک یا اس پر کفارہ ہے چند محتاجوں کو کھلانا یا اس کےبرابر روزے تاکہ چکھے سزا اپنے کام کی [۲۳۲] اللہ نے معاف کیا جو کچھ ہو چکا [۲۳۳] اور جو کوئی پھر کرے گا اس سے بدلا لے گا اللہ اور اللہ زبردست ہے بدلا لینے والا [۲۳۴]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے ایمان والو! شکار کو نہ مارو جبکہ تم احرام باندھے ہوئے ہو اور جو تم میں سے جان بوجھ کر اسے مارے گا تو اس کا جرمانہ مویشیوں سے کوئی جانور ہوگا۔ جو اس جانور کا ہم پلہ ہو جو اس نے مارا ہے جس کا فیصلہ تم میں سے دو عادل شخص کریں گے اور یہ جرمانہ بطور قربانی و نذرانہ خانہ کعبہ پہنچایا جائے گا۔ اس کا کفارہ چند مسکینوں کو کھانا کھلانا ہوگا یا پھر اس کے برابر روزے رکھے جائیں گے۔ تاکہ وہ اپنے کئے کی سزا کا مزہ چکھے۔ تو پہلے جو ہو چکا اسے تو اللہ نے معاف کر دیا۔ اور جو پھر ایسا کرے گا تو اس سے اللہ انتقام (بدلہ) لے گا۔ اور اللہ غالب ہے (زبردست ہے) اور بدلہ لینے والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aey eman walo! (wehshi) shikar ko qatal mat kero jabkay tum halat-e-ehraam mein 
 aye imaan waalo! (wehshi) shikaar ko qatl math karo jab ke tum haalath ehraam mein ho, aur jo shaqs tum se us ko jaan bojh kar qatl karega ta us par fidya waajib hoga jo ke masaawi hoga us jaanwar ke, jis ko us ne qatl kiya hai, jis ka faisla tum mein se do mutebar shaqs karde qaah wo fidya qaas chaupaayo mein se ho, jo niyaaz ke taur par kaabe tak pahochaaya jaaye aur qaah kaffaara masaakeen ko de diya jaaye aur qaah us ke baraabar roze rakh liye jaaye ta ke apne kiye ki shaamath ka maza chake, Allah ta’ala ne guzishta ko maaf kar diya aur jo shaqs phir aisi hee harkath karega to Allah ta’ala inteqaam lega aur Allah zabardast hai inteqaam lene waala
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو! نہ مارو شکار کو جب کہ تم احرام باندھے ہوئے ہو اور جو قتل کرے شکار کو تم میں سے جان بوجھ کر تو اس کی جزا یہ ہے ہ اسی قسم کا جانور دے جو اس نے قتل کیا ہے فیصلہ کریں اس کا دو معتبر آدمی تم میں سے درآں حالیکہ یہ قربانی کعبہ میں پہنچنے والی ہو یا کفارہ ادا کرے وہ یہ کہ چند مسکینوں کو کھانا دے یا اس کے برابر روزے رکھے تاکہ چکھے سزا اپنے کام کی۔ معاف فرمادیا اللہ تعالیٰ نے جو گزر چکا اور جو (اب) پھر گیا تو انتقام لے گا اللہ تالیٰ اس سے اور اللہ تعالیٰ غالب ہے بدلہ لینے والا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

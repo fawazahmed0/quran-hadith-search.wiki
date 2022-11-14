@@ -3176,6 +3176,12 @@ Aey logon jo iman laye ho, tumhare liye yeh halal nahin hai ke zabardasti aurato
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو حلال نہیں تم کو کہ میراث میں لے لو عورتوں کو زبردستی اور نہ روکے رکھو ان کو اس واسطے کہ لے لو ان سے کچھ اپنا دیا ہوا مگر کہ وہ کریں بے حیائی صریح [۳۷] اور گذران کرو عورتوں کے ساتھ اچھی طرح پھر اگر وہ تم کو نہ بھاویں تو شاید تم کو پسند نہ آوے ایک چیز اور اللہ نے رکھی ہو اس میں بہت خوبی [۳۸]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے ایمان والو! تمہارے لئے حلال نہیں ہے۔ کہ تم زبردستی عورتوں کے وارث بن جاؤ۔ اور نہ یہ جائز ہے۔ کہ ان پر سختی کرو اور روکے رکھو تاکہ جو کچھ تم نے (جہیز وغیرہ) انہیں دیا ہے اس میں سے کچھ حصہ لے اڑو مگر یہ کہ وہ صریح بدکاری کا ارتکاب کریں (کہ اس صورت میں سختی جائز ہے) اور عورتوں کے ساتھ عمدہ طریقہ سے زندگی گزارو۔ اور اگر تم انہیں ناپسند کرتے ہو تو ہو سکتا ہے کہ ایک چیز تمہیں پسند نہ ہو۔ مگر اللہ نے اس میں بہت کچھ بھلائی رکھ دی ہو۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Eman walo! Tumhen halal nahi kay zabardasti aurton ko virsay mein ley betho unhe
 imaan waalo! tumhe halaal nahi ke zabar-dasti aurto ko wirse mein le baitho unhe is liye rok na rakho ke jo tumne unhe de rakha hai,us mein se kuch le lo, haan ye aur baath hai ke wo koyi kholi burayi ya behayaayi kare,un ke saath acche tariqe se budobaash6 rakho,go tum unhe na-pasand karo,lekin bahuth mumkin hai ke tum kisi cheez ko bura jaano aur Allah ta’ala us mein bahuth hee bhalaayi karde
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو! نہیں حلال تمہارے لیے کہ وارث بن جاؤ عورتوں کے زبردستی اور نہ روکے رکھو انھیں تاکہ لے جاؤ کچھ حصہ اس (مہر وغیرہ) کا جو تم نے دیا ہے انھیں بجز اس صورت کے کہ ارتکاب کریں کھلی بدکاری کا اور زندگی بسر کرو اپنی بیویوں کے ساتھ عمدگی سے پھر اگر تم نا پسند کرو انھیں تو (صبر کرو) شاید تم ناپسند کرو کسی چیز کو اور رکھ دی ہو اللہ تعالیٰ نے اس میں (تمہارے لیے) خیر کثیر ۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

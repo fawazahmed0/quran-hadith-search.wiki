@@ -3176,6 +3176,12 @@ Yeh log jahan koi itminaan baksh ya khaufnaak khabar sun patey hain usey lekar p
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور جب ان کے پاس پہنچتی ہے کوئی خبر امن کی یا ڈر کی تو اسکو مشہور کر دیتے ہیں [۱۳۳] اور اگر اسکو پہنچا دیتے رسول تک اور اپنے حکموں تک تو تحقیق کرتے اس کو جو ان میں تحقیق کرنے والے ہیں اس کی [۱۳۴] اور اگر نہ ہوتا فضل اللہ کا تم پر اور اس کی مہربانی تو البتہ تم پیچھے ہو لیتے شیطان کے مگر تھوڑے [۱۳۵]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور جب ان کے پاس امن یا خوف کی کوئی بات پہنچتی ہے تو اسے پھیلا دیتے ہیں حالانکہ اگر وہ اسے رسول اور اولی الامر کی طرف لوٹاتے تو (حقیقت کو) وہ لوگ جان لیتے جو استنباط کی صلاحیت رکھتے ہیں۔ اور اگر تم پر اللہ کا فضل اور اس کی رحمت نہ ہوتی، تو چند آدمیوں کے سوا باقی شیطان کی پیروی کرنے لگ جاتے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Jahan enhen koi khabar aman ya khof ki mili enhon ney ussay mashoor kerna shuroo
 jaha unhe koyi qabar aman ki ya khauf ki mili unhone ose mashoor karna shuro kar diya halaan ke agar ye log ise rasool(sallallahualaihiwasallam)ke aur apne mein se aisi baatho ki teh tak pahonchne waalo ke hawaale kar dete to us ki haqiqath wo log maalom kar lete, jo natija aqz14 karte hai aur agar Allah ta’ala ka fazl aur us ki rehmath tum par na hoti to maadood-e-chandh15 ke ilawa tum sub shaitaan ke pairokaar ban jaate
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور جب آتی ہے ان کے پاس کوئی بات اطمینان یا خوف کی تو چرچا کرنے لگتے ہیں اس کا ۔ اور اگر لوٹا دیتے اسے رسول (صلی اللہ علیہ وسلم) (کریم) کی طرف اور بااقتدار لوگوں کی طرف اپنی جماعت سے تو جانن لیتے اس خبر (کی حقیقت) کو وہ لوگ جو نتیجہ اخذ کرسکتے ہیں بات کا ان میں سے اور اگر نہ ہوتا اللہ کا فضل تم پر اور (نہ ہوتی) اس کی رحمت تو ضرور تم اتباع کرنے لگتے شیطان کا سوائے چند آدمیوں کے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

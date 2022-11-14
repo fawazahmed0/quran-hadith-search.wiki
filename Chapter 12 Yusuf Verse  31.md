@@ -3176,6 +3176,12 @@ Usne jo unki yeh makkarana baatein suni to unko bulawa bhej diya aur unke liye t
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+پھر جب سنا اس نے ان کا فریب [۴۶] بلوا بھیجا انکو اور تیار کی انکے واسطے ایک مجلس اور دی انکو ہر ایک کے ہاتھ میں ایک چھری اور بولی یوسف نکل آ انکے سامنے پھر جب دیکھا اس کو ششدر رہ گئیں اور کاٹ ڈالے اپنے ہاتھ [۴۷] اور کہنے لگیں حاشا للہ نہیں یہ شخص آدمی یہ تو کوئی فرشتہ ہے بزرگ [۴۸]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 جب زلیخا نے ان عورتوں کی یہ مکارانہ باتیں سنیں تو اس نے انہیں بلوا بھیجا اور ان کے لئے مسندیں لگا دیں اور ہر ایک کو (پھل کاٹنے کیلئے) ایک چھری دے دی۔ (پھر جب وہ پھل کاٹ کر کھانے لگیں تو) اس نے یوسف (ع) سے کہا ذرا ان کے سامنے نکل آ پس جب انہوں نے دیکھا تو (حسن و جمال میں) انہیں بڑھا ہوا پایا (لہٰذا حیران رہ گئیں اور پھل کی بجائے) اپنے ہاتھ کاٹ بیٹھیں (اور احساس تک نہ ہوا) اور (بے ساختہ) کہہ اٹھیں ماشاء اللہ۔ یہ انسان نہیں ہے بلکہ کوئی معزز فرشتہ ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Iss ney jab unn ki iss pur fareb gheebat ka haal suna to unhen bulwa bheja aur u
 us ne jab un ki is, pur-fareb gheebat ka haal suna to unhe bulwa bheja aur un ke liye ek majlis murattab ki aur un mein se har ek ko churi di aur kaha aye yousuf! un ke saamne se chale aao, un aurton ne jab ose dekha to bahuth bada jaana aur apne haath kaat liye aur zabaan se nikal gaya ke Hasha-lillah! ye insaan to hargiz nahi, ye to yaqinan koi bahuth hee buzrug farishta hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+زلیخا (فاتحانہ انداز میں) بولی یہ ہے وہ (پیکر رعنائی) جس کے بارے میں تم مجھے ملامت کیا کرتی تھیں ۔ بخدا میں نے اسے بہت بہلایا پھسلایا لیکن وہ بچا ہی رہا اور اگر وہ نہ بجا لایا جو میں اس کو حکم دیتی ہوں تو اسے قید کردیا جائے گا اور وہ ہوجائے گا ان لوگوں سے جو بےآبرو ہیں
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

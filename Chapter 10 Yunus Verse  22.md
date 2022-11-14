@@ -3176,6 +3176,12 @@ Woh Allah hi hai jo tumko khushki (land) aur tari (sea) mein chalata hai. Chunan
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وہی تم کو پھراتا ہے جنگل اور دریا میں یہاں تک کہ جب تم بیٹھے کشتیوں میں اور لے کر چلیں وہ لوگوں کو اچھی ہوا سے اور خوش ہوئے اس سے آئی کشتیوں پر ہوا تند اور آئی ان پر موج ہر جگہ سے اور جان لیا انہوں نےکہ وہ گھر گئے پکارنے لگے اللہ کو خالص ہو کر اس کی بندگی میں اگر تو نے بچا لیا ہم کو اس سے تو بیشک ہم رہیں گے شکر گذار
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وہ (خدا) وہی ہے جو تمہیں خشکی و تری میں سیر و سفر کراتا ہے یہاں تک کہ جب تم کشتیوں میں سوار ہوتے ہو اور وہ موافق ہوا کے مطابق مسافروں کو لے کر چلتی ہیں اور وہ خوش و خرم ہوتے ہیں تو پھر اچانک بادِ مخالف کا تھپیڑ آجاتا ہے اور ہر طرف سے موجیں اٹھتی چلی آتی ہیں اور وہ سمجھنے لگتے ہیں کہ اب ہم بالکل گھر گئے ہیں (اور زندہ بچنے کی کوئی امید باقی نہیں رہتی) تو اس وقت دین کو اللہ کے لئے خالص کرکے یعنی بڑے اخلاص کے ساتھ خدا کو پکارتے ہیں کہ (یا اللہ) اگر تو ہمیں اس (مصیبت) سے نجات دے دے تو ہم ضرور تیرے شکر گزار بندوں میں سے ہوں گے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur Allah aisa hai kay tum ko khushki aur darya mein chalata hai yahan tak kay j
 wo Allah aisa hai ke tum ko khushki aur darya mein chalata hai yaha tak ke jab tum kashti mein hote ho aur wo kashtiya logo ko mawafiq hawa ke zariye se le kar chalti hai aur wo log un se khush hote hai,un par ek jhoka saqth hawa ka ata hai aur har taraf se un par mauje uthti chali ati hai aur wo samajhte hai ke (bore) aa ghire (us waqt) sub khalis eteqad kar ke Allah hee ko pukarte hai ke agar tu hum ko is se bacha le tuh hum zaror shukr guzar ban jaenge
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+پھر جب وہ بچالیتا ہے انہیں تو وہ سرکشی کرنے لگتے ہیں زمین میں ناحق اے لوگو! تمھاری سرکشی کا وبال تمھیں پڑے گا لطف اٹھالو دینوی زندگی سے پھر ہماری طرف ہی لوٹ کر آنا ہے تمھیں پھر ہم آگاہ کریں گے تمھیں جو کچھ تم کیا کرتے تھے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

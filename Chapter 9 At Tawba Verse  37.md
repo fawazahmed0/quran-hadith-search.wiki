@@ -3176,6 +3176,12 @@ Vidkladannya zaboronenoho misyatsya zbilʹshuye nevirʺya. Tse vvodytʹ v omanu 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+یہ جو مہینہ ہٹا دینا ہے سو بڑھائی ہوئی بات ہے کفر کےعہد میں گمراہی میں پڑتے ہیں اس سے کافر حلال کر لیتے ہیں اُس مہینہ کو ایک برس اور حرام رکھتے ہیں دوسرے برس تاکہ پوری کر لیں گنتی ان مہینوں کی جو اللہ نے ادب کے لئے رکھے ہیں پھر حلال کر لیتے ہیں جو مہینہ کہ اللہ نے حرام کیا بھلے کر دیئے گئے انکی نظر میں ان کے برے کام اور اللہ راستہ نہیں دیتا کافر لوگوں کو [۳۸]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 سوا اس کے نہیں ہے کہ نسیئی (حرمت والے مہینوں کو مؤخر کرنا) کفر میں زیادتی کا موجب ہے۔ اس سے وہ لوگ گمراہ کئے جاتے ہیں جو کافر ہیں۔ وہ اسے ایک سال حلال قرار دیتے ہیں اور اسی کو دوسرے سال حرام قرار دیتے ہیں تاکہ ان مہینوں کی گنتی پوری کریں جنہیں اللہ نے حرام کیا ہے تاکہ اس (حیلے) سے اللہ کی حرام کردہ کو اپنے لئے حلال قرار دیں۔ ان کے برے اعمال ان کے لئے آراستہ کر دیے گئے ہیں اور اللہ کافروں کو منزلِ مقصود تک نہیں پہنچاتا۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Meheenon ka aagey peechay ker dena kufur ki ziyadti hai iss say woh log gumrahi 
 mahino ka aage piche kar dena kufr ki zyadati hai,is se wo log gumrahi mein dale jate hai jo kafir hai,ek sal tuh ose halal kar lete hai aur ek sal osi ko hurmath wala kar lete hai,ke Allah ne jo hurmath rakhi hai us ke shumaar mein tuh muwaafaqath5 karle,phir ise halal banale jise Allah ne haraam kiya hai,unhe un ke bore kaam bhale dikha diye gae hai aur khaume kuffar ki Allah rehnumai nahi farmata
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو! کیا ہوگیا ہے تمھیں کہ جب کہا جاتا ہے تمھیں نکلو راہ خدا میں تو بوجھل ہوکر زمین کی طرف جھک جاتے ہو۔ کیا تم نے پسند کرلی ہے دنیا کی زندگی آخرت کے مقابلے میں۔ سو نہیں ہے سروسامان دینوی زندگی کا آخر ت میں مگر قلیل۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

@@ -3176,6 +3176,12 @@ Sab milkar Allah ki rassi ko mazboot pakad lo aur tafraqe (divide) mein na pado.
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور مضبوط پکڑو رسی اللہ کی سب مل کر اور پھوٹ نہ ڈالو [۱۵۳] اور یاد کرو احسان اللہ کا اپنے اوپر جب کہ تھے تم آپس میں دشمن پھر الفت دی تمہارے دلوں میں اب ہو گئے اس کے فضل سے بھائی [۱۵۴] اور تم تھے کنارے پر ایک آگ کے گڑھے کے پھر تم کو اس سے نجات دی [۱۵۵] اسی طرح کھولتا ہے اللہ تم پر آیتیں تاکہ تم راہ پاؤ [۱۵۶]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور سب مل کر اللہ کی رسی کو مضبوطی سے تھام لو اور آپس میں تفرقہ پیدا نہ کرو اور اللہ کے اس احسان کو یاد کرو جو اس نے تم پر کیا ہے کہ تم آپس میں دشمن تھے اس نے تمہارے دلوں میں الفت پیدا کر دی اور تم اس کی نعمت (فضل و کرم) سے بھائی بھائی ہوگئے۔ اور تم آگ کے بھرے ہوئے گڑھے (دوزخ) کے کنارے پر کھڑے تھے جو اس نے تمہیں اس سے بچا لیا اس طرح اللہ تمہارے لیے اپنی نشانیاں ظاہر کرتا ہے تاکہ تم ہدایت پا جاؤ۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Allah Taalaa ki rassi ko mill ker sab mazbooti say thaam lo aur phoot na dalo au
 Allah ta’ala ki rassi ko sab mil kar mazbooth thaam lo aur phoot na daalo aur Allah ta’ala ki us waqth ki nemath ko yaad karo, jab tum ek dosre ke dushman thein, to us ne tumhaare dilo mein ulfath daal di, pas tum us ki meherbaani se bhai bhai ho gaye aur tum aag ke ghade ke kinaare pahonch chuke thein, to us ne tumhe bacha liya, Allah ta’ala isi tarah tumhaare liye apni nishaaniya bayaan karta hai, ta ke tum hidaayath paao
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور مضبوطی سے پکڑ لو الہ کی رسی سب مل کر اور جدا جدا نہ ہوتا اور یادرکھو اللہ تعالیٰ کی وہ نعمت ( جو اس نے ) تم پر فرمائی جب کہ تم تھے (آپس میں) دُشمن پس اس نے الفت پیداد کردی تمہارے دلوں میں تو بن گئے تم اس کے احسان سے بھائی بھائی اور تم (کھڑے) تھے دوزخ کے گھڑے کے کنارے پر اس نے بچا لیا تمھیں اس (میں گرنے) سے یونہی بیان کرتا ہے اللہ تعالیٰ تمہارے لیے اپنی آیتیں تاکہ تم ہدایت پر ثابت رہو۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

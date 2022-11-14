@@ -3176,6 +3176,12 @@ Aey Nabi, tumhara Rubb janta hai ke tum kabhi do tihayi (two-third) raat ke qare
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+بیشک تیرا رب جانتا ہے کہ تو اٹھتا ہے نزدیک دو تہائی رات کے اور آدھی رات کے اور تہائی رات کے اور کتنے لوگ تیرے ساتھ کے [۲۲] اور اللہ ماپتا ہے رات کو اور دن کو اُس نے جانا کہ تم اُس کو پورا نہ کر سکو گے سو تم پرمعافی بھیجدی اب پڑھو جتنا تم کو آسان ہو قرآن سے [۲۳] جانا کہ کتنے ہوں گے تم میں بیمار اور کتنے اور لوگ پھریں گے ملک میں ڈھونڈھتے اللہ کے فضل کو اور کتنے لوگ لڑتے ہوں گے اللہ کی راہ میں سو پڑھ لیا کرو جتنا آسان ہو اُس میں سے اورقائم رکھو نماز اور دیتے رہو زکوٰۃ [۲۴] اور قرض دو اللہ کو اچھی طرح پر قرض دینا [۲۵] اور جو کچھ آگے بھیجو گے اپنے واسطے کوئی نیکی اُسکو پاؤ گے اللہ کے پاس بہتر اور ثواب میں زیادہ [۲۶] اور معافی مانگو اللہ سے بیشک اللہ بخشنے والا مہربان ہے [۲۷]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے رسول (ص)) یقیناً آپ(ص) کا پروردگار جانتا ہے کہ آپ(ص) کبھی رات کی دو تہائی کے قریب، کبھی نصف شب اور کبھی ایک تہائی (نماز کیلئے) قیام کرتے ہیں اور ایک گروہ آپ کے ساتھیوں میں سے بھی اور اللہ ہی رات اور دن کا اندازہ ٹھہراتا ہے (انہیں چھوٹا بڑا کرتا ہے) وہ جانتا ہے کہ تم لوگ (اس) وقت پر پوری طرح حاوی نہیں ہو سکتے (شمار نہیں کر سکتے) تو اس نے تمہارے حال پر توجہ (مہربانی) فرمائی تو اب جتنا قرآن تم آسانی سے پڑھ سکتے ہو اتنا ہی پڑھ لیا کرو وہ یہ بھی جانتا ہے کہ تم میں کچھ بیمار ہوں گے اور کچھ ایسے بھی ہوں گے جو اللہ کے فضل (روزی) کی تلاش میں زمین میں سفر کریں گے اور دوسرے لوگ ایسے بھی ہوں گے جو اللہ کی راہ میں جہاد کریں گے پس اتنا قرآن پڑھو جتنا میسر ہو اور نماز قائم کرو (پابندی سے پڑھو) اور زکوٰۃ ادا کرو اور اللہ کو قرضۂ حسنہ دو اور تم لوگ جو کچھ بھلائی (نیک عمل) اپنے لئے آگے بھیجو گے اسے اللہ کے ہاں موجود پاؤ گے وہی تمہارے لئے بہتر ہے اس کا ثواب بہت بڑا ہے اور اللہ سے مغفرت طلب کرو بےشک اللہ بڑا بخشنے والا اوربڑا رحم کرنے والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Apka rab bakhobi janta hay ka yap aur aap kay sath kay logon ki ik jamat qareeb 
 aap ka rab ba-qoobi jaanta hai ke, aap aur aap ke saath ke logo ki, ek jamaath qareeb do tihaayi raath ke aur aadhi raath ke aur ek tihaayi raath ke tahajjud padti hai aur raath din ka pura andaaza Allah ta’ala ko hee hai, wo (qoob) jaanta hai ke tum ose hargiz na nibha sakoge, pas us ne tum par meherbaani ki, lehaaza jitna Qur’aan padna tumhaare liye asaan ho, utna hee pado, wo jaanta hai ke tum mein baaz bimaar bhi honge, baaz zameen mein chal phir kar Allah ta’ala ka fazl (yani rozi bhi) talaash karenge, aur kuch log Allah ta’ala ki raah mein jihaad bhi karenge, so tum ba-asaani jitna Qur’aan pad sako padho aur namaaz ki paabandi rakho aur zakaath dete raha karo aur Allah ta’ala ko accha qarz do aur jo neki tum apne liye aage bhejoge, ose Allah ta’ala ke haan behtar se behtar aur sawaab mein bahuth zyaada paoge, Allah ta’ala se maafi maangte raho, yaqinan Allah ta’ala baqshne waala meherbaan hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+بے شک آپ کا رب جانتا ہے کہ آپ (نماز میں) قیام کرتے ہیں کبھی دو تہائی رات کے قریب، کبھی نصف رات اور کبھی تہائی رات اور ایک جماعت ان سے جو آپ کے ساتھ ہیں وہ بھی (یونہی قیام کرتے ہیں اور اللہ تعالی ہی چھوٹا بڑا کرتا ہے رات اور دن کو وہ یہ بھی جانتا ہے کہ تم اس کی طاقت نہیں رکھتے تو اس نے تم پر مہربانی فرمائی پس تم اتنا قرآن پڑھ لیا کرو جتنا تم آسانی سے پڑھ سکتے ہو وہ یہ بھی جانتا ہے کہ تم میں سے کچھ بیمار ہوں گے اور کچھ سفر کرتے ہوں گے زمین میں تلاش کر رہے ہوں گے اللہ کے فضل (رزق حلال کو) اور کچھ لوگ اللہ کی راہ میں لڑتے ہوں گے تو پڑھ لیا کرو قرآن سے جتنا آسان ہو اور نماز قائم کرو اور زکوٰۃ ادا کرو اور اللہ کو قرض حسنہ دیتے رہا کرو اور جو (نیکی) تم آگے بھیجو گے اپنے لیے تو اسے اللہ کے پاس موجود پاؤ گے یہی بہتر ہے اور (اس کا) اجر بہت بڑا ہوگا اور مغفرت طلب کیا کرو اللہ تعالیٰ سے بےشک اللہ تعالیٰ غفور رحیم ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

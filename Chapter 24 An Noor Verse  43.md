@@ -3176,6 +3176,12 @@ Kya tum dekhte nahin ho ke Allah baadal ko aahista aahista chalata hai, phir usk
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+تو نے نہ دیکھا اللہ ہانک لاتا ہے بادل کو پھر انکو ملا دیتا ہے پھر انکو رکھتا ہے تہ بر تہ پھر تو دیکھے مینہ نکلتا ہے اس کے بیچ سے [۸۳] اور اتارتا ہے آسمان سے اس میں جو پہاڑ ہیں اولوں کے پھر وہ ڈالتا ہے جس پر چاہے اور بچا دیتا ہے جس سے چاہے [۸۴] ابھی اس کی بجلی کی کوند لیجائے آنکھوں کو [۸۵]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 کیا تم نے نہیں دیکھا کہ اللہ بادل کو آہستہ آہستہ چلاتا ہے۔ پھر اس کے ٹکڑوں کو باہم ملاتا ہے۔ پھر اسے تہہ بہ تہہ کر دیتا ہے پھر تم دیکھتے ہو کہ اس کے درمیان سے بارش نکلواتا ہے اور وہ (اللہ) آسمان سے پہاڑوں کی شکل کے بادلوں سے برف یعنی اولے برساتا ہے پھر ان کو جس پر چاہتا ہے گرا دیتا ہے اور جس سے چاہتا ہے ہٹا دیتا ہے قریب ہے کہ اس کی بجلی کی چمک آنکھوں (کی بینائی) کو لے جائے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Kiya aap ney nahi dekha kay Allah Taalaa badlon ko chalata hai phir unhen milata
 kya aap ne nahi dekha ke Allah ta’ala baadalo ko chalaata hai, phir unhe milaata hai, phir unhe tay ba tay kar deta hai, phir aap dekhte hai ke un ke darmiyaan mein se meh barsata hai, wahi asmaan ki jaanib se olo ke pahaad mein se ole barsata hai, phir jinhe chaahe un ke paas unhe barsaaye aur jin se chaahe un se unhe hata de, baadal hee se nikalne waali bijli ki chamak, aisi hoti hai ke goya ab aankho ki roushni le chali
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+کیا تم نے غور نہیں کیا کہ اللہ تعالیٰ آہستہ آہستہ لے جاتا ہے بادل کو پھر جوڑتا ہے اس کے (بکھرے ہوئے ٹکڑوں ) کو پھر اسے تہ بہ تہ کر دیتا ہے ۔ پھر تو دیکھتا ہے بارش کو کہ نکلتی ہے اس کے درمیان سے اور اتارتا ہے اللہ تعالیٰ آسمان سے برف جو پہاڑوں کی طرح ہوتی ہے پس نقصان پہنچاتا ہے اس سے جسے چاہتا ہے اور پھیر دیتا ہے اس کو جس سے چاہتا ہے قریب ہے کہ اس کی بجلی کی چمک لے جائے آنکھوں کی بینا ئی کو
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

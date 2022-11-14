@@ -3176,6 +3176,12 @@ Jab tum apni auraton ko talaq de chuko aur woh apni iddat poori karlein, to phir
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور جب طلاق دی تم نے عورتوں کو پھر پورا کر چکیں اپنی عدت کو تو آپ نہ روکو ان کو اس سے کہ نکاح کر لیں اپنے انہی خاوندوں سے جبکہ راضی ہو جاویں آپس میں موافق دستور کے [۳۸۳] یہ نصیحت اس کو کی جاتی ہے جو کہ تم میں سے ایمان رکھتا ہے اللہ پر اور قیامت کے دن پر [۳۸۴] اس میں تمہارے واسطے بڑی ستھرائی ہے اور بہت پاکیزگی اور اللہ جانتا ہے اور تم نہیں جانتے [۳۸۵]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور جب تم عورتوں کو طلاق دو اور جب وہ اپنی (عدّت کی) مدت پوری کر لیں تو انہیں اپنے شوہروں سے نکاح کرنے سے نہ روکو۔ جب کہ وہ مناسب طریقے پر (شریعت کے مطابق) ایک دوسرے (نئے یا پرانے) سے نکاح کرنے پر راضی ہو جائیں۔ اس (حکم) کے ذریعہ سے اس شخص کو نصیحت کی جاتی ہے (اور وہی اسے قبول کرے گا) جو خدا اور جزاء پر ایمان رکھتا ہے۔ یہ (ان احکام پر عمل کرنا)۔ تمہارے لئے زیادہ تزکیہ و طہارت کا باعث ہے اللہ بہتر جانتا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur jab tum apni aurton ko tallaq do aur woh apni iddat poori ker len o unhen un
 aur jab tum apni aurto ko talaaq do aur wo apni iddath puri karle to unhe unke qaawindo se nikaah karne se na roko jab ke wo aapas mein dastoor59 ke mutaabiq razaamandh ho, ye nasihath unhe ki jaati hai jinhe tum mein se Allah ta’ala par aur qayaamath ke din par yaqeen wa imaan ho, is mein tumhaari behetreen safaayi aur pakizgi hai, Allah ta’ala jaanta hai aur tum nahi jaante
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور جب تم طلاق دو عورتوں کو پھر وہ پوری کرچکیں اپنی عدت تو نہ منع کرو انہیں کہ نکاح کرلیں اپنے خاوندوں سے جبکہ رضا مند ہوجائیں آپس میں مناسب طریقہ سے یہ فرمان الٰہی (ہے) نصیحت کی جاتی ہے اسکے ذریعے اسکو جو تم میں سے یقین رکھتا ہو اللہ پر اور قیامت پر یہ بہت پاکیزہ ہے تمہارے لیے اور بہت صاف اور اللہ تعالیٰ جانتا ہے اور تم نہیں جانتے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

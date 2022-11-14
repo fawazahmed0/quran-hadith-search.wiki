@@ -3176,6 +3176,12 @@ Aey logon jo iman laye ho, jab tum mein se kisi ki maut ka waqt aa jaye aur woh 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو گواہ درمیان تمہارے جبکہ پہنچے کسی کو تم میں موت وصیت کے وقت دو شخص معتبر ہونے چاہئیں [۲۴۸] تم میں سے [۲۴۹] یا دو شاہد اور ہوں تمہارے سوا [۲۵۰] اگر تم نے سفر کیا ہو ملک میں پھرپہنچے تم کو مصیبت موت کی تو کھڑا کرو ان دونوں کو بعد نماز کے [۲۵۱] وہ دونوں قسم کھاویں اللہ کی اگر تم کو شبہ پڑے کہیں کہ ہم نہیں لیتے قسم کے بدلے مال اگرچہ کسی کو ہم سے قرابت بھی ہو اور ہم نہیں چھپاتے اللہ کی گواہی نہیں تو ہم بیشک گنہگار ہیں [۲۵۲]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے ایمان والو! جب تم میں سے کسی کی موت کا وقت آجائے جبکہ وہ وصیت کر رہا ہو تو تمہارے درمیان گواہی کا ضابطہ یہ ہے کہ تم مسلمانوں میں سے دو عادل گواہ ہونے چاہئیں۔ ہاں البتہ اگر تم سفر میں ہو اور تم پر موت کی مصیبت آپڑے (اور مسلمان گواہ نہ مل سکیں) تو پھر دو گواہ غیروں میں سے ہی لے لئے جائیں۔ اور اگر تمہیں شک پڑ جائے تو ان دونوں کو نماز کے بعد روک رکھو اور وہ دونوں ان الفاظ کے ساتھ اللہ کی قَسم کھائیں کہ ہم اس قَسم کے عوض کوئی قیمت (فائدہ) حاصل نہیں کر رہے ہیں۔ اگرچہ ہمارا رشتہ دار ہی کیوں نہ ہو اور ہم اللہ واسطے کی گواہی نہیں چھپائیں گے ورنہ یقینا ہم گنہگاروں میں سے ہوں گے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aey eman walo! Tumharay aapas mein do shaks ka gawah hona munasib hai jabkay tum
 aye imaan waalo! tumhaare aapas mein do shaqs ka gawaah hona munaasib hai, jab ke tum mein se kisi ko mauth aane lage, aur wasiyath karne ka waqth ho, wo do shaqs aise ho, ke deendaar ho, qaah tum mein se ho, ya ghair logo mein se do shaqs ho, agar tum kahi safar mein gaye ho aur tumhe mauth aa jaaye, agar tum ko shuba ho to un duno ko baadh namaaz rok lo phir duno Allah ki qasam khaaye ke hum is qasam ke ewaz koyi nafa nahi lena chaahte agar che koyi qaraabatdaar bhi ho aur Allah tala ki baath ko hum poshida na karenge, hum us haalath mein saqth gunehgaar honge
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو! آپس میں تمھاری گواہی جب آجائے کسی کو تم سے موت وصیت کرتے وقت (یہ ہے کہ ) دو معتبر شخص تم میں سے ہوں یا دو اور غیروں میں سے اگر تم سفر کررہے ہو زمین میں پھر پہنچے تمھیں موت کی مصیبت روکو ان دو گواہوں کو نماز پڑھنے کے بعد تو وہ قسم کھائیں اللہ کی اگر تمھیں شک پڑ جائے (اِن الفاظ سے) کہ ہم نہ خریدے گے اس قسم کے عوض کوئی مال اور اگرچہ قریبی رشتہ دار ہی ہو اور ہم نہ چھپائیں گے اللہ کی گواہی ( اگر ہم ایسا کریں) تو یقیناً ہم اس وقت گنہاگاروں میں (شمار) ہوں گے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

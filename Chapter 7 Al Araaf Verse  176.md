@@ -3176,6 +3176,12 @@ Agar hum chahte to usey un aayaton ke zariye se bulandi ata karte, magar woh to 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور ہم چاہتے تو بلند کرتے اس کا رتبہ ان آیتوں کی بدولت لیکن وہ تو ہو رہا زمین کا اور پیچھے ہو لیا اپنی خواہش کے تو اس کا حال ایسا جیسے کتا اس پر تو بوجھ لادے تو ہانپے اور چھوڑ دے تو ہانپے یہ مثال ہے ان لوگوں کی جنہوں نے جھٹلایا ہماری آیتوں کو سو بیان کر یہ احوال تاکہ وہ دھیان کریں [۲۱۶]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اگر ہم چاہتے تو ان نشانیوں کی وجہ سے اس کا مرتبہ بلند کرتے۔ مگر وہ تو زمین (پستی) کی طرف جھک گیا۔ اور اپنی خواہشِ نفس کا پیرو ہوگیا۔ تو اب اس کی مثال کتے کی سی ہوگئی کہ اگر تم اس پر حملہ کرو تب بھی ہانپتا ہے اور یونہی چھوڑ دو تب بھی ایسا کرتا ہے۔ (زبان لٹکائے ہانپتا ہے) یہ مثال ان لوگوں کی ہے جنہوں نے ہماری نشانیوں کو جھٹلایا (اے رسول) تم یہ قصص و حکایات سناتے رہو شاید وہ غور و فکر کریں۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur agar hum chahatay to uss ko inn aayaton ki badolat buland martaba ker detay 
 aur agar hum chaahte to us ko un aayato ki ba-daulat bulandh martaba kar dete lekin wo to dunya ki taraf maayel ho gaya aur apni nafsaani qaahish ki pairvi karne laga, so us ki haalath kutte ki si ho gayi ke agar tu us par hamla kare tabh bhi haampe ya us ko chohd de tabh bhi haampe, yahi haalath un logo ki hai jinhone hamaari aayato ko jhut laaya, so aap is haal ko bayaan kar di jye, shaayad wo log kuch sonche
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور اگر ہم چاہتے تو بلند کردیتے اس کا رتبہ ان آیتوں کے باعث لیکن وہ تو جھک گیا پستی کی طرف اور پیروی کرنے لگا اپنی خواہش کی اس اس کی مثال کتے جیسی ہے اگر حملہ کرے اس پر تب بھی ہانپے اور اگر تو اسے چھوڑدے تب بھی ہانپے یہ حال ہے ان لوگوں کا جنھوں نے جھٹلایا ہماری آیتوں کو آپ سنائیں (انھیں) یہ قصہ شاید وہ غور و فکر کرنے لگیں۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

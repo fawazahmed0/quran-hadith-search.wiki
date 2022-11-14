@@ -3176,6 +3176,12 @@ Allah ne behtareen kalaam utara hai, ek aisi kitaab jiske tamaam ajzah humrang h
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اللہ نے اتاری بہتر بات کتاب کی [۳۹] آپس میں ملتی دہرائی ہوئی [۴۰] بال کھڑے ہوئے ہیں اس سے کھال پر ان لوگوں کے جو ڈرتے ہیں اپنے رب سے پھر نرم ہوتی ہیں ان کی کھالیں اور ان کے دل اللہ کی یاد پر [۴۱] یہ ہے راہ دینا اللہ کا اس طرح راہ دیتا ہے جس کو چاہے اور جس کو راہ بھلائے اللہ اسکو کوئی نہیں سجھانے والا [۴۲]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اللہ ہی نے بہترین کلام نازل کیا ہے یعنی ایسی کتاب جس کی آیتیں آپس میں ملتی جلتی ہیں (اور) بار بار دہرائی جاتی ہیں اس (کے پڑھنے) سے ان لوگوں کے رونگٹے کھڑے ہو جاتے ہیں جو اپنے پروردگار سے ڈرتے ہیں پھر ان کے جسم اور ان کے دل اللہ کے ذکر کی طرف نرم (مائل) ہو جاتے ہیں یہ اللہ کی ہدایت ہے جس کے ذریعہ سے وہ جس کی چاہتا ہے راہنمائی کرتا ہے اور جسے چاہتا ہے گمراہی میں چھوڑ دیتا ہے اس کیلئے کوئی راہنما نہیں۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Allah Taalaa ney behtareen kalam nazil farmaya hai jo aisi kitab hai kay aapas m
 Allah ta’ala ne behetreen kalaam naazil farmaya hai, jo aisi kitaab hai, ke aapas mein milti jhulti aur baar baar duhraayi hoyi aayato ki hai, jis se un logo ke romte khade ho jaate hai, jo apne rab ka khauf rakhte hai, aaqir mein un ke jism aur dil Allah ta’ala ke zikr ki taraf narm ho jaate hai, ye hai Allah ta’ala ki hidaayath, jis ke zariye jise chaahe raahe raasth par laga deta hai aur jise Allah ta’ala hee raah bhula de, us ka haadi koyi nahi
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اللہ تعالیٰ نے نازل فرمایا ہے نہایت عمدہ کلام یعنی وہ کتاب جس کی آیتیں ایک جیسی ہیں ، بار بار دہرائی جاتی ہیں اور کانپنے لگتے ہیں اس کے (پڑھنے ) سے بدن ان کے جو ڈرتے ہیں اپنے پروردگار سے ۔ پھر نرم ہو جاتے ہیں ان کے بدن اور ان کے دل اللہ کے ذکر کی طرف یہ اللہ کی ہدایت ہے راہنمائی کرتا ہے اس کے ذریعے جسے چاہتا ہے اور جسے اللہ تعالیٰ گمراہ کر دے تو اس کو کوئی ہدایت دینے والا نہیں
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

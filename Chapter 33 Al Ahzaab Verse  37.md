@@ -3176,6 +3176,12 @@ Osʹ ty skazav tomu, do koho Allah vyyavyv mylistʹ i do koho ty sam vyyavyv myl
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور جب تو کہنے لگا اس شخص کو جس پر اللہ نے احسان کیا اور تو نے احسان کیا رہنے دے اپنے پاس اپنی جورو کو اور ڈر اللہ سے اور تو چھپاتا تھا اپنے دل میں ایک چیز جس کو اللہ کھولنا چاہتا ہے اور ڈرتا تھا لوگوں سے اور اللہ سے زیادہ چاہئیے ڈرنا تجھ کو پھر جب زید تمام کر چکا اس عورت سے اپنی غرض [۵۵] ہم نے ا سکو تیرے نکاح میں دیدیا تا نہ رہے مسلمانوں پر گناہ نکاح کر لینا جوروئیں اپنے لے پالکوں کی جب وہ تمام کر لیں ان سے اپنی غرض اور ہے اللہ کا حکم بجا لانا [۵۶]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 (اے رسول! وہ وقت یاد کرو) جب آپ اس شخص سے کہہ رہے تھے جس پر اللہ نے اور آپ نے احسان کیا تھا کہ اپنی بیوی کو اپنے پاس رہنے دے (اسے نہ چھوڑ) اور اللہ سے ڈر۔ اور آپ (اس وقت) وہ بات اپنے دل میں چھپا رہے تھے جسے اللہ ظاہر کرنے والا تھا اور آپ لوگوں (کی طعن و تشنیع) سے ڈر رہے تھے حالانکہ اللہ اس بات کا زیادہ حقدار ہے کہ آپ اس سے ڈریں (بہرحال) جب زید نے اس عورت (زینب) سے اپنی حاجت پوری کر لی (اسے طلاق دے دی) تو ہم نے اس خاتون کی شادی آپ سے کر دی تاکہ اہلِ ایمان پر اپنے منہ بولے بیٹوں کی بیویوں سے (نکاح کرنے) کے معاملے میں کوئی تنگی نہ رہ جائے جب وہ ان سے (اپنی) حاجت پوری کر چکے ہوں (اور انہیں طلاق دے کر فارغ کر چکے ہوں) اور اللہ کا حکم تو بہرحال ہوکر رہتا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Osʹ ty skazav tomu, do koho Allah vyyavyv mylistʹ i do koho ty sam vyyavyv myl
 (yaad karo) jab ke tu us shaqs se keh raha tha jis par Allah ne bhi in’aam kiya aur tu ne bhi, ke tu apni biwi ko apne paas rakh aur Allah se dar aur tu apne dil mein wo baath chupaaye hoye tha, jise Allah zaaher karne waala tha aur tu logo se khauf khaata tha, halaan ke Allah ta’ala us ka zyaada haqdaar tha, ke tu us se dare, pas jab ke zaidh ne us aurath se apni gharz puri karli, hum ne ose tere nikaah mein de diya, ta ke musalmaano par apne liye paalko ki biwiyo ke baare kisi tarah ki tangi na rahe, jab ke wo apni gharz un se puri karle, Allah ka ye hukm to ho kar hee rehne waala tha
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور یاد کیجیے جب آپ نے فرمایا اس شخص کو جس پر اللہ نے بھی احسان فرمایا اور آپ نے بھی احسان فرمایا اپنی بی بی کو اپنی زوجیت میں رہنے دے اور اللہ سے ڈر اور آپ مخفی رکھے ہوئے تھے اپنے جی میں وہ بات جسے اللہ ظاہر فرمانے والا تھا اور آپ کو اندیشہ تھا لوگوں (کے طعن و تشنیع) کا حالانکہ اللہ تعالیٰ زیادہ حقدار ہے کہ آپ اس سے ڈریں پھر جب پوری کر لی زید نے اسے طلاق دینے کی خواہش، تو ہم نے اس کا آپ سے نکاح کر دیا تاکہ (اس عملی سنت کے بعد) ایمان والوں پر کوئی حرج نہ ہو اپنے منہ بولے بیٹوں کی بیویوں کے بارے میں جب وہ انہیں طلاق دینے کا پورا ارادہ کر لیں اور اللہ کا حکم تو ہر حال میں ہو کر رہتا ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

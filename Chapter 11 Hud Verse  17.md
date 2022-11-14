@@ -3176,6 +3176,12 @@ Phir bhala woh shaks jo apne Rubb ki taraf se ek saaf shahadat(evidence) rakhta 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+بھلا ایک شخص جو ہے صاف رستہ پر اپنے رب کے اور اس کے ساتھ ساتھ ہے ایک گواہ اللہ کی طرف سے اور اس سے پہلے گواہ تھی موسٰی کی کتاب رستہ بتلاتی اور بخشواتی (اورونکی برابر ہے)[۲۴] یہی لوگ مانتے ہیں قرآن کو اور جو کوئی منکر ہو اس سے سب فرقوں میں سےسو دوزخ ہے ٹھکانہ اس کا [۲۵] سو تو مت رہ شبہ میں اس سے بیشک وہ حق ہے تیرے رب کی طرف سے اور پر بہت سے لوگ یقین نہیں کرتے [۲۶]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 کیا جو شخص اپنے پروردگار کی طرف سے (اپنی صداقت کی) کھلی ہوئی دلیل رکھتا ہے اور جس کے پیچھے ایک گواہ بھی ہے جو اسی کا جزء ہے اور اس سے پہلے موسیٰ کی کتاب (توراۃ) بھی رحمت و راہنمائی کے طور پر آچکی ہے (اور اس کی تصدیق بھی کر رہی ہے) یہ لوگ اس پر ایمان لائیں گے اور جو مختلف گروہوں میں سے اس کا انکار کرے گا اس کی وعدہ گاہ آتشِ دوزخ ہے خبردار تم! اس کے بارے میں شک میں نہ پڑنا وہ آپ کے پروردگار کی طرف سے برحق ہے مگر اکثر لوگ (حق پر) ایمان نہیں لاتے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Kiya woh shaks jo apney rab kay pass ki daleel per ho aur uss kay sath Allah ki 
 kya wo shaqs jo apne rub ke paas ki dalil par ho aur us ke saath Allah ki taraf ka gawah ho aur us se pehle mosa ki kitab (gawah ho) jo peshwa aur rehmath hai (auro ke barabar ho sakta hai?) yahi log hai jo us par iman rakhte hai aur tamam firqo mein se jo bhi us ka munkir ho us ke aaqri waade ki jageh jahannum hai, pus tu us mein kisi qism ke shube mein na reh, yaqinan ye tere rub ki janib se sarasar barhaq hai, lekin aksar log iman laane wale nahi hote
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور کو ن زیادہ ظالم ہے اس شخص سے جو بہتان لگاتا ہے اللہ تعالیٰ پر جھوٹا یہ لوگ پیش کیے جائیں گے اپنے رب کے سامنے اور کہیں گے گواہ یہی وہ (گستاخ) ہیں جنھوں نے اپنے رب پر جھوٹ بولا تھا۔ خبردار! اللہ کی پھٹکار ہو ظالموں پر۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

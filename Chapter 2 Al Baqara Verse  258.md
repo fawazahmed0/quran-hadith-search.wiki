@@ -3176,6 +3176,12 @@ Kya tumne us shaks ke haal par gaur nahin kiya jisne Ibrahim se jhagda kiya tha?
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+کیا نہ دیکھا تو نے اس شخص کو جس نے جھگڑا کیا ابراہیم سے اس کے رب کی بابت اسی وجہ سے کہ دی تھی اللہ نے اس کو سلطنت جب کہا ابراہیم نے میرا رب وہ ہے جو زندہ کرتا ہے اور مارتا ہے وہ بولا میں بھی جلاتا اور مارتا ہوں کہا ابراہیم نے کہ بیشک اللہ تو لاتا ہے سورج کو مشرق سے اب تو لے آ اس کو مغرب کی طرف سے تب حیران رہ گیا وہ کافر اور اللہ سیدھی راہ نہیں دکھاتا بے انصافوں کو [۴۲۰]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 کیا تم نے اس شخص کو نہیں دیکھا (اس کے حال پر غور نہیں کیا) جس نے جناب ابراہیم سے ان کے پروردگار کے بارے میں صرف اس بنا پر بحث و تکرار کی تھی کہ خدا نے اسے سلطنت دے رکھی تھی۔ جب ابراہیم نے کہا تھا کہ میرا پروردگار وہ ہے جو جلاتا بھی ہے اور مارتا بھی ہے۔ اس (شخص) نے کہا میں بھی جلاتا اور مارتا ہوں (اس پر) ابراہیم نے کہا میرا خدا سورج کو مشرق سے نکالتا ہے تو اسے مغرب سے نکال۔ اس پر کافر مبہوت (ہکا بکا) ہوگیا۔ خدا ظالموں کو ہدایت نہیں کرتا (ان کو منزل مقصود تک نہیں پہنچاتا)۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Kiya tu ney ussay nahi dekha jo saltanat paa ker ibrahim (alh-e-salam) say uss k
 kya tu ne ose nahi dekha jo saltanath pa kar Ibraheem (alaihissalaam) se us ke rab ke baare mein jhagad raha tha, jab Ibraheem (alaihissalaam) ne kaha ke mera rab to wo hai jo jilaata72 hai aur maarta hai, wo kehne laga main bhi jilaata aur maarta hoon, Ibraheem (alaihissalaam) ne kaha Allah suraj ko mashriq ki taraf se le aata hai, tu ose maghrib ki jaanib se le aa, ab to wo kaafir bhoon-chuka reh gaya, aur Allah ta’ala zaalimo ko hidaayath nahi deta
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+کیا نہ دیکھا آپ نے (اے حبیب) اسے جس نے جھگڑا کیا ابراہیم سے ان کے رب کے بارے میں اس وجہ سے کہ دی تھی اے اللہ نے بادشاہی جب کہ کہا ابراہیم (علیہ السلام) نے (اسے) کہ میرا رب وہ ہے جو جلاتا ہے اور مارتا ہے اس نے کہا کہ میں بھی جلاسکتا ہوں اور مارسکتا ہوں ابراہیم (علیہ السلام) نے فرمایا کہ اللہ تعالیٰ نکالتا ہے سورج کو مشرق سے تو تو نکال لا اسے مغرب سے (یہ سن کر) ہوش اڑ گئے اس کافر کے اور اللہ تعالیٰ ہدایت نہیں دیتا ظالم قوم کو۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

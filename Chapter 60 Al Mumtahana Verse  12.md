@@ -3176,6 +3176,12 @@ Aey Nabi, Jab tumhare paas momin auratein bayt (pledge) karne ke liye aayein aur
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے نبی جب آئیں تیرے پاس مسلمان عورتیں بیعت کرنے کو اس بات پر کہ شریک نہ ٹھہرائیں اللہ کا کسی کو اور چوری نہ کریں اور بدکاری نہ کریں اور اپنی اولاد کو نہ مار ڈالیں [۲۶] اور طوفان نہ لائیں باندھ کر اپنے ہاتھوں اور پاؤں میں [۲۷] اور تیری نافرمانی نہ کریں کسی بھلے کام میں تو اُنکو بیعت کر لے [۲۸] اور معافی مانگ اُنکے واسطے اللہ سے بیشک اللہ بخشنے والا مہربان ہے [۲۹]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے نبی(ص)! جب مؤمن عورتیں بیعت کرنے کیلئے آپ کے پاس آئیں تو ان سے ان شرائط پر لو کہ وہ کسی چیز کو اللہ کا شریک نہیں ٹھہرائیں گی، چوری نہیں کریں گی، زنا نہیں کریں گی، اپنی اولاد کو قتل نہیں کریں گی، اور اپنے ہاتھوں اور پاؤں کے درمیان کوئی بہتان گھڑ کر (اپنے شوہروں پر) نہیں باندھیں گی (کسی غیر کے بچے کو شوہر کا بچہ قرار نہیں دیں گی)، اور نہ ہی کسی نیکی کے کام میں آپ(ص) کی نافرمانی کریں گی ان سے بیعت لے لیجئے اور اللہ سے ان کیلئے دعائے مغفرت کیجئے۔ بےشک اللہ بڑا بخشنے والا، بڑا رحم کرنے والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aey payghumbar! Jab musalman aurten aap say inn baaton per bait kerney aayen kay
 aye paighambar jab musalmaan aurte aap se un baatho par baith karne aaye, ke wo Allah ke saath kisi ko shareek na karegi, chori na karengi, zina kaari na karengi, apni aulaad ko na maar dalengi aur koyi aisa buhtaan na baandhengi jo khud apne haatho pairo ke saamne ghad le aur kisi nek kaam mein teri be hukmi na karengi, to aap un se baith kar liya kare aur un ke liye Allah se maghfirath talab kare, beshak Allah ta’ala baqshne aur maaf karne waala hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے نبی (مکرم) جب حاضر ہوں آپ کی خدمت میں مومن عورتیں تاکہ آپ سے اس بات پر بیعت کریں کہ وہ اللہ کے ساتھ کسی کو شریک نہیں بنائیں گی اور نہ چوری کریں گی اور نہ بدکاری کریں گی اور نہ اپنے بچوں کو قتل کریں گی اور نہیں لگائیں گی جھوٹا الزام جو انہوں نے گھڑ لیاہو اپنے ہاتھوں اور پاؤں کے درمیان اور نہ آپ کی نافرمانی کریں گی کسی نیک کام میں تو ( اے میرے محبوب!) انہیں بیعت فرمالیا کرو اور اللہ سے ان کے لیے مغفرت مانگا کرو۔ بےشک اللہ تعالی غفور رحیم ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

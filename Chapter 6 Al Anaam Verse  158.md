@@ -3176,6 +3176,12 @@ Kya ab log iske muntazir hain ke unke saamne Farishte aa khadey hon, ya tumhara 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+کاہے کی راہ دیکھتے ہیں لوگ مگر یہی کہ ان پر آئیں فرشتے یا آئے تیرا رب یا آئے کوئی نشانی تیرے رب کی جس دن آئے گی ایک نشانی تیرے رب کی کام نہ آئے گا کسی کے اس کا ایمان لانا جو کہ پہلے سے ایمان نہ لایاتھا یا اپنے ایمان میں کچھ نیکی نہ کی تھی تو کہہ دے تم راہ دیکھو ہم بھی راہ دیکھتے ہیں [۲۱۷]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 کیا یہ لوگ اب صرف اس بات کا انتظار کر رہے ہیں کہ ان کے پاس فرشتے آئیں؟ یا تمہارا پروردگار بذات خود آجائے یا تمہارے پروردگار کی بعض خاص نشانیاں آجائیں۔ یہ تب (ایمان لائیں گے)۔ تو پھر (یاد رکھو) جس دن تمہارے پروردگار کی بعض مخصوص نشانیاں آجائیں گی تو اس دن ایسے شخص کو ایمان لانا کوئی فائدہ نہیں دے گا جو پہلے ایمان نہیں لایا ہوگا اور اپنے ایمان میں کوئی بھلائی نہ کمائی ہوگی۔ ان سے کہو کہ تم بھی انتظار کرو۔ ہم بھی انتظار کرتے ہیں۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Kiya yeh log sirf iss amar kay muntazir hain kay inn kay pass farishtay aayen ya
 kya ye log sirf us amr ke muntazir hai ke un ke paas farishte aaye ya un ke paas aap ka rab aaye ya aap ke rab ki koyi (badi) nishaani aaye? jis roz aap ke rab ki koyi badi nishaani aa pahonchegi kisi aise shaqs ka imaan us ke kaam na ayega jo pehle se imaan nahi rakhta, ya us ne apne imaan mein koyi nek amal na kiya ho, aap farma di jiye ke tum muntazir raho, hum bhi muntazir hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+کس کی انتظار کررہے ہیں بجز اس کے کہ آئیں ان کے پاس فرشتے یا خود آئے آپ کا رب یا آئے کوئی نشانی آپ کے رب کی (لیکن) جس روز آئے گی کوئی نشانی آپ کے رب کی تو نہ نفع دے گا کسی کو اس کا ایمان لانا جو نہیں ایمان لاچکا تھا اس سے پہلے یا نہ کی تھی اپنے ایمان کے ساتھ کوئی نیکی ۔ آپ (انھیں) فرمائیے تم بھی انتظار کرو ہم بھی انتظار کررہے ہیں۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

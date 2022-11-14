@@ -3176,6 +3176,12 @@ Aur us shaks se bada zalim aur kaun hoga jo Allah par jhoota bohtan ghadey, ya k
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور اس سے زیادہ ظالم کون جو باندھے اللہ پر بہتان یا کہے مجھ پر وحی اتری اور اس پر وحی نہیں اتری کچھ بھی اور جو کہے کہ میں بھی اتارتا ہوں مثل اسکے جو اللہ نے اتارا [۱۲۰] اور اگر تو دیکھے جس وقت کہ ظالم ہوں موت کی سختیوں میں [۱۲۱] اور فرشتے اپنے ہاتھ بڑھا رہے ہیں کہ نکالو اپنی جانیں [۱۲۲] آج تم کو بدلے میں ملے گا ذلت کا عذاب [۱۲۳] اس سبب سے کہ تم کہتےتھے اللہ پر جھوٹی باتیں اور اس کی آیتوں سے تکبر کرتے تھے [۱۲۴]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اس شخص سے بڑا ظالم اور کون ہوگا جو خدا پر جھوٹا بہتان باندھے یا یہ کہے کہ مجھ پر وحی آتی ہے حالانکہ اس پر کوئی وحی نہ کی گئی ہو اور (اس سے بڑا ظالم کون ہے) جو کہے کہ جیسا کلام اللہ نے نازل کیا ہے ایسا میں بھی نازل کروں گا۔ (یعنی نازل کر سکتا ہوں) اے کاش! تم وہ منظر دیکھو جب کہ ظالم لوگ موت کے سکرات (سختیوں) میں ہوں گے اور موت والے فرشتے اپنے ہاتھ پھیلائے ہوئے ہوں گے (اور کہیں گے) اپنی روحوں کو ان (سکرات) سے نکالو۔ آج تمہیں ذلت آمیز عذاب کیا جائے گا تمہارے خدا کے بارے میں غلط باتیں کرنے اور اس کی آیتوں کے مقابلہ میں تکبر کرنے کی پاداش میں۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur uss shaks say ziyada kaun zalim hoga jo Allah Taalaa per jhoot tohmar lagaye
 aur us shaqs se zyaada kaun zaalim hoga jo Allah ta’ala par jhoot tuhmath lagaaye ya yo kahe ke mujh par wahi aati hai, halaan ke us ke paas kisi baath ki bhi wahi nahi aayi, aur jo shaqs yo kahe jaisa kalaam Allah ne naazil kiya isi tarah ka main bhi laata hoon aur agar aap us waqth dekhe jab ke ye zaalim log mauth ki saqtiyo mein honge aur farishte apne haath bada rahe honge ke haan apni jaane nikaalo, aaj tum ko zillath ki saza di jayegi, us sabab se ke tum Allah ta’ala ke zimme jhooti baatein lagaate thein aur tum Allah ta’ala ki ayaath se takabbur karte thein
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور کون زیادہ ظالم ہے اس سے جو بہتان باندھے اللہ پر جھوٹا یا کہے کہ وحی کی گئی ہے میری طرف حالانکہ نہیں وحی کی گئی اس کی طرف کچھ بھی اور (کون زیادہ ظالم ہے اس ) جو کہے کہ میں (بھی) نازل کروں گا ایسا ہی کلام جسیے نازل کیا ہے اللہ نے ۔ کاش تم دیکھو جب ظالم موت کی سختیوں میں (گرفتار) ہوں اور فرشتے بڑھارہے ہوں (ان کی طرف) اپنے ہاتھ (اور انھیں کہیں کہ) نکالواپنی جانوں کو ۔ آج تمھیں دیا جائے گا ذلت کا عذاب اس وجہ سے کہ تم بہتان لگاتے تھے اللہ تعالیٰ پر ناحق اور تم اس کی آیتوں (کے ماننے) سے تکبر کیا کرتے تھے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

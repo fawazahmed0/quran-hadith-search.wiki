@@ -3176,6 +3176,12 @@ Woh Allah hi hai jisne tumhein ek jaan se paida kiya aur usi ki jins se uska jod
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وہی ہے جس نے تم کو پیدا کیا ایک جان سے اور اسی سے بنایا اس کا جوڑا تاکہ اسکے پاس آرام پکڑے پھر جب مرد نے عورت کو ڈھانکا حمل رہا ہلکا سا حمل تو چلتی پھرتی رہی اسکے ساتھ پھر جب بوجھل ہو گئ تو دونوں نے پکارا اللہ اپنے رب کو کہ اگر تو ہم کو بخشے چنگا بھلا تو ہم تیرا شکر کریں
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اللہ وہی ہے جس نے تمہیں ایک متنفس (جاندار) سے پیدا کیا۔ اور پھر اس کی جنس سے اس کا جوڑا (شریک حیات) بنایا۔ تاکہ وہ (اس کی رفاقت میں) سکون حاصل کرے۔ پھر جب مرد عورت کو ڈھانک لیتا ہے۔ تو اسے ہلکا سا حمل رہ جاتا ہے جسے لئے وہ چلتی پھرتی رہتی ہے اور جب وہ بوجھل ہو جاتی ہے (وضعِ حمل کا وقت آجاتا ہے) تو دونوں (میاں بیوی) اپنے اللہ سے جو ان کا پروردگار ہے دعا مانگتے ہیں کہ اگر تو نے ہمیں صحیح و سالم اولاد دے دی تو ہم تیرے بڑے شکر گزار ہوں گے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Woh Allah Taalaa aisa hai jiss ney tum ko aik tan-e-wahid say peda kiya aur iss 
 wo Allah ta’ala aisa hai jis ne tum ko ek ta-ne waahed se paida kiya aur osi se us ka joda banaya, ta ke wo us apne jode se uns28 haasil kare, phir jab miya ne biwi se qurbath ki to us ko hamal reh gaya halka sa, so wo us ke liye hoye chalti phirti rahi, phir jab wo bojhal ho gayi to duno miya biwi Allah se jo un ka maalik hai dua karne lage ke agar tu ne hum ko sahih saalim aulad de di to hum qoob shukr guzaari karenge
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وہ (خدا ہے) جس نے پیدا فرمایا تمھیں ایک نفس سے اور بنایا اس سے اس کا جوڑا تاکہ اطمینان حاصل کرے اس (جوڑے) سے پھر جب مرد ڈھانپ لیتا ہے عورت کو تو حاملہ ہوجاتی ہے ہلکے سے حمل سے پھر چلتی پھرتی رہتی ہے اس کے ساتھ ۔ پھر جب وہ بوجھل ہوجاتی ہے تو دعا مانگتے ہیں (میاں بیوی) اللہ سے جو ان کا رب ہے کہ اگر تو عنایت فرمائے ہمیں تندرست لڑکا تو ہم ضرور ہوجائیں گے (تیرے) شکر گزار بندوں سے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

@@ -3176,6 +3176,12 @@ Is tarah humne ehle shehar ko unke haal par muttala kiya taa-ke log jaan lein ke
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور اسی طرح خبر ظاہر کر دی ہم نے انکی تاکہ لوگ جان لیں کہ اللہ کا وعدہ ٹھیک ہے اور قیامت کے آنے میں دھوکہ نہیں جب جھگڑ رہے تھے آپس میں اپنی بات پر [۲۱] پھر کہنے لگے بناؤ ان پر ایک عمارت انکا رب خوب جانتا ہے ان کا حال بولے وہ لوگ جن کا کام غالب تھا ہم بنائیں گے ان کی جگہ پر عبادت خانہ [۲۲]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اسی طرح ہم نے لوگوں کو ان پر مطلع کیا تاکہ وہ لوگ جان لیں کہ اللہ کا وعدہ سچھا ہے اور یہ کہ قیامت میں کوئی شک نہیں ہے۔ یہ اس وقت کی بات ہے جب وہ (بستی والے) لوگ ان (اصحافِ کہف) کے معاملہ میں آپس میں جھگڑ رہے تھے (کہ کیا کیا جائے؟) تو (کچھ) لوگوں نے کہا کہ ان پر (یعنی غار پر) ایک (یادگاری) عمارت بنا دو۔ ان کا پروردگار ہی ان کو بہتر جانتا ہے۔ (آخرکار) جو لوگ ان کے معاملات پر غالب آئے تھے وہ بولے کہ ہم ان پر ایک مسجد (عبادت گاہ) بنائیں گے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Hum ney iss tarah logon ko unn kay haal say aagah ker diya kay woh jaan len kay 
 hum ne is tarah logo ko un ke haal se agaah kar diya ke wo jaan le ke Allah ka waada bilkul saccha hai aur qayaamath mein koyi shak wa shuba nahi, jab ke wo apne amr mein aapas mein eqtelaaf kar rahe thein, kehne lage un ke ghaar par ek imaarath bana lo, un ka rub hee un ke haal ka zyaada aalim hai, jin logo ne un ke baare mein ghalba paaya, wo kehne lage ke hum to un ke aas paas masjid bana lenge
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور بستی والوں کو ہم نے اچانگ آگاہ کر دیا ان (اصحاب کہف) پر تاکہ وہ جان لیں کہ بلا شبہ اللہ تعالیٰ کا وعدہ سچا ہے اور بلاشبہ قیامت کے آنے میں کوئی شبہ نہیں ۔ جب وہ بستی والے جھگڑ رہے تھے آپس میں انکے معاملہ میں تو بعض نے کہا کہ (بطور یادگار) تعمیر کرو ان کے غار پر کوئی عمارت ان کا رب انکے اعمال سے خوب واقف ہے، کہنے لگے وہ لوگ جو غالب آئے تھے اپنے کام پر کہ بخدا ہم ضرور ان پر ایک مسجد بنائیں گے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

@@ -3176,6 +3176,12 @@ Tumhare liye rozon ke zamane mein raaton ko apni biwiyon ke paas jana halal kard
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+حلال ہوا تم کو روزہ کی رات میں بے حجاب ہونا اپنی عورتوں سے [۲۸۴] وہ پوشاک ہیں تمہاری اور تم پوشاک ہو انکی [۲۸۵] اللہ کو معلوم ہے کہ تم خیانت کرتے تھے اپنی جانوں سے [۲۸۶] سو معاف کیا تم کو اور درگذر کی تم سے پھر ملو اپنی عورتوں سے اور طلب کرو اس کو جو لکھ دیا ہے اللہ نے تمہارے لئے [۲۸۷] اور کھاؤ اور پیو جب تک کہ صاف نظر آئے تم کو دھاری سفید صبح کی جدا دھاری سیاہ سے [۲۸۸] پھر پورا کرو روزہ کو رات تک [۲۸۹] اور نہ ملو عورتوں سے جب تک تم اعتکاف کرو مسجدوں میں [۲۹۰] یہ حدیں باندھی ہوئی ہیں اللہ کی سو انکے نزدیک نہ جاؤ اسی طرح بیان فرماتا ہے اللہ اپنی آیتیں لوگوں کے واسطے تاکہ وہ بچتے رہیں [۲۹۱]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 (اے مسلمانو) روزوں کی رات تمہارے لئے اپنی عورتوں سے مباشرت کرنا حلال کر دیا گیا ہے۔ وہ (عورتیں) تمہارا لباس ہیں اور تم ان کا لباس ہو خدا جانتا ہے کہ تم اپنی ذات کے ساتھ خیانت کرتے رہے ہو تو اس نے تمہاری توبہ قبول کی اور تمہیں معاف کر دیا۔ پس اب تم ان سے (روزوں کی راتوں میں) مباشرت کرو۔ اور جو کچھ (اولاد) خدا نے تمہارے مقدر میں لکھ دی ہے اسے طلب کرو۔ اور (رات کو) کھاؤ پیؤ۔ یہاں تک کہ صبح کا سفید ڈورا (رات کی) سیاہ ڈوری سے الگ ہو کر ظاہر ہو جائے پھر رات تک روزہ کو پورا کرو۔ اور جب تم مسجدوں میں اعتکاف (قیام) کئے ہوئے ہو تو (رات کو بھی) بیویوں سے مباشرت نہ کرو۔ یہ اللہ تعالیٰ کی مقرر کی ہوئی حدیں ہیں ان کے قریب نہ جاؤ اس طرح خدا اپنی آیتوں (احکام) کو لوگوں کے لئے بیان کرتا ہے تاکہ وہ پرہیزگار بن جائیں۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Rozay ki raaton mein apni biwiyon say milna tumharay liye halal kiya gaya woh tu
 roze ki raatho mein apni biwiyo se milna tumhaare liye halaal kiya gaya, wo tumhaara libaas hai aur tum un ke libaas ho, tumhari poshida qayaanato ka Allah ta’ala ko ilm hai, us ne tumhaari tauba qubool farma kar tum se dar guzar farma liya, ab tumhe un se mubaashirath ki aur Allah ta’ala ki likhi hoyi cheez ko talaash karne ki ijaazath hai, tum khaate pite raho yaha tak ke subaah ka safedh dhaaga, siyaah dhaage se zaaher ho jaaye, phir raath tak roze ko pura karo, aur aurto se us waqth mubaashirath na karo jab ke tum masjido mein etekaaf mein ho, ye Allah ta’ala ki hudoodh hai, tum in ke qareeb bhi na jaao, isi tarah Allah ta’ala apni aayate logo ke liye bayaan farmaata hai, ta ke wo bache
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+حلال ف کر دیا گیا ہے تمہارے لئے رمضان کی راتوں میں اپنی عورتوں کے پاس جانا۔ وہ ف پردہ ، زینت وآرام ہیں اور تم ان کے لئے پردہ، زینت و آرام ہو۔ جانتا ہے اللہ تعالیٰ کہ تم خیانت کیا کرتے تھے اپنے آپ سے پس اس نے نظر کرم فرمائی تم پر اور معاف کر دیا تمہیں، سو اب تم ان سے ملو ملاؤ اور طلب کرو جو (قسمت میں ) لکھ دیا ہے اللہ نے تمہارے لئے اور کھاؤ اور پیؤ یہاں تک کہ ظاہر ہوجائے تمہارے لئے سفید ڈورا۔ سیاہ ڈورے سے ف صبح کے وقت پھر پورا کرو ف روزہ کو رات تک اور نہ مباشرت کرو ان سے ف جب کہ تم اعتکاف بیٹھے ہو مسجدوں میں یہ اللہ کی حدیں ہیں ان (کو توڑنے ) کے ف قریب بھی نہ جانا۔ اسی طرح بیان فرماتا ہے اللہ تعالیٰ اپنی آیتیں لوگوں کے لئے تاکہ وہ تقویٰ اختیار کر لیں
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

@@ -3176,6 +3176,12 @@ Aey logon jo iman laye ho, agar tum meri raah mein jihad karne ke liye aur meri 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+[ا] اے ایمان والو نہ پکڑو میرےاور اپنے دشمنوں کو دوست تم اُنکو پیغام بھیجتےہو دوستی سے [۲] اور وہ منکر ہوئے ہیں اُس سے جو تمہارے پاس آیا سچا دین [۳] نکالتے ہیں رسول کو اور تم کو اس بات پر کہ تم مانتے ہو اللہ کو جو رب ہے تمہارا [۴] اگر تم نکلے ہو لڑنے کو میری راہ میں اور طلب کرنے کو میری رضامندی [۵] تم اُنکو چھپا کر بھیجتے ہو دوستی کے پیغام اور مجھ کو خوب معلوم ہے جو چھپایا تم نے اور جو ظاہر کیا تم نے [۶] اور جو کوئی تم میں یہ کام کرے تو وہ بھول گیا سیدھی راہ [۷]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے ایمان والو! تم میرے اور اپنے دشمن کو اپنا ایسا (جگری) دوست نہ بناؤ کہ ان سے محبت کا اظہار کرنے لگو حالانکہ وہ اس (دینِ) حق کے منکر ہیں جو تمہارے پاس آیا ہے اور وہ رسولِ خدا(ص) کو اور خود تم کو محض اس بنا پر جلا وطن کرتے ہیں کہ تم اپنے پروردگار اللہ پر ایمان لائے ہو (یہ سب کچھ کرو) اگر تم میری راہ میں جہاد کرنے اور میری خوشنودی حاصل کرنے کیلئے (اپنے گھروں سے) نکلے ہو؟ تم چھپ کر ان کو دوستی کا پیغام بھیجتے ہو حالانکہ میں خوب جانتا ہوں جو کچھ تم چھپاتے ہو اور جو کچھ تم ظاہر کرتے ہواور جو تم میں سے ایسا کرے وہ راہِ راست سے بھٹک گیا۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aey woh logo jo eman laye ho! Meray aur (khud) apney dushmanon ko apna dost na b
 aye wo logo jo imaan laaye ho, mere aur (khud) apne dushmano ko apna dosth na banaao, tum to dosti se un ki taraf paighaam bhejte ho aur wo us haq ke saath jo tumhaare paas aa chuka hai kufr karte hai, paighambar ko aur khud tumhe bhi mehez is wajeh jila watan karte hai, ke tum apne rab par imaan rakhte ho, agar tum meri raah mein jihaad ke liye aur meri raza mandhi ki talab mein nikalte ho (to un se dostiyaa na karo) tum un ke paas muhabbath ka paighaam poshida poshida bhejte ho aur mujhe qoob maloom hai jo tum ne chupaaya aur wo bhi jo tum ne zaaher kiye, tum mein se jo bhi us kaam ko karega wo yaqinan raah raasth se behek jayega
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو! نہ بنا ؤ میرے دشمنوں کو اور اپنے دشمنوں کو ( اپنے ) جگری دوست تم تو اظہار محبت کرتے ہو ان سے حالانکہ وہ انکار کرتے ہیں (اس دین) حق کا جو تمہارے پاس آیا ہے انہوں نے نکالا ہے رسول (مکرم) کو اور تمہیں بھی ( مکہ سے) محض اس لیے کہت م ایمان لائے ہو اللہ پر جو تمہارا پروردگار ہے ۔ اگر تم جہاد کرنے نکلے ہو میری راہ میں اور میری رضا جوئی کے لیے (تو انہیں دوست مت بناؤ) تم بڑی راز داری سے ان کی طرف محبت کا پیغام بھیجتے ہو حالانکہ میں جانتا ہوں جو تم نے چھپا رکھا ہے اور جو تم نے ظاہر کیا اور جو ایسا کرے تم میں سے تو وہ بھٹک گیا راہ راست سے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

@@ -3176,6 +3176,12 @@ Log tumse ‘kalalah’(inheritance from those woh have left behind no lineal he
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+حکم پوچھتے ہیں تجھ سے سو کہہ دے اللہ حکم بتاتا ہے تم کو کلالہ کا [۲۳۷] اگر کوئی مرد مر گیا اور اس کے بیٹا نہیں اور اس کے ایک بہن ہے تو اس کو پہنچے آدھا اس کا جو چھوڑ مرا [۲۳۸] اور وہ بھائی وارث ہے اس بہن کا اگر نہ ہو اس کے بیٹا [۲۳۹] پھر اگر بہنیں دو ہوں تو انکو پہنچے دو تہائی اس مال کا جو چھوڑ مرا [۲۴۰] اور اگر کئ شخص ہوں اسی رشتہ کے کچھ مرد اور کچھ عورتیں تو ایک مرد کا حصہ ہے برابر دو عورتوں کے [۲۴۱] بیان کرتا ہے اللہ تمہارے واسطے تاکہ تم گمراہ نہ ہو [۲۴۲] اور اللہ ہر چیز سےواقف ہے [۲۴۳]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے رسول یہ لوگ آپ سے فتویٰ پوچھتے ہیں۔ کہہ دیجیے! کہ اللہ تمہیں کلالہ کے بارے میں فتویٰ دیتا ہے کہ اگر کوئی ایسا شخص مر جائے جس کی اولاد نہ ہو اور اس کی ایک بہن ہو تو اس کا آدھا ترکہ اس کا ہوگا۔ اور اگر وہ (بہن) مر جائے اور اس کی کوئی اولاد نہ ہو (اور ایک بھائی ہو) تو وہ اس کے پورے ترکہ کا وارث ہوگا۔ اور اگر کسی مرنے والے کی دو بہنیں ہوں تو ان کا اس کے ترکہ میں سے دو تہائی حصہ ہوگا۔ اور اگر کئی بھائی بہن ہوں یعنی مرد عورت دونوں ہوں تو ایک مرد کو دو عورتوں کے برابر حصہ ملے گا۔ اللہ تعالیٰ تمہارے لئے کھول کر احکام بیان کرتا ہے۔ تاکہ تم گمراہ نہ ہو اور اللہ ہر چیز کا بڑا جاننے والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aap say fatwa poochtay hain aap keh dijiye kay Allah Taalaa (khud) tumhen kalala
 aap se fatwa pochte hai, aap keh dijiye ke Allah ta’ala (khud) tumhe kalaala26 ke baare mein fatwa deta hai, agar koyi shaqs mar jaaye jis ki aulaad na ho aur ek behan ho to us ke chohde hoye maal ka aadha hissa hai aur wo bhai us behan ka waaris hoga agar us ke aulaad na ho, pas agar behne do ho to unhe kul chohde hoye ka do tihaayi milega aur agar kayi shaqs us naate ke hai mardh bhi aur aurte bhi, to mardh ke liye hissa hai, misl do aurto ke, Allah ta’ala tumhaare liye bayaan farma raha hai, ke aisa na ho ke tum bahek jaao, aur Allah ta’ala har cheez se waaqif hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+(اے میرے رسول) فتویٰ پوچھتے ہیں آپ سے۔ آپ فرمائیے اللہ تعالیٰ فتویٰ دیتا ہے تمھیں کلالہ (کی میراث) کے بارے میں اگر کوئی ایسا آدمی فوت ہوجائے نہ جس کی کوئی اولاد اور اس کی ایک بہن ہو تو بہن کا نصف حصہ ہے اس کے ترکہ سے اور وہ وارث ہوگا اپنی بہن کا اگر نہ ہو اس بہن کی کوئی اولاد۔ پھر اگر دو بہنیں ہوں تو ان دونوں کو دو تہائی ملے گا اس سے جو اس نے چھوڑا اور اگر وارث ہوں بہن بھائی مرد بھی اور عورتیں بھی تو مرد (بھائی) کا حصہ دوعورتوں (بہنوں) کے حصہ کے برابر ہے۔ صاف صاف بیان کرتا ہے اللہ تمارے لیے (اپنے ) احکام تاکہ گمراہ نہ ہوجاؤ اور اللہ ہر چیز کو خوب جاننے والا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

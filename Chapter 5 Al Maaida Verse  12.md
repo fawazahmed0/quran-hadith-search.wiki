@@ -3176,6 +3176,12 @@ Allah ne bani Israel se pukhta ahad liya tha aur in mein barah (twelve) naqeeb(l
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور لے چکا ہے اللہ عہد بنی اسرائیل سے [۵۲] اور مقرر کئے ہم نے ان میں بارہ سردار [۵۳] اور کہا اللہ نے میں تمہارے ساتھ ہو [۵۴] اگر تم قائم رکھو گے نماز اور دیتے رہو گے زکوٰۃ اور یقین لاؤ گے میرے رسولوں پر اور مدد کرو گے ان کی [۵۵] اور قرض دو گے اللہ کو [۵۶] اچھی طرح کا قرض [۵۷] تو البتہ دور کروں گا میں تم سے گناہ تمہارے اور داخل کروں گا تم کو باغوں میں کہ جن کے نیچے بہتی ہیں نہریں [۵۸] پھر جو کوئی کافر رہا تم میں سے اس کے بعد تو وہ بیشک گمراہ ہوا سیدھے راستہ سے [۵۹]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور بلاشبہ اللہ نے بنی اسرائیل سے عہدوپیمان لیا تھا اور ہم نے بھی بارہ نقیب (سردار) مقرر کئے تھے۔ اور اللہ نے (ان سے) کہا تھا کہ بے شک میں تمہارے ساتھ ہوں۔ تو اگر تم نماز قائم رکھوگے، اور زکوٰۃ دیتے رہوگے اور میرے رسولوں پر ایمان لاتے رہوگے، اور ان کی مدد کرتے رہوگے اور اللہ کو قرضہ حسنہ دیتے رہوگے تو میں ضرور تمہارے گناہ تم سے دور کر دوں گا۔ (معاف کر دوں گا) اور تمہیں ان بہشتوں میں داخل کروں گا۔ جن کے نیچے سے نہریں جاری ہوں گی مگر تم میں سے جس نے اس کے بعد کفر اختیار کیا وہ ضرور سیدھے راستے سے بھٹک گیا۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur Allah Taalaa ney bani israeel say ehad-o-paymaan liya aur unhi mein say baar
 aur Allah tala ne bani israel se ahad wa paima liya aur unhee mein se baara sardar hum ne muqarrar farmae, aur Allah tala ne farma diya ke yaqinan main tumhare sath hoon, agar tum namaz qayam rakhoge aur zakath dete rahoge aur mere rasulo ko mante rahoge aur un ki madad karte rahoge aur Allah tala ko behtar qarz dete rahoge,tuh yaqinan main tumhari boraiya tum se door rakhonga aur tumhe un jannato mein le jaonga jin ke niche chashme beh rahe hai,ab us ahad wa paima ke badh bhi tum mein se jo inkari ho jae,wo yaqinan rahe rasth se bhatak gaya
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور یقیناً لیا تھا اللہ تعالیٰ نے پختہ وعدہ بنی اسرائیل سے اور ہم نے مقرر کیے ان میں سے بارہ سردار اور فرمایا تھا اللہ تعالیٰ نے کہ میں تمھارے ساتھ ہوں اگر تم صحیح صحیح ادا کرتے رہے نماز اور دیتے رہے زکوٰۃ اور ایمان لائے میرے رسولوں پر اور مدد کرتے رہے ان کی اور قرض دیتے رہے اللہ کو قرض حسن تو میں جرور دور کردوں گا تم سے تمھارے گناہ اور میں داخل کروں گا تمھیں باغات میں رواں ہیں جن کے نیچے نہریں تو جس نے کفر کیا اس کے بعد تم میں سے تو یقیناً وہ بھٹک گیا سیدھی راہ سے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

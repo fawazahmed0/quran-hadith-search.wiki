@@ -3176,6 +3176,12 @@ Log puchte hain ke unke liye kya halal kiya gaya hai, kaho tumhare liye sari paa
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+تجھ سے پوچھتے ہیں کہ کیا چیز ان کےلئے حلال ہے کہہ دے تم کو حلال ہیں ستھری چیزیں [۲۳] اور جو سدھاؤ شکاری جانور شکار پر دوڑانے کو کہ ان کو سکھاتے ہو اس میں سےجو اللہ نے تم کو سکھایا ہے سو کھاؤ اس میں سے جو پکڑ رکھیں تمہارےواسطے اور اللہ کا نام لو اس پر [۲۴] اور ڈرتے رہو اللہ سے بیشک اللہ جلد لینے والا ہے حساب [۲۵]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 لوگ آپ سے پوچھتے ہیں کہ ان کے لئے کون سی چیزیں حلال کی گئی ہیں؟ کہہ دیجیئے کہ تمہارے لئے سب پاک و پاکیزہ چیزیں حلال کر دی گئیں اور جن شکاری جانوروں کو تم نے سدھایا ہو جن کو خدا کے سکھائے ہوئے طریقہ کے مطابق (شکار پکڑنے کا) طریقہ سکھایا ہو تو جسے وہ تمہارے لئے پکڑ رکھیں۔ اس میں سے بھی کھا سکتے ہو۔ اور اس پر (شکار پر چھوڑتے وقت) خدا کا نام لے لو۔ اور اللہ سے (اس کی معصیت کاری سے) ڈرو۔ بے شک اللہ بہت جلد حساب لینے والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aap say daryaft kertay hain kay unn kay liye kiya kuch halal hai? Aap keh dijiye
 aap se daryafth karte hai ke un ke liye kya kuch halal hai? aap keh dijiye ke tamam pak chize tumhare liye halal ki gai hai, aur jin shikar khelne wale janwaro ko tum ne sudhaar rakha hai yani jinhe tum thoda bahuth wo sikhate ho jis ki talim Allah tala ne tumhe de rakhi hai,pus jis shikar ko wo tumhare liye pakad kar rok rakhe,tuh tum us se khalo aur us par Allah tala ke nam ka zikr kar liya karo,aur Allah tala se darte raho,yaqinan Allah tala jald hisab lene wala hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+پُوچھتے ہیں آپ سے کہ کیا کیا حلال کیا گیا ہے انن کے لیے آپ فرمائیے حلا ل کی گئی ہیں تمھارے لیے پاک چیزیں اور (شکار) ان کا سکھایا ہے تم نے جنھیں شکاری جانوروں سے شکار پکڑنے کی تعلیم دیتے ہوئے تم سکھاتے ہو انھیں (وہ طریقہ) جو سکھایا ہے تمھیں اللہ نے تو کھاؤ اس میں سے جسے پکڑے رکھیں تمھارے لیے اور لیا کرو اللہ کا نام اس جانور پر اور ڈرتے رہو اللہ سے بےشک اللہ تعالیٰ بہت تیز ہے حساب لینے میں۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

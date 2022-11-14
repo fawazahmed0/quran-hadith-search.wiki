@@ -3176,6 +3176,12 @@ Humne apne Rasoolon ko saaf saaf nishaniyon aur hidayaat ke saath bheja, aur unk
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ہم نے بھیجے ہیں اپنے رسول نشانیاں دیکر اور اتاری اُنکے ساتھ کتاب اور ترازو تاکہ لوگ سیدھے رہیں انصاف پر [۴۲] اور ہم نے اتارا لو ہا [۴۳] اُس میں سخت لڑائی ہے اور لوگوں کے کام چلتے ہیں [۴۴] اور تاکہ معلوم کرے اللہ کون مدد کرتا ہے اُسکے رسولوں کی بن دیکھے [۴۵] بیشک اللہ زوآور ہے زبردست [۴۶]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 یقیناً ہم نے اپنے رسولوں(ع) کو کھلی ہوئی دلیلوں (معجزوں) کے ساتھ بھیجا اور ان کے ساتھ کتاب اور میزان نازل کی تاکہ لوگ عدل و انصاف پر قائم ہوں اور ہم نے لوہا نازل کیا (پیدا کیا) جس میں بڑی قوت ہے (اور شدید ہیبت ہے) اور لوگوں کے لئے فائدے بھی ہیں تاکہ اللہ دیکھے کہ کون دیکھے بغیر اس کی اور اس کے رسولوں(ع) کی کون مدد کرتا ہے؟ بےشک اللہ بڑا طاقتور (اور) زبردست ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ yaqeenan hum ney apney payghambaron ko khuli doleelen dey ker bheja our unkay sa
 yaqinan hum ne apne payghambaro ko khuli dalile de kar bheja aur un ke saath kitaab aur mizaan(taraazo) naazil farmaaya ta ke log adl par qaayam rahe aur hum ne lohe ko utaara jis mein saqth haybath wa quwwath hai aur logo ke liye aur bhi (bahuth se) fayde hai aur is liye bhi ke Allah jaan le ke us ki aur us ke rasulo ki madad be dekhe kaun karta hai, beshak Allah quwwath wala aur zabardasth hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+یقینا ہم نے بھیجا ہے اپنے رسولوں کو روشن دلیلوں کے ساتھ اور ہم نے اتاری ہے اور ہم نے اتاری ہے ان کے ساتھ کتاب اور میزان (عدل) تاکہ لوگ انصاف پر قائم رہیں۔ اور ہم نے پیدا کیا لوہے کو اس میں بڑی قوت ہے اور طرح طرح کے فائدے ہیں لوگوں کے لیے اور (یہ سب اس لیے) تاکہ دیکھ لے اللہ تعالیٰ کی کہ کون مدد کرتا ہے اس کی اور اس کے رسولوں کی بن دیکھے یقیناً اللہ تعالیٰ بڑا زور آور ، سب پر غالب ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

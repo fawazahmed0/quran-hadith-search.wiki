@@ -3176,6 +3176,12 @@ Parhezgar-on ke liye jis jannat ka waada kiya gaya hai uski shaan to yeh hai ke 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+احوال اس بہشت کا جس کا وعدہ ہوا ہے ڈرنے والوں سے اس میں نہریں ہیں پانی کی جو بو نہیں کر گیا [۱۹] اور نہریں ہیں دودھ کی جس کا مزہ نہیں پھرا [۲۰] اور نہریں ہیں شراب کی جس میں مزہ ہے پینے والوں کے واسطے [۲۱] اور نہریں ہیں شہد کی جھاگ اترا ہوا [۲۲] اور انکے لئے وہاں سب طرح کے میوےہیں [۲۳] اور معافی ہے انکے رب سے [۲۴] یہ برابر ہے اسکے جو سدا رہے آگ میں اور پلایا جائے انکو کھولتا پانی تو کاٹ نکالے انکی آنتیں [۲۵]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وہ جنت جس کا پرہیزگاروں سے وعدہ کیا گیا ہے اس کی صفت یہ ہے کہ اس میں ایسے پانی کی نہریں ہیں جس میں تغیر نہیں ہوتا اور ایسے دودھ کی نہریں ہیں جس کا مزہ نہیں بدلتا اور ایسے شراب کی نہریں ہیں جو پینے والوں کے لئے لذیذ ہے اور ایسے شہد کی نہریں ہیں جو صاف شفاف ہے اور ان کیلئے وہاں ہر قسم کے پھل ہیں اور ان کے پروردگار کی طرف سے بخشش ہے کیا ایسے (پرہیزگار) لوگ ان لوگوں جیسے ہو سکتے ہیں جو ہمیشہ دوزخ میں رہیں گے اور ان کو ایسا گرم پانی پلایا جائے گا جو ان کی آنتوں کو ٹکڑے ٹکڑے کر دے گا۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Uss jannat ki sift jiss ka perhezgaron say wada kiya gaya hai yeh hai kay uss me
 us jannath ki sifath jis ka parhezgaaro se waada kiya gaya hai, ye hai ke us mein paani ki nehre hai jo badhbo karne waala nahi aur doodh ki nehre hai jin ka maza nahi badhla aur sharaab ki nehre hai jin mein peene waalo ke liye badi lazzath hai aur nehre hai shahedh ki jo bahuth saaf hai aur un ke liye wahaa har qism ke mewe hai aur un ke rab ki taraf se maghfirath hai, kya ye misl is ke hai jo hamesha aag mein rehne waala hai? aur jinhe garam khaulta hoa paani pilaaya jayega jo un ki aantho ko tukde tukde kar dega
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+احوال اس جنت کے جس کا وعدہ متقیوں سے کیا گیا ہے اس میں نہریں ہیں ایسے پانی کی جس کی بو اور مزہ نہیں بگڑتا اور نہریں ہیں دودھ کی جس کا ذائقہ نہیں بدلتا۔ اور نہریں ہیں شراب کی جو لذت بخش ہے پینے والوں کے لیے اور نہریں ہیں شہد کی جو صاف ستھرا ہے ۔ اور ان کے لیے اس میں ہر قسم کے پھل ہوں گے اور (مزید برآں ان کے لیے ) بخشش ہو گی اپنے رب کی طرف سے ۔ (سوچو!) کیا یہ ان کی مانند ہوں گے جو ہمیشہ آگ میں رہیں گے اور انہیں کھولتا پانی پلایا جائے گا اور وہ کاٹ دے گا ان کی آنتوں کو
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

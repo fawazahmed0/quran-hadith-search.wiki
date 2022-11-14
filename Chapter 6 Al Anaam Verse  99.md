@@ -3176,6 +3176,12 @@ Aur wahi hai jisne aasman se pani barsaya, phir uske zariye se har qisam ki naba
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور اسی نے اتارا آسمان سے پانی پھر نکالی ہم نے اس سے اگنے والی ہر چیز [۱۳۳] پھر نکالی اس میں سے سبز کھیتی جس سے ہم نکالتے ہیں دانے ایک پر ایک چڑھا ہوا اور کھجور کے گابھے میں سے پھل کے گچھے جھکے ہوئے [۱۳۴] اور باغ انگور کے اور زیتون کے اور انار کے آپس میں ملتے جلتے اور جدا جدا بھی [۱۳۵] دیکھو ہر ایک درخت کے پھل کو جب وہ پھل لاتا ہے اور اسکے پکنے کو [۱۳۶] ان چیزوں میں نشانیاں ہیں واسطے ایمان والوں کے [۱۳۷]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وہ وہی تو ہے جس نے آسمان کی (بلندی) سے پانی نازل کیا پھر ہم نے اس کے ذریعہ سے ہر قسم کے نباتات اگائے پھر اس سے ہری بھری شاخیں نکالیں کہ ہم اس سے تہہ بہ تہہ (گھتے ہوئے) دانے نکالتے ہیں اور کھجور کے درختوں سے یعنی ان کے شگوفوں سے گچھے نکالتے ہیں جو زمین کی طرف جھکے ہوئے ہیں اور ہم نے انگور، زیتون اور انار کے باغات پیدا کئے جو باہم مشابہ بھی ہیں اور غیر مشابہ بھی اور اس کے پھل کو دیکھو جب وہ پھلتا ہے اور اس کے (پکنے کی کیفیت) کو دیکھو اور بے شک اس میں ایمان لانے والوں کے لئے (اللہ کی توحید و قدرت کی) نشانیاں ہیں۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur woh aisa hai jiss ney aasman say pani barsaya phir hum ney uss kay zariye sa
 aur wo aisa hai jis ne asmaan se paani barsaaya, phir hum ne us ke zariye se har qism ke nabaath ko nikala, phir hum ne us se sabz shaaq nikaali ke us se hum upar tale daane chade hoye nikaalte hai aur khajoor ke daraqto se, yaani un ke goppe mein se qooshe hai, jo niche ko latke jaate hai aur anguro ke baagh aur zaitoon aur anaar ke, baaz ek dosre se milte jhulte hote hai aur kuch ek dosre se milte jhulte nahi hote, har ek ke phal ko dekho jab wo phalta hai aur us ke pakne ko dekho, un mein dalaayel hai, un logo ke liye jo imaan rakhte hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور وہی ہے جس نے اتار ا بادل سے پانی تو ہم نے نکالی اس کے ذریعہ سے اگنے والی ہر چیز پھر ہم نے نکال لین اس سے ہری ہری بالیں نکالتے ہیں اس سے (خوشہ جس میں ) دانے ایک دوسرے پر چڑھے ہوتے ہیں اور نکالتے ہیں کھجور سے یعنی اس کے گابھے سے گچھے نیچے جھکے ہوئے اور (ہم نے پیدا کیے) باغات انگور اور زیتون اور انار کے بعض (شکل و ذائقہ میں ) ایک جیسے ہیں اور بعض الگ الگ ۔ دیکھو ہر درخت کے پھل کی طرف جب وہ پھل دار ہو اور (دیکھو) اس کے پکنے کو بےشک ان میں نشانیاں ہیں (اس کی قدرت کاملہ کی) ۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

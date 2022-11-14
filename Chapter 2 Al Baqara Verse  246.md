@@ -3176,6 +3176,12 @@ Phir tumne us maamle par bhi gaur kiya, jo Moosa ke baad sardaraan e bani Israel
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+کیا نہ دیکھا تو نے ایک جماعت بنی اسرائیل کو موسٰیؑ کے بعد [۴۰۵] جب انہوں نےکہا اپنےنبی سے مقرر کر دو ہمارے لئے ایک بادشاہ تا کہ ہم لڑیں اللہ کی راہ میں پیغمبر نے کہا کیا تم سے یہ بھی توقع ہے کہ اگر حکم ہو تم کو لڑائی کا تو تم اس وقت نہ لڑو وہ بولے ہم کو کیا ہوا کہ ہم نہ لڑیں اللہ کی راہ میں اور ہم تو نکال دیے گئے اپنےگھروں سے اور بیٹوں سے پھر جب حکم ہوا ان کو لڑائی کا تو وہ سب پھر گئے مگر تھوڑے سے ان میں کے اور اللہ تعالیٰ خوب جانتا ہےگنہگاروں کو [۴۰۶]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 کیا تم نے جناب موسیٰ کے بعد بنی اسرائیل کے سرداروں کو نہیں دیکھا کہ جب انہوں نے نبی(ص) سے کہا کہ ہمارے لئے ایک بادشاہ مقرر کر دیجئے تاکہ ہم (اس کی زیر قیادت) راہِ خدا میں جنگ کریں۔ اس نبی نے فرمایا کہیں ایسا نہ ہو کہ جب جنگ تم پر واجب ہو جائے۔ تو پھر تم جنگ نہ کرو۔ انہوں نے کہا کہ ہم کیونکر جنگ نہیں کریں گے؟ جبکہ ہمیں اپنے گھروں اور بال بچوں سے باہر نکال دیا گیا ہے۔ مگر جب جنگ ان پر واجب قرار دی گئی تو ان کے تھوڑے سے آدمیوں کے سوا باقی سب کے سب منحرف ہوگئے (پیٹھ پھیر گئے) اور خدا ظالموں کو خوب جانتا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Kiya aap ney (hazrat) musa kay baad wali bani israeel ki jamat ko nahi dekha jab
 kya aap ne (hazrath) Moosa ke baadh waali bani israel ki jamaath ko nahi dekha, jab ke unhone apne paighambar se kaha ke kisi ko hamaara badshaah bana di jiye ta ke hum Allah ki raah mein jihaad kare, paighambar ne kaha ke mumkin hai jihaad farz ho jaane ke baadh tum jihaad na karo, unhone kaha ke bhala hum Allah ki raah mein jihaad kyo na karenge? hum to apne gharo se ujaade gaye hai aur baccho se door kar diye gaye hai, phir jab un par jihaad farz hoa to sivaaye thode se logo ke sab phir gaye aur Allah ta’ala zaalimo ko qoob jaanta hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+کیا نہیں دیکھا تم نے اس گروہ کو بنی اسرائیل سے (جو) موسیٰ کے بعد ہوا جب کہا انھوں نے اپنے نبی سے کہ مقرر کردو ہامرے لیے ایک امیر تاکہ لڑائی کریں ہم اللہ کی راہ میں نبی نے کہا کہیں ایسا نہ ہو کہ فرض کردیا جائے تم پر جہاد تو تم جہاد نہ کرو وہ کہنے لگے (کوئی وجہ) نہیں ہمارے لیے کہ ہم جہاد نہ کریں اللہ کی راہ میں حالانکہ ہم نکالے گئے اپنے گھروں سے اور اپنے فرزندوں سے مگر جب فرض کردیا گیا ان پر جہاد تو منہ پھیر لیا انھوں نے بجز چند نے ان میں سے اور اللہ تعالیٰ خوب جاننے والا ہے ظالموں کو ۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

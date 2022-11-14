@@ -3176,6 +3176,12 @@ Phir jab woh apni (iddat ki) muddat ke khaatmay par pahunchey to ya unhein bhale
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+پھر جب پہنچیں اپنے وعدہ کو تو رکھ لو اُنکو دستور کے موافق یا چھوڑ دو اُنکو دستور کے موافق [۸] اور گواہ کر لو دو معتبر اپنے میں کے [۹] اور سیدھی ادا کرو گواہی اللہ کے واسطے [۱۰] یہ بات جو ہے اس سے سمجھ جائے گا جو کوئی یقین رکھتا ہو گا اللہ پر اور پچھلے دن پر [۱۱] اور جو کوئی ڈرتا ہے اللہ سے وہ کر دے اُس کا گذارہ [۱۲]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 تو جب وہ اپنی (مقررہ) عدت کی مدت کو پہنچ جائیں تو ان کو یا تو قاعدہ (اور شائستہ طریقہ) سے (اپنے نکاح میں) روک لو یا پھر قاعدہ (اور اچھے طریقہ) سے جدا کر دو اور اپنے میں سے دو عادل آدمیوں کو گواہ بناؤ اور خدا کیلئے صحیح گواہی دو ان باتوں سے اس شخص کو نصیحت کی جاتی ہے جو اللہ اور آخرت کے دن پر ایمان رکھتا ہے اور جو کوئی خدا سے ڈرتا ہے اللہ اس کیلئے (مشکل سے نجات کا) راستہ پیدا کر دیتا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Pus jab yen aurten apni iddat poori kerney kay qarib phonch jayen to unhen ya to
 pas jab ye aurte apni iddath puri karne ke qareeb pahonch jaaye, to unhe ya to qayede ke mutaabiq apne nikaah mein rehne do ya dastoor ke mutaabiq unhe alag kardo aur aapas mein se do aadil shaqso ko gawaah karlo aur Allah ki raza mandhi ke liye theek theek gawaahi do, yahi hai wo jis ki nasihath ose ki jaati hai jo Allah par aur qayaamath ke din par imaan rakhta ho aur jo shaqs Allah se darta hai Allah us ke liye chutkaare ki shakal nikaal deta hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+تو جب وہ پہنچنے لگیں اپنی میعاد کو تو روک لو انہیں بھلائی کے ساتھ یا جدا کردو انہیں بھلائی کے ساتھ اور گواہ مقرر کرلو دو معتبر آدمی اپنے میں سے اور گواہی ٹھیک ٹھیک اللہ کے واسے دو ان باتوں سے نصیحت کی جاتی ہے اس شخص کو جو ایمان رکھتا ہو اللہ تعالیٰ پر اور یوم آخرت پر ۔ اور جو (خوش بخت) ڈرتا رہتا ہے اللہ تعالیٰ سے بنا دیتا ہے اللہ اس کے لیے نجات کا راستہ
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

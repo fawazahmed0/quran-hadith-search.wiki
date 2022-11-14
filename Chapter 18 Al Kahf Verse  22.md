@@ -3176,6 +3176,12 @@ Kuch log kahenge ke woh teen thay aur chutha (fourth) unka kutta tha aur kuch du
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اب یہی کہیں گے وہ تین ہیں چوتھا ان کا کتا اور یہ بھی کہیں گے وہ پانچ ہیں چھٹا ان کا کتا بدون نشانی دیکھے پتھر چلانا [۲۳] اور یہ بھی کہیں گے وہ سات ہیں اور آٹھوں انکا کتا تو کہہ میرا رب خوب جانتا ہے ان کی گنتی ان کی خبر نہیں رکھتے مگر تھوڑے لوگ سو مت جھگڑ ان کی بات میں مگر سر سری جھگڑا اور مت تحقیق کر ان کا حال ان میں کسی سے [۲۴]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 عنقریب کچھ لوگ کہہ دیں گے کہ وہ تین تھے اور چوتھا ان کا کتا تھا۔ اور کچھ کہہ دیں گے کہ وہ پانچ تھے اور چھٹا ان کا کتا تھا۔ (اے رسول(ص)) کہہ دیجیئے کہ میرا پروردگار ہی ان کی تعداد کو بہتر جانتا ہے۔ اور بہت کم لوگوں کو ان کا علم ہے۔ سو ان کے بارے میں سوائے سرسری گفتگو کے لوگوں سے زیادہ بحث نہ کریں اور نہ ہی ان کے بارے میں ان میں سے کسی سے کچھ پوچھیں۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Kuch log to kahen gay kay ashaab-e-kahaf teen thay aut chotha unn ka kuta tha. K
 kuch log to kahenge ke as-haabe kahaf teen thein aur chautha un ka kutta tha, kuch kahenge ke paanch thein aur cheta un ka kutta tha, ghaib ki baato mein atkal (ke teer ta-ke) chalaate hai, kuch kahenge ke wo saath hai aur aatwa un ka kutta hai, aap keh dijiye ke mera parvardigaar un ki tedaad ko ba-qoobi jaane wala hai, unhe bahuth hee kam log jaante hai, pas aap unke muqaddame mein sirf sarsari guftago hee kare aur un mein se kisi se un ke baare mein pooch gaj bhi na kare
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+کچھ کہیں گے کہ اصحاب کہف تین تھے چوتھا ان کا کتّا تھا کچھ کہیں گے وہ پانچ تھے چھٹا ان کا کتّا تھا یہ سب تخمینے ہیں بن دیکھے اور کچھ کہیں گے وہ سات تھے اور آٹھواں ان کا کتّا تھا آپ فرمائیے (اس بحث کو رہنے دو) میرا رب بہتر جانتا ہے انکی تعداد کو (اور ) نہیں جانتے ان (کی صحیح تعداد) کو مگر چند آدمی ۔ سو بحث نہ کرو ان کے بارے میں بجز اس کے کہ سرسری سی گفتگو ہو جائے اور نہ دریافت کرو انکے متعلق (اہل کتاب) میں کسی اور سے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

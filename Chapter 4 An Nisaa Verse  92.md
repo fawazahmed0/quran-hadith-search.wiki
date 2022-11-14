@@ -3176,6 +3176,12 @@ Kisi momin ka yeh kaam nahin hai ke dusre momin ko qatal karey, illa yeh ke usse
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور مسلمان کا کام نہیں کہ قتل کرے مسلمان کو مگر غلطی سے [۱۴۶] اور جو قتل کرے مسلمان کو غلطی سے تو آزاد کرے گردن ایک مسلمان کی اور خون بہا پہنچائے اسکے گھر والوں کو مگر یہ کہ وہ معاف کر دیں پھر اگر مقتول تھا ایسی قوم میں سےکہ وہ تمہارے دشمن ہیں اور خود وہ مسلمان تھا تو آزاد کرے گردن ایک مسلمان کی اور اگر وہ تھا ایسی قوم میں سےکہ تم میں اور ان میں عہد ہے تو خون بہا پہنچائے اس کےگھر والوں کو اور آزاد کرے گردن ایک مسلمان کی پھر جس کو میسر نہ ہو تو روزے رکھے دو مہینے کے برابر گناہ بخشوانے کو اللہ سے اور اللہ جاننے والا حکمت والا ہے [۱۴۷]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 کسی مسلمان کے لئے روا نہیں ہے کہ وہ کسی مسلمان کو قتل کرے مگر غلطی سے۔ اور جو کوئی کسی مؤمن کو غلطی سے قتل کرے (تو اس کا کفارہ یہ ہے کہ) ایک مؤمن غلام آزاد کیا جائے اور خون بہا اس کے گھر والوں (وارثوں) کو ادا کیا جائے، مگر یہ کہ وہ لوگ خود (خون بہا) معاف کر دیں۔ پھر اگر مقتول تمہاری دشمن قوم سے تعلق رکھتا ہو، مگر وہ خود مسلمان ہو تو پھر (اس کا کفارہ) ایک مؤمن غلام کا آزاد کرنا ہے اور اگر وہ (مقتول) ایسی (غیر مسلم) قوم کا فرد ہو جس کے اور تمہارے درمیان (جنگ نہ کرنے کا) معاہدہ ہے۔ تو (کفارہ میں) ایک خون بہا اس کے وارثوں کے حوالے کیا جائے گا۔ اور ایک مسلمان غلام بھی آزاد کیا جائے گا اور جس کو (غلام) میسر نہ ہو تو وہ مسلسل دو مہینے روزے رکھے گا۔ یہ اللہ کی طرف سے (اس گناہ کی) توبہ مقرر ہے۔ خدا بڑا جاننے والا اور بڑا حکمت والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Kissi momin ko doosray momin ka qatal ker dena zaiba nahi magar ghalati say hoja
 kisi momin ko dosre momin ka qatl kar dena zeba nahi magar ghalti se ho jaaye (to aur baath hai) jo shaqs kisi musalmaan ko bila qasd maar daale us par ek musalmaan ghulaam ki gardan azaad karna aur maqtool ke azizo ko qoon baha pahochaana hai, haan ye aur baath hai ke wo log ba-taur sadqa maaf karde aur agar maqtool tumhaari dushman khaum ka ho aur ho wo musalmaan to sirf ek momin ghulaam ki gardan azaad karna laazmi hai aur agar maqtool us khaum se ho ke tum mein aur un mein ahad wa paimaan hai to qoon baha laazim hai jo us ke kumbe waalo ko pahonchaaya jaaye aur ek musalmaan ghulaam ka azaad karna bhi (zaruri hai) pas jo na paaye us ke zimme do mahine ke lagaa-taar roze hai,Allah ta’ala se baqsh waane ke liye aur Allah ta’ala ba-qoobi jaanne waala aur hikmath waala hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور نہیں (جائز) کسی موکن کے لیے کہ قتل کرے کسی مومن کو مگر غلطی سے اور جس نے قتل کیس کسی مومن کو غلطی سے تو (اس کی سزا یہ ہے کہ ) آزاد کرے مسلمان غلام اور خوں بہا ادا کرے مقتول کے گھر والوں کو مگر یہ کہ وہ خود ہی (خوں بہا) معاف کردیں پھر اگر ہو (مقتول) اس قوم سے جو دشمن ہے تمہار لیکن وہ (مقتول) خود مومن ہو تو (قاتل) آزاد کرے ایک مسلمان غلام اور اگر مقتول اس قوم سے ہو کہ ہوچکا ہے تمہارے درمیان اور ان کے درمیان معاہدہ تو (قاتل) خوں بہادے دے اس کے گھر والوں کو اور آزاد کرے ایک مسلمان غلام تو جو شخص غلام نہ پاسکے تو روزے رکھے دہ ماہ لگا تار ( اس گناہ کی) توبہ اللہ کی طرف سے (یہی مقرر ہے) اور ہے اللہ تعالیٰ سب کچھ جاننے والا حکمت والا۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

@@ -3176,6 +3176,12 @@ Yeh woh log hain jo apne gharon se na-haqq nikal diye gaye sirf is kasoor par ke
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وہ لوگ جنکو نکالا اُنکے گھروں سے اور دعویٰ کچھ نہیں سوائے اسکے کہ وہ کہتے ہیں ہمارا رب اللہ ہے [۷۰] اور اگر نہ ہٹایا کرتا اللہ لوگوں کو ایک کو دوسرے سے تو ڈھائے جاتے تکئے اور مدرسے اور عبادت خانے اور مسجدیں جن میں نام پڑھا جاتا ہے اللہ کا بہت اور اللہ مقرر مدد کرے گا اُسکی جو مدد کرے گا اُسکی بیشک اللہ زبردست ہے زور والا [۷۱]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 یہ وہ (مظلوم) ہیں جو ناحق اپنے گھروں سے نکال دیئے گئے صرف اتنی بات پر کہ وہ کہتے تھے کہ ہمارا پروردگار اللہ ہے اور اگر خدا بعض لوگوں کو بعض کے ذریعہ سے دفع نہ کرتا رہتا تو نصرانیوں کی خانقاہیں اور گرجے اور (یہود کے) عبادت خانے اور (مسلمانوں کی) مسجدیں جن میں بکثرت ذکر خدا ہوتا ہے۔ سب گرا دی جاتیں جو کوئی اللہ (کے دین) کی مدد کرے گا اللہ ضرور اس کی مدد کرے گا۔ بیشک وہ طاقت والا (اور) غالب آنے والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Yeh woh hain jinhen na-haq apnay gharon say nikala gaya sirf unn kay iss qol per
 ye wo hai jinhe na haq apne gharo se nikala gaya, sirf un ke us qaul par ke hamaara parvardigaar faqath Allah hai, agar Allah ta’ala logo ko aapas mein ek dosre se na hata ta rehta, to ibaadath khaane aur girje aur masjide aur yahoodiyo ke ma-badh aur wo masjide bhi dha di jaati, jahaan Allah ka naam ba kasrath liya jaata hai, jo Allah ki madad karega, Allah bhi zaroor us ki madad karega, beshak Allah ta’ala badi khuwwato waala, bade ghalbe waala hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وہ (مظلوم) جن کو نکال دیا گیا تھا ان کے گھروں سے ناحق صرف اتنی بات پر کہ انھوں نے کہا کہ ہمارا پروردگار اللہ تعالیٰ ہے اور اگر اللہ تعالیٰ بچاؤ نہ کرتا لوگوں کا انھیں ایک دوسرے سے ٹکراکر تو (طاقتور کی غارتگری سے) منہدم ہو جائیں خانقاہیں اور گرجے اور کلیسے اور مسجدیں جن میں اللہ تعالیٰ کے نام کا ذکر کثرت سے کیا جاتا ہے اور اللہ تعالیٰ ضرور مدد فرمائیگا اس کی جو اس (کے دین) کی مدد کریگا۔ یقیناً اللہ تعالیٰ قوت والا (اور) سب پر غالب ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

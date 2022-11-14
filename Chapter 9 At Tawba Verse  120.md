@@ -3176,6 +3176,12 @@ Medina ke bashindon aur gird o nawah (dwelling around)ke badwiyon ko yeh hargiz 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+نہ چاہئے مدینہ والوں کو اور انکے گرد کے گنواروں کو کہ پیچھے رہ جائیں رسول اللہ کے ساتھ سے اور نہ یہ کہ اپنی جان کو چاہیں زیادہ رسول کی جان سے [۱۳۹] یہ اس واسطے کہ جہاد کرنے والے نہیں پہنچتی انکو پیاس اور نہ محنت اور نہ بھوک اللہ کی راہ میں اور نہیں قدم رکھتے کہیں جس سے کہ خفا ہوں کافر اور نہ چھینتے ہیں دشمن سے کوئی چیز مگر لکھا جاتا ہے ان کے واسطے اسکے بدلے نیک عمل بیشک اللہ نہیں ضائع کرتا حق نیکی کرنے والوں کا [۱۴۰]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 مدینہ کے باشندوں اور صحرائی عربوں کے لیے یہ درست نہیں ہے کہ پیغمبر خدا کا ساتھ چھوڑ کر پیچھے بیٹھیں۔ اور ان کی جان کی پرواہ نہ کرکے اپنی جانوں کی فکر میں لگ جائیں یہ اس لیے ہے کہ ان (مجاہدین) کو راہ خدا میں (جو بھی مصیبت پیش آتی ہے۔ وہ خواہ) پیاس ہو، جسمانی زحمت و مشقت ہو، بھوک ہو۔ یا کسی ایسے راستہ پر چلنا جو کافروں کے غم و غصہ کا باعث ہو یا دشمن کے مقابلہ میں کوئی کامیابی حاصل کرنا مگر یہ کہ ان تمام تکلیفوں کے عوض ان کے لیے ان کے نامۂ اعمال میں نیک عمل لکھا جاتا ہے یقینا اللہ نیکوکاروں کا اجر و ثواب ضائع نہیں کرتا۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Madinay kay rehney walon ko aur jo dehaati unn kay gird-o-paish mein hain unn ko
 madine ke rehne walo ko aur jo dehati un ke gird wa pesh hai un ko ye zeba na tha ke rasol Allah ko (chod kar) piche reh jae aur na ye ke apni jaan ko un ki jaan se aziz samjhe,ye us sabab se ke un ko Allah ki raah mein jo piyas lagi aur jo thakaan pahochi aur jo bhok lagi aur jo kisi aisi jageh chale jo kuffar ke liye maujibe ghaiz20 hoa ho aur dushmano ki jo kuch qabar li un sub par un ke naam(ek ek ) nek kaam likha gaya,yaqinan Allah tala muqliseen ka ajr zaya nahi karta
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور وہ مجاہدین نہیں خرچ کرتے تھوڑا اور نہ زیادہ اور نہ طے کرتے ہیں کسی وادی کو مگر یہ کہ لکھ لیا جاتا ہے ان کے لیے تاکہ صلہ دے انھیں اللہ تعالیٰ بہترین ، ان کا موں کا جو وہ کیا کرتے تھے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

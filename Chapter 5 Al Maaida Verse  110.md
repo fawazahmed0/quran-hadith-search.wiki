@@ -3176,6 +3176,12 @@ Phir tasawwur karo us mauqe ka jab Allah farmayega ke “Aey Maryam ke bete Isa!
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+جب کہے گا اللہ [۲۵۹] اے عیسٰی مریم کے بیٹے یاد کر میرا احسان جو ہوا ہے تجھ پر اور تیری ماں پر [۲۶۰] جب مدد کی میں نے تیری روح پاک سے تو کلام کرتا تھا لوگوں سے گود میں اور بڑی عمر میں اور جب سکھائی میں نے تجھ کو کتاب اور تہہ کی باتیں اور توریت اور انجیل اور جب تو بناتا تھا گارے سے جانور کی صورت میرے حکم سے پھر پھونک مارتا تھا اسمیں تو ہو جاتا اڑنے والا میرے حکم سے اور اچھا کرتا تھا مادرزاد اندھے کو اور کوڑھی کو میرے حکم سے او رجب نکال کھڑا کرتا تھا مردوں کو میرے حکم سے [۲۶۱] اور جب روکا میں نے بنی اسرائیل کو تجھ سے جب تو لے کر آیا انکے پاس نشانیاں تو کہنے لگے جو کافر تھے ان میں اور کچھ نہیں یہ تو جادو ہے صریح [۲۶۲]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 (اور وہ وقت یاد کرو) جب خدا فرمائے گا اے مریم کے فرزند عیسیٰ میرا وہ انعام یاد کرو۔ جو میں نے تم پر اور تمہاری والدہ پر کیا تھا۔ جب میں نے روح القدس سے تمہاری تائید کی (جس کی وجہ سے) تم گہوارے میں اور ادھیڑ عمر میں لوگوں سے (یکساں) باتیں کرتے تھے اور جب میں نے تمہیں کتاب (لکھنے) حکمت (دانائی)، توراۃ اور انجیل کی تعلیم دی تم میرے حکم سے مٹی سے پرندہ کی شکل (پتلا) بناتے تھے اور پھر اس میں پھونک مارتے تھے اور وہ میرے حکم سے (سچ مچ) پرندہ بن جاتا تھا۔ اور تم میرے حکم سے پیدائشی اندھے اور کوڑھی کو اچھا کر دیتے تھے اور تم میرے حکم سے مردوں کو (زندہ کرکے قبروں سے) نکالا کرتے تھے۔ اور جب میں نے بنی اسرائیل کو تم سے روکا تھا۔ جب تم ان کے پاس بینات و معجزات لائے تھے تو ان میں سے جو کافر (منکر حق) تھے انہوں نے کہا تھا کہ یہ نہیں ہے، مگر کھلا ہوا جادو۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Jab kay Allah Taalaa irshad farmaye ga kay aey essa bin marium mera inam yaad ke
 jab ke Allah ta’ala irshaad farmayega ke aye Isa bin Maryam! mera in’aam yaad karo jo tum par aur tumhaari waaleda par hoa hai, jab main ne tum ko ruhul qudus se tayeed di, tum logo se kalaam karte thein godh mein bhi aur badi umr mein bhi aur jab ke main ne tum ko kitaab aur hikmath ki baatein aur tauraath aur injeel ki taleem di aur jab ke tum mere hukm se gaare22 se ek shakal banaate thein jaise parinde ki shakal hoti hai, phir tum us ke andar phook maar dete thein jis se wo parinda ban jaata tha mere hukm se aur tum accha kar dete thein maadar zaath andhe ko aur kodi ko mere hukm se aur jab ke tum murdo ko nikaal kar khada kar lete thein mere hukm se aur jab ke main ne bani israel ko tum se baaz rakha jab tum un ke paas dalile le kar aaye thein, phir un mein jo kaafir thein unhone kaha tha ke ba-juz khule jaadu ke ye aur kuch bhi nahi
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+جب فرمائے گا اللہ تعالیٰ اے عیسیٰ ( علیہ السلام) بن مریم ! یاد کرو میرا انعام اپنے پر اور اپنی والدہ پر جب میں نے مدد فرمائی تمھاری روح القدس سے باتیں کرتا تھا تو لوگوں سے (جبکہ تو ابھی) پنگھوڑے میں تھا اور جب پکی عمر کو پہنچا ۔ اور جب سکھائی میں تمھیں کتاب اور حکمت اور تورات اور انجیل اور جب تو بناتا تھا کِیچڑ سے پرندے کی سی صورت میرے اذن سے پھر پھونک مارتا تھا اس میں تو وہ (مٹی کا بےجان پتلہ) بن جاتا تھا پرندہ میرے اذن سے اور (جب) تو تندرست کردیا کرتا تھا مادر زاد اندھے کو اور کوڑھی کو میرے اذن سے اور جب تو (زندہ کرکے ) نکالا کرتا تھا مرود ں کو میرے اذن سے ۔ اور جب میں روک دیا تھا بنی اسرائیل کو تجھ سے جب تو آیا تھا ان کے پاس روشن نشانیاں لے کر تو کہا جنھوں نے کفر کیا تھا ان سے کہ یہ سب (معجزات) نہیں ہیں مگر کھلا ہوا جادو۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

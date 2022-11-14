@@ -3176,6 +3176,12 @@ Junke yeh halat paida ho chuki hai isliye aey Muhammad (s.a.s.) ab tum usi deen 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+سو تو اُسی طرف بلا اور قائم رہ جیسا کہ فرما دیا ہے تجھکو اور مت چل انکی خواہشوں پر اور کہہ میں یقین لایا ہر کتاب پر جو اتاری اللہ نے اور مجھ کو حکم ہے کہ انصاف کروں تمہارے بیچ میں اللہ رب ہے ہمارا اور تمہارا ہم کو ملیں گے ہمارے کام اور تمکو تمہارے کام کچھ جھگڑا نہیں ہم میں اور تم میں اللہ اکٹھا کرے گا ہم سب کو اور اسی کی طرف پھر جانا ہے [۲۱]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 پس آپ(ص) اس (دین) کی طرف دعوت دیتے رہیں اور ثابت قدم رہیں جس طرح آپ(ص) کو حکم دیا گیا ہے اور ان لوگوں کی خواہشات کی پیروی نہ کریں اور کہیں کہ میں ہر اس کتاب پر ایمان رکھتا ہوں جو اللہ نے نازل کی ہے اور مجھے حکم دیا گیا ہے کہ میں تمہارے درمیان عدل و انصاف کروں۔ اللہ ہی ہمارا پروردگار ہے اور تمہارا بھی پروردگار ہے ہمارے اعمال ہمارے لئے ہیں اور تمہارے اعمال تمہارے لئے ہیں۔ ہمارے، تمہارے درمیان کوئی بحث درکار نہیں ہے اللہ ہم سب کو (ایک دن) جمع کرے گا اور اسی کی طرف بازگشت ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Pus aap logon ko issi tarah bulatay rahen aur jo kuch aap say kaha gaya hai uss 
 pas aap logo ko osi taraf bulaate rahe aur jo kuch aap se kaha gaya hai, us par mazbooti se jam jaaye aur un ki qaahisho par na chale aur kehde ke Allah ta’ala ne jitni kitaabe naazil farmaayi hai, mera un par imaan hai aur mujhe hukm diya gaya hai ke tum mein insaaf karta raho, hamaara aur tum sab ka parvardigaar Allah hee hai, hamaare amaal hamaare liye hai aur tumhaare amaal tumhaare liye hai, hum tum mein koyi kat hujjati nahi, Allah ta’ala hum (sab) ko jama karega aur osi ki taraf lautna hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+پس اس دین کی طرف آپ دعوت دیتے رہیے اور ثابت قدم رہیے جس طرح آپ کو حکم دیا گیا ہے اور نہ اتباع کیجیے ان کی خواہشات کا اور (برملا) فرمائیے کہ میں ایمان لایا ہر اس کتاب پر جو اللہ نے نازل کی اور مجھے حکم دیا گیا کہ میں عدل کروں تمہارے درمیان اللہ تعالیٰ ہمارا بھی رب ہے اور تمہارا بھی رب ہے ۔ ہمارے لیے ہمارے اعمال ہیں اور تمہارے لیے تمہارے اعمال کسی بحث و تکرار کی ضرورت نہیں ہمارے اور تمہارے درمیان اللہ ہم سب کو جمع کرے گا اور اسی کی طرف (سب نے) پلٹنا ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

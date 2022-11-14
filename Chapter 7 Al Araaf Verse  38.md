@@ -3176,6 +3176,12 @@ Allah farmayega jao, tum bhi usi jahannum mein chale jao jismein tumse pehle guz
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+فرمائے گا داخل ہو جاؤ ہمراہ اور امتوں کے جو تم سے پہلے ہو چکی ہیں جن اور آدمیوں میں سے دوزخ کے اندر [۴۳] جب داخل ہو گی ایک امت تو لعنت کرے گی دوسری امت کو [۴۴] یہاں تک کہ جب گر چکیں گے اس میں سارے تو کہیں گے انکے پچھلے پہلوں کو اے رب ہمارے ہم کو انہی نے گمراہ کیا سو تو انکو دے دونا عذاب آگ کا فرمائے گا کہ دونوں کو دو گنا ہے لیکن تم نہیں جانتے [۴۵]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ارشاد ہوگا تم بھی اسی جہنم میں داخل ہو جاؤ جس میں تم سے پہلے گزرے ہوئے جن و انس کے گروہ داخل ہو چکے ہیں (اور) جب بھی کوئی (جہنم میں) داخل ہوگا تو اپنے ساتھ (پیش رو) گروہ پر لعنت کرے گا۔ یہاں تک کہ جب سب وہاں جمع ہو جائیں گے (سب واصلِ جہنم ہو جائیں گے) تو بعد والا گروہ پہلے گروہ کے بارے میں کہے گا اے پروردگار! انہوں نے ہمیں گمراہ کیا تھا اس لئے انہیں دوزخ کا دوگنا عذاب دے۔ ارشاد ہوگا ہر ایک کے لئے دونا عذاب ہے لیکن تم جانتے نہیں ہو۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Allah Taalaa farmaye ga jo firqay tum say pehlay guzar chukay hain jinnaat mein 
 Allah ta’ala farmayega ke jo firqe tum se pehle guzar chuke hai jinnaath mein se bhi aur aadmiyo mein se bhi, un ke saath tum bhi dozakh mein jaao, jis waqt bhi koyi jamaath daakhil hogi apni dosri jamaath ko laanath karegi, yaha tak ke jab us mein sab jama ho jayenge, to pichle log pehle logo ki nisbath kahenge, ke hamaare parvardigaar hum ko in logo ne gumraah kiya tha, so un ko dozakh ka azaab dogna de, Allah ta’ala farmayega ke sab hee ka dugna hai, lekin tum ko qabar nahi
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اللہ تعالیٰ فرمائے گا داخل ہوجاؤ ان امتوں میں جو گزر چکی ہیں تم سے پہلے جنوں اور انسانوں سے (ان کے پاس) دوزخ میں (داخل ہوجاؤ) جب بھی داخل ہوگی کوئی اُمت تو وہ لعنت بھیجے گی دوسری امت پر یہاں تک کہ جب جمع ہوجائیں گے اس مین سب امیتیں تو کہے گی آکری امت پہلی امتوں کے متعلق اے ہمارے رب! انھوں نے ہمیں گمراہ کیا تھا پس دے ان کو دگنا عذاب آگ سے اللہ تعالیٰ فرمائے گا ہر ایک کے لیے دگنا عذاب ہے لیکن تم نہیں جانتے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

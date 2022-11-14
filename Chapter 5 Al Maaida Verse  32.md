@@ -3176,6 +3176,12 @@ Isi wajah se bani Israel par humne yeh farmaan likh diya tha ke “ jisne kisi I
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اسی سبب سے لکھا ہم نے [۱۱۱] بنی اسرائیل پر کہ جو کوئی قتل کرے ایک جان کو بلاعوض جان کے یا بغیر فساد کرنے کے ملک میں [۱۱۲] تو گویا قتل کر ڈالا اس نے سب لوگوں کو اور جس نے زندہ رکھا ایک جان کو تو گویا زندہ کر دیا سب لوگوں کو [۱۱۳] اور لا چکے ہیں انکے پاس رسول ہمارے کھلے ہوئے حکم [۱۱۴] پھر بہت لوگ ان میں سے اس پر بھی ملک میں دست درازی کرتے ہیں [۱۱۵]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اسی وجہ سے ہم نے بنی اسرائیل پر لکھ دیا کہ جس نے کسی انسان کو قتل کیا بغیر اس کے کہ اس نے کسی کی جان لی ہو، یا زمین میں فساد برپا کیا ہو، تو وہ ایسا ہے جیسے کہ اس نے تمام انسانوں کو قتل کر دیا اور جس نے کسی ایک جان کو بچا لیا، تو وہ ایسا ہے جیسے کہ اس نے تمام انسانوں کو بچا لیا اور بے شک ان (بنی اسرائیل) کے پاس ہمارے رسول کھلی ہوئی نشانیاں لے کر آئے۔ پھر بھی ان میں سے بہت سے لوگ اس کے بعد بھی زمین میں ظلم و تعدی کرنے والے ہی رہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Issi waja say hum ney bani israeel per yeh likh diya kay jo shaks kissi ko bagha
 isi wajeh se hum ne bani israel par ye likh diya ke jo shaqs kisi ko baghair us ke, ke wo kisi ka qaatil ho, ya zamin mein fasad machane wala ho qatl kar dale,tuh goya us ne tamam logo ka qatl kar diya aur jo shaqs kisi ek ki jan bacha le,us ne goya tamam logo ko zinda kar diya aur un ke pas hamare bahuth se rasol zaaher dalile le kar aae,lekin phir us ke badh bhi un mein ke aksar log zamin mein zulm wa zyadati aur zabardsti karne wale hee rahe
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اسی وجہ سے (حکم) لکھ دیا ہم نے بنی اسرائیل پر کہ جس نے قتل کیا کسی انسان کو سوائے قصاص کے اور زمین میں فساد برپا کرنے کے تو گویا اس نے قتل کردیا تمام انسانوں کو اور جس نے بچا لیا کسی جان کو تو گویا بچایا اس نے تمام لوگوں کو اور بےشک آئے ان کے پاس ہمارے رسول روشن دلیلوں کے ساتھ پھر بھی بہت سے لوگ ان میں اس کے بعد بھی زمین میں زیادتیاں کرنے والے ہیں۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

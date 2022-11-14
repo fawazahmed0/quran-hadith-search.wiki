@@ -3176,6 +3176,12 @@ Aey logon jo imaa laye ho, Nabi ke gharon mein bila ijazat na chale aaya karo, n
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو مت جاؤ نبی کے گھروں میں مگر جو تم کو حکم ہو کھانے کے واسطے نہ راہ دیکھنے والے اس کے پکنے کی لیکن جب تم کو بلائے تب جا ؤ [۷۸] پھر جب کھا چکو تو آپ آپ کو چلے جاؤ اور نہ آپس میں جی لگا کر بیٹھو باتوں میں [۷۹] اس بات سے تمہاری تکلیف تھی نبی کو پھر تم سے شرم کرتا ہے اور اللہ شرم نہیں کرتا ٹھیک بات بتلانے میں [۸۰] اور جب مانگنے جاؤ بیبیوں سے کچھ چیز کام کی تو مانگ لو پردہ کے باہر سے اس میں خوب ستھرائی ہے تمہارے دل کو اور ان کے دل کو [۸۱] اور تم کو نہیں پہنچتا کہ تکلیف دو اللہ کے رسول کو اور نہ یہ کہ نکاح کرو اسکی عورتوں سے اس کے پیچھے کبھی البتہ یہ تمہاری بات اللہ کے یہاں بڑا گناہ ہے [۸۲]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے ایمان والو! نبی(ص) کے گھروں میں داخل نہ ہوا کرو۔ مگر جب تمہیں کھانے کیلئے (اندر آنے کی) اجازت دی جائے (اور) نہ ہی اس کے پکنے کا انتظار (نبی(ص) کے گھر میں بیٹھ کر کیا) کرو۔ لیکن جب تمہیں بلایا جائے تو (عین وقت پر) اندر داخل ہو جاؤ پھر جب کھانا کھا چکو تو منتشر ہو جاؤ اور دل بہلانے کیلئے باتوں میں نہ لگے رہو کیونکہ تمہاری باتیں نبی(ص) کو اذیت پہنچاتی ہیں مگر وہ تم سے شرم کرتے ہیں (اور کچھ نہیں کہتے) اور اللہ حق بات (کہنے سے) نہیں شرماتا اور جب تم ان (ازواجِ نبی(ص)) سے کوئی چیز مانگو تو پردے کے پیچھے سے مانگا کرو۔ یہ (طریقۂ کار) تمہارے دلوں کیلئے اور ان کے دلوں کیلئے پاکیزگی کا زیادہ باعث ہے اور تمہارے لئے جائز نہیں ہے کہ تم رسولِ(ص) خدا کو اذیت پہنچاؤ اور نہ یہ جائز ہے کہ ان کے بعد کبھی بھی ان کی بیویوں سے نکاح کرو بیشک یہ بات اللہ کے نزدیک بہت بڑی (برائی گناہ کی) بات ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aey eman walo! Jab tak tumhen ijazat na di jaye tum nabi kay gharon mein na jaya
 aye imaan waalo! jab tak tumhe ijaazath na di jaaye, tum Nabi(sallallahu alaihi wasallam) ke gharo mein na jaaya karo, khaane ke liye aise waqt mein ke us ke pakne ka intezaar karte raho, balke jab bulaaye jaaye jaao aur jab kha chuko, nikal khade ho, wahi baato mein mashghool na ho jaaya karo, Nabi(sallallahu alaihi wassalaam) ko tumhaari is baath se takleef hoti hai, to wo lehaaz kar jaate hai aur Allah ta’ala bayaan haq mein kisi ka lehaaz nahi karta, jab tum Nabi(sallallahu alaihi wasallam) ki biwiyo se koyi cheez talab karo to pardeh ke piche se talab karo, tumhaare aur un ke dilo ke liye kaamil paakizgi yahi hai, na tumhe ye jaayez hai ke tum rasool Allah (sallallahu alaihi wasallam) ko takleef do aur na tumhe ye halaal hai ke aap ke baadh kisi waqt bhi aap ki biwiyo se nikaah karo (yaad rakho) Allah ke nazdeek ye bahuth bada (gunaah) hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو! نہ داخل ہوا کرو نبی کریم کے گھروں میں بجز اس (صُورت) کے کہ تم کو کھانے کے لیے آنے کی اجازت دی جائے (اور) نہ کھانا پکنے کا انتظار کیا کرو لیکن جب تمھیں بلایا جائے ، تو اندر چلے آؤ پس جب کھانا کھا چکو، تو فوراََ منتشر ہو جاؤ اور نہ وہاں جا کر دل بہلانے کیلئے باتیں شروع کر دیا کرو۔ تمہاری یہ حرکتیں (میرے ) نبی کے لیے تکلیف کا باعث بنتی ہیں پس وہ تم سے حیا کر تے ہیں (اور چپ رہتے ہیں) اور اللہ تعالیٰ کسی کا شرم نہیں کرتا حق بیان کرنے میں ۔ اور جب تم مانگو ان سے کوئی چیز تو مانگو پس پردہ ہو کر یہ طریقہ پاکیزہ تر ہے تمہارے دلوں کے لیے نیز ان کے دلوں کے لیے اور تمہیں یہ زیب نہیں دیتا کہ تم اذیّت پہنچاؤ اللہ کے رسول کو اور تمہیں اس کی بھی اجازت نہیں کہ تم نکاح کرو ان کی ازواج سے ان کے بعد کبھی، بےشک ایسا کرنا اللہ کے نزدیک گناہ عظیم ہے (٥٣) چاہے تم کسی بات کو ظاہرکرو یا اسے چھپاؤ یقیناً اللہ تعالیٰ ہر چیز سے خوب آگاہ ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

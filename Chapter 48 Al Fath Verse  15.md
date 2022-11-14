@@ -3176,6 +3176,12 @@ Jab tum maal-e-ganimat hasil karne ke liye jane lagoge to yeh pichey chodey jane
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اب کہیں گے پیچھے رہ گئے ہوئے جب تم چلو گے غنیمتیں لینے کو چھوڑ و ہم بھی چلیں تمہارے ساتھ چاہتے ہیں کہ بدل دیں اللہ کا کہا تو کہہ دے تم ہمارے ساتھ ہر گز نہ چلو گے یونہی کہہ دیا اللہ نے پہلے سے [۲۴] پھر اب کہیں گے نہیں تم تو جلتے ہو ہمارے فائدہ سے [۲۵] کوئی نہیں پر وہ نہیں سمجھتے ہیں مگر تھوڑا سا [۲۶]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 جب تم (جنگِ خیبر میں) غنیمتیں حاصل کرنے کیلئے چلوگے تو جو پیچھے چھوڑ دئیے گئے وہ ضرور کہیں گے کہ ہمیں بھی اجازت دو کہ ہم آپ کے پیچھے آئیں وہ چاہتے ہیں کہ اللہ کی بات کو بدل دیں۔ آپ(ص) کہہ دیجئے! کہ تم اب کبھی ہمارے پیچھے نہیں آسکتے! اللہ پہلے ہی ایسی بات کہہ چکا ہے اس پر وہ ضرور کہیں گے کہ بلکہ تم ہم سے حسد کرتے ہو بلکہ یہ (کم عقل) بہت ہی کم بات سمجھتے ہیں۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Jabb tum ghanimaten lenay janay lago gay to jhat say yeh peechay choray huye log
 jab tum ghanimate lene jaane lagoge, to jhat se ye piche chohde hoye log kehne lagenge ke hamein bhi apne saath chalne ki ijaazath di jiye, wo chaahte hai ke Allah ta’ala ke kalaam ko badal de, aap keh dijiye! ke Allah pehle hee farma chuka hai ke tum hargiz hamaare saath nahi chaloge, wo us ka jawaab denge (nahi nahi) balke tum hum se hasadh karte ho (asal baath ye hai) ke wo log bahuth hee kam samajhte hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+کہیں گے (پہلے سفر جہاد سے) پیچھے چھوڑے جانے والے جب تم روانہ ہو گے اموال غنیمت کی طرف تاکہ تم ان پر قبضہ کر لو ، ہمیں بھی اجازت دو کہ تمہارے پیچھے پیچھے آئیں ۔ وہ چاہتے ہیں کہ وہ اللہ کے حکم کو بدل دیں فرمائیے تم قطعاً ہمارے پیچھے نہیں آسکتے یونہی فرما دیا ہے اللہ تعالیٰ نے پہلے سے پھر وہ کہیں گے کہ (نہیں) بلکہ تم ہم سے حسد کرتے ہو (ان کا یہ غلط خیال ہے) در حقیقت وہ (احکام الٰہی کے اسرار کو) بہت کم سمجھتے ہیں
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

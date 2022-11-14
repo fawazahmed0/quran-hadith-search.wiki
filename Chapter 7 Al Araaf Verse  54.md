@@ -3176,6 +3176,12 @@ Dar haqeeqat tumhara Rubb Allah hi hai jisne aasman aur zameen ko chey( six) din
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+بیشک تمہارا رب اللہ ہے جس نے پیدا کئے آسمان اور زمین [۶۴] چھ دن میں [۶۵] پھر قرار پکڑا عرش پر [۶۶] اوڑھاتا ہے رات پر دن کہ وہ اسکے پیچھے لگا آتا ہے دوڑتا ہوا اور پیدا کئے سورج اور چاند اور تارے [۶۷] تابعدار اپنے حکم کے [۶۸] سن لو اسی کا کام ہے پیدا کرنا اور حکم فرمانا بڑی برکت والا ہے اللہ جو رب ہے سارے جہان کا [۶۹]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 بے شک تمہارا پروردگار وہی اللہ ہے جس نے آسمانوں اور زمین کو چھ دنوں میں پیدا کیا۔ پھر عرش کی جانب متوجہ ہوا (اور کائنات کے اقتدارِ اعلیٰ پر قابض ہوا) جو رات سے دن کو ڈھانپ لیتا ہے۔ کہ اسے تیزی کے ساتھ جا پکڑتی ہے۔ اور جس نے سورج، چاند اور ستاروں کو پیدا کیا۔ کہ وہ سب طبعی طور پر اس کے حکم کے تابع ہیں خبردار! پیدا کرنا اور حکم دینا اس سے مخصوص ہے۔ بابرکت ہے اللہ جو سارے جہانوں کا پروردگار ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Be-shak tumhara rab Allah hi hai jiss ney sab aasmanon aur zamin ko cheh roz mei
 beshak tumhaara rab Allah hee hai jis ne sab asmaano aur zameen ko che roz mein paida kiya, phir arsh par qaayem hoa,wo shab se din ko aise taur par chipa deta hai ke wo shab us din ko jaldi se aa leti hai, aur suraj aur chaandh aur dosre sitaaro ko paida kiya aise taur par ke sab us ke hukm ke taabe hai, yaad rakho ke Allah hee ke liye qaas hai khaaliq hona aur haakim hona, badi qobiyo se bhara hoa hai Allah jo tamaam aalam ka parvardigaar hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+بلاشبہ تمہارا رب اللہ ہے جس نے ٦٧ ف پیدا فرمایا آسمانوں اور زمین کو چھ دنوں میں پھر متمکن ہوا عرش پر ٦٨ ف (جیسے اسے زیبا ہے) ڈھانکتا ہے رات سے دن کو ٦٩ ف درآں حالیکہ طلب کرتا ہے دن رات کو تیزی سے اور (پیدا فرمایا) ورج اور چاند اور ستاروں کو وہ سب پابند ہیں اس کے حکم کے سن لو! اسی کے لیے خاص ہے، پیدا کرنا اور حکم دینا ٧٠ فO بڑی برکت والا ہے اللہ تعالیٰ جو مرتبہ کمال تک پہنچانے والا ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

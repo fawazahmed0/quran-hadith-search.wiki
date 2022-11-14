@@ -3176,6 +3176,12 @@ Phir yeh unka apne ahad ko toad daalna tha jiski wajah se humne unko apni rehmat
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+سو ان کے عہد توڑنے پر ہم نے ان پر لعنت کی [۶۰] اور کر دیا ہم نے ان کے دلوں کو سخت پھیرتے ہیں کلام کو اسکے ٹھکانے سے [۶۱] اور بھول گئے نفع اٹھانا اس نصیحت سے جو انکو کی گئ تھی [۶۲] اور ہمیشہ تو مطلع ہوتا رہتا ہے ان کی کسی دغا پر [۶۳] مگر تھوڑے لوگ ان میں سے [۶۴] سو معاف کر اور درگذر کر ان سے اللہ دوست رکھتا ہے احسان کرنے والوں کو [۶۵]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ان کی عہد شکنی کی وجہ سے ہم نے ان پر لعنت کی (اپنی رحمت سے دور کر دیا) اور ان کے دلوں کو سخت کر دیا کہ وہ اب کلامِ (الٰہی) کو اس کی اصلی جگہ سے ہٹا دیتے ہیں (تحریف کرتے ہیں) اور جس چیز کی ان کو نصیحت کی گئی تھی اس کا بڑا حصہ بھلا بیٹھے ہیں (اے پیغمبر(ص)) ان کے معدودے چند آدمیوں کے سوا برابر ان کی کسی نہ کسی خیانت پر مطلع ہوتے رہیں گے لہٰذا انہیں معاف کر دیجیے اور ان سے درگزر کیجیے بے شک اللہ معاف کرنے والوں کو دوست رکھتا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Phir unn ki ehad shikni ki waja say hum ney unn per apni laanat nazil farma di a
 phir un ke ahad shikni ki wajeh se hum ne un par apni lanath nazil farma di aur un ke dil saqth kar diye ke wo kalam ko us ki jageh se badal dalte hai aur jo kuch nasihath unhe ki gai thi us ka bahuth bada hissa bhula baite,un ki ek na ek qayaanath par tujhe ittela milti hee rahegi,haan thode se aise nahi bhi hai,pus tu unhe maf karta ja aur darguzar karta reh, be-shak Allah tala ehsan karne walo ko dosth rakhta hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+تو بوجہ ان کی عہد شکنی کے ہم نے اپنی رحمت سے انھیں دور کردیا اور کردیا ان کے دلوں کو سخت وہ بدل دیتے ہیں (اللہ کے ) کلام کو اپنی اصلی جگہوں سے اور انھوں نے بھلا دیا بڑا حصہ جس کے ساتھ انھیں نصیحیت کی گی تھی اور ہمیشہ آپ آگاہ ہوتے رہیں گے ان کی خیانت پر بز چند آدمیوں کے ان سے تو معاف فرماتے رہیے ان کو اور درگزر فرمائیے بےشک اللہ تعالیٰ محبوب رکھتا ہے احسان کرنے والوں کو۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

@@ -3176,6 +3176,12 @@ Skazhy: «Yakshcho vashi batʹky, dity, braty, druzhyny, rodyny, nakopychene may
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+تو کہہ دے اگر تمہارے باپ اور بیٹے اور بھائی اور عورتیں اور برادری اور مال جو تم نے کمائے ہیں اور سوداگری جسکے بند ہونے سے تم ڈرتے ہو اور حویلیاں جنکو پسند کرتے ہو تم کو زیادہ پیاری ہیں اللہ سے اور اسکے رسول سے اور لڑنے سے اسکی راہ میں تو انتظار کرو یہاں تک کہ بھیجے اللہ اپنا حکم اور اللہ رستہ نہیں دیتا نافرمان لوگوں کو [۲۱]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 (اے رسول) کہہ دو کہ اگر تمہارے باپ، تمہارے بیٹے، تمہارے بھائی، تمہاری بیویاں اور تمہارا کنبہ قبیلہ اور تمہارا وہ مال جو تم نے کمایا ہے۔ اور تمہاری وہ تجارت جس کے مندا پڑ جانے سے ڈرتے ہو اور تمہارے وہ رہائشی مکانات جن کو تم پسند کرتے ہو۔ تم کو اللہ، اس کے رسول اور راہِ خدا میں جہاد کرنے سے زیادہ عزیز ہیں۔ تو پھر انتظار کرو۔ یہاں تک کہ اللہ اپنا فیصلہ (تمہارے سامنے) لے آئے اور اللہ فاسق و فاجر قوم کو منزل مقصود تک نہیں پہنچاتا۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aap keh dijiye kay agar tumharay baap aur tumharay larkay aur tumharay bhai aur 
 aap keh dijiye ke agar tumhare baap aur tumhare ladke aur tumhare bhai aur tumhari biwiya aur tumhare kumbe qabile aur tumhare kamae hoe mal aur wo tijarath jis ki kami se tum darte ho aur wo haweliya jinhe tum pasand karte ho,agar ye tumhe Allah se aur us ke rasol se aur us ki rah mein jihad se bhi zyada aziz hai tuh tum intezar karo ke Allah tum par apna azaab le aaye, Allah tala fasiqo ko hidayath nahi deta
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+بیشک مدد فرمائی تمھارے اللہ نے بہت سے جنگی میدانوں میں اور حنین کے روز بھی جبکہ گھمنڈ میں ڈال دیا تھا تمھیں تمھاری کثرت نے پس نہ فائدہ دیا تمہیں (اس کثرت نے ) کچھ بھی اور تنگ ہوگئی تم پر زمین باوجود اپنی وسعت کے۔ پھر تم مڑے پیٹھ پھیر تے ہوئے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

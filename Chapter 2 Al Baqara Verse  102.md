@@ -3176,6 +3176,12 @@ Aur lagey un cheezon ki pairwi karne jo shayateen Sulaiman ki sultanat ka naam l
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور پیچھے ہو لئے اس علم کے جو پڑتے تھے شیطان سلیمان کی بادشاہت کے وقت [۱۴۸] اور کفر نہیں کیا سلیمان نے لیکن شیطانوں نے کفر کیا کہ سکھلاتے تھے لوگوں کو جادو اور اس علم کے پیچھے ہو لئے جو اترا دو فرشتوں پر شہر بابل میں جن کا نام ہاروت اور ماروت ہے اور نہیں سکھاتے تھے وہ دونوں فرشتے کسی کو جب تک یہ نہ کہدیتے کہ ہم تو آزمائش کے لئے ہیں سو تو کافر مت ہو پھر ان سے سیکھتے وہ جادو جس سے جدائی ڈالتے ہیں مرد میں اور اسکی عورت میں اور وہ اس سے نقصان نہیں کر سکتے کس کا بغیر حکم اللہ کے اور سیکھتے ہیں وہ چیز جو نقصان کرے ان کا اور فائدہ نہ کرے اور وہ خوب جان چکے ہیں کہ جس نے اختیار کیا جادو کو نہیں اس کے لئے آخرت میں کچھ حصہ اور بہت ہی بری چیز ہے جسکے بدلے بیچا انہوں نے اپنے آپکو اگر ان کو سمجھ ہوتی
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور (یہ لوگ) ان (بے بنیاد) چیزوں کی پیروی کرنے لگے جو شیاطین سلیمان کے عہد سلطنت میں پڑھ کر سنایا کرتے تھے۔ حالانکہ سلیمان نے کبھی کفر نہیں کیا۔ بلکہ ان شیطانوں نے کفر کیا جو لوگوں کو جادو کی تعلیم دیتے تھے (نیز) وہ اس چیز (جادو) کی پیروی کرنے لگے جو بابل کے مقام پر ہاروت و ماروت نامی دو فرشتوں پر اتاری گئی۔ حالانکہ یہ دونوں فرشتے اس وقت تک کسی کو کچھ تعلیم نہیں دیتے تھے جب تک پہلے یہ نہیں کہتے تھے کہ ہم محض آزمائش ہیں۔ لہٰذا (اس علم کو غلط استعمال کرکے) کافر نہ ہو جانا (بایں ہمہ) لوگ ان سے وہ کچھ سیکھتے تھے جس سے مرد اور اس کی بیوی میں جدائی ڈال دیں۔ حالانکہ وہ اذنِ خدا کے بغیر کسی کو کوئی نقصان نہیں پہنچا سکتے تھے۔ الغرض وہ لوگ ان سے وہ چیز سیکھتے تھے جو ان کو ضرر پہنچاتی تھی اور کوئی فائدہ نہیں پہنچاتی تھی۔ اور وہ اچھی طرح جانتے تھے کہ جو شخص (دین کے بدلے) ان چیزوں کو خریدے گا۔ اس کا آخرت میں کوئی حصہ نہیں ہے اور کس قدر برا (معاوضہ) ہے جس پر انہوں نے اپنی جانوں کا سودا کیا۔ کاش انہیں اس کا علم ہوتا۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur uss cheez kay peechay parr gaye jissay shayateen (hazrat) suleman ki hukooma
 aur us cheez ke piche lag gaye jise shayaateen hazrath Sulaiman ki hukumath mein padte thein, Sulaiman ne to kufr na kiya tha, balke ye kufr shaitaan ka tha, wo logo ko jaadu sikhaya karte thein aur baabul mein harooth marooth do farishto par jo utaara gaya tha wo duno bhi kisi shaqs ko us waqth tak nahi sikhaate thein jab tak ye na kehde ke hum to ek azmaayesh hai, tu kufr na kar, phir log un se wo sikhte jis se qaawind wa biwi mein judaayi daal de aur dar asl wo baghair Allah ta’ala ki marzi ke kisi ko koyi nuqsaan nahi pahocha sakte, ye log wo sikhte hai jo unhe nuqsaan pahochaaye aur nafa na pahocha sa ke, aur wo bil yaqeen jaante hai ke us ke lene waale ka aaqirath mein koyi hissa nahi,aur wo badh tareen cheez hai jis ke badhle wo apne aap ko faruqth kar rahe hai, kaash ke ye jaante hote
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور پیروی کرنے لگے اس کی جو پڑھا کر تے تھے شیطان ف سلیمان علیہ السلام کے عہد حکومت میں ف حالانکہ سلیمان علیہ السلام نے کوئی کفر نہیں کیا بلکہ شیطانوں نے ہی کفر کیا سکھایا کرتے تھے ف لوگوں کو جادو نیز وہ بھی جو اتارا گیا دو فرشتوں پر (شہر) بابل میں (جن کے نام) ہاروت اور ماروت تھے ف اور (کچھ) نہ سکھاتے تھے وہ دونوں کسی کو جب تک یہ نہ کہہ لیتے کہ ہم تو نری آزمائش ہیں (ان پر عمل کر کے) کفر مت کرنا (اس کے باوجود) لوگ سیکھتے رہے ان دونوں سے وہ منتر ف جس سے جدائی ڈالتے تھے خاوند اور اس کی بیوی میں اور وہ ضرر نہیں پہنچا سکتے اپنے جادو منتر سے کسی کو بغیر اللہ کے ارادہ کے ف اور وہ سیکھتے ہیں وہ چیز جو ضرر رساں ہے ان کے لئے اور نہیں نفع پہنچا سکتی انہیں اور وہ اچھی طرح جانتے ہیں کہ جس نے اس کا سودا کیا اس کے لئے آخرت میں (رحمت الٰہی سے) کوئی حصہ نہیں اور بہت بری ہے وہ چیز بیچا ہے انہوں نے جس کے عوض اپنی جانوں (کی فلاح کو) کاش! وہ کچھ جانتے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

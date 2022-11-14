@@ -3176,6 +3176,12 @@ Bil yaqeen jo mard aur jo auratein muslim hain, momin hain, mutii-e-farmaan hain
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+تحقیق مسلمان مرد اور مسلمان عورتیں اور ایمان دار مرد اور ایمان دار عورتیں اور بندگی کرنے والے مرد اور بندگی کرنے والی عورتیں اور سچے مرد اور سچی عورتیں اور محنت جھیلنے والے مرد اور محنت جھیلنے والی عورتیں [۵۱] اور دبے رہنے والے مرد اور دبی رہنے والی عورتیں [۵۲] اور خیرات کرنے والے مرد اور خیرات کرنے والی عورتیں اور روزہ دار مرد اور روزہ دار عورتیں اور حفاظت کرنے والے مرد اپنی شہوت کی جگہ کو اور حفاظت کرنے والی عورتیں اور یاد کرنے والے مرد اللہ کو بہت سا اور یاد کرنے والی عورتیں رکھی ہے اللہ نے ان کے واسطے معافی اور ثواب بڑا [۵۳]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 بے شک مسلمان مرد اور مسلمان عورتیں، مؤمن مرد اور مؤمن عورتیں، اطاعت گزار مرد اور اطاعت گزار عورتیں، سچے مرد اور سچی عورتیں، صابر مرد اور صابر عورتیں، عاجزی کرنے والے مرد اور عاجزی کرنے والی عورتیں، صدقہ دینے والے مرد اور صدقہ دینے والی عورتیں، روزہ دار مرد اور روزہ دار عورتیں، اپنی شرمگاہوں کی حفاظت کرنے والے مرد اور حفاظت کرنے والی عورتیں اور اللہ کو بکثرت یاد کرنے والے مرد اور یاد کرنے والی عورتیں اللہ نے ان کیلئے مغفرت اور بڑا اجر و ثواب مہیا کر رکھا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Bey shak musalman mard aur musalman aurten momin mard aur momin aurten farman ba
 beshak musalmaan mardh aur musalmaan aurte, momin mardh aur momin aurte, farma bardaari karne waale mardh aur farma bardaar aurte, raasth baaz mardh aur raasth baaz aurte, sabr karne waale mardh aur sabr karne waali aurte, aajizi karne waale mardh aur aajizi karne waali aurte, khayraath karne waale mardh aur khairaath karne waali aurte, roze rakhne waale mardh aur roze rakhne waali aurte, apni sharam gaah ki hifaazath karne waale mardh aur hifaazath karne waaliya, ba kasrath Allah ka zikr karne waale aur zikr karne waaliya, in (sab ke) liye Allah ta’ala ne (wasi) maghfirath aur bada sawaab tayyaar kar rakha hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+بیشک مسلمان مرد اور مسلمان عورتیں ، مومن مرد اور مومن عورتیں ، فرمانبردار مرد اور فرمانبردار عورتیں، سچ بولنے والے مرد اور سچ بولنے والی عورتیں ، صابر مرد اور صابر عورتیں، عاجزی کرنے والے اور عاجزی کرنے والیاں ، خیرات کرنے والے اور خیرات کرنے والیاں، روزہ دار مرد اور روزہ دار عورتیں، اپنی عصمت کی حفاظت کرنے والے مرد اور حفاظت کرنے والیاں اور کثرت سے اللہ کو یاد کرنے اور یاد کرنے والیاں تیار کر رکھا ہے اللہ نے ان سب کے لیے مغفرت اور اجر عظیم
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

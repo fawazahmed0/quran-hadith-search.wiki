@@ -3176,6 +3176,12 @@ Aur munafiq kaun. Woh munafiq ke jab unsey kaha gaya, aao Allah ki raah mein jun
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور تاکہ معلوم کرے ان کو جو منافق تھے [۲۵۶] اور کہا گیا ان کو کہ آؤ لڑو اللہ کی راہ میں یا دفع کرو دشمن کو [۲۵۷] بولے اگر ہم کو معلوم ہو لڑائی تو البتہ تمہارےساتھ رہیں [۲۵۸] وہ لوگ اس دن کفر کے قریب ہیں بہ نسبت ایمان کے [۲۵۹] کہتےہیں اپنے منہ سے جو نہیں ان کے دل میں اور اللہ خوب جانتا ہے جو کچھ چھپاتے ہیں [۲۶۰]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور منافق کون؟ جن سے جب کہا گیا کہ آؤ اللہ کی راہ میں جنگ کرو۔ یا (کم از کم) دفاع ہی کرو۔ تو انہوں نے کہا۔ کہ اگر ہمیں علم ہوتا کہ جنگ ہوگی تو تمہارے پیچھے آتے جب وہ یہ بات کہہ رہے تھے اس وقت وہ بہ نسبت ایمان کے کفر کے زیادہ قریب تھے۔ وہ اپنے منہ سے وہ باتیں کہتے ہیں جو ان کے دلوں میں نہیں ہوتیں۔ اور جو کچھ وہ چھپاتے ہیں اللہ اسے خوب جانتا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur munafiqon bhi maloom kerley jin say kaha gaya kay aao Allah ki raah mein jih
 aur munafiqo ko bhi maaloom kare jin se kaha gaya ke aao Allah ki raah mein jihaad karo, ya kaafiro ko hataao, to wo kehne lage ke agar hum ladaayi jaante hote to zaroor saath dete, wo us din banis-bath imaan ke kufr se bahuth qareeb thein, apne mu se wo baatein banaate hai, jo un ke dilo mein nahi aur Allah ta’ala qoob jaanta hai jise wo chupaate hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور دیکھ لے جو نفاق کرتے تھے اور کہا گیا ان سے آؤ لڑو اللہ کی راہ میں یا بچاؤ کرو (اپنے شہر کا ) بولے اگر ہم جانتے کہ جنگ ہوگی تو ہم ضرور تمہاری پیروی کرتے۔ وہ کفر سے اس روز زیادہ قریب تھے بہ نسبت ایمان کے کہتے ہیں اپنے منہ سے (ایسی باتیں) جو نہیں ہیں ان کے دلوں میں اور اللہ تعالیٰ خوب جانتا ہے جسے وہ چھپاتے ہیں۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

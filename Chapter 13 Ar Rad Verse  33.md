@@ -3176,6 +3176,12 @@ Phir kya woh jo ek ek mutanaffis(every soul) ki kamayi par nazar rakhta hai ( us
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+بھلا جو لئے کھڑا ہے ہر کسی کے سر پر جو کچھ اس نے کیا ہے (اوروں کی برابر ہو سکتا ہے) اور مقرر کرتے ہیں اللہ کے لئے شریک [۵۸] کہہ ان کا نام لو [۵۹] یا اللہ کو بتلاتے ہو جو وہ نہیں جانتا زمین میں [۶۰] یا کرتے ہو اوپر ہی اوپر باتیں [۶۱] یہ نہیں بلکہ بھلے سمجھا دیے ہیں منکروں کو ان کے فریب اور وہ روک دیئے گئے ہیں راہ سے [۶۲] اور جس کو گمراہ کرے اللہ سو کوئی نہیں اسکو راہ بتانے والا [۶۳]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 کیا وہ ذات جو ہر نفس کے (نیک و بد) اعمال پر نگران ہے کہ اس نے کیا کمایا ہے؟ (وہ ان کے خود ساختہ معبودوں جیسا ہے؟) ان لوگوں نے اللہ کے کچھ شریک بنا لئے ہیں؟ اے رسول ان سے کہو کہ آخر ان کے نام تو بتاؤ یا تم اس (اللہ) کو ایسی چیز کی خبر دیتے ہو جسے وہ (ہمہ دان ہو کر بھی) زمین میں نہیں جانتا کہ کہاں ہے؟ یا یونہی یہ ظاہری الفاظ ہیں (جن کا کوئی مصداق نہیں ہے) بلکہ کافروں کے لئے ان کا مکر و فریب خوشنما بنا دیا گیا ہے اور وہ راہ (راست) سے روک دیئے گئے ہیں اور جسے اللہ گمراہی میں چھوڑ دے (اور اسے ہدایت نہ دے) تو اسے کوئی ہدایت کرنے والا نہیں ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aaya woh Allah jo nigehbani kerney wala hai her shaks ki uss kay kiye huye aemaa
 aaya wo Allah jo nigehbaani karne wala hai, har shaqs ki us ke kiye hoye amaal par, un logo ne Allah ke shareek tehraye hai, keh dijiye zara un ke naam to lo, kya tum Allah ko wo batein bataate ho jo wo zameen mein jaanta hee nahi ya sirf upri batein bata rahe ho, baat asal ye hai ke kufr karne walo ke liye un ke makr saja diye gaye hai aur wo sahih raah se rook diye gaye hai aur jis ko Allah gumraah karde us ko raah dikhaane wala koi nahi
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ان (بدبختوں) کے لیے عذاب ہے دینوی زندگی میں اور آخرت کا عذاب تو بڑا سخت ہوگا۔ اور نہیں ان کے لیے اللہ تعالیٰ کی گرفت سے کوئی بچانے والا
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

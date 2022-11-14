@@ -3176,6 +3176,12 @@ Aey logon jo iman laye ho, insaf ke alambardaar aur khuda wastey ke gawah bano a
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو قائم رہو انصاف پر گواہی دو اللہ کی طرف کی اگرچہ نقصان ہو تمہارا یا ماں باپ کا یا قرابت والوں کا [۱۹۵] اگر کوئی مالدار ہے یا محتاج ہے تو اللہ ان کا خیرخواہ تم سے زیادہ ہے سو تم پیروی نہ کرو دل کی خواہش کی انصاف کرنے میں [۱۹۶] اور اگر تم زبان ملو گے یا بچا جاؤ گے تو اللہ تمہاے سب کاموں سے واقف ہے [۱۹۷]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے ایمان والو! مضبوطی کے ساتھ انصاف کے علمبردار ہو جاؤ۔ اور محض اللہ کے لئے گواہی دینے والے بنو۔ خواہ تمہیں اپنے یا والدین کے اور اپنے قریبی رشتہ داروں کے خلاف ہی گواہی دینا پڑے۔ وہ (جس کے خلاف گواہی دی جا رہی ہے) چاہے امیر ہو چاہے فقیر ہو بہرحال اللہ ان دونوں کا تم سے زیادہ خیرخواہ ہے پس اس طرح خواہش نفس کی پیروی نہ کرو کہ حق سے ہٹ جاؤ۔ اور اگر تم نے ہیرپھیر کیا یا (حق سے) منہ موڑا تو بے شک جو کہ تم کرتے ہو اللہ اس سے باخبر ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aey eman walo! Adal-o-insaf per mazbooti say jamm janey walay aur khushnoodi-e-m
 aye imaan waalo adl wa insaaf par mazbooti se jam jaane waale aur khush-nudi maula ke liye sacchi gawaahi dene waale ban jaao, go wo khud tumhaare apne qilaaf ho ya apne maa baap ke ya rishtedaar azizo ke, wo shaqs agar ameer ho to aur faqeer ho to duno ke saath Allah ko zyaada taalluq hai, is liye tum qaahishe nafs ke piche pad kar insaaf na chohd dena aur agar tum ne kaj-bayaani22 ya pehlo tahi ki, to jaan lo ke jo kuch tum karoge Allah ta’ala us se puri tarah ba-qabar hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والوں ! ہوجاؤ مضبوطی سے قائم رہنے والے انصاف پر گواہی دینے والے محض اللہ کے لیے چاہے گواہی دینا پڑے تمھیں اپنے نفسوں کے خلاف یا اپنے والدین اور قریبی رشتہ داروں کے خلاف ۔ (جس کے خلاف گواہی دی جارہی ہے) وہ دولت مند ہو یا فقیر۔ پس اللہ زیادہ خیر خواہ ہے دونوں کا ۔ تو نہ پیروی کرو خواہش نفس کی انصاف کرنے میں اور اگر تم ہیر پھیر کرو یا منہ موڑو تو بےشک اللہ تعالیٰ جو کچھ تم کرتے ہو اس سے اچھی طرح با خبر ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

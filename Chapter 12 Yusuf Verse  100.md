@@ -3176,6 +3176,12 @@ Vin pidnyav svoyikh batʹkiv na tron, ale vony skhylylysʹ pered nym u zemnomu p
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور اونچا بٹھایا اپنے ماں باپ کو تخت پر اور سب گرے اس کے آگے سجدہ میں [۱۴۲] اور کہا اے باپ یہ بیان ہے میرے اس پہلے خواب کا اس کو میرے رب نے سچ کر دیا [۱۴۳] اور اس نے انعام کیا مجھ پر جب مجھ کو نکالا قید خانہ سے اور تم کو لے آیا گاؤں سے بعد اس کے کہ جھگڑا ڈال چکا تھا شیطان مجھ میں اور میرے بھائیوں میں میرا رب تدبیر سے کرتا ہے جو چاہتا ہے بیشک وہی ہے خبردار حکمت والا [۱۴۴]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور (دربار میں پہنچ کر) اپنے ماں باپ کو تختِ شاہی پر (اونچا) بٹھایا اور سب اس کے سامنے سجدہ (شکر) میں جھک گئے (اس وقت) یوسف (ع) نے کہا اے بابا یہ میرے اس خواب کی تعبیر ہے جو (بہت عرصہ) پہلے میں نے دیکھا تھا جسے میرے پروردگار نے سچ کر دکھایا ہے اور اس نے مجھ پر بڑا احسان کیا کہ مجھے قید خانہ سے نکالا اور آپ لوگوں کو صحراء (گاؤں) سے یہاں (شہر میں) لایا۔ بعد اس کے کہ شیطان نے میرے اور میرے بھائیوں کے درمیان اختلاف و فساد ڈال دیا تھا بے شک میرا پروردگار جو کام کرنا چاہتا ہے اس کی بہترین تدبیر کرنے والا ہے بلاشبہ وہ بڑا جاننے والا، بڑا حکمت والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur apney takht per apney maa baap ko ooncha bithaya aur sab uss kay samney sajd
 aur apne taqt par apne maa baap ko ooncha bhitaya aur sub us ke saamne sajde mein gir gaye, tab kaha ke abba ji! ye mere pehle ke qwaab ki tabeer hai, mere rub ne ise saccha kar dikhaya, us ne mere saath bada ehsaan kiya, jab ke mujhe jail khaane se nikala aur aap logo ko sehraa se le aya, us eqtelaaf ke baadh jo shaitaan ne mujh mein aur mere bhaiyyo mein daal diya tha, mera rub jo chaahe us ke liye behetreen tadhbeer karne wala hai aur wo bahuth ilm wa hikmath wala hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے میرے رب ! عطا فرمایا تونے مجھے یہ ملک نیز تو نے سکھایا مجھے باتوں کے انجام کا علم اے بنانے والے آسمانون اور زمین کے ! تو ہی میرا کارساز ہے دنیا میں اور آخرت میں۔ مجھے وفات دے درآنحالیکہ میں مسلمان ہوں اور ملادے مجھے نیک بندوں کے ساتھ
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

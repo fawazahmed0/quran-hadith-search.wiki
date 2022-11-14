@@ -3176,6 +3176,12 @@ Aey ehle kitab! apne deen mein ghulu (excess) na karo aur Allah ki taraf haqq ke
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+[اے کتاب والو مت مبالغہ کرو اپنے دین کی بات میں اور مت کہو اللہ کی شان میں مگر پکی بات بیشک مسیح جو ہے عیسٰی مریم کا بیٹا وہ رسول ہے اللہ کا اور اس کا کلام ہے جس کو ڈالا مریم کی طرف اور روح ہے اس کے ہاں کی سو مانو اللہ کو اور اسکے رسولوں کو اور نہ کہو کہ خدا تین ہیں اس بات کو چھوڑ دو بہتر ہو گا تمہارے واسطے بیشک اللہ معبود ہے اکیلا اسکے لائق نہیں ہے کہ اس کے اولاد ہو ]۲۳۲] اسی کا ہے جو کچھ آسمانوں میں ہے اور جو کچھ زمین میں ہے اور کافی ہے اللہ کارساز [۲۳۳]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے اہل کتاب اپنے دین میں غلو نہ کرو۔ اور اللہ کے بارے میں نہ کہو مگر سچی بات جناب عیسیٰ بن مریم اللہ کے رسول ہیں اور اس کا کلمہ جسے اس نے مریم کی طرف بھیجا۔ اور اللہ کی طرف سے ایک خاص روح ہیں۔ پس اللہ اور اس کے رسولوں پر ایمان لاؤ۔ اور تثلیث (یعنی تین خداؤں) کے قائل نہ ہو۔ (اس سے باز آجاؤ) (یہ) تمہارے لئے بہتر ہے۔ اللہ تو صرف ایک ہے۔ اس کی ذات اس سے پاک ہے کہ اس کی کوئی اولاد ہو۔ جو کچھ آسمانوں میں ہے اور جو کچھ زمین میں ہے۔ سب اسی کا ہے اور اللہ کارسازی کے لئے کافی ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aey ehal-e-kitab! Apney deen kay baray mein hadd say na guzar jao aur Allah per 
 aye ahle kitaab! apne deen ke baare mein hadh se na guzar jaao aur Allah par bajuz haq ke aur kuch na kaho, masih Isa bin Maryam (alaihissalaam) to sirf Allah ta’ala ke rasool aur us ke kalima (kun se paida shuda) hai, jise maryam (alaihissalaam) ki taraf daal diya tha aur us ke paas ki ruh hai is liye tum Allah ko aur us ke sab rasulo ko maano aur na kaho ke Allah teen hai, us se baaz aa jaao ke tumhaare liye behetri hai, Allah ibaadath ke laayeq to sirf ek hee hai aur wo us se paak hai ke us ki aulaad ho, osi ke liye hai jo kuch asmaano mein hai aur jo kuch zameen mein hai aur Allah kaafi hai kaam banaane waala
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے اہل کتاب نہ غلو کرو اپنے دین میں اور نہ کہو اللہ تعالیٰ کے متعلق مگر سچی بات بےشک مسیح عیسیٰ ( علیہ السلام) پسر مریم تو صرف اللہ کے رسول ہین اور اس کا کلمہ جسے اللہ نے پہنچایا تھا مریم کی طرف اور ایک روح تھی اس کی طرف سے پس ایمان لاؤ اللہ اور اس کے رسولوں پر اور نہ کہو تین (خدا ہیں) باز آجاؤ (ایسا کہنے سے) یہ بہتر ہے تمھارے لیے بےشک اللہ تو معبود واحد ہے پاک ہے وہ اس سے کہ ہو اس کا کوئی لڑکا اسی کا (مِلک) ہے جو کچھ آسمانوں میں اور جو کچھ زمین میں ہے اور کافی ہے اللہ تعالیٰ کارساز۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

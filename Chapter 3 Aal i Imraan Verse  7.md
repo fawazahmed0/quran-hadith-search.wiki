@@ -3176,6 +3176,12 @@ Wahi khuda hai, jisne yeh kitab tumpar nazil ki hai. Is kitab mein do tarah ki a
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وہی ہے جس نے اتاری تجھ پر کتاب اس میں بعض آیتیں ہیں محکم یعنی انکے معنیٰ واضح ہیں وہ اصل ہیں کتاب کی اور دوسری ہیں متشابہ یعنی جنکے معنیٰ معلوم یا معین نہیں سو جن کے دلوں میں کجی ہے وہ پیروی کرتے ہیں متشابہات کی گمراہی پھیلانے کی غرض سے اور مطلب معلوم کرنے کی وجہ سے اور ان کا مطلب کوئی نہیں جانتا سوا اللہ کے اور مضبوط علم والے کہتےہیں ہم اس پر یقین لائے سب ہمارے رب کی طرف سے اتری ہیں اور سمجھانے سے وہی سمجھتے ہیں جن کو عقل ہے [۸]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وہ وہی ہے جس نے آپ پر ایسی کتاب نازل کی جس میں کچھ آیتیں تو محکم ہیں۔ جو کتاب کی اصل و بنیاد ہیں اور کچھ متشابہ ہیں اب جن لوگوں کے دلوں میں کجی (ٹیڑھ) ہے۔ تو وہ فتنہ برپا کرنے اور من مانی تاویلیں کرنے کی خاطر متشابہ آیتوں کے پیچھے پڑے رہتے ہیں۔ حالانکہ خدا اور ان لوگوں کے سوا جو علم میں مضبوط و پختہ کار ہیں اور کوئی ان کی تاویل (اصل معنی) کو نہیں جانتا۔ جو کہتے ہیں کہ ہم اس (کتاب) پر ایمان لائے ہیں یہ سب (آیتیں) ہمارے پروردگار کی طرف سے ہیں اور نصیحت کا اثر صرف عقل والے ہی لیتے ہیں۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Wohi Allah Taalaa hai jiss ney tujh per kitab utari jiss mein wazeh mazboot aaya
 wahi Allah ta’ala hai jis ne tujh par kitaab utaari, jis mein waaze mazbooth aayate hai jo asal kitaab hai aur baaz mutashaabe1 aayate hai, pas jin ke dil mein kaji2 hai wo to is ke mutashaabe aayato ke piche lag jaate hai, fitne ki talab aur un ki muraad ki justajo ke liye, halaan ke un ke haqiqi muraad3 ko sivaaye Allah ta’ala ke koyi nahi jaanta, aur puqta wa mazbooth ilm waale yahi kehte hai ke hum to un par imaan la chuke, ye hamaare rab ki taraf se hai aur nasihath to sirf aqal-mandh haasil karte hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وہی ہے جس نے نازل فرمائی آپ پر کتاب اس کی کچھ آیتیں محکم ہیں وہی کتاب کی اصل ہیں اور دوسری آیتیں متشابہ ہیں پس وہ لوگ جن کے دلوں میں کجی ہے سو وہ پیروی کرتے ہیں (صرف) ان آیتوں کی جو متشابہ ہیں قرآن سے (ان کا مقصد) فتنہ انگیزی اور (غلط) معنی کی تلاش ہے اور نہیں جانتا اس کے صحیح معنی کو بغیر اللہ تعالیٰ کے اور پختہ علم والے کہتے ہیں ہم ایمان لائے ساتھ اس کے سب ہمارے رب کے پاس سے ہے اور نہیں نصیحت قبول کرتے مگر عقل مند ۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

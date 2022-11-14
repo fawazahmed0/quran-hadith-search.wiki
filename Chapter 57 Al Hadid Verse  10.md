@@ -3176,6 +3176,12 @@ Aakhir kya wajah hai ke tum Allah ki raah mein kharch nahin karte halanke zameen
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور تم کو کیا ہوا ہے کہ خرچ نہیں کرتے اللہ کی راہ میں اور اللہ ہی کو بچ رہتی ہر شے آسمانوں میں اور زمین میں [۱۶] برابر نہیں تم میں جس نے کہ خرچ کیا فتح مکہ سے پہلے [۱۷] اور لڑائی کی اُن لوگوں کا درجہ بڑا ہے اُن سے جو کہ خرچ کریں اُسکے بعد اور لڑائی کریں اور سب سے وعدہ کیا ہے اللہ نے خوبی کا [۱۸] اور اللہ کو خبر ہے جو کچھ تم کرتے ہو [۱۹]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اورتمہیں کیا ہوگیا ہے کہ تم (اپنے مال) اللہ کی راہ میں خرچ نہیں کرتے حالانکہ آسمانوں اور زمین کی میراث (ترکہ) اللہ ہی کیلئے ہے تم میں سے جنہوں نے فتح (مکہ) سے پہلے مال خرچ کیا اور جنگ کی وہ اور وہ جنہوں نے فتحِ مکہ کے بعد مال خرچ کیا اور جنگ کی برابر نہیں ہو سکتے (بلکہ پہلے والوں کا) درجہ بہت بڑا ہے اگرچہ اللہ نے دونوں سے بھلائی کا وعدہ کیا ہے تم جو کچھ کرتے ہواللہ اس سے بڑا باخبر ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ kertay' darasal aasmanon our zamin ke meeress ka malik (tanha) Allah hi hai tum 
 tumhe kya ho gaya hai jo tum Allah ki raah mein qarch nahi karte? dar asl asmaano aur zameeno ki miraas ka maalik (tanha) Allah hee hai, tum mein se jin logo ne fateh se pehle fi sabilillah diya hai aur qitaal kiya hai wo (dosro ke) baraabar nahi, balke un se bahuth bade darje ke hai, jinhone fateh ke baadh qairaate di aur jihaad kiye, haan bhalaayi ka waada to Allah ta’ala ka un sab se hai, jo kuch tum kar rahe ho, us se Allah qabardaar hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+آخرتمہیں کیا ہوگیا ہے کہ تم خرچ نہیں کرتے (اپنے مال) راہ خدا میں حالانکہ اللہ تعالیٰ ہی آسمانوں اور زمین کا وارث ہے تم میں سے کوئی برابر نہیں کرسکتا ان کی جنہوں نے فتح مکہ سے پہلے (راہ خدا میں) مال خرچ کیا اور جنگ کی ان کا درجہ بہت بڑا ہے ان سے جنہوں نے فتح مکہ کے بعد مال خرچ کیا اور جنگ کی۔ (ویسے تو) سب کے ساتھ اللہ نے وعدہ کیا ہے بھلائی کا۔ اور اللہ تعالیٰ جو کچھ تم کرتے ہو اس سے بخوبی خبردار ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

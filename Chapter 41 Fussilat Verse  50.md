@@ -3176,6 +3176,12 @@ Magar junhi ke sakht waqt guzar jaane ke baad hum isey apni rehmant ka mazaa cha
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور اگر ہم چکھائیں اسکو کچھ اپنی مہربانی پیچھے ایک تکلیف کے جو اسکو پہنچی تھی تو کہنے لگے یہ ہے میرے لائق اور میں نہیں سمجھتا کہ قیامت آنے والی ہے اور اگر میں پھر بھی گیا اپنے رب کی طرف بیشک میرے لئے ہے اسکے پاس خوبی [۷۲] سو ہم جتلا دیں گے منکروں کو جو انہوں نے کیا ہے اور چکھائیں گے انکو ایک گاڑھا عذاب [۷۳]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اگر ہم اسے اس تکلیف کے بعد جو اسے پہنچتی تھی اپنی رحمت کامزہ چکھا دیتے ہیں تو وہ کہتا ہے یہ تو میرے ہی لئے ہے (میں اس کامستحق ہوں) نیز کہتا ہے کہ میں خیال نہیں کرتا کہ قیامت قائم ہوگی اور اگر میں اپنے پروردگار کی طرف کبھی لوٹایا بھی گیا تو یقیناً میرے لئے اس کے ہاں بھی بہتری ہوگی ہم کافروں کو ضرور ان کے ان اعمال سے آگاہ کریں گے جو وہ کرتے رہے اور انہیں سخت عذاب کامزہ چکھائیں گے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur jo museebat ussay phonch chuki hai iss kay baad agar hum issay kissi rehmat 
 aur jo musibath ose pahonch chuki hai, us ke baadh agar hum ose kisi rehmath ka maza chakaaye to, wo keh uthta hai ke is ka to main haqdaar hee tha aur main to qayaal nahi kar sakta ke qayaamath qaayam hogi aur agar main apne rab ke paas waapas kiya gaya to bhi yaqinan mere liye us ke paas bhi behetri hai, yaqinan hum un kuffaar ko un ke amaal se qabardaar karenge aur unhe saqth azaab ka maza chakayenge
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور اگر ہم چکھائیں اسے رحمت اپنی جناب سے اس تکلیف کے بعد جو اسے پہنچتی ہے تو کہتا ہے میں اسی کا مستحق ہوں اور میں نہیں خیال کرتا کہ قیامت برپا ہو گی اور اگر میں لوٹایا گیا اپنے رب کی طرف تو یقیناً میرے لیے اس کے پاس بھی اکرام ہی اکرام ہوگا (یہ احمق کیا سوچ رہے ہیں) ہم تو آگاہ کرینگے کافروں کو جو کرتوت انہوں نے کیے ۔ اور ہم ضرور چکھائیں گے انہیں سخت عذاب
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

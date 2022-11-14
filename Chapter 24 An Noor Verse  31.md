@@ -3176,6 +3176,12 @@ Aur (aey Nabi),momin auraton se kehdo ke apni nazrein bacha kar rakkhein, aur ap
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور کہہ دے ایمان والیوں کو نیچی رکھیں ذرا اپنی آنکھیں اور تھامتی رہیں اپنے ستر کو اور نہ دکھائیں اپنا سنگار مگر جو کھلی چیز ہے اس میں سے [۴۷] اور ڈال لیں اپنی اوڑھنی اپنے گریبان پر [۴۸] اور نہ کھولیں اپنا سنگار مگر اپنے خاوند کے آگے یا اپنے باپ کے [۴۹] یا پنے خاوند کے باپ کے یا اپنے بیٹے کے یا اپنے خاوند کے بیٹے کے یا اپنے بھائی کے یا اپنے بھتیجوں کے یا اپنے بھانجوں کے یا اپنی عورتوں کے [۵۰] یا اپنے ہاتھ کے مال کے [۵۱] یا کاربار کرنے والوں کے (خدمت میں مشغول رہنے والوں کے) جو مرد کہ کچھ غرض نہیں رکھتے [۵۲] یا لڑکوں کے جنہوں نے ابھی نہیں پہچانا عورتوں کے بھید کو [۵۳] اور نہ ماریں زمین پر اپنے پاؤں کو کہ جانا جائے جو چھپاتی ہیں اپنا سنگار [۵۴] اور توبہ کرو اللہ کے آگے سب مل کر اے ایمان والو تاکہ تم بھلائی پاؤ [۵۵]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور (اے رسول(ص)) آپ مؤمن عورتوں سے کہہ دیجئے! کہ وہ اپنی نگاہیں نیچی رکھیں اور اپنی شرمگاہوں کی حفاطت کریں اور اپنی زینت و آرائش کو ظاہر نہ کریں سوائے اس کے جو خود ظاہر ہو اور چاہیے کہ وہ اپنی اوڑھنیاں اپنے گریبانوں پر ڈالے رہیں اور اپنی زیبائش و آرائش ظاہر نہ کریں سوائے اپنے شوہروں کے، یا اپنے باپ داداؤں کے، یا اپنے شوہروں کے باپ داداؤں کے، یا اپنے بیٹوں کے یا اپنے شوہروں کے بیٹوں کے، یا اپنے بھائیوں کے یا اپنے بھتیجوں کے یا اپنے بھانجوں کے یا اپنے (ہم مذہب) عورتوں کے یا اپنے غلاموں یا لونڈیوں کے یا اپنے نوکروں چاکروں کے جو جنسی خواہش نہ رکھتے ہوں۔ یا ان بچوں کے جو ابھی عورتوں کی پردہ والی باتوں سے واقف نہیں ہیں اور وہ اپنے پاؤں (زمین پر) اس طرح نہ ماریں کہ جس سے ان کی وہ زیبائش و آرائش معلوم ہو جائے جسے وہ چھپائے ہوئے ہیں۔ اے اہل ایمان! تم سب مل کر اللہ کی بارگاہ میں توبہ کرو۔ تاکہ تم فلاح پاؤ۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Musalman aurton say kaho kay woh bhi apni nigahen neechi rakhen aur apni ismat m
 musalmaan aurto se kaho ke wo bhi apni nigaahe nichi rakhe aur apni ismath mein farq na aane de aur apni zeenath ko zaaher na kare sivaaye us ke, jo zaaher hai aur apne girebaano par apni odniyaa daale rahe aur apni araayesh ko kisi ke saamne zaaher na kare, sivaaye apne qaawind ke ya apne waalid ke ya apne qusur ke ya apne ladko ke ya apne qaawindh ke ladko ke ya apne bhaiyyo ke ya apne bhatijo ke ya apne bhaanjo ke ya apne mel jol ki aurto ke ya ghulaamo ke ya aise naukar chaakar mardo ke jo shehwath waale na ho ya aise baccho ke jo aurto ke parde ki baatho se muttale nahi, aur is tarah zor zor se pao maar kar na chale ke un ki poshida zeenath maloom ho jaaye, aye musalmano! tum sab ke sab Allah ki janaab mein tauba karo, ta ke tum najaath paao
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور اپ حکم دیجیے ایمان دار عورتوں کو کہ وہ نیچی رکھا کریں اپنی نگاہیں اور حفاظت کیا کریں اپنی عصمتوں کی اور نہ ظاہر کیا کریں اپنی آرائش کو مگر جتنا خود بخود نمایاں ہو اس سے اور ڈالے رہے اپنی اوڑھنیاں اپنے گریبانوں پر اور نہ ظاہر ہونے دیں اپنی آرائش کو مگر اپنے شوہروں کے لیے یا اپنے باپوں کے لیے یا اپنے شوہروں کے باپوں کے لیے یا اپنے بیٹوں کے لیے یا اپنے خاوندوں کے بیٹوں کے لیے یا اپنے بھائیوں کے لیے یا اپنے بھتیجوں کے لیے اور اپنے بھانجوں کے لیے یا اپنی ہم مذہب عورتوں پر یا اپنی باندیوں پر یا اپنے ایسے نوکروں پر جو (عورت) کے خواہشمند نہ ہوں یا ان بچوں پر جو (ابھی تک) آگاہ نہیں عورتوں کی شرم والی چیزوں پر اور نہ زور سے ماریں اپنے پاؤں (زمین پر) تاکہ معلوم ہو جاؤے وہ بناؤ سنگار جو وہ چھپائے ہوئے ہیں اور رجوع کرو اللہ تعالیٰ کی طرف سب کے سب اے ایمان والو! تاکہ تم (دونوں جہانوں میں) بامرا دہو جاؤ
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

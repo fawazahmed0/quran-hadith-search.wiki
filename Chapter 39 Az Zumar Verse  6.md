@@ -3176,6 +3176,12 @@ Usi ne tumko ek jaan se paida kiya, phir wahi hai jisne us jaan se iska joda ban
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+بنایا تم کو ایک جی سے پھر بنایا اس سے اس کا جوڑ ا [۹] اور اتارے تمہارے واسطے چوپاؤں سے آٹھ نر مادہ [۱۰] بناتا ہے تم کو ماں کے پیٹ میں ایک طرح پر دوسری طرح کے پیچھے [۱۱] تین اندھیروں کے بیچ [۱۲] وہ اللہ ہے رب تمہارا اسی کا راج ہے کسی کی بندگی نہیں اسکےسوائے پھر کہاں سے پھرے جاتے ہو [۱۳]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اس نے تم (سب) کو ایک نفس سے پیدا کیا پھر اسی (کی جنس) سے اس کا جوڑا (شریک حیات) پیدا کیا اور پھر تمہارے لئے (تعداد میں) چوپایوں کے آٹھ جوڑے پیدا کئے وہ تمہیں تمہاری ماؤں کے پیٹوں میں (تدریجاً) پیدا کرتا ہے۔ ایک خلقت کے بعد دوسری خلقت تین تاریک پردوں میں یہ اللہ تمہارا پروردگار ہے اسی کی حکومت ہے اس کے سوا کوئی الٰہ (خدا) نہیں ہے تم کدھر پھیرے جاتے ہو؟
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Uss ney tum sab ko aik hi jaan say peda kiya hai phir ussi say uss ka jora peda 
 us ne tum sab ko ek hee jaan se paida kiya hai, phir osi se us ka joda paida kiya aur tumhaare liye, chau paayo mein se (aat nar wa maada) utaare, wo tumhe tumhaari maao ke peto mein ek banaawat ke baadh dosri banaawat par banaata hai, teen teen andhero mein, yahi Allah ta’ala tumhaara rab hai, osi ke liye badshaahath hai, us ke siva koyi maboodh nahi, phir tum kaha bahek rahe ho
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اس نے پیدا کیا ہے تمہیں فرد واحد سے پھر بنایا اسی سے اس کا جوڑا اور پیدا کیے تمہارے لیے جانوروں میں سے آٹھ جوڑے وہ پیدا فرماتا ہے تمہیں تمہاری ماؤں کے شکموں میں (تدریجاً) ایک حالت سے دوسری حالت تین اندھیروں میں یہ (قدرت والا) اللہ تمہارا رب ہے، اسی کی حکومت ہے نہیں کوئی معبود بجز ا س کے پھر تم کدھر منہ پھیر کر جا رہے ہو
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

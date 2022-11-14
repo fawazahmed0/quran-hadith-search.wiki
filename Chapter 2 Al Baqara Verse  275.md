@@ -3176,6 +3176,12 @@ Magar jo log sood (usury) khate hain, unka haal us shaks ka sa hota hai, jisey S
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+جو لوگ کھاتےہیں سود نہیں اٹھیں گے قیامت کو مگر جس طرح اٹھتا ہے وہ شخص کہ جس کے حواس کھو دیے ہوں جن نے لپٹ کر یہ حالت انکی اس واسطے ہو گی کہ انہوں نے کہا کہ سوداگری بھی تو ایسی ہی ہے جیسے سود لینا حالانکہ اللہ نے حلال کیا ہے سوداگری اور حرام کیا ہے سود کو [۴۴۴] پھر جس کو پہنچی نصیحت اپنے رب کی طرف سے اور وہ باز آ گیا تو اس کے واسطے ہے جو پہلے ہو چکا اور معاملہ اس کا اللہ کے حوالہ ہے اور جو کوئی پھر سود لیوے تو وہی لوگ ہیں دوزخ والے وہ اس میں ہمیشہ رہیں گے [۴۴۵]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور جو لوگ سود کھاتے ہیں وہ (قیامت کے دن) نہیں کھڑے ہوں گے مگر اس شخص کی طرح جسے شیطان نے اپنے آسیب سے مخبوط الحواس بنا دیا ہو۔ (جس سے وہ پہچانے جائیں گے کہ وہ سود خور ہیں)۔ یہ اس لئے ہے کہ وہ قائل ہیں کہ تجارت بھی تو سود کی مانند ہے۔ حالانکہ اللہ نے تجارت کو حلال اور سود کو حرام کیا ہے۔ پس جس شخص کے پاس اس کے پروردگار کی طرف سے نصیحت (فہمائش) آئی اور وہ (سودخوری سے) باز آگیا۔ تو جو پہلے ہو چکا وہ اس کا ہے اس کا معاملہ خدا کے حوالے ہے اور جو (ممانعت کے بعد) پھر ایسا کرے تو ایسے لوگ جہنمی ہیں جو ہمیشہ ہمیشہ اس میں رہیں گے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Sood khor log na kharay hongay magar ussi tarah jiss tarah woh khara hota hai ji
 soodh qoor log na khade honge magar isi tarah jis tarah wo khada hota hai jise shaitaan cho kar qibti banaade, ye is liye ke ye kaha karte thein ke tijaarath bhi soodh hee ki tarah hai halaan ke Allah ta’ala ne tijaarath ko halaal kiya aur soodh ko haraam, jo shaqs apne paas aayi hoyi Allah ta’ala ki nasihath sun kar ruk gaya, us ke liye wo hai jo guzra aur us ka maamla Allah ta’ala ki taraf hai aur jo phir dobaara (haraam ki taraf) lauta, wo jahannami hai, aise log hamesha hee us mein rahenge
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+جو لوگ کھایا کرتے ہیں سود وہ نہیں کھڑے ہوں گے مگر جس طرح کھڑا ہوتا ہے وہ جسے پاگل بنا دیا ہو شیطان نے چھو کر یہ حالت اس لیے ہوگی کہ وہ کہا کرتے تھے کہ سوداگری بھی سود کی مانند ہے حالانکہ حلا ل فرمایا اللہ تعالیٰ نے تجارت کو اور حرام کیا سود کو پس جس کے پاس آئی نصیحت اپنے رب کی طرف سے تو وہ (سود سے) رک گیا تو جائز ہے اس کے لیے جو گزر چکا اور اس کا معاملہ اللہ کے سپرد ہے اور جو شخص پھر سود کھانے لگے تو وہ لوگ دوزخی ہیں وہ اس میں ہمیشہ رہیں گے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

@@ -3176,6 +3176,12 @@ Koi haraj nahin agar koi andha, ya langda, ya mareez (kisi ke ghar se kha le) au
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+نہیں ہے اندھے پر کچھ تکلیف اور نہ لنگڑے پر تکلیف اور نہ بیمار پر تکلیف [۱۱۲] اور نہیں تکلیف تم لوگوں پر کہ کھاؤ اپنے گھروں سے یا اپنے باپ کے گھر سے یا اپنی ماں کے گھر سے یا اپنے بھائی کے گھر سے یا اپنی بہن کے گھر سے یا اپنے چچا کے گھر سے یا اپنی پھوپھی کے گھر سے یا اپنے ماموں کے گھر سے یا اپنی خالہ کے گھر سے یا جس گھر کی کنجیوں کے تم مالک ہو یا اپنے دوست کے گھر سے [۱۱۳] نہیں گناہ تم پر کہ کھاؤ آپس میں مل کر یا جدا ہو کر پھر جب کبھی جانے لگو گھروں میں تو سلام کہو اپنے لوگوں پر نیک دعا ہے اللہ کے یہاں سے برکت والی ستھری یوں کھولتا ہے اللہ تمہارے آگے اپنی باتیں تاکہ تم سمجھ لو [۱۱۴]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اندھے کیلئے کوئی مضائقہ نہیں ہے اور نہ ہی لنگڑے کیلئے کوئی مضائقہ ہے اور نہ بیمار کیلئے اور نہ خود تمہارے لئے کوئی حرج ہے کہ تم اپنے گھروں سے کھاؤ۔ یا اپنے باپ دادا کے گھروں سے یا اپنی ماؤں کے گھروں سے یا اپنے بھائیوں یا اپنی بہنوں کے گھروں سے یا اپنے چچاؤں کے گھروں سے یا اپنی پھوپھیوں کے گھروں سے یا اپنے ماموؤں کے گھروں سے یا اپنی خالاؤں کے گھروں سے یا ان کے گھروں سے جن کی کنجیاں تمہارے اختیار میں ہیں یا اپنے دوستوں کے گھروں سے تمہارے لئے کوئی مضائقہ نہیں ہے کہ اکٹھے ہوکر کھاؤ۔ یا الگ الگ (ہاں البتہ) جب گھروں میں داخل ہونے لگو تو اپنے لوگوں کو سلام کر لیا کرو۔ یہ اللہ کی طرف سے پاکیزہ اور بابرکت ہدیہ ہے اللہ اسی طرح آیتیں کھول کر بیان کرتا ہے تاکہ تم عقل سے کام لو۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Andhay per langray per beemar per aur khud tum per (mutlaqan) koi harj nahi kay 
 andhe par langde par bimaar par aur khud tum par (muth-laqan) koyi harj nahi ke tum apne gharo se kha lo, ya apne baapo ke gharo se, ya apni maao ke gharo se ya apne bhaiyyo ke gharo se ya apni behno ke gharo se ya apne chachao ke gharo se ya apni phupiyo ke gharo se ya apne mamuo ke gharo se ya apni qalaao ke gharo se, ya un gharo se jin ki kunjiyo ke tum maalik ho, ya apne dosto ke gharo se, tum par us mein bhi koyi gunah nahi ke tum sab saath baith kar khana khao ya alag alag, pas jab tum gharo mein jaane lago, to apne ghar waalo ko salaam kar liya karo, dua e khair hai jo ba-barkath aur pakiza hai, Allah ta’ala ki taraf se naazil shuda, yo hee Allah ta’ala khol khol kar tum se apne ehkaam bayaan farma raha hai ta ke tum samajh lo
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+نہ اندھے پر کوئی حرج ہے اور نہ لنگڑے پر کوئی حرج ہے اور نہ بیمار پر کوئی حرج ہے اور نہ تم پر اس بات میں کہ تم کھاؤ اپنے گھروں سے یا اپنے باپ دادا کے گھروں سے ، یا اپنی ماؤں کے گھروں سے یا اپنے بھائیوں کے گھروں سے یا اپنی بہنوں کے گھروں سے یا اپنے چچاؤں کے گھروں سے یا اپنی پھوپھیوں کے گھروں سے یا اپنے ماموؤں کے گھروں سے یا اپنی خالاؤں کے گھروں سے یا جن گھروں کی کنجیوں کے تم مالک ہو یا اپنے دوست کے گھر سے ۔ نہیں ہے تم پر کوئی حرج اگر تم کھاؤ سب مل کر یاالگ الگ۔ پھر جب تم داخل ہو گھروں میں تو سلامتی کی دعا دو اپنوں کو، وہ دعا جو اللہ تعالیٰ کی طرف سے مقرر ہے جو بڑی بابرکت (اور) پاکیزہ ہے یونہی کھول کر بیان کرتا ہے اللہ تعالیٰ تمھارے لیے (اپنے) احکام کو تاکہ تم سمجھ لو
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

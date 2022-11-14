@@ -3176,6 +3176,12 @@ Agar tum kufr karo to Allah tumse be niyaz hai, lekin woh apne bandon ke liye ku
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اگر تم منکر ہو گے تو اللہ پروا نہیں رکھتا تمہاری اور پسند نہیں کرتا اپنے بندوں کا منکر ہونا [۱۴] اور اگر اس کا حق مانو گے تو اسکو تمہارے لئے پسند کرے گا [۱۵] اور نہ اٹھائے گا کوئی اٹھانے والا بوجھ دوسرے کا [۱۶] پھر اپنے رب کی طرف تم کو جانا ہے تو وہ جتلائے گا تم کو جو تم کرتے تھے مقرر اسکو خبر ہے دلوں کی بات کی [۱۷]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اگر تم کفر (انکار و ناشکری کرو) تو بے شک وہ تم سے بے نیاز ہے اور وہ اپنے بندوں کیلئے (ناشکراپن) پسند نہیں کرتا اور اللہ کا تم شکر ادا کرو تو وہ اسے تمہارے لئے پسند کرتا ہے اور کوئی بوجھ اٹھانے والا کسی کا بوجھ نہیں اٹھائے گا اور پھر تم سب کی بازگشت تمہارے پروردگار کی طرف ہے وہ تمہیں بتائے گا جو کچھ تم کرتے رہے ہو بے شک وہ سینوں کے رازوں کو جاننے والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Agar tum na-shukri kero to (yaad rakho kay) Allah Taalaa tum (sab say) be-niyaz 
 agar tum na shukri karo to, (yaad rakho ke) Allah ta’ala tum (sab se) be niyaaz hai aur wo apne bandho ki na-shukri se khush nahi aur agar tum shukr karo, to wo ose tumhaare liye pasandh karega aur koyi kisi ka boojh nahi uthaata, phir tum sab ka lautna, tumhaare rab hee ki taraf hai, tumhe wo batla dega, jo tum karte thein, yaqinan wo dilo tak ki baatho ka waaqif hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اگر تم نا شکری کرتے ہو تو بےشک اللہ کو تمہاری کوئی ضرورت نہیں ، اور وہ پسند نہیں کرتا اپنے بندوں سے نا شکری کو اور اگر تم شکر ادا کرو تو وہ پسند کرتا ہے اسے تمہارے لیے اور نہیں اٹھائے گا کوئی بوجھ اٹھانے والا کسی دوسرے کا بوجھ پھر اپنے رب کی طرف تمہیں لوٹنا ہے پس وہ آگاہ کرے گا تمہیں ان کاموں سے جو تم کیا کرتے تھے۔ بیشک وہ خوب جاننے والا ہے سینوں کے رازوں کو
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

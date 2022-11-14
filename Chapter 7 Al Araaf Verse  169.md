@@ -3176,6 +3176,12 @@ Phir agli nasalon ke baad aisey na-khalaf log unke janasheen (sucessors) huey jo
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+پھر ان کے پیچھے آئے ناخلف جو وارث بنے کتاب کے لے لیتے ہیں اسباب اس ادنیٰ زندگانی کا اور کہتے ہیں کہ ہم کو معاف ہو جائے گا اور اگر ایسا ہی اسباب انکے سامنے پھر آئے تو اسکو لے لیویں [۲۱۰] کیا ان سے کتاب میں عہد نہیں لیا گیا کہ نہ بولیں اللہ پر سوا سچ کے اور انہوں نے پڑھا ہے جو کچھ اسمیں لکھا ہے اور آخرت کا گھر بہتر ہے ڈرنے والوں کے لئے کیا تم سمجھتے نہیں [۲۱۱]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 پھر ان کے بعد ایسے ناخلف لوگ ان کے جانشین ہوئے اور کتابِ الٰہی کے وارث بنے جو (دین فروشی کرکے) دنیائے دوں کے مال و متاع اور ساز و سامان جمع کرتے اور سمیٹتے ہیں اور کہتے ہیں کہ امید ہے کہ ہم بخش دیے جائیں گے اور اگر اتنا ہی اور عارضی ساز و سامان ان کے ہاتھ لگ جائے تو اسے بھی بے دریغ لے لیتے ہیں۔ کیا ان سے کتاب (توراۃ) والا یہ عہد و پیمان نہیں لیا گیا تھا کہ وہ اللہ کی نسبت حق کے سوا اور کوئی بات نہیں کہیں گے؟ اور یہ خود کتاب میں پڑھ چکے ہیں جو اس میں لکھا ہے اور آخرت والا گھر پرہیزگاروں کے لیے بہتر ہے کیا تم عقل سے کام نہیں لیتے؟
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Phir inn kay baad aisay log inn kay janasheen huye kay kitab ko inn say hasil ki
 phir un ke baadh aise log un ke jaanasheen hoye ke kitaab ko un se haasil kiya, wo us dunyaae duni ka maal mata le lete hai aur kehte hai ke hamaari zaroor maghfirath ho jayegi, halaan ke un ke paas waisa hee maal mata aane lage to us ko bhi le lenge, kya un se is kitaab ke us mazmoon ka ahad nahi liya gaya ke Allah ki taraf ba-juz haq baath ke aur kisi baath ki nisbath na kahe aur unhone us kitaab mein jo kuch tha us ko pad liya aur aaqirath waala ghar un logo ke liye behtar hai jo taqwa rakhte hai, phir kya tum nahi samajhte
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+(پھر جانشین بنے ان کے بعد وہ ناخلف جو وارث ہوئے کتاب کے وہ لیتے ہیں مال اس دنیا کا ور بایں ہمہ) کہتے ہیں کہ ضرور بخش دیا جائے گا ہمیں اور اگر آجائے ان کے پاس اور مال اس جیسا تو لے لیں اسے بھی کیا نہیں لیا گیا تھا ان سے پختہ وعدہ کتاب میں کہ نہ منسوب کریں اللہ کی طرف کوئی بات سوائے حق کے اور پڑھ لیا انھوں نے جو کتاب میں تھا اور دار آخرت بہتر ہے ان کے لیے جو متقی ہیں تو کیا تم (اِتنا ) بھی نہیں سمجھتے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

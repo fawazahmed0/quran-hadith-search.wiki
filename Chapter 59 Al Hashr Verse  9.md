@@ -3176,6 +3176,12 @@ Ti, yaki zhyly [v Medyni] ranishe ta uviruvaly ranishe, lyublyatʹ tykh, khto pe
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور جو لوگ جگہ پکڑ رہے ہیں اس گھر میں اور ایمان میں ان سے پہلے سے [۱۸] وہ محبت کرتے ہیں اس سے جو وطن چھوڑ کر آئے انکے پاس [۱۹] اور نہیں پاتے اپنے دل میں تنگی اس چیز سے جو مہاجرین کو دی جائے اور مقدم رکھتے ہیں اُنکو اپنی جان سے اور اگر چہ ہو اپنے اوپر فاقہ [۲۰] اور جو بچایا گیا اپنے جی کے لالچ سے تو وہ لوگ ہیں مراد پانے والے [۲۱]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 (اور یہ مال) ان کیلئے بھی ہے جو ان (مہاجرین) سے پہلے ان دیار (دارالہجرت مدینہ) میں ٹھکانا بنائے ہوئے ہیں اور ایمان لائے ہوئے ہیں اور جو ہجرت کرکے ان کے پاس آتا ہے وہ اس سے محبت کرتے ہیں اور جو کچھ ان (مہاجرین) کو دیا جائے وہ اس کی اپنے دلوں میں کوئی ناخوشی محسوس نہیں کرتے اور وہ اپنے اوپر دوسروں کو ترجیح دیتے ہیں اگرچہ خود ضرورت مند ہوں (فاقہ میں ہوں) اور جسے اپنے نفس کے حرص سے بچا لیا گیا وہی فلاح پانے والے ہیں۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur (unn kay liye) jinhon ney iss ghar mein (yani madina) aur eman mein inn say 
 aur (un ke liye) jinhone us ghar mein (yaani madina) aur imaan mein un se pehle jageh bana li hai aur apni taraf hijrath kar ke aane waalo se muhabbath karte hai aur muhaajireen ko jo kuch de diya jaaye us se wo apne dilo mein koyi tangi nahi rakhte, balke khud apne upar unhe tarjih dete hai, go khud ko kitni hee saqth haajath ho (baath ye hai) ke jo bhi apne nafs ke buql se bachaaya gaya wahi kamyaab (aur ba muraadh) hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور (اس مال میں) ان کا بھی حق ہے جو دار ہجرت میں مقیم ہیں اور ایمان میں (ثابق قدم ) ہیں مہاجرین کی آمد سے پہلے محبت کرتے ہیں ان سے جو ہجرت کر کے ان کے پاس آتے ہیں اور نہیں پاتے اپنے سینوں میں کوئی خلش اس چیز کے بارے میں جو مہاجرین کو دے دی جائے اور ترجیح دیتے ہیں، انہیں اپنے آپ پر اگرچہ خود انہیں اس چیز کی شدید حاجت ہو اور جس کو بچا لیا گیا اپنے نفس کی حرص سے تو وہی لوگ بامراد ہیں
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

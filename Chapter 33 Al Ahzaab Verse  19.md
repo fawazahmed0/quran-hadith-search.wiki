@@ -3176,6 +3176,12 @@ Jo tumhara saath dene mein sakht bakheel hain. Khatre ka waqt aa jaye to is tara
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+دریغ (بخل کرتے) رکھتے ہیں تم سے [۲۸] پھر جب آئے ڈر کا وقت تو تو دیکھے ان کو کہ تکتے ہیں تیری طرف پھرتی ہیں آنکھیں ان کی جیسے کسی پر آئے بے ہوشی موت کی پھر جب جاتا رہے ڈر کا وقت چڑھ چڑھ کر بولیں تم پر تیز تیز زبانوں سے ڈھکے (ٹوٹے) پڑتے ہیں مال پر [۲۹] وہ لوگ یقین نہیں لائے پھر اکارت کر ڈالے اللہ نے انکے کئے کام اور یہ ہے اللہ پر آسان [۳۰]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وہ تمہارے معاملہ میں سخت بخیل ہیں اور جب خوف (کا وقت) آجائے تو آپ انہیں دیکھیں گے کہ وہ آپ کی طرف اس طرح دیکھتے ہیں کہ ان کی آنکھیں اس شخص کی طرح گھوم رہی ہیں جس پر موت کی غشی طاری ہو پھر جب خوف جاتا رہے تو یہ لوگ (اپنی) تیز زبانوں سے طعنہ دیتے ہیں یہ مال (غنیمت) کے بڑے حریص ہیں (دراصل) یہ لوگ ایمان لائے ہی نہیں چنانچہ اللہ نے ان کے اعمال اکارت کر دیئے ہیں اور ایسا کرنا اللہ کیلئے بالکل آسان ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Tumhari madad mein (pooray) bakheel hain phir jab khof-o-dehshat ka moqa aajaye 
 tumhaari madad mein(pure) baqeel hai, phir jab khauf wa dehshath ka mauqa aa jaaye to aap unhe dekhenge ke aap ki taraf nazre jamaate hai aur un ki aankhe is tarah ghoomti hai jaise us shaqs ki jis par mauth ki ghashi taari, phir jab khauf jaata rehta hai, to tum par apni tez zabaano se badi baatein banaate hai, maal ke bade hee harees hai, ye imaan laaye hee nahi hai, Allah ta’ala ne un ke tamaam amaal na boodh kar diye aur Allah ta’ala par ye bahuth hee asaaan hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+پرلے درجے کے کنجوس ہیں تمھارے معاملے میں پھر جب خوف (و دہشت ) چھا جائے تو آپ انہیں ملاحظہ فرمائیں گے کہ وہ آپ کی طرف یوں دیکھنے لگتے ہیں ان کی آنکھیں چکرا رہی ہوتی ہیں اس شخص کی مانند جس پر موت کی غشی طاری ہو پھر جب خوف دور ہو جائے تو تمھیں سخت اذیّت پہنچاتے ہیں اپنی تیز زبانوں سے بڑے حریص ہیں مال غنیمت کے حصول میں (در حقیقت) یہ لوگ ایمان ہی نہیں لے آئے پس اللہ نے ضائع کر دئیے ہیں ان کے اعمال اور ایسا کرنا اللہ تعالیٰ کے لیے بالکل آسان ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

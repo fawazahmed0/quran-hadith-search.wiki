@@ -3176,6 +3176,12 @@ Unke Rasoolon ne kaha “kya khuda ke barey mein Shakk hai jo aasmano aur zameen
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+بولے انکے رسول کیا اللہ میں شبہ ہے جس نے بنائے آسمان اور زمین [۱۵] وہ تم کو بلاتا ہے تاکہ بخشے تم کو کچھ گناہ تمہارے [۱۶] اور ڈھیل دے تم کو ایک وعدہ تک جو ٹھہر چکا ہے [۱۷] کہنے لگے تم تو یہی آدمی ہو ہم جیسے تم چاہتے ہو کہ روک دو ہم کو ان چیزوں سے جن کو پوجتے رہے ہمارے باپ دادے سو لاؤ کوئی سند کھلی ہوئی [۱۸]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ان کے رسولوں نے کہا کیا (تمہیں) اللہ کے بارے میں شک ہے جو آسمانوں اور زمین کا خالق ہے؟ وہ تمہیں اس لئے بلا رہا ہے کہ تمہارے گناہ بخش دے اور تمہیں ایک مقررہ وقت تک مہلت دے اس پر ان لوگوں نے کہا تم نہیں ہو مگر ہمارے جیسے بشر (اور انسان) تم چاہتے ہو کہ جن کی ہمارے باپ دادا عبادت کرتے آئے ہیں ہمیں ان کی عبادت سے روکو! سو ہمارے پاس کوئی کھلا ہوا (ہمارا مطلوبہ) معجزہ لاؤ۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Unn kay rasoolon ney unhen kaha kay kiya haq taalaa kay baray mein tumhen shak h
 un ke rasulo ne unhe kaha ke kya haq ta’ala ke baare mein tumhe shak hai jo aamaano aur zameen ka banane wala hai, wo tu tumhe is liye bula raha hai ke tumhare tamaam gunah maaf farma de aur ek muqarrar waqt tak tumhe mahullath ataa farmaye, unhone kaha ke tum to hum jaise hee insaan ho, tum chahte ho ke hamein un khudaao ki ibaadath se rok do jin ki ibaadath hamare baap dada karte rahe, accha to hamare saamne koi kholi daleel pesh karo
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+کہا انھیں ان کے رسولوں نے کہ ہم تمھاری طرح انسان ہی ہیں لیکن اللہ تعالیٰ احسان فرماتا ہے جس پر چاہتا ہے اپنے بندوں سے۔ اور ہمین یہ طاقت نہیں کہ ہم لے آئیں تمھارے پاس کوئی دلیل بجز اذن خداوندی اور مومنوں کو فقط اللہ تعالیٰ پر ہی بھروسہ کرنا چاہیے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

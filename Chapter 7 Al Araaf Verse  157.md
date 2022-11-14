@@ -3176,6 +3176,12 @@ yaki pidutʹ za poslantsem, nepysʹmennym prorokom, zapys pro yakoho vony znaydu
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وہ لوگ جو پیروی کرتے ہیں اس رسول کی جو نبی امی ہے [۱۹۰] کہ جس کو پاتے ہیں لکھا ہوا اپنے پاس توریت اور انجیل میں [۱۹۱] وہ حکم کرتا ہے ان کو نیک کام کا اور منع کرتا ہے برے کام سے اور حلال کرتا ہے انکے لئے سب پاک چیزیں اور حرام کرتا ہے ان پر ناپاک چیزیں اور اتارتا ہے ان پر سے ان کے بوجھ اور وہ قیدیں جو ان پر تھیں [۱۹۲] سو جو لوگ اس پر ایمان لائے اور اسکی رفاقت کی اور اس کی مدد کی اور تابع ہوئے اس نور کے جو اسکے ساتھ اترا ہے [۱۹۳] وہی لوگ پہنچے اپنی مراد کو
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 جو اس پیغمبر(ص) کی پیروی کریں گے جو نبیِ امی ہے جسے وہ اپنے ہاں توراۃ و انجیل میں لکھا ہوا پاتے ہیں جو انہیں نیک کاموں کا حکم دیتا ہے اور برے کاموں سے روکتا ہے جو ان کے لیے پاک و پسندیدہ چیزوں کو حلال اور گندی و ناپاک چیزوں کو حرام قرار دیتا ہے اور ان پر سے ان کے بوجھ اتارتا ہے اور وہ زنجیریں کھولتا ہے جن میں وہ جکڑے ہوئے تھے۔ پس جو لوگ اس (نبیِ امی) پر ایمان لائے اور اس کی تعظیم کی اور اس کی مدد و نصرت کی اور اس نور (روشنی) کی پیروی کی جو اس کے ساتھ نازل کیا گیا ہے یہی لوگ فوز و فلاح پانے والے ہیں۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Jo log aisay rasool nabi ummi ka ittabaa kertay hain jin ko woh log apney pass t
 jo log aise rasool nabi ummi ka itteba karte hai jin ko wo log apne paas tauraath aur injeel mein likha hoa paate hai, wo un ko nek baatho ka hukm farmaate hai aur bori baatho se mana karte hai aur paakiza chizo ko halaal bataate hai aur gandi chizo ko un par haraam farmaate hai aur un logo par jo boojh aur tauq thein un ko door karte hai, so jo log us nabi par imaan laate hai aur un ki himaayath karte hai aur un ki madad karte hai aur us noor ka itteba karte hai jo un ke saath bheja gaya hai, aise log puri falaah paane waale hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+(یہ وہ ہیں) جو پیروی کرتے ہیں اس رسول کی جو نبی امی ہے جس (کے ذکر) کو وہ پاتے ہیں لکھا ہوا اپنے پاس تورات اور انجیل میں وہ نبی حکم دیتا ہے انھیں نیکی کا اور روکتا ہے انھیں برائی سے اور حلال کرتا ہے ان کے لیے پاک چیزیں اور حرام کرتا ہے ان پر ناپاک چیزیں اور اتارتا ہے ان سے ان کا بوجھ اور (کاٹتا ہے) وہ زنجیریں جو جکڑے ہوئے تھیں انھیں پس جو لوگ ایمان لائے اس (نبی امی) پر اور تعظیم کی آپ کی اور امداد کی آپ کی اور پیروی کی اس نور کی جو اتارا گیا آپ کے ساتھ وہی (خوش نصیب) کامیاب و کامران ہیں۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

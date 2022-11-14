@@ -3176,6 +3176,12 @@ Jin auraton ko talaq di gayi ho woh teen martaba ayaam e mahwari aane tak apne a
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور طلاق والی عورتیں انتظار میں رکھیں اپنے آپ کو تین حیض تک اور ان کو حلال نہیں کہ چھپا رکھیں جو پیدا کیا اللہ نے ان کے پیٹ میں اگر وہ ایمان رکھتی ہیں اللہ پر اور پچھلے دن پر [۳۷۲] اور ان کے خاوند حق رکھتے ہیں انکے لوٹا لینے کا اس مدت میں اگر چاہیں سلوک سے رہنا [۳۷۳] اور عورتوں کا بھی حق ہے جیسا کہ مردوں کا ان پر حق ہے دستور کے موافق اور مردوں کو عورتوں پر فضیلت ہے [۳۷۴] اور اللہ زبردست ہے تدبیر والا
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور جن عورتوں کو طلاق دی جائے تو وہ اپنے آپ کو (عقد ثانی) سے روکیں۔ تین مرتبہ ایام ماہواری سے پاک ہونے تک۔ اور اگر وہ خدا اور روزِ جزاء پر ایمان رکھتی ہیں تو ان کے لئے یہ جائز نہیں ہے کہ اسے چھپائیں۔ جوکہ خدا نے ان کے رحموں (شکموں) میں پیدا کیا ہے۔ اور اس دوران ان کے شوہر اگر تعلقات بحال کرنا چاہیں تو وہ انہیں واپس بلانے (اور اپنی زوجیت میں رکھنے کے) زیادہ حقدار ہیں اور اس دوران دستورِ شریعت کے مطابق عورتوں کے کچھ حقوق ہیں جس طرح کہ مردوں کے حقوق ہیں ہاں البتہ مردوں کو ان پر ایک درجہ فوقیت ہے۔ خدا زبردست (حاکم) اور حکمت والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Tallaq wali aurten apney aap ko teen haiz tak rokay rakhen unhen halal nahi kay 
 talaaq waali aurte apne aap ko teen haiz tak roke rakhe, unhe halaal nahi ke Allah ne jo un ke rehem55 mein paida kiya ho ose chipaaye, agar unhe Allah ta’ala par aur qayaamath ke din par imaan ho, un ke qaawind is muddath mein unhe lauta lene ke pure haqdaar hai agar un ka iraada islaah ka ho, aur aurto ke bhi waise hee haq hai, jaise un par mardo ke hai acchaayi ke saath, haan mardo ko aurto par fazilath hai, aur Allah ta’ala ghaalib hai hikmath wala hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور طلاق دی ہوئی عورتیں روکے رکھیں اپنے آپ کو تین حیضوں تک اور جائز نہیں ان کے لیے کہ چھپائیں جو پیدا کیا ہے اللہ نے ان کے رحموں میں اگر وہ ایمان رکھتی ہوں اللہ پر اور روز آخرت پر ان کے خاوند زیادہ حقدار ہیں ان کو لوٹانے کے اس مدت میں اگر وہ ارادہ کرلیں اصلاح کا اور ان کے بھی حقوق ہیں (مردوں پر) جیسے مردوں کے حقوق ہیں ان پر دستور کے مطابق البتہ مردوں کو عورتوں پر فضیلت ہے۔ اور اللہ تعالیٰ عزت والا حکمت والا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

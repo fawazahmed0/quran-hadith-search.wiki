@@ -3176,6 +3176,12 @@ Aey Nabi, badwi (bedouns) arabon mein se jo log pichey chodh diye gaye thay ab w
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اب کہیں گے تجھ سے پیچھے رہ جانے والے گنوار ہم کام میں لگے رہ گئے اپنے مالوں کے اور گھر والوں کے سو ہمارا گناہ بخشوا [۱۹] وہ کہتے ہیں اپنی زبان سے جو انکے دل میں نہیں [۲۰] تو کہہ کس کا کچھ بس چلتا ہے اللہ سے تمہارے واسطے اگر وہ چاہے تمہارا نقصان یا چاہے تمہارافائدہ بلکہ اللہ ہے تمہارے سب کاموں سے خبردار [۲۱]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 صحرائی عربوں میں سے جو (سفرِ حدیبیہ میں) پیچھے چھوڑ دئیے گئے تھے وہ عنقریب کہیں گے کہ ہمارے مال اور اہل و عیال نے ہمیں مشغول رکھا (اس لئے آپ(ص) کے ہمراہ نہ جا سکے) تو آپ(ص) ہمارے لئے (خدا سے) بخشش کی دعا کیجئے! وہ اپنی زبانوں سے وہ بات کہتے ہیں جو ان کے دلوں میں نہیں ہے آپ(ص) کہیے! کون ہے جو اللہ کے مقابلے میں تمہارے لئے کچھ اختیار رکھتا ہے؟ اگر وہ تمہیں نقصان پہنچانا چاہے یانفع پہنچانا چاہے بلکہ تم جو کچھ کرتے ہو اللہ اس سے خوب باخبر ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Dehatiyon mein say jo log peechay chor diyey gaye thay woh abb tujh say kahen ga
 dehaatiyo mein se jo log piche chohd diye gaye thein, wo ab tujh se kahenge ke hum apne maal aur baal baccho mein lage reh gaye, pas aap hamaare liye maghfirath talab kijiye, ye log apni zabaano se wo kehte hai jo un ke dilo mein nahi hai, aap jawaab de dijiye ke tumhaare liye Allah ki taraf se kisi cheez ka bhi eqtiyaar kaun rakhta hai, agar wo tumhe nuqsaan pahochana chaahe to, ya tumhe koyi nafa dena chaahe to, balke tum jo kuch kar rahe ho, us se Allah qoob ba qabar hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+عنقریب آپ اس سے عرض کریں گے وہ دیہاتی جو پیچھے چھوڑے گئے تھے ہمیں بہت مشغول رکھا ہمارے مالوں اور اہل و عیال نے پس ہمارے لیے معافی طلب کریں ۔ (اے حبیب!) یہ اپنی زبانوں سے ایسی باتیں کرتے ہیں جو ان کے دلوں میں نہیں آپ (انہیں) فرمائیے کون ہے جو اختیار رکھتا ہو تمہارے لیے اللہ کے مقابلے میں کسی چیز کا اگر وہ فرمائے تمہارے لیے کسی ضرر کا یا ارادہ فرمائے تمہارے لیے کسی نفع کا بلکہ اللہ تعالیٰ جو کچھ تم کر رہے ہو اس سے پوری طرح با خبر ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

@@ -3176,6 +3176,12 @@ Neiz yeh log aapas mein kehte hain ke apne mazhab waley ke siwa kisi ki baat na 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور نہ مانیو مگر اسی کی جو چلے تمہارےدین پر [۱۰۹] کہدے کہ بیشک ہدایت وہی ہے جو اللہ ہدایت کرے [۱۱۰] اور یہ سب کچھ اس لئے ہے کہ اور کسی کو بھی کیوں مل گیا جسیا کچھ تم کو ملا تھا یا وہ غالب کیوں آ گئے تم پر تمہارے رب کے آگے [۱۱۱] تو کہہ بڑائی اللہ کے ہاتھ میں ہے دیتا ہے جس کو چاہے اور اللہ بہت گنجائش والا ہے خبردار
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 خبردار۔ صرف اسی کی بات مانو جو تمہارے دین کی پیروی کرے۔ کہہ دیجیے کہ حقیقی ہدایت تو اللہ کی ہدایت ہے (اور یہ اسی کی دین ہے) کہ کسی کو ویسی ہی چیز مل جائے جو (کبھی) تم کو دی گئی تھی۔ یا وہ دلیل و حجت میں تمہارے پروردگار کے ہاں تم پر غالب آجائیں۔ کہہ دیجیے کہ بے شک فضل و کرم اللہ کے ہاتھ میں ہے وہ جسے چاہتا ہے عطا کرتا ہے۔ وہ بڑی وسعت والا اور بڑا جاننے والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur siwaye tumharay deen per chalney walon kay aur kissi ka yaqeen na kero. Aap 
 aur sivaye tumhaare deen par chalne waalo ke, aur kisi ka yaqeen na karo, aap keh dijiye ke be-shak hidaayath to Allah hee ki hidaayath hai(aur ye bhi kehte hai ke is baath ka bhi yaqeen na karo) ke koyi is jaisa diya jaaye jaisa tum diye gaye ho, ya ye ke, ye tum se tumhaare rab ke paas jhagda karenge, aap keh dijiye, ke fazl to Allah ta’ala hee ke haath mein hai, wo jise chaahe ose de, Allah ta’ala wus-ath waala aur jaanne waala hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+(ایک دوسرے کو تاکید کرتے ہیں) ۔ کہ مت مانوں کسی کی بات سوائے ان لوگوں کے جو پیروی کرتے ہیں تمہارے دین کی ۔ فرمائیے ہدایت تو وہی ہے جو اللہ کی ہدایت ہو ( اور یہ بھی نہ ماننا کہ ) دیا جاسکتا ہے کسی کو جیسے تمھیں دیا گیا یا کوئی حجت لاسکتا ہے تم پر تمہارے رب کے پاس (اے حبیب (صلی اللہ علیہ وسلم) ) فرمادیجیے کہ فضل (وکرم) تو اللہ ہی کے ہاتھ میں ہے دیتا ہے جسے چاہا ہے اور اللہ تعالیٰ وسعت والا سب کچھ جاننے والا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

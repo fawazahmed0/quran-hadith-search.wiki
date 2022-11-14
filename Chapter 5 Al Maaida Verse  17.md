@@ -3176,6 +3176,12 @@ Yaqeenan kufr kiya un logon ne jinhon ne kaha Maseeh ibn Mariyam khuda hai. (Aey
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+بیشک کافر ہوئے جنہوں نے کہا کہ اللہ تو وہی مسیح ہے مریم کا بیٹا [۷۳] تو کہہ دے پھر کس کا بس چل سکتا ہے اللہ کے آگے اگر وہ چاہے کہ ہلاک کرے مسیح مریم کے بیٹے کو اور اس کی ماں کو اور جتنے لوگ ہیں زمین میں سب کو [۷۴] اور اللہ ہی کے واسطے ہے سلطنت آسمانوں اور زمین کی اور جو کچھ درمیان ان دونوں کے ہے پیدا کرتا ہے جو چاہے [۷۵] اور اللہ ہر چیز پر قادر ہے [۷۶]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 یقینا وہ لوگ (نصرانی) کافر ہوگئے، جنہوں نے کہا کہ مسیح بن مریم ہی اللہ ہے۔ کہہ دیجیے کہ اگر اللہ مسیح مریم کو ان کی ماں اور تمام اہل زمین کو ہلاک کرنا چاہے۔ تو اس کے آگے کس کا ذرا بھی بس چل سکتا ہے (کہ اسے روک دے) آسمانوں پر، زمین پر اور جو کچھ ان کے درمیان ہے۔ ان سب پر، اللہ ہی کی حکومت ہے۔ وہ جو چاہتا ہے، پیدا کرتا ہے اور اللہ تو ہر چیز پر پوری قدرت رکھتا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Yaqeenan woh log kafir hogaye jinhon ney kaha kay Allah hi maseeh ibn-e-mariyum 
 yeqinan wo log kafir ho gae jinhone kaha ke Allah hee masih ibn maryam hai,aap un se keh dijiye ke agar Allah tala masih bin maryam aur us ki waleda aur ro-ye zamin ke sub logo ko halak kar dena chahe tuh kaun hai jo Allah tala par kuch bhi eqtiyar rakhta ho?asman wa zamin aur duno ke darmiyan ka kul mulk Allah tala hee ka hai jo chahta hai paida karta hai aur Allah tala har chiz par qaadir hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+یقیناً کفر کیس جنھوں نے کہا کہ اللہ تو مسیح بن مریم ہی ہے (اے حبیب (صلی اللہ علیہ وسلم) ) آپ فرمائیے کون قدرت رکھتا ہے اللہ کے حکم میں سے کوئی چیز روک دے (یعنی ) اگر وہ ارادہ فرمائے کہ ہلاک کردے مسیح بن مریم کو اور اس کی ماں کو اور جوئی بھی زمین میں ہے سب کو (تو اسے کون روک سکتا ہے) اور اللہ ہی کے لیے ہے سلطنت آسمانوں اور زمین کی اور جو کچھ ان کے درمیان ہے پیدا فرماتا ہے جو چاہتا ہے اور اللہ تعالیٰ ہر چیز پر پوری قدرت رکھنے والا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

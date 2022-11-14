@@ -3176,6 +3176,12 @@ Chandh muqarrar dino ke roze hain, agar tum mein se koi bimaar ho, ya safar par 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+چند روز ہیں گنتی کے [۲۷۴] پھر جو کوئی تم میں سے بیمار ہو یا مسافر تو اس پر ان کی گنتی ہے اور دنوں سے [۲۷۵] اور جن کو طاقت ہے روزہ کی انکے ذمہ بدلا ہے ایک فقیر کا کھانا [۲۷۶] پھر جو کوئی خوشی سے کرے نیکی تو اچھا ہےاسکے واسطے [۲۷۷] اور روزہ رکھو تو بہتر ہے تمہارے لئے اگر تم سمجھ رکھتے ہو [۲۷۸]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 یہ گنتی کے چند دن ہیں (اس کے باوجود) اگر تم میں سے کوئی شخص بیمار ہو جائے یا سفر میں ہو۔ تو اتنے ہی دن اور دنوں میں پورے کرے۔ اور جو اپنی پوری طاقت صرف کرکے بمشکل روزہ رکھ سکتے ہوں تو وہ فی روزہ ایک مسکین کی خوراک فدیہ ادا کریں۔ اور جو اپنی مرضی سے کچھ (زیادہ) بھلائی کرے تو وہ اس کیلئے بہتر ہے اور اگر تم (فدیہ دینے کی بجائے) روزہ رکھو تو یہ تمہارے لئے زیادہ بہتر ہے۔ اگر تم علم و واقفیت رکھتے ہو۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Ginti kay chand hi din hain lekin tum mein say jo shaks beemar ho ya safar mein 
 ginte ke chand hee din hai lekin tum mein se jo shaqs bimaar ho ya safar mein ho to wo aur dino mein ginti ko pura karle aur us ki taaqath rakhne waale fidya mein ek miskeen ko khana de, phir jo shaqs neki mein sabqath kare wo osi ke liye behtar hai, lekin tumhaare haq mein behtar kaam roze rakhna hee hai agar tum ba ilm ho
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+یہ گنتی کے چند روز ہیں۔ پھر جو تم میں سے بیمار ہو ف یا سفر میں ہو تو اتنے روزے اور دنوں میں رکھ لے ۔ اور جو لوگ ف اسے بہت مشکل سے ادا کر سکیں ان کے ذمہ فدیہ ہے ایک مسکین کا کھانا۔ اور جو خوشی سے زیادہ نیکی کرے تو وہ اس کے لئے زیادہ بہتر ہے۔ اور تمہارا روزہ رکھنا ہی بہتر ہے تمہارے لئے اگر تم جانتے ہو
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

@@ -3176,6 +3176,12 @@ Shoaib ne kaha “bhaiyon, tum khud hi socho ke agar main apne Rubb ki taraf se 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+بولا اے قوم دیکھو تو اگر مجھ کو سمجھ آ گئ اپنے رب کی طرف سے اور اس نے روزی دی مجھ کو نیک روزی [۱۲۴] اور میں یہ نہیں چاہتا کہ بعد کو خود کروں وہ کام جو تم سے چھڑاؤں [۱۲۵] میں تو چاہتا ہوں سنوارنا جہاں تک ہو سکے اور بن آنا ہے اللہ کی مدد سے اسی پر میں نے بھروسہ کیا ہے اور اسی کی طرف میرا رجوع ہے [۱۲۶]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 آپ(ع) نے کہا میری قوم! مجھے غور کرکے بتاؤ اگر میں اپنے پروردگار کی طرف سے (اپنی صداقت کی) روشن دلیل رکھتا ہوں اور پھر اس نے اپنی بارگاہ سے مجھے اچھی روزی بھی دی ہو (تو پھر کس طرح تبلیغِ حق نہ کروں؟) اور میں یہ بھی نہیں چاہتا کہ جن چیزوں سے تمہیں روکتا ہوں۔ خود ان کے خلاف چلوں۔ میں تو صرف اصلاح (احوال) چاہتا ہوں جہاں تک میرے بس میں ہے۔ اور میری توفیق تو صرف اللہ کی طرف سے ہے اسی پر میرا بھروسہ ہے اور اسی کی طرف (اپنے تمام معاملات میں) رجوع کرتا ہوں۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Kaha aey meri qom! Dekho to agar mein apney rab ki taraf say roshan daleel liye 
 kahaa, aye meri qaum! dekho to agar main apne rub ki taraf se roushan daleel liye hoye hoon aur us ne mujhe apne paas se behetreen rozi de rakhi hai, mera ye irada bilkul nahi ke tumhara qilaaf kar ke khud us cheez ki taraf jhuk jao jis se tumhe rook raha hoon, mera irada to apni taaqath bhar islah karne kaa hee hai, meri taufeeq Allah hee ki madad se hai, osi par mera bharosa hai aur osi ki taraf main rujo karta hoon
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور اے میری قوم ! ہر گز نہ اکسائے تمھیں میری عداوت (اللہ کی نافرمانی پر ) مبادا پہنچے تمھیں بھی ایسا عذاب جو پہنچا تھا قوم نوح ( علیہ السلام) یا قوم ہود ( علیہ السلام) یا قوم صالح ( علیہ السلام) کو۔ اور قوم لوط ( علیہ السلام) تو تم سے کچھ دور نہیں۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

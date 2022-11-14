@@ -3176,6 +3176,12 @@ Tum par haram ki gayi tumhari Maayein (mothers) , betiyan, behnein, phoopiyan, k
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+حرام ہوئی ہیں تم پر تمہاری مائیں اور بیٹیاں اور بہنیں اور پھوپھیاں اور خالائیں اور بیٹیاں بھائی کی اور بہن کی [۴۲] اور جن ماؤں نے تم کو دودھ پلایا اور دودھ کی بہنیں [۴۳] اور تمہاری عورتوں کی مائیں اور ان کی بیٹیاں جو تمہاری پرورش میں ہیں جن کو کہ جنا ہے تمہاری ان عورتوں نے جن سے تم نے صحبت کی اور اگر تم نے ان سے صحبت نہیں کی تو تم پر کچھ گناہ نہیں اس نکاح میں اور عورتیں تمہارے بیٹوں کی جو تمہاری پشت سے ہیں اور یہ کہ اکٹھا کرو دو بہنوں کو مگر جو پہلے ہو چکا بیشک اللہ بخشنے والا مہربان ہے [۴۴]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 تم پر حرام کر دی گئی ہیں تمہاری مائیں، تمہاری بیٹیاں، تمہاری بہنیں، تمہاری پھوپھیاں، تمہاری خالائیں، بھتیجیاں، بھانجیاں اور تمہاری وہ مائیں جنہوں نے تمہیں دودھ پلایا ہے۔ اور تمہاری رضاعی (دودھ شریک) بہنیں اور تمہاری بیویوں کی مائیں (خوشدامنیں) اور تمہاری ان بیویوں کی جن سے تم نے مباشرت کی ہے وہ لڑکیاں جو تمہاری گودوں میں پرورش پا رہی ہیں اور اگر صرف نکاح ہوا ہے مگر مباشرت نہیں ہوئی ہے۔ تو پھر (ان کی لڑکیوں سے نکاح کرنے میں) کوئی مضائقہ نہیں ہے۔ اور تمہارے صلبی بیٹوں کی بیویاں (بہوؤیں) اور یہ بھی حرام قرار دیا گیا کہ دو بہنوں کو ایک نکاح میں اکھٹا کرو۔ مگر جو پہلے ہو چکا ہے۔ بے شک اللہ بڑا بخشنے والا اور بڑا رحم کرنے والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Haram ki gaeen tum per tumhari maayen aur tumhari larkiyan tumhari behnen tumhar
 haraam ki gayi tum par tumhaari maaye tumhaari ladkiya aur tumhaari behne,tumhaari phupiya aur tumhaari qalaaye,aur bhai ki ladkiya aur bahan ki ladkiya aur tumhaari wo maaye jinhone tumhe doodh pilaaya ho aur tumhaari doodh shareek behne aur tumhaari saas aur tumhaari wo parvarish karda ladkiya jo tumhaari goodh mein hai,tumhaari un aurto se jin se tum duqool kar chuke ho,haan agar tum ne un se jima na kiya ho to tum par koyi gunaah nahi aur tumhaare sulbi sageh beto ki biwiya aur tumhaara do behno ka jama karna,haan jo guzar chuka so guzar chuka,yaqinan Allah ta’ala baqshne waala meherbaan hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+حرام کردی گئیں تم پر تمہاری مائیں اور تمہاری بیٹیاں اور تمہاری بہنیں اور تمہاری پھوپھیاں اور تمہاری خالائیں اور بھتیجیاں اور بھانجیاں اور تمہاری مائیں جنھوں نے تمھٰن دودہ پلایا اور تمہاری بہنیں رضاعت سے اور مائیں تمہاری بیویوں کی اور تمہاری بیویوں کی بیٹیاں جو تمہاری گودوں میں (پرورش پارہی ہیں ٩ ان بیویوں سے جن سے تم صحبت کرچکے ہو اور اگر تم نے صحبت نہ ہو ان بیویوں سے تو کوئی حرج نہیں تم پر (ان کی بیٹیوں سے نکاح کرنے میں ) اور (حرام کی گئیں) بیویاں تمہارے ان بیٹوں کی جو تمہاری پشتوں سے ہیں اور (یہ بھی حرام ہے) کہ جمع کرو تم دو بہنوں کو مگر جو گزرچکا ( سو وہ معاف ہے) یقیناً اللہ تعالیٰ بہت بخشنے والا بہت رحم فرمانے والا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

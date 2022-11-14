@@ -3176,6 +3176,12 @@ Ab kya yeh log iske siwa kisi aur baat ke muntazir hain ke woh anjaam saamne aa 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+کیا اب اسی کے منتظر ہیں کہ اس کا مضمون ظاہر ہو جائے جس دن ظاہر ہو جائے گا اس کا مضمون کہنے لگیں گے وہ لوگ جو اس کو بھول رہے تھے پہلےسے بیشک لائے تھے ہمارے رب کے رسول سچی بات سو اب کوئی ہماری سفارش والے ہیں تو ہماری سفارش کریں یا ہم لوٹا دیے جائیں تو ہم عمل کریں خلاف اس کےجو ہم کر رہے تھے بیشک تباہ کیا انہوں نے اپنے آپ کو اور گم ہو جائے گا ان سے جو وہ افترا کیا کرتے تھے [۶۳]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 کیا یہ لوگ اس (قرآن کی دھمکی) کے انجام کا انتظار کر رہے ہیں؟ (کہ سامنے آئے) حالانکہ جس دن اس کا انجام (سامنے) آئے گا تو وہی لوگ جنہوں نے پہلے اس کو بھلایا ہوگا کہیں گے بے شک ہمارے پروردگار کے رسول ہمارے پاس سچائی کے ساتھ آئے تھے تو کیا آج ہمارے لئے کچھ سفارشی ہیں؟ جو ہماری سفارش کریں یا (یہ ممکن ہے کہ) ہمیں دوبارہ واپس بھیج دیا جائے تاکہ جو کچھ ہم (پہلے) کیا کرتے تھے اس کے خلاف کچھ اور (نیک عمل) کریں؟ یقینا انہوں نے اپنے آپ کو خسارہ میں ڈال دیا اور وہ افترا پردازیاں جو وہ کیا کرتے تھے آج ان سے گم ہوگئیں۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Inn logon ko aur kissi baat ka intizar nahi sirf iss kay akheet nateejay ka inti
 un logo ko aur kisi baath ka intezaar nahi, sirf us ke akheer natije ka intezaar hai, jis roz us ka akheer natija pesh aayega aur us roz jo log us ko pehle se bhule hoye thein, yo kahenge ke waqeyi hamaare rab ke paighambar sacchi sacchi baatein laaye thein, so ab kya koyi hamaara sifaarishi hai ke wo hamaari sifaarish kar de ya kya hum phir waapas bheje ja sakte hai, ta ke hum log un amaal ke, jin ko hum kiya karte thein bar-qilaaf dosre amaal karenge, be-shak un logo ne apne aap ko qasaare mein daal diya aur ye jo jo baatein taraashte thein sab gom ho gayi
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+کافر کس چیز کے منتظر ہیں ؟ یہ کہ قرآن کی دھمکی کا انجان کیا ہوتا ہے۔ جس روز ظاہر ہوگا اس کا انجام تو کہین گے جو بھلائے ہوئے تھے اس سے پہلے کہ بےشک لائے تھے ہمارے رب کے رسول حق (پیغام) تو کیا (آج) ہمارے کوئی سفارشی ہیں تو وہ سفارش کریں ہمارے لیے یا ہمین واپس بھیج دیا جائے تاکہ ہم عمل کریں اس کے برعکس جو ہم کیا کرتے تھے بےانھوں نے نقصان پہنچایا اپنے آپ کو اور گم ہوگیا ان سے جو ہو بہتان باندھا کرتے تھے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

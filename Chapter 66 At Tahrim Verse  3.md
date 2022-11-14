@@ -3176,6 +3176,12 @@ I koly perepoviv tayemno Prorok odniy iz druzhyn svoyikh novynu, to ta rozpovila
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور جب چھپا کر کہی نبی نے اپنی کسی عورت سے ایک بات پھر جب اُس نے خبر کر دی اُسکی اور اللہ نے جتلا دی نبی کو وہ بات تو جتلائی نبی نے اُس میں سےکچھ اور ٹلا دی کچھ پھر جب وہ جتلائی عورت کو بولی تجھ کو کس نے بتلا دی یہ کہا مجھ کو بتایا اُس خبر والے واقف نے [۵]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 (وہ وقت یاد رکھنے کے لائق ہے) جب نبی(ص) نے اپنی بعض بیویوں سے راز کی ایک بات کہی اور جب اس نے وہ بات (کسی اور کو) بتا دی اور اللہ نے آپ(ص) کو اس (خیانت کاری) سے آگاہ کر دیا تو آپ(ص) نے اس (بیوی) کو کچھ بات جتا دی اور کچھ سے اعراض کیا (چشم پوشی کی) تو جب آپ(ص) نے اس (بیوی) کو یہ بات بتائی تو اس نے (ازراہِ تعجب) کہا کہ آپ(ص) کو اس کی کس نے خبر دی؟ فرمایا مجھے بڑے جاننے والے (اور) بڑے باخبر (خدا) نے خبر دی ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur yaad ker jab nabi ney apni baaz aurton say aik posheeda baat kahi pus jab us
 aur yaad karo jab nabi ne apni baaz aurto se ek poshida baath kahi, pas jab us ne us baath ki qabar kardi aur Allah ne apne nabi ko us par agaah kar diya, to nabi ne thodi si baath to bataadi aur thodi si taal gaye, phir jab nabi ne apni us biwi ko ye baath bataayi to, wo kehne lagi, is ki qabar aap ko kis ne di, kaha sab jaanne waale, puri qabar rakhne waale Allah ne mujhe ye bathlaaya hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور (یہ واقعہ بھی یاد رکھنے کے لائق ہے ) جب نبی کریم نے راز داری سے اپنی ایک بیوی کو ایک بات بتائی پھر جب اس نے (دوسری کو) راز بتادیا (تو) اللہ نے آپ کو اس پر آگاہ کردیا آپ نے ( اس بیوی کو) کچھ بتادیا اور کچھ سے چشم پوشی فرمائی۔ پس جب آپ نے اس کو اس پر آگاہ کیا تو اس نے پوچھا آپ کو اس کی خبر کس نے دی ہے فرمایا مجھے اس نے آگاہ کیا ہے جو علیم وخبیر ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

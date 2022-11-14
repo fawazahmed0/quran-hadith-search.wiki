@@ -3176,6 +3176,12 @@ Yeh jahan bhi paye gaye inpar zillat ki maar hi padi, kahin Allah ke zimme ya In
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ماری گئ ان پر ذلت جہاں دیکھے جائیں سوائے دست آویز اللہ کے اور دست آویز لوگوں کے [۱۶۹] اور کمایا انہوں نے غصہ اللہ کا اور لازم کر دی گئ انکے اوپر حاجت مندی یہ اس واسطے کہ وہ انکار کرتے رہے ہیں اللہ کی آیتوں سے اور قتل کرتے رہے ہیں پیغمبروں کو ناحق یہ اس واسطے کہ نافرمانی کی انہوں نے اور حد سے نکل گئے [۱۷۰]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 یہ جہاں بھی پائے جائیں ان پر ذلت کی مار پڑ گئی مگر یہ کہ خدا کے کسی عہد پر یا انسانوں کے کسی معاہدہ کے سہارے کچھ پناہ مل جائے۔ اور یہ خدا کے قہر و غضب میں گھر گئے ہیں اور ان پر محتاجی کی مار پڑی یہ سب کچھ اس لئے ہے کہ وہ آیاتِ الٰہی کے ساتھ کفر کرتے رہے اور ناحق نبیوں کو قتل کرتے رہے نیز اس لئے کہ (خدا کی) نافرمانی اور زیادتیاں کیا کرتے تھے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Inn per her jagah zillat ki maar pari illa yeh kay Allah Taalaa ki ya logon ki p
 un par har jagah zillath ki maar padi, illa ye ke Allah ta’ala ki ya logo ki panaah mein ho, ye ghazab ilaahi ke mustaheq ho gaye, aur un par faqiri daal di gayi, ye is liye ke ye log Allah ta’ala ki aayato se kufr karte thein aur be’wajah ambiya ko qatal karte thein, ye badhla hai un ki na-farmaaniyo aur zyaadatiyo ka
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+مسلط کردی گئی ہے ان پر ذلت ( و رسوائی) جہاں کہیں یہ پائے گئے بجز اس کے اللہ کے عہد سے یا لوگوں کے عہد سے (کہیں پناہ مل جائے) اور یہ مستحق ہوگئے ہیں غضبِ الٰہی کے اور مسلط کردی گئی ہے ان پر محتاجی یہ اس لیے کہ وہ کفر کیا کرتے تھے اللہ کی آیتوں سے اور قتل کیا کرتے تھے انبیاء کو ناحق یہ (بیباکی) اس لیے تھی کہ وہ نافرمانی کرتے تھے اور سرکش کیا کرتے تھے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

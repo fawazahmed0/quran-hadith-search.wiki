@@ -3176,6 +3176,12 @@ Allah ki raah mein jihad karo jaisa ke jihad karne ka haqq hai, usne tumhein apn
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور محنت کرو اللہ کے واسطے جیسی کہ چاہئے اُسکے واسطے محنت [۱۱۵] اس نے تم کو پسند کیا [۱۱۶] اور نہیں رکھی تم پر دین میں کچھ مشکل [۱۱۷] دین تمہارے باپ ابراہیم کا [۱۱۸] اُسی نے نام رکھا تمہارا مسلمان پہلے سے اور اس قرآن میں [۱۱۹] تاکہ رسول ہو بتانے والا تم پر اور تم ہو بتانے والے لوگوں پر [۱۲۰] سو قائم رکھو نماز اور دیتے رہو زکوٰۃ اور مضبوط پکڑو اللہ کو وہ تمہارا مالک ہے سو خوب مالک ہے اور خوب مددگار [۱۲۱]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اللہ کی راہ میں جہاد کرو۔ جیساکہ جہاد کرنے کا حق ہے اس نے تمہیں منتخب کیا ہے۔ اور دین کے معاملہ میں اس نے تمہارے لئے کوئی تنگی روا نہیں رکھی۔ اپنے باپ (مورث اعلیٰ) ابراہیم (ع) کی ملت کی پیروی کرو۔ اسی (اللہ) نے اس سے پہلے بھی تمہارا نام مسلمان رکھا اور اس (قرآن) میں بھی تاکہ پیغمبر تم پر گواہ ہوں۔ اور تم لوگوں پر گواہ ہو۔ پس تم نماز قائم کرو۔ اور زکوٰۃ دو اور اللہ سے وابستہ ہو جاؤ۔ وہی تمہارا مولا ہے سو کیسا اچھا مولا ہے اور کیسا اچھا مددگار ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur Allah ki raah mein wesa hi jihad kero jesay jihad ka haq hai ussi ney tumhen
 aur Allah ki raah mein waisa hee jihaad karo, jaise jihaad ka haq hai, osi ne tumhe barguzida banaya hai aur tum par deen ke baare mein koyi tangi nahi daali, deen apne baap Ibraheem(alaihissalaam) ka qaayam rakho, osi Allah ne tumhaara naam musalmaan rakha hai, is Qur’aan se pehle aur is mein bhi, ta ke paighambar tum par gawaah ho jaaye aur tum tamaam logo ke gawaah ban jaao, pas tumhe chahiye ke namaaze qaayam rakho aur zakaath ada karte raho aur Allah ko mazbooth thaam lo, wahi tumhara wali aur maalik hai, pas kya hee accha maalik hai aur kitna hee behtar madadgaar hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور (سر توڑ) کر کوشش کرو اللہ تعالیٰ کی راہ میں جس طرح کوشش کرنے کا حق ہے اس نے چُن لیا ہے تمھیں (حق کی پاسبانی اور اشاعت کے لیے ) اور نہیں روا رکھی اس نے تم پر دین کے معاملہ میں کوئی تنگی ۔ پیروی کرو اپنے باپ ابراہیم کے دین کی اسی نے تمھارا نام مسلم (سر اطاعت خم کرنے والا) رکھا ہے اس سے پہلے اور اس قرآن میں بھی تمھارا یہی نام ہے تاکہ ہو جائے رسول (کریم) گواہ تم پر اور تم گواہ ہو جاؤ لوگوں پر پس (اے دین حق کے علمبردارو!) صحیح صحیح ادا کیا کرو نماز اور دیا کرو زکوٰۃ اور مضبوط پکڑ لو اللہ تعالیٰ (کے دامن رحمت) کو وہی تمھارا کارساز ہے ۔ پس وہ بہترین کارساز ہے اور بہترین مدد فرمانیوالا ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

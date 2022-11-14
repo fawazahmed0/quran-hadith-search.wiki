@@ -3176,6 +3176,12 @@ Yakosʹ vin uviyshov do mista, koly yoho zhyteli buly neuvazhnymy. Tam vin pobac
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور آیا شہر کے اندر جس وقت بیخبر ہوئے تھے وہاں کے لوگ [۲۰] پھر پائے اس نے دو مرد لڑتے ہوئے یہ ایک اسکے رفیقوں میں اور یہ دوسرا اسکے دشمنوں میں پھر فریاد کی اس سے اس نے جو تھا اس کے رفیقوں میں اس کی جو تھا اس کے دشمنوں میں پھر مکا مارا اسکو موسٰی نے پھر اسکو تمام کر دیا بولا یہ ہوا شیطان کے کام سے بیشک وہ دشمن ہے بہکانے والا صریح
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وہ (جوان) ایسے وقت شہر میں داخل ہوا جب کہ اس شہر کے باشندے بے خبر تھے۔ تو اس نے وہاں دو آدمیوں کو آپس میں لڑتے ہوئے پایا۔ یہ ایک ان کے گروہ میں سے تھا۔ اور یہ دوسرا ان کے دشمنوں میں سے تھا پس جو اس کے گروہ میں سے تھا اس نے (موسیٰ) کو اس کے خلاف جو اس کے دشمنوں میں سے تھا مدد کیلئے پکارا تو موسیٰ نے اسے ایک مکا مارا۔ بس اس کا کام تمام کر دیا اور کہا یہ (ان کی لڑائی) شیطان کی کاروائی تھی۔ بےشک وہ کھلا ہوا گمراہ کرنے والا دشمن ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur musa (alh-e-salam) aik aisay waqt shehar mein aaye jabkay shehar kay log gha
 aur Mosa(alaihissalaam) ek aise waqt shahar mein aaye jab ke shahar ke log ghaflath mein thein, yaha do shaqso ko ladte hoye paaya, ye ek to us ke rafiqo mein se tha aur ye dosra us ke dushmano mein se, us ki khaum waale ne us ke qilaaf jo us ke dushmano mein se tha, us se faryaad ki, jis par Mosa(alaihissalaam) ne us ko mukka maara, jis se wo mar gaya, Mosa(alaihissalaam) kehne lage ye to shaitaani kaam hai, yaqinan shaitaan dushman aur khule taur par behkaane wala hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وہ شہر میں داخل ہوئے اس وقت جب بےخبر سو رہے تھے اس کے باشندے۔ پس آپ نے پایا وہاں دو آدمیوں کو آپس میں لڑتے ہوئے یہ ایک ان کی جماعت سے تھا اور یہ دوسرا ان کے دشمنوں سے ۔ پس مدد کے لیے پکارا آپ کو اس نے جو آپ کی جماعت سے تھا اس کے مقابلہ میں جو آپ کے دشمن گروہ سے تھا۔ تو سینہ میں گھونسہ مارا موسیٰ نے اس کو اور اس کا کام تمام کر دیا۔ آپ نے فرمایا یہ کام شیطان کی انگیخت سے ہوا ہے۔ بیشک وہ کھلا دشمن ہے بہکا دینے والا
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

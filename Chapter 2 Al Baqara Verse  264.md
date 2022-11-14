@@ -3176,6 +3176,12 @@ Aey iman laney walon! Apne sadaqat ko ehsan jata kar aur dukh dekar us shaks ki 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو مت ضائع کرو اپنی خیرات احسان رکھ کر اور ایذا دے کر اس شخص کی طرح جو خرچ کرتا ہے اپنا مال لوگوں کے دکھانے کو اور یقین نہیں رکھتا ہے اللہ پر اور قیامت کے دن پر [۴۳۱] سو اس کی مثال ایسی ہے جیسے صاف پتھر کہ اس پر پڑی ہے کچھ مٹی پھر برسا اس پر زور کا مینہ تو کر چھوڑا اس کو بالکل صاف کچھ ہاتھ نہیں لگتا ایسے لوگوں کے ثواب اس چیز کا جو انہوں نےکمایا اور اللہ نہیں دکھاتا سیدھی راہ کافروں کو [۴۳۲]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے ایمان والو! (سائل کو) احسان جتا کر اور ایذا پہنچا کر اپنے صدقہ و خیرات کو اس شخص کی طرح اکارت و برباد نہ کرو جو محض لوگوں کو دکھانے کیلئے اپنا مال خرچ کرتا ہے اور خدا اور روزِ آخرت پر ایمان نہیں رکھتا۔ اس کی (خیرات کی) مثال اس چکنی چٹان کی سی ہے۔ جس پر کچھ خاک پڑی ہوئی ہو اور اس پر بڑے دانے والی زور کی بارش برسے۔ اور (خاک کو بہا کر لے جائے) اور اس (چٹان) کو صاف چکنا چھوڑ جائے۔ اسی طرح یہ (ریاکار) لوگ جو کچھ (صدقہ و خیرات وغیرہ) کرتے ہیں اس سے کچھ بھی ان کے ہاتھ نہیں آئے گا اور خدا کافر لوگوں کو ہدایت نہیں کرتا (انہیں منزل مقصود تک نہیں پہنچاتا)۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aey eman walon apni kheyraat ko ehsan jata ker aur ezza phoncha ker barbad na ke
 aye imaan walo apni qairaath ko ehsaan jataa kar aur eza pahochaa kar barbaadh na karo jis taraah wo shaqs jo apna maal logo ke dikhaawe ke liye qarch kare aur aur na Allah ta’ala par imaan rakhe na qayaamath par, us ki misaal us saaf patthar ki taraah hai jis par thodi si mitthi ho phir us par zoordaar mina76 barse aur wo ose bilkul saaf aur saqth chohd de, in riyaa kaaro ko apni kamaayi mein se koyi cheez haath nahi lagti aur Allah ta’ala kaafiro ki khaum ko sidhi raah nahi dikhaata
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو! مت ضائع کرو اپنے صدقوں کو احسان جتلا کر اور دکھ پہنچا کر اس آدمی کی طرح جو خرچ کرتا ہے اپنا مال لوگوں کو دیکھانے کے لیے اور یقین نہیں رکھتا اللہ پر اور دِن قیامت پر اس کی مثال ایسی ہے جیسے کوئی چکنی چٹان ہو جس پر مٹی پڑی ہو پر برسے اس پر زور کی بارش اور چھوڑ جائے اُسے چٹیل صاف پتھر (ریا کار) حاصل نہ کرسکیں گے کچھ بھی اس سے جو انھوں نے کمایا ۔ اور اللہ تعالیٰ ہدایت نہیں دیتا کفر اختیار کرنے والوں کو۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

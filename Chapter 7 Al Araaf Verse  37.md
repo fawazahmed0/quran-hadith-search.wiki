@@ -3176,6 +3176,12 @@ Zahir hai ke ussey bada zalim aur kaun hoga jo biklul jhooti baatein ghadh kar A
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+پھر اس سے زیادہ ظالم کون جو بہتان باندھے اللہ پر جھوٹا یا جھٹلائے اسکے حکموں کو [۴۰] وہ لوگ ہیں کہ ملے گا ان کو جو انکا حصہ لکھا ہوا ہے کتاب میں [۴۱] یہاں تک کہ جب پہنچیں ان کے پاس ہمارے بھیجے ہوئے انکی جان لینے کو تو کہیں کیا ہوئے وہ جن کو تم پکارا کرتے تھے سوا اللہ کے بولیں گے وہ ہم سےکھوئے گئے اور اقرار کر لیں گے اپنے اوپر کہ بیشک وہ کافر تھے [۴۲]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اس شخص سے بڑھ کر کون ظالم ہوگا جو اللہ پر جھوٹا بہتان باندھے (خود جھوٹی باتیں گھڑ کر اس کی طرف منسوب کرے) یا اس کی آیتوں کو جھٹلائے، ایسے لوگوں کو نوشتۂ کتاب (اپنے مقدر) کا حصہ تو ملے گا۔ لیکن جب ان کے پاس ہمارے فرستادہ (فرشتے) ان کی روحوں کو قبض کرنے کے لیے آئیں گے تو وہ ان سے کہیں گے۔ (آج) وہ کہاں ہیں جن کو تم اللہ کے سوا پکارتے تھے؟ وہ جواب دیں گے کہ وہ تو ہم سے غائب ہوگئے اور وہ خود اپنے خلاف گواہی دیں گے کہ بے شک وہ کافر تھے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ So uss shaks say ziyada zalim kaun hoga jo Allah Taalaa per jhoot banadhay ya us
 so us shaqs se zyaada zaalim kaun hoga jo Allah ta’ala par jhoot baandhe ya us ki aayatho ko jhota bataaye, un logo ke naseeb ka jo kuch kitaab se hai wo un ko mil jayenga, yaha tak ke jab un ke paas hamaare bheje hoye farishte un ki jaan qabz karne aayenge to kahenge ke wo kaha gaye jin ki tum Allah ko chohd kar ibaadath karte thein, wo kahenge ke hum se sab ghayb ho gaye aur apne kaafir hone ka iqraar karenge
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور کون زیادہ ظالم ہے اس سے جس نے بہتان باندھا اللہ پر جھوٹا یا جھٹلایا اس کی آیتوں کو۔ انھیں مل جائے گا ان کا حصہ جو ان کی قسمت میں لکھا ہے یہاں تک کہ جب آئیں گے ان کے پاس ہمارے بھیجے ہوئے جو قبض کریں گے ان کی روحوں کو تو (ان سے ) کہیں گے کہاں ہیں وہ جن کی تم عبادت کیا کرتے تھے اللہ کے سوا کہیں گے وہ گم ہوگئے ہم سے اور گوای دیں گے اپنے نفسوں پر کہ وہ کافر تھے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

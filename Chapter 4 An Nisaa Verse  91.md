@@ -3176,6 +3176,12 @@ Ek aur qisam ke munafiq tumhein aise milenge jo chahte hain ke tumse bhi aman me
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اب تم دیکھو گے ایک اور قوم کو جو چاہتے ہیں کہ امن میں رہیں تم سے بھی اور اپنی قوم سے بھی جب کبھی لوٹائے جاتے ہیں وہ فساد کی طرف تو اسکی طرف لوٹ جاتے ہیں پھر اگر وہ تم سے یکسو نہ رہیں اور نہ پیش کریں تم پر صلح اور اپنے ہاتھ نہ روکیں تو ان کو پکڑو اور مار ڈالو جہاں پاؤ اور ان پر ہم نے تم کو دی ہے کھلی سند [۱۴۵]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 عنقریب تم کچھ ایسے لوگ (منافق) پاؤگے۔ جو چاہتے ہیں کہ تم سے بھی امن میں رہیں اور اپنی قوم سے بھی امن میں رہیں لیکن جب وہ کبھی فتنہ و فساد کی طرف بلائے جاتے ہیں تو اندھے منہ اس میں جا پڑتے ہیں۔ لہٰذا اگر یہ لوگ تم سے کنارہ کشی نہ کریں اور تمہاری طرف صلح و آشتی کا ہاتھ نہ بڑھائیں اور اپنے ہاتھ نہ روکیں تو پھر انہیں پکڑو۔ اور جہاں کہیں انہیں پاؤ۔ قتل کرو۔ یہی وہ لوگ ہیں! جن پر ہم نے تمہیں کھلا غلبہ عطا کیا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Tum kuch aur logon ko aisa bhi pao gay jin ki (ba zahir) chahat hai kay tum say 
 tum kuch aur logo ko aisa bhi paoge jin ki (ba-zaaher)chaahath hai ke tum se bhi aman mein rahe aur apni khaum se bhi aman mein rahe (lekin)jab kabhi fitna angezi ki taraf lautaaye jaate hai to aundhe mu us mein daal diye jaate hai,pas agar ye log tum se kinaara kashi na kare aur tum se sulah ka sil-sila jumbaani16 na kare aur apne haath na rokle to unhe pakdo aur maar daalo jahaan kahi bhi paalo! yahi wo hai jin par hum ne tumhe zaaher hujjath inaayath farmaayi hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+تم پاؤگے چند اور لوگ جو چاہتے ہیں کہ امن میں رہیں تم سے بھی اور امن میں رہیں اپنی قوم سے (لیکن) جب کبھی پھیرے جاتے ہین فتنہ کی طرف تو منہ کہ بل گر پڑتے ہیں اس میں سو اگر نہ کنارہ کریں تم سے یا نہ بھیجیں تمہاری طرف صلح (کا پیغام) اور نہ روک لیں اپنے ہاتھ تو پکڑ لو انھیں اور قتل کرو انھیں جہاں تم پاؤ انھیں اور یہی لوگ ہیں کہ دیا ہے ہم نے تمھیں ان پر کھلا اختیار۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

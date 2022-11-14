@@ -3176,6 +3176,12 @@ Tab Yusuf ne apne bhai se pehle unki khurjhiyon (packs) ki talashi lena shuru ki
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+پھر شروع کیں یوسف نے انکی خرجیاں دیکھنی اپنے بھائی کی خرجی سے پہلے آخر کو وہ برتن نکالا اپنے بھائی کی خرجی سے[۱۰۴] یوں داؤ بتا دیا ہم نے یوسف کو [۱۰۵] وہ ہر گز نہ لے سکتا تھا اپنے بھائی کو دین (قانون) میں اس بادشاہ کے مگر جو چاہے اللہ [۱۰۶] ہم درجے بلند کرتے ہیں جس کے چاہیں [۱۰۷] اور ہر جاننے والے سے اوپر ہے ایک جاننے والا [۱۰۸]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 تب یوسف (ع) نے اپنے (سگے) بھائی کی خرجین سے پہلے دوسروں کی خرجینوں کی تلاشی لینا شروع کی پھر اپنے بھائی کی خرجین سے وہ گم شدہ کٹورا نکال لیا ہم نے اس طرح (بنیامین کو اپنے پاس رکھنے) کیلئے یوسف کے لیے تدبیر کی کیونکہ وہ (مصر کے) بادشاہ کے قانون میں اپنے بھائی کو نہیں لے سکتے تھے مگر یہ کہ خدا چاہتا ہم جس کے چاہتے ہیں مرتبے بلند کر دیتے ہیں اور ہر صاحبِ علم سے بڑھ کر ایک عالم ہوتا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Pus yousuf ney inn kay saman ki talash kerna shuroo ki apney bhai kay saman ki t
 pas yousuf ne un ke samaan ki talaash shuro ki, apne bhai ke samaan ki talashi se pehle phir us paimaane ko apne bhai ke samaan (zambil) se nikala, hum ne yousuf ke liye isi tarah ye tadbeer ki, us badshah ke qanoon ke ro se ye apne bhai ko na le sakta tha magar ye ke Allah ko manzoor ho, hum jis ke chaahe darje buland karde, har zi ilm par fauqiyath rakhne wala dosra zi ilm maujoodh hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+بھائی بولے اگر اس نے چوری کی ہے (تو کیا تعجب ہے) بیشک چوری کی تھی اسکے بھائی نے بھی اس سے پہلے۔ پس چھپا لیا اس بات کو یوسف ( علیہ السلام) نے اپنے جی میں اور نہ ظاہر کیا اسے ان پر۔ (جی ہاں) کہا تم بہت بری جگہ ہو۔ اور اللہ تعالیٰ خوب جانتا ہے جو تم بیان کررہے ہو
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

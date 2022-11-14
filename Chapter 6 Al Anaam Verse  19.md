@@ -3176,6 +3176,12 @@ Inse pucho, kiski gawahi sabse badhkar hai? Kaho, mere aur tumhare darmiyan Alla
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+تو پوچھ سب سے بڑا کون ہے کہہ دے اللہ گواہ ہے میرے اور تمہارے درمیان [۲۲] اور اترا ہے مجھ پر یہ قرآن تاکہ تم کو اس سے خبردار کر دوں اور جس کو یہ پہنچے کیا تم گواہی دیتے ہو کہ اللہ کے ساتھ معبود اور بھی ہیں تو کہہ دے میں تو گواہی نہ دوں گا کہہ دے وہی ہے معبود ایک اور میں بیزار ہوں تمہارے شرک سے [۲۳]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے رسول(ص)) کہو کہ گواہی میں سب سے بڑھ کر کون سی چیز ہے؟ کہہ دیجیے کہ اللہ! جو میرے اور تمہارے درمیان گواہ ہے۔ اور یہ قرآن بذریعہ وحی میری طرف بھیجا گیا ہے تاکہ میں اس کے ذریعہ سے تمہیں اور جس تک یہ پہنچے سب کو ڈراؤں۔ کیا تم اس بات کی گواہی دیتے ہو کہ اللہ کے ساتھ کوئی اور خدا بھی ہیں؟ کہیے کہ میں تو یہ گواہی نہیں دیتا۔ کہو وہ واحد و یکتا ہے۔ اور میں تمہارے شرک سے بری و بیزار ہوں۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aap kahiye kay sab say bari cheez gawahi denay kay liye kaun hai aap kahiye kay 
 aap kehiye ke sab se badi cheez gawaahi dene ke liye kaun hai, aap kahiye ke mere aur tumhaare darmiyaan Allah gawaah hai aur mere paas ye Qur’aan bataure wahi ke bheja gaya hai ta ke main is Qur’aan ke zariye se tum ko aur jis jis ko ye Qur’aan pahonche un sab ko daraao, kya tum sach moch yahi gawaahi doge ke Allah ta’ala ke saath kuch aur maboodh bhi hai, aap keh di jiye ke main to gawaahi nahi deta, aap farma di jiye ke bas wo to ek hee maboodh hai aur be-shak main tumhaare shirk se bezaar hoon
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+آپ پوچھئیے کون سے چیز بڑی (معتبر) ہے گواہی کے لحاظ سے آپ ہی بتائیے اللہ وہی گواہ ہے میرے درمیان اور تمھارے درمیان اور وحی کیا گیا ہے میری طرف یہ قرآن تاکہ میں ڈراؤں تمھیں اس کے ساتھ اور (ڈراؤں ) اسے جس تک یہ پہنچے ۔ کیا تم گواہی دیتے ہو کہ اللہ تعالیٰ کے ساتھ خدا اور بھی ہیں؟ آپ فرمائیے میں تو (ایسی جھوٹی) گواہی نہیں دیتا ۔ آپ فرمائیے وہ تو صرف ایک ہی خدا ہی ہے اور بےشک میں بیزار ہوں ان (بتوں) سے جنھیں تم شریک ٹھیراتے ہو۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

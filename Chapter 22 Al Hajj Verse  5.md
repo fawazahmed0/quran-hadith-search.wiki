@@ -3176,6 +3176,12 @@ Logon, agar tumhein zindagi baad e maut ke barey mein kuch shakk hai to tumhein 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے لوگو اگر تمکو دھوکا ہے جی اٹھنے میں تو ہم نے تمکو بنایا [۵] مٹی سے پھر قطرہ سے [۶] پھر جمے ہوئے خون سے پھر گوشت کی بوٹی نقشہ بنی ہوئی سے اور بدون نقشہ بنی ہوئی سے [۷] اس واسطے کہ تم کو کھول کر سنا دیں [۸] اور ٹھہرا رکھتے ہیں ہم پیٹ میں جو کچھ چاہیں ایک وقت معین تک [۹] پھر تم کو نکالتے ہیں لڑکا پھر جب تک کہ پہنچو اپنی جوانی کے زور کو اورکوئی تم میں سے قبضہ کر لیا جاتا ہے اور کوئی تم میں سے پھر چلایا جاتا ہے نکمی عمر تک تاکہ سمجھنے کے پیچھے کچھ نہ سمجھنے لگے [۱۰] اور تو دیکھتا ہے زمین خراب پڑی ہوئی پھر جہاں ہم نے اتارا اُس پر پانی تازی ہو گئ اور ابھری اور اگائیں ہر قسم قسم رونق کی چیزیں [۱۱]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے لوگو! اگر تمہیں (دوبارہ) اٹھائے جانے میں شک ہے تو (اس میں تو کوئی شک نہیں کہ) ہم نے تمہیں مٹي سے پیدا کیا ہے پھر نطفہ سے، پھر جمے ہوئے خون سے، پھر گوشت کے لوتھڑے سے جو متشکل (مکمل تخلیق والا) بھی ہوتا ہے اور غیر متشکل (نامکمل تخلیق والا) بھی۔ اور یہ اس لئے ہے کہ ہم تم پر (اپنی قدرت کی کار فرمائی) واضح کریں اور ہم جس (نطفے) کو چاہتے ہیں ایک مقررہ مدت تک رحموں میں ٹھہرائے رکھتے ہیں پھر تمہیں بچے کی صورت میں باہر نکالتے ہیں پھر (تمہاری پرورش کرتے ہیں) تاکہ اپنی پوری قوت کی منزل (جوانی) تک پہنچو۔ پھر تم میں سے بعض کو تو (بڑھاپے سے پہلے) اٹھا لیا جاتا ہے اور بعض کو پست ترین عمر کی طرف لوٹا دیا جاتا ہے تاکہ جاننے کے بعد کچھ نہ جانے اور تم دیکھتے ہو کہ زمین خشک پڑی ہے تو جب ہم اس پر پانی برساتے ہیں تو وہ لہلہانے اور ابھرنے لگتی ہے اور ہر قسم کی خوشنما نباتات اگاتی ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Logo agar tumhen marney kay baad ji uthney mein shak hai to socho hum ney tumhen
 logo! agar tumhe marne ke baadh ji uthne mein shak hai, to soncho hum ne tumhe mitthi se paida kiya, phir nutfe se, phir qoon basta se, phir gosh ke luthde se jo surath diya gaya tha aur be naqsha tha, ye hum tum par zaaher kar dete hai, aur hum jise chaahe ek tehraaye hoye waqt tak rehem maadar mein rakhte hai, phir tumhe bachpan ki haalath mein dunya mein laate hai, phir ta ke tum apni puri jawaani ko pahoncho, tum mein se baaz to wo hai jo fauth kar liye jaate hai aur baaz be-gharz umr ki taraf phir se lauta diye jaate hai, ke wo ek cheez se ba-qabar hone ke baadh, phir be qabar ho jaaye, tu dekhta hai ke zameen (banjar aur) khushk hai, phir jab hum us par baarishe barsaate hai, to wo ubharti hai aur phoolti hai aur har qism ki raunaq daar nabataat ugaati hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے لوگو! اگر تمھیں کچھ شک ہو (روز محشر) جی اٹھنے میں ذرا اس امر میں غور کرو کہ ہم نے ہی پیدا کیا تھا تمھیں مٹی سے پھر نطفہ سے پھر خون کے لوٹھرے سے پھر گوشت کے ٹکڑے سے بعض کی تخلیق مکمل ہوتی ہے اور بعض کی نامکمل تاکہ ہم ظاہر فرما دیں تمھارے لیے (اپنی قدرت کا کمال) اور ہم قرار بخشتے ہیں رحموں میں جسے ہم چاہتے ہیں ایک مقررہ معیاد تک پھر ہم نکالتے ہیں تمھیں بچہ بنا کر پھر (پرورش کرتے ہیں تمھاری) تاکہ تم پہنچ جاؤ اپنے شباب کو اور تم میں سے کچھ (پہلے ) فوت ہو جاتے ہیں اور تم میں سے بعض کو پہنچا دیا جاتا ہے نکمی عمر تک تاکہ وہ کچھ نہ جانے ہر چیز کو جاننے کے بعد اور تو دیکھتا ہے کہ زمین خشک پڑی ہے پھر جب ہم اتارتے ہیں اس پر (بارش کا ) پانی ترو تازہ ہو جاتی ہے اور پھولتی ہے اور اگاتی ہے ہر خوشنما جوڑے کو
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

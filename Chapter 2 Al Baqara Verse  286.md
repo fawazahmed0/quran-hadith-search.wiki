@@ -3176,6 +3176,12 @@ Allah kisi mutanaffis par uski maqdarat (taqat) se badkar zimmedari ka bojh nahi
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اللہ تکلیف نہیں دیتا کسی کو مگر جس قدر اس کی گنجائش ہے اس کو ملتا ہے جو اس نے کمایا اور اسی پر پڑتا ہے جو اس نے کیا اے رب ہمارے نہ پکڑ ہم کو اگر ہم بھولیں یا چوکیں اے رب ہمارے اور نہ رکھ ہم پر بوجھ بھاری جیسا رکھا تھا ہم سے اگلے لوگوں پر اے رب ہمارے اور نہ اٹھوا ہم سے وہ بوجھ کہ جس کی ہم کو طاقت نہیں اور درگذر کر ہم سے اور بخش ہم کو اور رحم کر ہم پر تو ہی ہمارا رب ہے مدد کر ہماری کافروں پر [۴۶۱]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 خدا کسی کو اس کی وسعت سے زیادہ تکلیف نہیں دیتا وہ جو (نیکی) کرے گا۔ اس کا نفع اس کو ہوگا اور وہ جو (برائی) کرے گا اس کا نقصان بھی اسی کو ہوگا۔ پروردگار! اگر ہم بھول جائیں یا چوک جائیں تو ہماری گرفت نہ کر۔ پروردگار! ہم پر ویسا بوجھ نہ ڈال جیسا ہم سے پہلے لوگوں پر ڈالا تھا۔ پروردگار! ہم پر وہ بار نہ ڈال جس کے اٹھانے کی ہم میں طاقت نہیں ہے۔ اور ہمیں (ہمارے قصور) معاف کر۔ اور ہمیں (ہمارے گناہ) بخش دے۔ اور ہم پر رحم فرما تو ہمارا مالک و سرپرست اعلیٰ ہے۔ کافروں کے مقابلہ میں تو ہی ہماری مدد فرما۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Allah Taalaa kissi jaan ko uss ki taqat say ziyada akleef nahi deta jo neki woh 
 Allah ta’ala kisi jaan ko us ki taaqath se zyaada takleef nahi deta, jo neki wo kare wo us ke liye aur jo buraayi wo kare wo us par hai, aye hamaare rab! agar hum bhol gaye ho ya qata ki ho, to hamein na pakadna, aye hamaare rab! hum par wo bojh na daal jo hum se pehle logo par daala tha, aye hamaare rab! hum par wo bojh na daal jis ki hamein taaqath na ho aur hum se darguzar farma! aur hamein baqsh de aur hum par rahem kar! to hee hamaara maalik hai, hamein kaafiro ki khaum par ghalba ata farma
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ذمہ داری نہیں ڈالتا اللہ تعالیٰ کسی شخص پر مگر جتنی طاقت ہو اس کی ۔ اس کو اجر ملے گا جو (نیک عمل) اس نے کیا اور اس پر وبال ہوگا جو (برا عمل) اس نے کمایا اے ہمارے رب نہ پکڑ ہم کو اگر ہم بھولیں یا خطا کر بیٹھیں اے ہمارے رب ! نہ ڈال ہم پر بھاری بوجھ جیسے تونے ڈالا تھا ان پر جو ہم سے پہلے گزرے ہیں اے ہمارے پروردگار! نہ ڈال ہم پر وہ بوجھ جس کے اٹھانے کی ہم میں قوت نہیں اور درگزر فرما ہم سے اور بخش دے ہم کو اور رحم فرما ہم پر توہی ہمارا دوست (اور مددگار) ہے تو مدد فرما ہماری ، قوم کفار پر
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

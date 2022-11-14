@@ -3176,6 +3176,12 @@ Aey logon jo iman laye ho, khuda parasti ki nishaniyon ko be-hurmat na karo, na 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو حلال نہ سمجھو اللہ کی نشانیوں کو [۶] اور نہ ادب والے مہینہ کو [۷] اور نہ اس جانور کو جو نیاز کعبہ کی ہو اور نہ جنکے گلے میں پٹا ڈال کر لیجاویں کعبہ کو [۸] اور نہ آنے والوں کو حرمت والے گھر کی طرف جو ڈھونڈتے ہیں فضل اپنے رب کا اور اسکی خوشی [۹] اور جب احرام سے نکلو تو شکار کر لو [۱۰] اور باعث نہ ہو تم کو اس قوم کی دشمنی جو کہ تم کو روکتی تھی حرمت والی مسجد سے اس پر کہ زیادتی کرنے لگو [۱۱] اور آپس میں مدد کرو نیک کام پر اور پرہیزگاری پر اور مدد نہ کرو گناہ پر اور ظلم پر [۱۲] اور ڈرتے رہو اللہ سے بیشک اللہ کا عذاب سخت ہے [۱۳]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے ایمان والو! خدا کی نشانیوں کی بے حرمتی نہ کرو۔ اور نہ حرمت والے مہینہ کی اور نہ قربانی والے جانور کی اور نہ گلے میں پٹے ڈالے ہوئے جانوروں کی اور نہ ان لوگوں کی (بے حرمتی کرو) جو اپنے پروردگار کا فضل و کرم اور اس کی رضامندی کے طلبگار بن کر بیت الحرام (مقدس گھر) کی طرف جا رہے ہیں اور جب احرام ختم ہو جائے (یا حرم سے باہر نکل جاؤ) تو شکار کر سکتے ہو۔ اور خبردار، تمہیں کسی قوم سے عداوت کہ اس نے تمہیں مسجد الحرام سے روک دیا تھا۔ اس بات پر آمادہ نہ کرے کہ تم (اس پر) ظلم و زیادتی کرو۔ اور نیکی و پرہیزگاری کے کاموں میں ایک دوسرے کی مدد کرو اور گناہ اور زیادتی کے کاموں میں ایک دوسرے کی مدد نہ کرو۔ اور اللہ (کی نافرمانی) سے ڈرو بے شک اللہ سخت سزا دینے والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aey eman walo! Allah Taalaa kay shaaeer ki bey hurmati na kero na adab walay mah
 ae iman walo! Allah tala ke shaayer2 ki be-hurmati na karo na adab wale mahino ki na haram mein qurbani hone wale, aur patte pehnae gae janwaro ki, jo kaba ko jare rahe ho,aur na un logo ki jo baitullah ke qasd se apne rub tala ke fazal aur us ki raza joi ki niyyath se ja rahe ho,haan jab tum ehram utar dalo tuh shikar khel sakte ho,jin logo ne tumhe masjid haraam se ruka tha un ki dushmani tumhe is bath par amada na kare ke tum hudh se guzar jao,neki aur parhezagari mein ek dosre ki imdad karte raho aur gunah aur zulm wa zyadati mein madad na karo,aur Allah tala se darte raho,be’shak Allah tala saqth saza dene wala hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو! بےحرمتی نہ کرو اللہ کی نشانیوں کی اور نہ عزت والے مہینے کی اور نہ حرک کو بھیجی ہوئی قربانیوں کی اور نہ جن کے گلے میں پٹے ڈالے گئے ہیں اور نہ (بے حرمتی کرو) جو قصد کیے ہوئے ہیں بیت حرام کا طلب کرتے ہیں اپنے رب کا فضل اور (اس کی ) رضا اور جب احرام کھول چکو تو شکار کرسکتے ہو۔ اور ہر گز نہ اکسائے تمھیں کسی قوم کا بغض بوجہ اس کے کہ انھوں نے روکا تھا تمھیں مسجد حرام سے اس پر کہ تم زیادتی کرو اور ایک دوسرے کی مدد کرو نیکی اور تقویٰ (کے کاموں) میں اور باہم مدد نہ کرو گناہ اور زیادتی پر اور ڈرتے رہو اللہ سے بےشک اللہ تعالیٰ سخت عذاب دینے والا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

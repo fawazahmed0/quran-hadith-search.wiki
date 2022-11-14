@@ -3176,6 +3176,12 @@ Aur tumhein maloom ho ke jo kuch maal e ganimat tumne hasil kiya hai uska paanch
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور جان رکھو کہ جو کچھ تم کو غنیمت ملے کسی چیز سے سو اللہ کے واسطے ہے اس میں سے پانچواں حصہ اور رسول کے واسطے اور اسکے قرابت والوں کے واسطے اور یتیموں اور محتاجوں اور مسافروں کے واسطے [۴۱] اگر تم کو یقین ہے اللہ پر اور اس چیز پر جو ہم نے اتاری اپنے بندے پر فیصلہ کے دن [۴۲] جس دن بھڑ گئیں دونوں فوجیں اور اللہ ہر چیز پر قادر ہے [۴۳]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور جان لو کہ جو چیز بھی تمہیں بطورِ غنیمت حاصل ہو اس کا پانچواں حصہ اللہ کے لئے، رسول کے لئے، (اور رسول کے) قرابتداروں، یتیموں، مسکینوں اور مسافروں کے لئے ہے (یہ واجب ہے) اگر تم اللہ پر اور اس (غیبی نصرت) پر ایمان رکھتے ہو جو ہم نے اپنے بندۂ خاص پر حق و باطل کا فیصلہ کر دینے والے دن نازل کی تھی جس دن (مسلمانوں اور کافروں کی) دو جمعیتوں میں مڈبھیڑ ہوئی تھی اور اللہ ہر چیز پر قادر ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Jaan lo kay tum jiss qisam ki aur jo kuch ghanimat hasil kero uss mein say panch
 jaan lo ke tum jis qism ki jo kuch ghanimath hasil karo us mein se panchwa hissa tuh Allah ka hai aur rasol ka aur qarabatdaaro ka aur yatimo aur miskino ka aur musafiro ka,agar tum Allah par iman lae ho aur us chiz par jo hum ne apne bandhe par us din utara hai jo din haq wa batil ki judai ka tha,jis din do fauje bhid gai thi,Allah har chiz par qaadir hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور اگر وہ روگردانی کریں تو جان لو کہ اللہ تعالیٰ تمھار ا کارساز ہے۔ وہ کیا ہی بہترین کارساز ہے اور کتنا بہترین مددگار ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

@@ -3176,6 +3176,12 @@ Skazhy: «Nevzhe my budemo zvertatysya zamistʹ Allaha do toho, khto ne prynese 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+تو کہہ دے کیا ہم پکاریں اللہ کےسوا ان کو جو نہ نفع پہنچا سکیں ہم کو اور نہ نقصان اور کیا پھر جاویں ہم الٹے پاؤں اسکے بعد کہ اللہ سیدھی راہ دکھا چکا ہم کو مثل اس شخص کے کہ رستہ بھلا دیا ہو اسکو جنوں نے جنگل میں جبکہ وہ حیران ہے اس کے رفیق بلاتے ہیں اسکو رستہ کی طرف کہ چلا آ ہمارے پاس [۸۶] تو کہہ دے کہ اللہ نے جو راہ بتلائی وہی سیدھی راہ ہے [۸۷] اور ہم کو حکم ہوا ہے کہ تابع رہیں پروردگار عالم کے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 کہیے! کیا ہم اللہ کو چھوڑ کر ان کو پکاریں جو نہ ہمیں نفع پہنچا سکتے ہیں اور نہ نقصان اور بعد اس کے کہ خدا ہم کو سیدھا راستہ دکھا چکا ہے ہم الٹے پاؤں پھر جائیں اس شخص کی طرح جسے شیطانوں (بھوتوں پریوں) نے (کہیں) زمین میں بے راہ اور سرگردان کر دیا جبکہ اس کے کچھ ساتھی اسے سیدھے راستے کی طرف بلا رہے ہوں کہ ہماری طرف آؤ مگر اسے کچھ سجھائی نہیں دیتا کہو ہدایت و راہنمائی تو بس اللہ کی ہدایت و راہنمائی ہے۔ اور ہمیں حکم دیا گیا ہے کہ ہم تمام جہانوں کے پروردگار کے سامنے سر تسلیم خم کر دیں۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aap keh dijiye kay kiya hum Allah Taalaa kay siwa aisi cheez ko pukaren kay na w
 aap keh di jiye ke kya hum Allah ta’ala ke siva aisi cheez ko pukaare ke na wo hum ko nafa pahonchaaye aur na hum ko nuqsaan pahonchaaye aur kya hum ulte phir jaaye us ke baadh ke hum ko Allah ta’ala ne hidaayath kardi hai, jaise koyi shaqs ho ke us ko shitaano ne kahi jungle mein be-raah kar diya ho aur wo bhatakta phirta ho, us ke kuch saathi bhi ho ke wo us ko theek raaste ki taraf bola rahe ho ke hamaare paas aa, aap keh di jiye ke yaqini baath hai ke raahe raasth wo qaas Allah hee ki raah hai, aur hum ko ye hukm hoa hai ke hum parvardigaar aalam ke pure muti9 ho jaaye
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+آپ فرمائیے کیا ہم پوجیں اللہ تعالیٰ کے سوا اس کو جو نہ نفع پہنچا سکتا ہے ہمیں اور نہ ہمیں نقصان پہنچا سکتا ہے اور (کیا) ہم پھر جائیں الٹے پاؤں اس کے بعد کہ ہدایت دی ہمیں اللہ نے ؟ مثل اس شخص کے کہ بھٹکا دیا ہو اسے جنوں نے زمین میں اور وہ حیران و پریشان ہو۔ اس کے ساتھی ہوں جو اسے بلارہے ہوں ہدایت کی طرف کہ ہمارے پاس آجا آپ فرمائیے اللہ کی رہنمائی ہی حقیقی رہنمائی ہے اور ہمیں حکم دیا گیا ہے کہ ہم گردن جھکادیں سارے جہانوں کے رب کے سامنے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

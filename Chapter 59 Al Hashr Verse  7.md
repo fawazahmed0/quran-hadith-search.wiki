@@ -3176,6 +3176,12 @@ Jo kuch bhi Allah in bastiyon ke logon se apne Rasool ki tarf palta de woh Allah
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+جو مال لوٹایا اللہ نے اپنے رسول پر بستیوں والوں سے سو اللہ کے واسطے اور رسول کے [۱۲] اور قرابت والے کے [۱۳] اور یتیموں کے اور محتاجوں کے اور مسافر کے تاکہ نہ آئے لینے دینے میں دولتمندوں کے تم میں سے [۱۴] اور جو دے تم کو رسول سو لے لو اور جس سے منع کرے سو چھوڑ دو [۱۵] اور ڈرتے رہو اللہ سے بیشک اللہ کا عذاب سخت ہے [۱۶]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 تو اللہ نے ان بستیوں والوں کی طرف سے جو مال بطور فئے اپنے رسول(ص) کو دلوایا ہے وہ بس اللہ کا ہے اور پیغمبر(ص) کا اور(رسول(ص) کے) قرابتداروں (ان کے) یتیموں اور (ان کے) مسکینوں اور مسافروں کا ہے تاکہ وہ مالِ فئے تمہارے دولتمندوں کے درمیان ہی گردش نہ کرتا رہے اور جو کچھ رسول(ص) تمہیں دیں وہ لے لو اور جس سے منع کریں اس سے رک جاؤ اور اللہ (کی نافرمانی) سے ڈرو۔ بےشک اللہ سخت سزا دینے والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Bastiyon walon ka jo (maal) Allah Taalaa tumharay laray bhiray baghair apney ras
 bastiyo waalo ka jo (maal) Allah ta’ala tumhaare lade bhide baghair apne rasool ke haath lagaaye, wo Allah ka hai aur rasool ka aur qaraabath waalo ka aur yatimo, miskino ka aur musaafiro ka hai, ta ke tumhaare daulath mandho ke haath mein hee ye maal gardish karta na reh jaaye aur tumhe jo kuch rasool de le, lo aur jis se roke ruk jaao, aur Allah ta’ala se darte raha karo, yaqinan Allah ta’ala saqth azaab waala hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+جو مال پلٹا دیا ہے اللہ تعالیٰ نے اپنے رسول کی طرف ان گاؤں کے رہنے والوں سے تو وہ اللہ کا ہے ، اس کے رسول کا ہے اور رشتہ داروں، یتیموں، مسکینوں اور مسافروں کے لیے ہے تاکہ وہ مال گردش نہ کرتا رہے تمہارے دولت مندوں کے درمیان اور رسول (کریم) جو تمہیں عطا فرمادیں وہ لے لو اور جس سے تمہٰں روکیں تو رک جاؤ اور ڈرتے رہا کرو ۔ اللہ سے بےشک اللہ تعالیٰ سخت عذاب دینے والا ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

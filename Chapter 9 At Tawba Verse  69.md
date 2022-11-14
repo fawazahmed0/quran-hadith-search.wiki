@@ -3176,6 +3176,12 @@ Tum logon ke rang dhang wahi hain jo tumhare pesh-rawon ke thay, woh tumse zyada
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+جس طرح تم سے اگلے لوگ زیادہ تھے تم سے زور میں اور زیادہ رکھتے تھے مال اور اولاد پھر فائدہ اٹھا گئے اپنے حصہ سے [۷۲] پھر فائدہ اٹھایا تم نے اپنے حصہ سے جیسے فائدہ اٹھا گئے تم سے اگلے اپنے حصہ سے اور تم بھی چلتے ہو انہی کی سی چال [۷۳] وہ لوگ مٹ گئے ان کے عمل دنیا میں اور آخرت میں اور وہی لوگ پڑے نقصان میں [۷۴]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 (اے منافقو! تمہاری حالت) ان لوگوں جیسی ہے جو تم سے پہلے گزر چکے۔ جو تم سے زیادہ طاقتور تھے اور مال و اولاد بھی تم سے زیادہ رکھتے تھے پس انہوں نے اپنے (دنیوی) حصہ سے فائدہ اٹھایا اور تم نے بھی اپنے (دنیوی) حصہ سے اسی طرح فائدہ اٹھایا جس طرح تم سے پہلے گزرے ہوؤں نے فائدہ اٹھایا تھا۔ اور تم بھی ویسے ہی لغو بحثوں میں پڑے جیسے وہ پڑے تھے۔ یہی وہ لوگ ہیں جن کے اعمال دنیا و آخرت میں اکارت ہوئے اور یہی لوگ ہیں جو گھاٹا اٹھانے والے ہیں۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Misil unn logon kay jo tum say pehlay thay tum mein say woh ziyada qooat walay t
 misl un logo ke jo tum se pehle thein,tum mein se wo zyada quwwath wale thein aur zyada mal wa aulad wale thein,pus wo apna deeni hisa barath gae,phir tum ne bhi apna hisa barath liya jaise tum se pehle ke log apne hisse se faeda mandh hoe thein aur tum ne bhi isi tarah mazaqana bahez ki jaise ke unhone ki thi,un ke amaal dunya aur aqirath mein gharath ho gae,yahi log nuqsan pane wale hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+کیا نہ آئی ان کے پاس خبر ان لوگوں کی جو ان سے پہلے گزرے (یعنی ) قوم نوح اور عاد اور ثمود اور قوم ابراھیم اور اہل مدین اور وہ بستیاں جنھیں الٹ دیا گیا تھا ۔ آئے تھے ان سب کے پاس انکے رسول روشن دلیلیں لیکر اور نہ تھا اللہ (کا یہ دستور) کہ ظلم کرتا ان پر بلکہ وہ خود ہی اپنی جانوں پر ظلم کرتے رہتے تھے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

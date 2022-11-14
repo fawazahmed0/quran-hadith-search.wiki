@@ -3176,6 +3176,12 @@ Log tumse auraton ke maamle mein fatwa puchte hain, kaho Allah tumhein unke maam
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور تجھ سے رخصت مانگے ہیں عورتوں کے نکاح کی کہہ دے اللہ تم کو اجازت دیتا ہے ان کی اور وہ جو تم کو سنایا جاتا ہے قرآن میں سو حکم ہے ان یتیم عورتوں کا جن کو تم نہیں دیتے جو ان کے لئے مقرر کیا ہے اور چاہتے ہو کہ ان کو نکاح میں لے آؤ اور حکم ہے ناتوان لڑکوں کا اور یہ کہ قائم رہو یتیموں کےحق میں انصاف پر [۱۸۳] اور جو کرو گے بھلائی سو وہ اللہ کو معلوم ہے [۱۸۴]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے رسول! لوگ عورتوں کے معاملہ میں آپ سے فتویٰ طلب کرتے ہیں کہہ دیجیے! کہ اللہ تمہیں ان کے بارے میں فتویٰ دیتا ہے اور متوجہ کرتا ہے ان آیات کی طرف جو کلام الٰہی کے اندر ہیں اور تمہیں ان یتیم لڑکیوں کے بارے میں پڑھ کر سنائی جا رہی ہیں۔ جن کا تم مقررہ حق تو ادا نہیں کرتے مگر چاہتے ہو کہ ان سے نکاح کرلو۔ اور متوجہ کرتا ہے ان (آیات) کی طرف جو ان کمزور و بے بس لڑکوں کے بارے میں ہیں۔ اور جو (آیات) اس بارے میں ہیں کہ یتیم بچوں کے بارے میں انصاف پر قائم رہو۔ اور تم جو بھلائی کروگے تو اللہ اس کا خوب علم رکھتا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aap say aurton kay baray mein hukum daryaft kertay hain aap keh dijiye! Kay khud
 aap se aurto ke baare mein hukm daryaafth karte hai,aap keh dijiye! ke khud Allah un ke baare mein hukm de raha hai aur Qur’aan ki wo aayate jo tum par un yateem ladkiyo ke baare mein padi jaati hai jinhe unka muqarrar haq tum nahi dete aur unhe apne nikaah mein laane ki raghbath rakhte ho aur kamzoor baccho ke baare mein aur us baare mein ke yatimo ki kaar guzaari insaaf ke saath karo,tum jo nek kaam karo,be-shuba Allah ose puri tarah jaanne waala hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور فتویٰ پوچھتے ہیں آپ سے عورتوں کے بارے میں ۔ آپ فرمائیے اللہ تعالیٰ فتویٰ دیتا ہے تمھیں ان کے بارے میں اور وہ آیتیں جو پڑھی جاتی ہے تم پر اس کتاب (قرآن) میں (ان میں احکام ہیں) ان یتیم بچیوں کے متعلق جنھیں تم نہیں دیتے ہو جو (حق ) مقرر کیا گیا ہے ان کے اور خواہش کرتے ہو کہ خود نکاح کرلو ان کے ساتھ ( ان کا مال دبوچنے کے لیے) اور (قرآن میں احکام ہیں) کمزور بچوں کے متعلق اور (وہ یہ) کہ قائم رہو یتیموں کے معاملہ میں انصاف پر اور جو کرو گے بھلائی (کے کاموں ) سے تو یقیناً اللہ تعالیٰ اس کو خوب جاننے والا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

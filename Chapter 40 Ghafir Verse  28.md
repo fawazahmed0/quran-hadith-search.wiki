@@ -3176,6 +3176,12 @@ Is mauqe par aale Firoun mein se ek momin shaks, jo apna imaan chupaye huey tha,
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور بولا ایک مرد ایماندار فرعون کے لوگوں میں جو چھپاتا تھا اپنا ایمان کیا مارے ڈالتے ہو ایک مرد کو اس بات پر کہ کہتا ہے میرا رب اللہ ہے اور لایا تمہارے پاس کھلی نشانیاں تمہارے رب کی اور اگر وہ جھوٹا ہو گا تو اس پر پڑے گا اس کا جھوٹ اور اگر وہ سچا ہو گا تو تم پر پڑے گا کوئی نہ کوئی وعدہ جو تم سے کرتا ہے [۴۰] بیشک اللہ راہ نہیں دیتا اسکو جو ہے بے لحاظ جھوٹا [۴۱]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور فرعون کے خاندان میں سے ایک مردِ مؤمن نے کہا جو اپنے ایمان کو چھپائے رکھتا تھا۔ کیا تم ایک شخص کو صرف اس بات پر قتل کرنا چاہتے ہو کہ وہ کہتا ہے کہ میرا پروردگار اللہ ہے؟ حالانکہ وہ تمہارے پروردگار کی طرف سے تمہارے پاس بیّنات (معجزات) لے کر آیا ہے اگر وہ جھوٹا ہے تو اس کے جھوٹ کا وبال اسی پر پڑے گا اور اگر وہ سچا ہے تو جس (عذاب) کی وہ تمہیں دھمکی دیتا ہے تو اس کا کچھ حصہ تو تمہیں پہنچ کر رہے گا۔ بیشک اللہ اس شخص کو ہدایت نہیں دیتا جو حد سے بڑھنے والا اور بڑا جھوٹا ہو۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur aik momin shaks ney ji firaon kay khandan mein say tha aur apna eman chupaye
 aur ek momin shaqs ne jo feraun ke khandaan mein se tha aur apna imaan chupaaye hoye tha, kaha ke kya tum ek shaqs ko mahez is baath par qatl karte ho, ke wo kehta hai ke mera rab Allah hai aur tumhaare rab ki taraf se dalile le kar aaya hai, agar wo jhuta ho, to us ka jhot osi par hai aur agar wo saccha ho to, jis (azaab) ka wo tum se waada kar raha hai, us mein se kuch na kuch to tum par aa padega, Allah ta’ala us ki rehbari nahi karta, jo hadh se guzar jaane waale aur jhute ho
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور کہنا لگا ایک مرد مومن جو فرعون کے خاندان سے تھا اور چھپائے ہوئے تھے اپنے ایمان کو کیا تم قتل کرنا چاہتے ہو ایک شخص کو اس وجہ سے کہ وہ کہتا ہے میر اپروردگار اللہ تعالیٰ ہے ، حالانکہ وہ لے آیا ہے تمہارے پاس دلیلیں تمہارے رب کی طرف سے (اسے اپنے حال پر رہنے دو) اگر وہ حقیقتاً جھوٹا ہے تو اس کے جھوٹ کی شامت اس پر ہو گی اور اگر وہ سچا ہوا (اور تم نے اس کو گزند پہنچائی) تو ضرور پہنچے گا تمہیں عذاب جس کا اس نے تم سے وعدہ کیا ہے بیشک اللہ تعالیٰ ہدایت نہیں دیتا اسے جو حد سے بڑھنے والا ، بہت جھوٹ بولنے والا ہو
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

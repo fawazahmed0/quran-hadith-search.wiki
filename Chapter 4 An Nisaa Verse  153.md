@@ -3176,6 +3176,12 @@ Yeh ehle kitab agar aaj tumse mutalaba kar rahey hain ke tum aasman se koi tehri
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+تجھ سےدرخواست کرتے ہیں اہل کتاب کہ تو ان پر اتار لاوے لکھی ہوئی کتاب آسمان سے سو مانگ چکے ہیں موسٰی سے اس سے بھی بڑی چیز اور کہا ہم کو دکھا دے اللہ کو بالکل سامنے سو آ پڑی ان پر بجلی انکے گناہ کے باعث پھر بنا لیا بچھڑےکو بہت کچھ نشانیاں پہنچ چکنے کے بعد پھر ہم نے وہ بھی معاف کیا [۲۱۴] اور دیا ہم نے موسٰی کو غلبہ صریح [۲۱۵]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 آپ سے اہل کتاب مطالبہ کرتے ہیں کہ آپ ان پر آسمان سے کوئی (لکھی ہوئی) کتاب اتروا دیں سو یہ تو جناب موسیٰ سے اس سے بھی بڑا مطالبہ کر چکے ہیں یعنی کہا تھا کہ ہمیں کھلم کھلا اللہ دکھا دو تو ان کے (اسی) ظلم کی وجہ سے ان کو بجلی نے پکڑ لیا۔ اور پھر ان لوگوں نے آیات و معجزات آجانے کے بعد گوسالے کو (خدا) بنا لیا۔ مگر ہم نے انہیں معاف کر دیا اور موسیٰ کو کھلا ہوا غلبہ عطا کیا۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aap say yeh ehal-e-kitab darkhuast kertay hain kay aap inn kay pass koi aasmani 
 aap se ye ahle kitaab darqaast karte hai ke aap un ke paas koi asmaani kitaab laaye, hazrath Mosa (alaihissalaam) se to unhone is se bahuth badi darqaast ki thi ke hamein khullam khulla Allah ta’ala ko dikhaade, pas un ke us zulm ke baayes un par kadaake ki bijli aa padi, phir ba-wajoodh ye ke un ke paas bahuth dalile pahonch chuki thi, unhone bachde ko apna maboodh bana liya, lekin hum ne ye bhi maaf farma diya aur hum ne Mosa ko khola ghalba(aur sarih dalil) inaayath farmaayi
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+مطالبہ کرتے ہیں آپ سے اہل کتاب کہ آپ اتروادیں ان پر کتاب آسمان سے سو وہ تو سوال کرچکے ہیں موسیٰ (علیہ السلام) سے اس سے بھی بڑی بات کا انھوں نے کہا تھا ( اے موسیٰ ( علیہ السلام) ) دکھاؤ ہمیں اللہ کھلم کھلا تو پکڑ لیا تھا انھیں بجلی کی کڑک نے بسبب ان کے ظلم کے پھر بنالیا انھوں نے بچھڑے کو (اپنا معبود) اس کے بعد کہ آچکی تھیں ان کے پاس کھلی دلیلیں پھر بھی ہم نے بخش دیا ان کا یہ (سنگین) جرم اور ہم نے عطا فرمایا موسیٰ ( علیہ السلام) کو واضح غلبہ۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

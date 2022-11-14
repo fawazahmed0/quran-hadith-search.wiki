@@ -3176,6 +3176,12 @@ Aey logon jo iman laye ho, tumhare liye qatal ke muqaddamo mein qisas (retributi
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو فرض ہوا تم پر [قصاص] برابری کرنا مقتولوں میں [۲۵۹] آزاد کے بدلے آزاد [۲۶۰] اور غلام کے بدلے غلام [۲۶۱] اور عورت کےبدلے عورت [۲۶۲] پھر جس کو معاف کیا جائے اس کے بھائی کی طرف سے کچھ بھی تو تابعداری کرنی چاہیئے موافق دستور کے اور ادا کرنا چاہئے اس کو خوبی کے ساتھ [۲۶۳] یہ آسانی ہوئی تمہارے رب کی طرف سے اور مہربانی [۲۶۴] پھر جو زیادتی کرے اس فیصلہ کے بعد تو اس کے لئے ہے عذاب دردناک [۲۶۵]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے ایمان والو! ان کے بارے میں جو (ناحق قتل کر دیئے گئے ہوں) تم پر قصاص (خون کا بدلہ خون) لکھ دیا گیا ہے یعنی آزاد کے بدلے آزاد، غلام کے بدلے غلام اور عورت کے بدلے عورت۔ ہاں جس (قاتل) کے لیے اس کے (ایمانی) بھائی (مقتول کے ولی) کی جانب سے کچھ (قصاص) معاف کر دیا جائے تو اس (معاف کرنے والے) کو (چاہیے کہ) نیکی کا اتباع کرے (خون بہا کا مطالبہ کرنے میں سختی نہ کرے) اور (جسے معاف کیا گیا ہے اسے بھی چاہیے کہ) خوش اسلوبی کے ساتھ (خون بہا) ادا کرے۔ یہ تمہارے پروردگار کی طرف سے رعایت و رحمت (اور آسانی و مہربانی) ہے۔ پس اس کے بعد بھی جو زیادتی کرے تو اس کیلئے دردناک عذاب ہے
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aey eman walon! Tum per maqtoolon ka qisass lena farz kiya gaya hai aazad aazad 
 aye imaan waalo tum par maqtulo ka qisaas lena farz kiya gaya hai, azaad, azaad ke badle, ghulam, ghulam ke badle, aurath, aurath ke badle, haan jis kisi ko us ke bhai ki taraf se kuch maafi dedi jaaye, ose bhalaayi ki itteba karni chahiye, aur asaani ke saath diyath27 ada karni chaahiye,t umhaare rab ki taraf se ye taqfeef aur rehmath hai, is ke baadh bhi jo sarkashi kare ose dardnaak azaab hoga
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والوں فرض کیا گیا ہے تم پر قصاص ف جو (ناحق) مارے جائیں۔ آزاد کے بدلے آزاد اور غلام کے بدلے غلام اور عورت کے بدلے عورت ، پس جس کو ف معاف کی جائے اس کے بھائی ف (مقتول کے وارث ) کی طرف سے کچھ چیز تو چاہئے ف کہ طلب کرے (مقتول کا وارث ) خون بہا دستور کے مطابق اور (قاتل کو چاہئے) کہ اسے ادا کرے اچھی طرح۔ یہ رعایت ف تمہارے رب کی طرف سے اور رحمت ہے ۔ تو جس نے زیادتی کی ف اس کے بعد تو اس کے لئے دردناک عذاب ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

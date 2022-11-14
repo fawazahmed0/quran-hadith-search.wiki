@@ -3176,6 +3176,12 @@ Aur khud kaha ke humne Maseeh, Isa Ibn-Mariyam Rasool Allah ko qatal kardiya hai
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور انکے اس کہنے پر کہ ہم نے قتل کیا مسیح عیسٰی مریم کے بیٹے کو جو رسول تھا اللہ کا [۲۲۰] اور انہوں نے نہ اس کو مارا اور نہ سولی پر چڑھایا و لیکن وہی صورت بن گئ انکے آگے اور جو لوگ اس میں مختلف باتیں کرتے ہیں تو وہ لوگ اس جگہ شبہ میں پڑے ہوئے ہیں کچھ نہیں ان کو اس کی خبر صرف اٹکل پر چل رہے ہیں اور اس کو قتل نہیں کیا بیشک
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور ان کے اس کہنے کی وجہ سے کہ ہم نے خدا کے رسول مسیح عیسیٰ بن مریم کو قتل کر دیا ہے۔ حالانکہ انہوں نے نہ انہیں قتل کیا اور نہ سولی پر چڑھایا، بلکہ ان پر اصل معاملہ مشتبہ کر دیا گیا۔ اور جن لوگوں نے اس بارے میں اختلاف کیا ہے وہ یقینا اس کے متعلق شک میں ہیں اور انہیں گمان کی پیروی کرنے کے سوا کوئی علم نہیں ہے۔ اور انہوں نے یقینا ان کو قتل نہیں کیا۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur yun kehney kay baees kay hum ney Allah kay rasool maseeh essa bin marium ko 
 aur yo kehne ke baayes ke hum ne Allah ke rasool masih Isa bin Maryam ko qatl kar diya, halaan ke na to unhone ose qatl kiya na soli par chadaaya, balke un ke liye un (Isa) ka shabih bana diya gaya tha, yaqeen jaano ke hazrath Isa(alaihissalaam) ke baare mein eqtilaaf karne waale un ke baare mein shak mein hai, unhe us ka koi yaqeen nahi, ba-juz taqmini baatho par amal karne ke, itna yaqini hai ke unhone inhe qatl nahi kiya
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور ان کے اس قول سے کہ ہم نے قتل کردیا ہے مسیح عیسیٰ فرزند مریم کو جو اللہ کا رسول ہے حالانکہ نہ انھوں نے قتل کیا اور نہ اسے سولی چڑھا سکے بلکہ مشتبہ ہوگئی ان کے لیے (حقیقت) اور یقیناً جنھوں نے اختلاف کیا ان کے بارے میں وہ بھی شک و شبہ میں ہیں ان کے متعلق نہیں ان کے پاس اس امر کا کوئی صحیح علم بجز اس کے کہ وہ پیروی کرتے ہیں گمان کی اور نہیں قتل کیا انھوں نے اسے یقینا۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

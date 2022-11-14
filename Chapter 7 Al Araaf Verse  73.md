@@ -3176,6 +3176,12 @@ Aur Samood ki taraf humne unke bhai Saleh ko bheja. Usne kaha “aey biradraan e
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور ثمود کی طرف بھیجا انکے بھائی صالح کو بولا اے میری قوم بندگی کرو اللہ کی کوئی نہیں تمہارا معبود اسکے سوا تم کو پہنچ چکی ہے دلیل تمہارے رب کی طرف سے [۸۹] یہ اونٹنی اللہ کی ہے تمہارے لئے نشانی سو اس کو چھوڑ دو کہ کھائے اللہ کی زمین میں اور اس کو ہاتھ نہ لگاؤ بری طرح پھر تم کو پکڑے گا عذاب دردناک [۹۰]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور قومِ ثمود کی طرف ان کے (قومی) بھائی صالح کو بھیجا۔ انہوں نے کہا اے میری قوم! اللہ ہی کی عبادت کرو اس کے سوا تمہارے پروردگار کی طرف سے (میری صداقت کا) ایک خاص معجزہ آچکا ہے جو یہ اللہ کی خاص اونٹنی ہے جو تمہارے لئے ایک (قدرتی) نشانی (معجزہ) ہے اسے کھلا چھوڑ دو کہ خدا کی زمین میں چَرتی پھرے۔ اور (خبردار) اسے برے ارادے سے ہاتھ نہ لگانا (اسے تکلیف نہ پہنچانا) ورنہ دردناک عذاب تمہیں اپنی گرفت میں لے لے گا۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur hum ney samood ki taraf unn kay bhai saleh (alh-e-salam) ko bheja. Unhon ney
 aur hum ne samoodh ki taraf un ke bhai Saaleh (alaihissalaam) ko bheja, unhone farmaaya aye meri khaum! tum Allah ki ibaadath karo, us ke siva koyi tumhaara maboodh nahi, tumhaare paas tumhaare parvardigaar ki taraf se ek waazeh daleel aa chuki hai, ye oontni hai Allah ki jo tumhaare liye daleel hai, so us ko chohd do, ke Allah ta’ala ki zameen mein khaati phire aur us ko buraayi ke saath haath bhi math lagaana ke kahi tum ko dard-naak azaab aa pakde
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور قوم ثمود کی طرف ان کے بھائی صالح (علیہ السلام ) کو بھیجا آپ نے کہا اے میری قوم! عبادت کرو اللہ تعالیٰ کی نہیں ہے تمھارا کوئی معبود اس کے سوا بےشک آچکی ہے تمھارے پاس روشن دلیل تمھارے رب کی طرف سے یہ اللہ کی اونٹنی ہے تمھارے لیے نشانی ہے پس چھوڑدو اس کو کھاتی پھرے اللہ کی زمین میں اور نہ ہاتھ لگاؤ اسے برائی سے ورنہ پکڑے گا تمھین عذاب دردناک ۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

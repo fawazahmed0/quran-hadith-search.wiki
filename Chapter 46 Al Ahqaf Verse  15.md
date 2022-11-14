@@ -3176,6 +3176,12 @@ Humne Insan ko hidayat ki ke woh apne walidain ke saath neik bartaao karey. Uski
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور ہم نے حکم کر دیا انسان کو اپنے ماں باپ سے بھلائی کا [۲۰] پیٹ میں رکھا اسکو اسکی ماں نے تکلیف سے اور جنا اسکو تکلیف سے [۲۱] اور حمل میں رہنا اس کا اور دودھ چھوڑنا تیس مہینے میں ہے [۲۲] یہاں تک کہ جب پہنچا اپنی قوت کو اور پہنچ گیا چالیس برس کو [۲۳] کہنے لگا اے رب میرے میری قسمت میں کر کہ شکر کروں تیرے احسان کا جو تو نے مجھ پر کیا اور میرے ماں باپ پر اور یہ کہ کروں نیک کام جس سے تو راضی ہو اور مجھ کو دے نیک اولاد میری میں نے توبہ کی تیری طرف اور میں ہوں حکم بردار [۲۴]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور ہم نے انسان کو اپنے والدین کے ساتھ نیک سلوک کرنے کا حکم دیا ہے اس کی ماں نے زحمت کے ساتھ اسے پیٹ میں رکھا اور زحمت کے ساتھ اسے جنم دیا اور اس کا حمل اور دودھ چھڑانا تیس مہینوں میں ہوا۔ یہاں تک کہ جب وہ اپنی پوری طاقت کو پہنچا (جوان ہوا) اور پورے چالیس سال کا ہوگیا تو اس نے کہا اے میرے پروردگار! تو مجھے توفیق عطا فرما کہ میں تیرے اس احسان کاشکر ادا کروں جو تو نے مجھ پر اور میرے والدین پر کیا ہے اور یہ کہ میں ایسا نیک عمل کروں جسے تو پسند کرتا ہے اور میرے لئے میری اولاد میں بھی صالحیت پیدا فرما میں تیری بارگاہ میں توبہ (رجوع) کرتا ہوں اور میں مسلمانوں(فرمانبرداروں) میں سے ہوں۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur hum ney insan ko apnay maa baap kay sath husn-e-salook kerney ka hukum diya 
 aur hum ne insaan ko apne maa baap ke saath husn sulook karne ka hukm diya hai, us ki maa ne ose takleef jhel kar pet mein rakha aur takleef bardaaasht kar ke ose jana, us ke hamal ka aur us ke doodh chudaane ka zamaana tees mahine ka hai, yahaa tak ke jab wo apni puqtagi aur chaalees saal ki umr ko pahoncha to kehne laga aye mere parvardigaar! mujhe taufeeq de ke main teri us nemath ka shukr baja laao jo tu ne mujh par aur mere maa baap par in’aan ki hai aur ye ke main aise nek amal karo jin se tu khush ho jaaye aur tu meri aulaad bhi saaleh bana, main teri taraf rujo karta hoon aur main musalmaano mein se hoon
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور ہم نے حکم دیا ہے انسان کو کہ اپنے والدین کے ساتھ اچھا سلوک کرے (اپنے شکم میں) اٹھائے رکھا اس کو اس کی ماں نے بڑی مشقت سے اور جنا اس کو بڑی تکلیف سے اور اس کے حمل اور اس کے دودھ چھڑانے تک تیس مہینے لگ گئے یہاں تک کہ جب وہ اپنی پوری قوت کو پہنچا اور چالیس برس کاہو گیا تو اس نے عرض کی اے میرے رب! مجھے والہانہ توفیق عطا فرما کہ میں شکر ادا کرتا رہوں تیری اس نعمت کا جو تو نے مجھ پر اور میرے والدین پر فرمائی اور میں ایسے نیک کام کروں جن کو تو پسند فرمائے اور صلاح (و رشد) کو میرے لیے میری اولاد میں راسخ فرما دے ۔ بےشک میں توبہ کرتا ہوں تیری جناب میں اور میں تیرے حکم کے سامنے سر جھکانے والوں میں سے ہوں
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

@@ -3176,6 +3176,12 @@ Aur isi tarah to humne tumhein ek “ummat e wasat (middle nation)” banaya hai
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور اسی طرح کیا ہم نے تم کو امت معتدل تاکہ ہو تم گواہ لوگوں پر اور ہو رسول تم پر گواہی دینے والا [۲۰۱] اور نہیں مقرر کیا تھا ہم نے وہ قبلہ کہ جس پر تو پہلے تھا مگر اس واسطے کہ معلوم کریں کون تابع رہے گا رسول کا اور کون پھر جائے گا الٹے پاؤں [۲۰۲] اور بیشک یہ بات بھاری ہوئی مگر ان پر جن کو راہ دکھائی اللہ نے [۲۰۳] اور اللہ ایسا نہیں کہ ضائع کرے تمہارا ایمان بیشک اللہ لوگوں پر بہت شفیق نہایت مہربان ہے [۲۰۴]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 (مسلمانو! جس طرح ہم نے تم کو صحیح قبلہ بتا دیا ہے) اسی طرح ہم نے تم کو ایک درمیانی (میانہ رو) امت بنایا ہے تاکہ تم عام لوگوں پر گواہ ہو اور پیغمبر(ص) تم پر گواہ ہو اور تم پہلے جس قبلہ پر تھے، ہم نے اسے صرف اسی لیے قبلہ بنایا تھا کہ ہم جان لیں کہ رسول(ص) کی پیروی کون کرتا ہے، اور کون پچھلے پاؤں پلٹ جاتا ہے۔ اگرچہ یہ (تحویل قبلہ) ان لوگوں کے سوا، جنہیں اللہ نے خاص ہدایت دی ہے اور سب پر بہت گراں تھی۔ اور اللہ ایسا نہیں ہے کہ تمہارے ایمان کو ضائع کر دے۔ بے شک اللہ لوگوں پر بڑی شفقت اور بڑا رحم کرنے والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Hum ney issi tarah tumhen aadil ummat banaya hai takay tum logon per gawah hojao
 hum ne isi tarah tumhe aadil ummath banaya hai ta ke tum logo par gawaah ho jaao aur rasool (sallallahualaihiwasallam) tum par gawaah ho jaaye, jis qible par tum pehle se thein ose hum ne sirf is liye muqarrar kiya tha ke hum jaan le ke rasool ka saccha taabedar kaun hai aur kaun hai jo apni ediyo ke bal palat jaata hai, go ye kaam mushkil hai, magar jinhe Allah ne hidaayath di hai (un par koi mushkil nahi) Allah ta’ala tumhaare imaan zaaya na karega, Allah ta’ala logo ke saath shafaqqath aur meherbaani karne waala hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور اسی ف طرح ہم نے بنا دیا تمہیں (اے مسلمانو!) بہترین امت تاکہ تم گواہ بنو لوگوں پر ف اور (ہمارا) رسول تم پر گواہ ہو اور نہیں مقرر کیا ف ہم نے (بیت المقدس کو) قبلہ جس پر آپ (اب تک ) رہے مگر اس لئے کہ ہم دیکھ لیں کہ کون پیروی کرتا ہے (ہمارے) رسول کی (اور) کون مڑتا ہے الٹے پاؤں بےشک یہ (حکم ) بہت بھاری ہے مگر ان پر (بھاری نہیں) جنہیں اللہ نے ہدایت فرمائی اور نہیں اللہ کی یہ شان کہ ضائع کر دے تمہارا ایمان ف بےشک اللہ تعالیٰ لوگوں پر بہت ہی مہربان (اور) رحم فرمانے والا ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

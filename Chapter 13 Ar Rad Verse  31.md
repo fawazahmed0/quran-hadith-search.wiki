@@ -3176,6 +3176,12 @@ Aur kya ho jata agar koi aisa Quran utaar diya jata jiske zoar se pahad chalne l
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور اگر کوئی قرآن ہوا ہوتا کہ چلیں اس سے پہاڑ یا ٹکڑے ہووے اس سے زمین یا بولیں ( بولنے لگیں) اس سے مردے تو کیا ہوتا بلکہ سب کام تو اللہ کے ہاتھ میں ہیں [۵۴] سو کیا خاطر جمع نہیں ایمان والوں کو اس پر کہ اگر چاہے اللہ تو راہ پر لائے سب لوگوں کو [۵۵] اور برابر پہنچتا رہے گا منکروں کو ان کے کرتوت پر صدمہ (دھڑکا) یا اترے گا انکے گھر سے نزدیک جب تک کہ پہنچے وعدہ اللہ کا بیشک اللہ خلاف نہیں کرتا اپنا وعدہ [۵۶]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اگر کوئی ایسا قرآن ہوتا جس کے ذریعہ سے پہاڑ چلنے لگتے، یا زمین (کی مسافتیں) جلدی طے ہو جاتیں یا مردوں سے کلام کیا جا سکتا (تو وہ یہی قرآن ہوتا مگر وہ پھر بھی ایمان نہ لاتے) بلکہ یہ سب کام اللہ کے اختیار میں ہیں۔ کیا ایمان لانے والے اس بات سے مایوس نہیں ہوگئے اگر خدا (زبردستی) چاہتا تو سب لوگوں کو ہدایت کر دیتا! اور کافروں پر ان کے کرتوتوں کی پاداش میں کوئی نہ کوئی آفت آتی ہی رہے گی۔ یا ان کے گھروں کے آس پاس آتی رہے گی۔ یہاں تک کہ اللہ کے وعدہ کے (ظہور) کا وقت آجائے بے شک اللہ کبھی وعدہ خلافی نہیں کرتا۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Agar (bil farz) kissi quran (aasmani kitab) kay zariye pahar chala diye jatay ya
 agar (bil-farz) kisi Qur’aan (aasmaani kitaab) ke zariye pahaad chalaa diye jaate ya zameen tukde tukde kar di jaati ya murdo se batein karadi jaati (phir bhi wo imaan na laate) baath ye hai ke sab kaam Allah ke haath mein hai, to kya imaan walo ko us baath par dil jamyee nahi ke agar Allah ta’ala chaahe to tamaam logo ko hidayath de de, kuffaar ko to un ke kufr ke badhle hamesha hee koi na koi saqt saza pahonchti rahegi ya un ke makaano ke qareeb nazil hoti rahegi, ta waqt ye ke waada ilaahi aa pahonche, yaqinan Allah ta’ala waada qillafi nahi karta
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور بیشک تمسخر اڑایا گیا رسولوں کا جو آپ سے پہلے گزرے پس میں نے ڈھیل دی کافروں کو (کچھ عرصہ تک ) پھر میں نے پکڑ لیا انہیں ۔ تو (دیکھو!) کیسا (بھیانک) تھا میرا عذاب
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

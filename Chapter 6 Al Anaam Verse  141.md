@@ -3176,6 +3176,12 @@ Woh Allah hi hai jisne tarah tarah ke baagh aur taakistaan aur nakhlastan (the t
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور اسی نے پیدا کئے باغ جو ٹٹیوں پر چڑھائے جاتے ہیں اور جو ٹٹیوں پر نہیں چڑھائے جاتے [۱۹۰] اور کھجور کے درخت اور کھیتی کہ مختلف ہیں انکے پھل اور پیدا کیا زیتون کو اور انار کو ایک دوسرے کے مشابہ اور جدا جدا بھی [۱۹۱] کھاؤ انکے پھل میں سے جس وقت پھل لاویں اور ادا کرو ان کا حق جس دن ان کو کاٹو اور بیجا خرچ نہ کرو اس کو خوش نہیں آتے بیجا خرچ کرنے والے [۱۹۲]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور وہ (اللہ) وہی ہے۔ جس نے طرح طرح کے باغات پیدا کیے (ٹیٹوں پر) چڑھائے ہوئے بھی اور بغیر چڑھائے ہوئے بھی اور کھجور کے درخت اور طرح طرح کی کھیتی جس کے مزے مختلف ہیں اور زیتون اور انار جو مشابہ بھی ہیں اور غیر مشابہ بھی اس کے پھلوں میں سے کھاؤ جب وہ پھلیں اور اس کی کٹائی کے دن اس کا حق ادا کرو اور اسراف مت کرو کیونکہ وہ (خدا) اسراف کرنے والوں کو دوست نہیں رکھتا۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur wohi hai jiss ney baghaat peda kiye woh bhi jo tattiyon per charhaye jatay h
 aur wahi hai jis ne baghaath paida kiye, wo bhi jo tattiyo par chadaaye jaate hai aur wo bhi jo tattiyo par nahi chadaaye jaate aur khajoor ke daraqth aur kheti jin mein khaane ki chize muqtalif taur ki hoti hai aur zaitoon aur anaar jo baaham ek dosre ke mushaaba bhi hote hai aur ek dosre ke mushaaba nahi bhi hote, un sab ke phalo mein se khaao jab wo nikal aaye aur us mein jo haq waajib hai wo us ke kaatne ke din diya karo aur hadh se math guzro, yaqinan wo hadh se guzarne waalo ko na-pasand karta hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور وہی ہے جس نے پیدا کیے ہیں باغات کچھ چھپروں پر چڑھائے ہوئے اور کچھ بغیر اس کے اور کھجور اور کھیتی الگ الگ ہیں کھانے کی چیزیں ان کی زیتون اور انار ( جو شکل میں ) ایک جیسے اور (زائقہ میں) مختلف ۔ کھاؤ اس کے پھل سے جب وہ پھلدار ہو اور ادا کرو اس کا حق جس دن وہ کٹے اور فضول خرچی نہ کرو بےشک اللہ تعالیٰ پسند نہیں کرتا فضول خرچی کرنے والوں کو۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

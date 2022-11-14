@@ -3176,6 +3176,12 @@ Yeh mushrik log (tumhari in baaton ke jawab mein) zaroor kahenge ke “agar Alla
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اب کہیں گے مشرک اگر اللہ چاہتا تو شرک نہ کرتے ہم اور نہ ہمارےباپ دادے اور نہ ہم حرام کر لیتے کوئی چیز اسی طرح جھٹلایا کئے ان سےاگلے یہاں تک کہ انہوں نے چکھا ہمارا عذاب تو کہہ کچھ علم بھی ہے تمہارے پاس کہ اس کو ہمارے آگے ظاہر کرو تم تو نری اٹکل پر چلتے ہو اور صرف تخمینے ہی کرتے ہو
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 عنقریب مشرک لوگ کہیں گے کہ اگر اللہ نہ چاہتا تو ہم شرک نہ کرتے اور نہ ہمارے باپ دادا اور نہ ہی ہم کسی چیز کو حرام قرار دیتے اسی طرح ان لوگوں نے بھی جھٹلایا تھا جو ان سے پہلے تھے یہاں تک کہ انہوں نے ہمارے عذاب کا مزہ چکھا۔ آپ کہہ دیجئے کہ اگر تمہارے پاس کوئی علمی دلیل ہے تو اسے ہمارے سامنے ظاہر کرو۔ تم تو محض گمان کی پیروی کر رہے ہو اور صرف اٹکل پچو باتیں کرتے ہو۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Yeh mushrikeen (yun) kahen gay kay agar Allah Taalaa ko manzoor hota to na hum s
 ye mushrikeen (yo) kahenge ke agar Allah ta’ala ko manzoor hota to na hum shirk karte aur na hamaare baap dada aur na hum kisi cheez ko haraam keh sakte, isi tarah jo log un se pehle ho chuke hai unhone bhi takzeeb ki thi, yaha tak ke unhone hamaare azaab ka maza chaka, aap kahiye ke kya tumhaare paas koyi dalile hai to us ko hamaare rubaro zaaher karo, tum log mahez qayaali baatho par chalte ho aur tum bil-kul atkal se baatein banaate ho
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اب کہیں گے جنھوں نے شرک کیا اگر چاہتا اللہ تعالیٰ تو نہ ہم شرک کرتے اور نہ ہمارے باپ دادا اور نہ ہم حرام کرتے کسی چیز کو ایسا ہی جھٹلایا تھا انھوں نے جو ان سے پہلے تھے یہاں تک کہ چکھا انھوں نے ہمارا عذاب ۔ آپ فرمائیے کیا تمھارے پاس کوئی علم ہے تو نکالو اسے ہمارے لیے تم نہیں پیروی کرتے مگر نرے گمان کی اور نہیں ہو تم مگر اٹکلیں مارتے ہو۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

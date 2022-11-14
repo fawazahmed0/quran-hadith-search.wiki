@@ -3176,6 +3176,12 @@ Ab agar yeh log tumse jhaghda karein, to inse kaho : “ maine aur mere pairawon
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+پھر بھی اگر تجھ سے جھگڑیں تو کہہ دے میں نے تابع کیا اپنا منہ اللہ کے حکم پر اور انہوں نے بھی کہ جو میرے ساتھ ہیں [۳۰] اور کہہ دے کتاب والوں کو اور ان پڑھوں کو کہ تم بھی تابع ہوتے ہو پھر اگر وہ تابع ہوئے تو انہوں نے راہ پائی سیدھی اور اگر منہ پھریں تو تیرے ذمہ صرف پہنچا دینا ہے اور اللہ کی نگاہ میں ہیں بندے [۳۱]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 پس اگر یہ لوگ آپ سے خواہ مخواہ حجت بازی کریں۔ تو کہہ دو کہ میں نے اور میری پیروی کرنے والوں نے تو اپنا سر خدا کے سامنے جھکا دیا ہے (اپنے کو اس کے سپرد کر دیا ہے) اور اہل کتاب اور جو کسی کتاب کے پڑھنے والے نہیں ہیں سے کہو: کیا تم بھی اسلام لائے ہو؟ پس اگر انہوں نے اسلام کا اقرار کر لیا تو گویا ہدایت پا گئے اور اگر (اس سے) منہ موڑا تو آپ کا فرض تو صرف پہنچا دینا ہے (منوانا نہیں ہے)۔ اور اللہ (اپنے) بندوں کو خوب دیکھنے (اور پہچاننے والا ہے)۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Phir bhi agar yeh aap say jhagren to aap keh den kay mein aur meray tabey daaron
 phir bhi agar ye aap se jhagde to aap kehde ke main aur mere tabedaaro ne Allah ta’ala ke saamne apna sare tasleem qam8 kar diya aur ahle kitaab se aur an-pad logo se keh dijiye! ke kya tum bhi ita’ath karte ho? pas agar ye bhi tabedaar ban jaaye to yaqinan hidaayath waale hai aur agar ye rugardaani9 kare to aap par sirf pahocha dena hai aur Allah bandho ko qoob dekh bhaal raha hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+پھر اگر (اب بھی) جھگڑا کریں گے آپ سے تو آپ کہہ دیجیے کہ میں نے جھکا دیا ہے اپنا سر اللہ کے سامنے اور جنھوں نے میری پیروی کی اور کہیے ان لوگوں سے جن کو کتاب دی گئی اور ان پڑھوں سے کہ کیا تم اسلام لائے پس اگر وہ اسلام لے آئیں جب تو ہدایت پاگئے اور اگر منہ پھیر لیں تو اتنا ہی آپ کے ذمہ تھا کہ آپ پیغام پہنچا دیں ( جو آپ نے پہنچا دیا) اور اللہ خوب دیکھنے والا ہے (اپنے ) بندوں کو۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

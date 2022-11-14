@@ -3176,6 +3176,12 @@ Aur humne us qaum ko barah (twelve) gharano mein takseem karke unhein mustaqil g
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور جدا جدا کر دیئے ہم نے ان کو بارہ دادوں کی اولاد بڑی بڑی جماعتیں [۱۹۶] اور حکم بھیجا ہم نے موسٰی کو جب پانی مانگا اس سے اس کی قوم نے کہ مار اپنی لاٹھی اس پتھر پر تو پھوٹ نکلے اس سے بارہ چشمے پہچان لیا ہر قبیلہ نے اپنا گھاٹ اور سایہ کیا ہم نے ان پر ابر کا اور اتارا ہم نے ان پر من اور سلویٰ کھاؤ ستھری چیزیں جو ہم نے روزی دی تم کو اور انہوں نے ہمارا کچھ نہ بگاڑا لیکن اپنا ہی نقصان کرتے رہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور ہم نے ان (بنی اسرائیل) کو بارہ خاندانوں کے بارہ گروہوں میں تقسیم کر دیا اور ہم نے موسیٰ کو وحی کی جب ان کی قوم نے ان سے پینے کے لیے پانی مانگا کہ ایک (خاص) چٹان پر اپنی لاٹھی مارو۔ چنانچہ اس سے بارہ چشمے پھوٹ نکلے۔ اور ہر گروہ نے اپنا اپنا گھاٹ معلوم کر لیا اور ہم نے ان پر ابر کا سایہ کیا اور (غذا کے لیے) ان پر من و سلویٰ نازل کیا (اور ان سے کہا) کھاؤ ان پاک اور پسندیدہ چیزوں میں سے جو ہم نے تمہیں عطا کی ہیں۔ انہوں نے (نافرمانی و ناشکری کرکے) ہم پر ظلم نہیں کیا بلکہ اپنے ہی اوپر ظلم و زیادتی کرتے رہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur hum ney unn ko baara khaandanon mein taqseem ker kay sab ki alag alag jamat 
 aur hum ne un ko baara khaandaano mein taqseem kar ke sab ki alag alag jamaath muqarrar kar di aur hum ne Mosa(alaihissalaam) ko hukm diya jab ke un ki khaum ne un se paani manga ke apne asa ko fala patthar par maaro, pas fauran us se baara chashme phot nikle, har har shaqs ne apne paani pine ka mauqa22 maloom kar liya aur hum ne un par abr ko saaya figan23 kiya aur un ko man-wa-salwa (taranjabeen aur batere) pahonchaaye, khaao nafees chizo se jo ke hum ne tum ko di hai aur unhone hamaara koyi nuqsaan nahi kiya, lekin apna hee nuqsaan karte thein
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور ہم نے بانٹ دیا انھیں بارہ قبیلوں میں جو الگ الگ قومیں ہیں۔ اور ہم نے وحی بھیجی موسیٰ کی طرف جب پانی طلب کیا آپ سے آپ کی قوم نے (ہم نے وحی کی ) کہ مارو اپنا عصا سے اس پتھر کو تو پھوٹ نکلے اس سے بارہ چشمے جان لیا ہر ایک گروہ نے اپنا پنا گھاٹ اور ہم نے سایہ کردیا ان پر بادل کا اور ہم نے اتارا ان پر من و سلویٰ (اور فرمایا) کھاؤ ان پاک چیزوں کو جو ہم نے دی ہیں تمھیں اور نہیں ظلم کیا انھوں نے ہم پر بلکہ وہ اپنی جانوں پر ظلم کرتے رہتے تھے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

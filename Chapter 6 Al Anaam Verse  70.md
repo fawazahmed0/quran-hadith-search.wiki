@@ -3176,6 +3176,12 @@ Chodo un logon ko jinhon ne apne deen ko khel aur tamasha bana rakkha hai aur ji
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور چھوڑ دے انکو جنہوں نے بنا رکھا ہے اپنے دین کو کھیل اور تماشا [۸۲] اور دھوکا دیا انکو دنیا کی زندگی نے [۸۳] اور نصیحت کر انکو قرآن سے تاکہ گرفتار نہ ہو جاوے کوئی اپنے کئے میں کہ نہ ہو اس کے لئے اللہ کے سوا کوئی حمایتی اور نہ سفارش کرنے والا اور اگر بدلے میں دے سارے بدلے تو قبول نہ ہوں اس سے [۸۴] وہی لوگ ہیں جو گرفتار ہوئے اپنے کئے میں انکو پینا ہے گرم پانی اور عذاب ہے دردناک بدلے میں کفر کے [۸۵]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 چھوڑو ان لوگوں کو جنہوں نے اپنے دین و مذہب کو کھیل اور تماشا بنا رکھا ہے اور انہیں دنیا کی زندگی نے دھوکہ و فریب میں مبتلا کر رکھا ہے۔ اور ان کو اس (قرآن) کے ذریعہ سے نصیحت کرو۔ ایسا نہ ہو کہ کوئی شخص اپنے کئے کے وبال میں پھنس جائے حالانکہ اللہ کے سوا اس کا نہ کوئی سرپرست ہوگا اور نہ کوئی سفارشی۔ اور اگر وہ اپنے چھٹکارے کے لیے معاوضہ دینا چاہے گا تو وہ قبول نہیں کیا جائے گا یہ وہ لوگ ہیں جو اپنے کرتوتوں کے وبال میں پھنسے ہوئے ہیں ان کے کفر کی وجہ سے ان کے پینے کے لیے کھولتا ہوا گرم پانی ہوگا اور دردناک عذاب۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur aisay logon say bilkul kinara kash rahen jinhon ney apney deen ko khel tamas
 aur aise logo se bil-kul kinaara kash rahe jinhone apne deen ko khel tamaasha bana rakha hai aur dunyaawi zindagi ne unhe dhoke mein daal rakha hai aur is Qur’aan ke zariye se nasihath bhi karte rahe ta ke koyi shaqs apne kirdaar ke sabab (us tarah) na phus jaaye, ke koyi ghairullah us ka na madadgaar ho aur na sifaarshi aur ye kaifiyath ho ke agar dunya bhar ka mu-aawza bhi de daale, tabh bhi us se na liya jaaye, aise hee hai ke apne kirdaar ke sabab phas gaye, un ke liye nihaayath tez garam paani peene ke liye hoga aur dard-naak saza hogi apne kufr ke sabab
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور چھوڑ دے جنھوں نے بنالیا ہے اپنا دین کھیل اور دل لگی اور دھوکہ میں ڈال دیا ہے انھیں دنیوی زندگی نے اور نصیحت کرو قرآن سے تاکہ ہلاک نہ ہوجائے کوئی آدمی اپنے عملوں کی وجہ سے ۔ نہیں ہے اس کے لیے اللہ کے سوا کوئی حمایتی اور نہ سفارشی اور اگر وہ معاوضہ میں دے ہر بدلہ تو نہ قبول کیا جائے گا اس سے یہی وہ لوگ ہیں جو ہلاک کیے گئے ہیں بوجہ اپنے کرتوتوں کے ان کے لیے پینے کو کھولتا ہوا پانی ہے اور دردناک عذاب ہے بوجہ اس کفر کے جو وہ کرتے رہے تھے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

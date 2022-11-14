@@ -3176,6 +3176,12 @@ Ehle kitab mein koi to aisa hai ke agar tum uske aitamaad(bharose) par maal o da
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور بعضے اہل کتاب میں وہ ہیں کہ اگر تو ان کے پاس امانت رکھے ڈھیر مال کا تو ادا کر دیں تجھ کو اور بعضے ان میں وہ ہیں کہ اگر تو انکے پاس امانت رکھے ایک اشرفی تو ادا نہ کریں تجھ کو مگر جب تک کہ تو رہے اس کے سر پر کھڑا [۱۱۳] یہ اس واسطے کہ انہوں کے کہہ رکھا ہے کہ نہیں ہے ہم پر امی لوگوں کے حق لینے میں کچھ گناہ [۱۱۴] اور جھوٹ بولتے ہیں اللہ پر اور وہ جانتے ہیں [۱۱۵]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اہل کتاب میں سے کوئی تو ایسا ہے۔ کہ اگر تم ڈھیر بھر روپیہ بھی بطور امانت اس کے پاس رکھو تو وہ تمہیں ادا کر دے گا۔ اور ان میں کوئی ایسا بھی ہے کہ اگر اس کے پاس ایک دینار (اشرفی) بھی بطور امانت رکھو تو جب تک تم اس کے سر پر کھڑے نہ رہو وہ تمہیں واپس نہیں کرے گا (یہ بدمعاملگی) اس وجہ سے ہے کہ ان کا قول ہے کہ ہم پر امیّون (ان پڑھ عربوں جوکہ اہل کتاب نہیں) کے بارے میں کوئی پابندی نہیں ہے۔ اور وہ جان بوجھ کر اللہ پر جھوٹ منڈھتے ہیں۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Baaz ehal-e-kitab to aisay hain kay agar tu enhen khazaney ka amin bana dey to b
 baaz ahle kitaab to aise hai, ke agar unhe tu qazaane ka ameen bhi banaade to bhi wo tujhe waapas karde aur un mein se baaz aise bhi hai, ke agar tu unhe ek dinaar bhi amaanath de, to tujhe adaa na kare, haan ye aur baath hai ke tu us ke sar par hee khada rahe, ye is liye ke unhone keh rakha hai ke hum par un jaahilo(ghair yahoodi) ke haq ka koyi gunaah nahi, ye log ba-wajoodh jaanne ke Allah ta’ala par jhoot kehte hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور اہل کتاب سے بعض ایسے (دیانتدار) ہیں کہ اگر تو امانت رکھے اس کے پاس ایک ڈھیر (سونے چاندی کا) تو ادا کردے اسے تمہاری طرف اور ان میں سے بعض وہ بھی ہیں کہ اگر تو امانت رکھے اس کے پاس ایک اشرفی تو واپس نہ کرے گا اسے بھی تری طرف مگر جب تک تو اس کے سر پر کھڑا رہے اس (بد دیانتی) کی وجہ یہ ہے کہ وہ کہتے ہیں کہ نہیں ہے ہم پر ان پڑھوں کے معاملہ میں کوئی گرفت اور یہ لوگ کہتے ہیں اللہ پر جھوٹ حالانکہ وہ جانتے ہیں۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

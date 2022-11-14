@@ -3176,6 +3176,12 @@ Musalmaano mein se woh log jo kisi maazuri (disabling injury) ke bagair ghar bai
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+برابر نہیں بیٹھ رہنے والے مسلمان جن کو کوئی عذر نہیں اور وہ مسلمان جو لڑنے والے ہیں اللہ کی راہ میں اپنے مال سے اور جان سے اللہ نے بڑھا دیا لڑنے والوں کا اپنے مال اور جان سے بیٹھ رہنے والوں پر درجہ اور ہر ایک سے وعدہ کیا اللہ نے بھلائی کا اور زیادہ کیا اللہ نے لڑنے والوں کو بیٹھ رہنے والوں سے اجر عظیم میں
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 مسلمانوں میں سے بلا عذر گھر میں بیٹھے رہنے والے اور راہِ خدا میں مالوں اور اپنی جانوں سے جہاد کرنے والے برابر نہیں ہو سکتے۔ اللہ نے مالوں اور اپنی جانوں سے جہاد کرنے والوں کو درجہ کے اعتبار سے بیٹھ رہنے والوں پر فضیلت دی ہے اور یوں تو اللہ نے ہر ایک سے بھلائی کا وعدہ کیا ہے۔ مگر اس نے جہاد کرنے والوں کو بیٹھ رہنے والوں پر اجر عظیم کے ساتھ فضیلت دی ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Apni janon aur maalon say Allah ki raah mein jihad kerney walay momin aur baghai
 apni jaano aur maalo se Allah ki raah mein jihaad karne waale momin aur baghair uzr17 ke bait rehne waale momin baraabar nahi, apne maalo se aur apni jaano se jihaad karne waalo ko bait rehne waalo par Allah ta’ala ne darjo mein bahuth fazilath de rakhi hai aur yo to Allah ta’ala ne har ek ko qoobi aur acchaayi ka waada diya hai lekin mujahedeen ko bait rehne waalo par bahuth bade ajr ki fazilath de rakhi hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+نہیں برابر ہوسکتے (گھروں میں ) بیٹھنے والے مسلامن سوائے معذوروں کے اور جہاد کرنے والے الہ کی راہ میں اپنے مالوں اور اپنی جانوں سے بزرگی دی ہے اللہ تعالیٰ نے جہاد کرنے والوں کو اپنے مالوں اور اپنی جانوں سے (گھروں میں ) بیٹھ رہنے والوں پر درجہ میں اور سب سے وعدہ فرمایا ہے اللہ نے بھلائی کا لیکن فضیلیت دی ہے اللہ نے جہاد کرنے والوں کو بیٹھنے والوں پر اجر عظیم سے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

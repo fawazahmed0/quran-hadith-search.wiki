@@ -3176,6 +3176,12 @@ Pas jab in kafiron se tumhari muth-bhaid (battle) ho to pehla kaam gardanein (ne
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+سو جب تم مقابل ہو منکروں کے تو مارو گردنیں یہاں تک کہ جب خوب قتل کر چکو انکو تو مضبوط باندھ لو قید پھر یا احسان کیجیو اور یا معاوضہ لیجیو [۵] جب تک کہ رکھ دے لڑائی اپنے ہتھیار [۶] یہ سن چکے اور اگر چاہے اللہ تو بدلا لے ان سے پر جانچنا چاہتا ہے تمہارے ایک سے دوسرے کو [۷] اور جو لوگ مارے گئے اللہ کی راہ میں تو نہ ضائع کرے گا وہ انکے کئے کام
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 پس جب کافروں سے تمہاری مڈبھیڑ ہوجائے تو ان کی گردنیں اڑاؤ۔ یہاں تک کہ جب خوب خون ریزی کر چکو (خوب قتل کر لو) تو پھر ان کو مضبوط باندھ لو اس کے بعد (تمہیں اختیار ہے)یا تو احسان کرو (رہا کردو)یا فدیہلے لو یہاں تک کہ جنگ میں اپنے ہتھیار ڈال دے (یہ حکم) اسی طرح ہے اور اگر خدا چاہتا تو خود ہی ان سے انتقاملے لیتا لیکن وہ تم لوگوں کے بعض کو بعض سے آزمانا چاہتا ہے اور جو لوگ اللہ کی راہ میں قتل ہو گئے تو اللہ ان کے اعمال کو ہرگز ضائع نہیں کرے گا۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ To jabb kafiron say tumhari mud-bher ho to gardano per war maro jabb unko achi t
 to jab kaafiro se tumhaari mudh bhed ho to gardano par waar maaro, jab un ko acchi tarah kuchal daalo to, ab qoob mazbooth khaidh wa bandh se giraftaar karo (phir eqtiyaar hai) ke qaah ehsaan rakh kar chohd do ya fidya le kar, ta waqt ye ke ladaayi apne hatyaar rakh de, yahi hukm hai, aur agar Allah chaata to, (khud) hee in se badhla le leta, lekin (us ka mansha ye hai) ke tum mein se ek ka imtehaan dosre ke zariye se le le, jo log Allah ki raah mein shaheed kar diye jaate hai, Allah un ke amaal har giz zaaya na karega
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+پھر جب (میدان جنگ میں ) تمہارا کفار سے آمناسامنا ہو تا ان کی گردنیں اڑا دو یہاں تک کہ جب انہیں خوب قتل لر لو تو پھر کَس کر باندھو رسّیاں بعد ازاں یا تو احسان کر کے ان کو رہا کر دو یا ان سے فدیہ لو یہاں تک کہ جنگ اپنے ہتھیار ڈال دے یہی حکم ہے اور اگر اللہ تعالیٰ چاہتا تو خود ہی ان سے بدلہ لے لیتا لیکن وہ آزمانا چاہتا ہے تمہیں بعض کو بعض سے اور جو مار ڈالے گئے اللہ کی راہ میں پس اللہ ان کے اعمال ضائع نہیں ہونے دے گا
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

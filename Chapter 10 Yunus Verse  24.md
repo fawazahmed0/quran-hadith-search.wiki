@@ -3176,6 +3176,12 @@ Duniya ki yeh zindagi (jis ke nashey mein mast hokar tum hamari nishaniyoun se g
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+دنیا کی زندگانی کی وہی مثل ہے جیسے ہم نے پانی اتارا آسمان سے پھر رلا ملا نکلا اس سے سبزہ زمین کا جو کہ کھائیں آدمی اور جانور [۳۸] یہاں تک کہ جب پکڑی زمین نے رونق اور مزین ہو گئی اور خیال کیا زمین والوں نے کہ یہ ہمارے ہاتھ لگے گی [۳۹] ناگاہ پہنچا اس پر ہمارا حکم رات کو یا دن کو پھر کر ڈالا اس کو کاٹ کر ڈھیر گویا کل یہاں نہ تھی آبادی اسی طرح ہم کھول کر بیان کرتے ہیں نشانیوں کو ان لوگوں کے سامنے جو غور کرتے ہیں [۴۰]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 دنیاوی زندگی کی مثال تو اس پانی جیسی ہے جسے ہم نے آسمان سے برسایا اور زمین سے وہ نباتات پیدا ہوئیں جن کو انسان اور مویشی سب کھاتے ہیں یہاں تک کہ جب زمین اپنی زیب و زینت کو لے چکی اور فصل کے سبزہ زار سے آراستہ ہوگئی۔ اور اس کے مالک سمجھے کہ انہیں اس (فصل) پر قابو حاصل ہے (جب چاہیں گے کاٹیں گے) تو ایک دم رات یا دن کو ہمارا حکم آگیا۔ تو ہم نے اسے اس طرح بیخ و بن سے کاٹ کے رکھ دیا کہ گویا کل وہاں کچھ تھا ہی نہیں۔ ہم غور و فکر کرنے والوں کیلئے اسی طرح کھول کھول کر اپنی آیتیں پیش کرتے ہیں۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Pus duniyawi zindagi ki halat to aisi hai jaisay hum ney aasman say pani barsaya
 pus dunyawi zindagi ki halath tuh aisi hai jaise hum ne aasman se pani barsaya,phir us se zamin ki nabataath jin ko admi aur chau paaye khate hai qoob gunjaan2 ho kar nikli,yaha tak ke jab wo zamin apni raunakh ka pora hissa le chuki aur us ki qoob zebayesh3 ho gai aur us ke maliko ne samajh liya ke,ab hum is par bilkul qaabiz ho chuke,tuh din mein ya rath mein us par hamari taraf se koi hukm (azaab)aa pada,so hum ne us ko aisa saaf kar diya ke goya kal wo maujodh hee na thi,hum isi tarah ayaath ko saaf saaf bayan karte hai,aise logo ke liye jo sonchte hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور اللہ تعالیٰ بلاتا ہے (امن) و سلامتی کے گھر کی طرف اور ہدایت دیتا ہے جسے چاہتا ہے سیدھے راستہ کی طرف۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

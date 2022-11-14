@@ -3176,6 +3176,12 @@ Skazhy: «Prykhodʹte, ya prochytayu vam pro te, shcho zaboronyv vam Hospodʹ va
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+تو کہہ تم آؤ میں سنا دوں جو حرام کیا ہے تم پر تمہارے رب نے کہ شریک نہ کرو اسکے ساتھ کسی چیز کو اور ماں باپ کے ساتھ نیکی کرو اور مار نہ ڈالو اپنی اولاد کو مفلسی سے ہم رزق دیتے ہیں تم کو اور ان کو [۲۰۳] اور پاس نہ جاؤ بیحیائی کے کام کے جو ظاہر ہو اس میں سے اور جو پوشیدہ ہو [۲۰۴] اور مار نہ ڈالو اس جان کو جس کو حرام کیا ہے اللہ نے مگر حق پر [۲۰۵] تم کو یہ حکم کیا ہے تاکہ تم سمجھو [۲۰۶]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 (اے رسول) ان سے کہو۔ آؤ میں تمہیں سناؤں وہ چیزیں جو تمہارے پروردگار نے تم پر حرام کی ہیں: (۱) یہ کہ اس کے ساتھ کسی کو شریک نہ ٹھہراؤ۔ (۲) اور والدین کے ساتھ حسن سلوک کرو۔ (۳) اور اپنی اولاد کو فقر و فاقہ کے ڈر سے قتل نہ کرو۔ ہم تمہیں بھی روزی دیتے ہیں اور انہیں بھی (دیں گے)۔ (۴) اور بے شرمی و بے حیائی کے کاموں (جیسے جنسی غلط کاری) کے قریب بھی نہ جاؤ۔ خواہ وہ علانیہ ہوں اور خواہ پوشیدہ۔ (۵) اور نہ قتل کرو کسی ایسی جان کو جس کے قتل کو خدا نے حرام قرار دیا ہے مگر (شرعی) حق (جیسے قصاص وغیرہ) کے ساتھ۔ یہ وہ ہے جس کی اللہ نے تمہیں وصیت کی ہے۔ تاکہ تم عقل سے کام لو۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aap kahiye kay aao mein tum ko woh cheezen parh ker sunaon jin (yani jin ki mukh
 aap kahiye ke aao main tum ko wo cheez pad kar sunaao jin (yaani jin ki muqaalifath) ko tumhaare rab ne tum par haraam farma diya hai, wo ye ke Allah ke saath kisi cheez ko shareek math tehraao aur maa baap ke saath ehsaan karo aur apni aulad ko iflaas ke sabab qatl math karo,hum tum ko aur un ko rizkh dete hai aur behayaayi ke jitne tariqe hai un ke paas bhi math jaao qaah wo alaaniya ho qaah poshida aur jis ka qoon karna Allah ta’ala ne haraam kar diya hai us ko qatl math karo haan magar haq ke saath, in ka tum ko takidi hukm diya hai ta ke tum samjho
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+آپ فرمائیے آؤ میں پڑھ سناؤں جو کچھ حرام کیا ہے تمھارے رب نے تم پر (وہ یہ) کہ نہ شریک بناؤ اس کے ساتھ کسی چیز کو اور ماں با پ کے ساتھ احسان کرو اور نہ قتل کرو اپنی اولاد کو مفلسی (کے خوف) سے۔ ہم رزق دیتے ہیں تمھیں بھی اور انھیں بھی اور مت نذدیک جاؤ بےحیائی کی باتوں کے جو ظاہر ہوں ان سے اور جو چھپی ہوئی ہوں اور نہ قتل کرو اس جان کو جسے حرام کردیا ہے اللہ نے سوائے حق کے یہ ہیں وہ باتیں حکم دیا ہے تمھیں اللہ نے جن کا۔ تاکہ تم (حقیقت) کو سمجھو۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

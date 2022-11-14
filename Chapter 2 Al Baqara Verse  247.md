@@ -3176,6 +3176,12 @@ Unke Nabi ne unse kaha ke Allah ne Talut ko tumhare liye baadshah muqarrar kiya 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور فرمایا ان سے ان کے نبی نے بیشک اللہ نے مقرر فرما دیا تمہارے لئے طالوت کو بادشاہ کہنےلگے کیونکر ہو سکتی ہے اس کو حکومت ہم پر اور ہم زیادہ مستحق ہیں سلطنت کے اس سے اور اس کو نہیں ملی کشائش مال میں پیغمبر نے کہا بیشک اللہ نے پسند فرمایا اس کو تم پر اور زیادہ فراخی دی اس کو علم اور جسم میں اور اللہ دیتا ہے ملک اپنا جس کو چاہے اور اللہ ہے فضل کرنے والا سب کچھ جاننے والا [۴۰۷]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور ان کے پیغمبر نے ان سے کہا کہ بے شک خدا نے تمہارے لئے طالوت کو بادشاہ مقرر کیا ہے۔ ان لوگو ں نے کہا، اس کو ہم پر کس طرح حکومت کرنے کا حق ہو سکتا ہے۔ اس سے تو ہم حکومت کرنے کے زیادہ حقدار ہیں اسے تو مالی وسعت ملی ہی نہیں ہے (کوئی بڑا مالدار آدمی نہیں ہے)۔ نبی نے جواب دیا کہ اللہ نے اسے اس لئے تم پر فضیلت اور ترجیح دی ہے کہ اسے علم اور جسمانی طاقت میں زیادتی عطا کی ہے اور اللہ جسے چاہتا ہے۔ اپنا ملک عطا کرتا ہے۔ (کیونکہ) اللہ بڑی وسعت والا اور بڑا علم والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur unhen unn kay nabi ney farmaya kay Allah Taalaa ney taloot ko tumahra badsha
 aur unhe un ke nabi ne faramaaya ke Allah ta’ala ne taalooth ko tumhaara badshaah bana diya hai, to kehne lage ke bhala us ki hum par kaise hukumath ho sakti hai? us se to bahuth zyaada haqdaar badshaahath ke hum hai, us ko to maali kushaadgi bhi nahi di gayi, nabi ne farmaaya suno, Allah ta’ala ne isi ko tum par barguzida kiya hai aur ose ilmi aur jismaani bartari bhi ata farmaayi hai, baath ye hai ke Allah jise chaahe apna mulk de, Allah ta’ala kushaadgi waala aur ilm waala hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور کہا انھیں ان کے نبی نے بےشک اللہ تعالیٰ نے مقرر فرمادیا ہے تمہارے لیے طالوت کو امیر بولے کیونکر ہوسکتا ہے اسے حکومت کا حق ہم پر حا لانکہ ہم زیادہ حقدار ہیں حکومت کے اس سے اور نہیں گئی اسے فراخی ما ل و دولت میں بنی نے فرمایا بےشک اللہ تعالیٰ نے چُن لیا ہے اسے تمہارے مقابلہ میں اور زیادہ دی ہے اسے کشادگی علم میں اور جسم میں اور اللہ تعالیٰ عطا کرتا ہے اپنا ملک جسے چاہتا ہے اور اللہ تعالیٰ وُسعت والا سب کچھ جاننے والا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

@@ -3176,6 +3176,12 @@ Aey logon jo imaan laye ho, na mard dusre mardon ka mazaak udayein, ho sakta hai
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والون ٹھٹھا نہ کریں ایک لوگ دوسروں سے شاید وہ بہتر ہوں ان سے اور نہ عورتیں دوسری عورتوں سے شیاد وہ بہتر ہوں ان سے اور عیب نہ لگاؤ ایک دوسرےکو اور نام نہ ڈالو چڑانے کو ایک دوسرے کے [۱۳] برا نام ہے گنہگاری پیچھے ایمان کے [۱۴] اور جو کوئی توبہ نہ کرے تو وہی ہیں بے انصاف [۱۵]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے ایمان والو! کوئی قوم کسی قوم کامذاق نہ اڑائے ہو سکتا ہے کہ وہ ان سے بہتر ہوں اور نہ عورتیں عورتوں کامذاق اڑائیں ہو سکتا ہے کہ وہ ان سے بہتر ہوں اور نہ آپس میں ایک دوسرے کو طعنہ دو اور نہ ایک دوسرے کو برے القاب کے ساتھ پکارو۔ ایمان لانے کے بعد فاسق کہلانا کتنا برا نام ہے اور جو توبہ نہیں کریں گے (باز نہیں آئیں گے) وہی لوگ ظالم ہیں۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aey eman walo! Mard doosray mardon ka mazak na urayen mumkin hai kay yeh unn say
 aye imaan waalo! mard dosre mardo ka mazaaq na udaaye, mumkin hai ke ye un se behtar ho aur na aurte aurto ka mazaaq udaaye, mumkin hai ke ye un se behtar ho, aur aapas mein ek dosre ko aib na lagaao aur na kisi ko bure laqab do, imaan ke baadh fisq bura naam hai aur jo tauba na kare wahi zaalim log hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو! نہ تمسخر اڑایا کرو مردوں کی ایک جماعت دوسری جماعت کا شاید وہ ان مذاق اڑانے والوں سے بہتر ہوں اور نہ عورتیں مذاق اڑایا کریں دوسری عورتوں کا شاید وہ ان سے بہتر ہوں اور نہ عیب لگاؤ ایک دوسرے پر اور نہ برے القاب سے کسی کو بلاؤ کتنا ہی برا نام ہے مسلمان ہو کر فاسق کہلانا اور جو لوگ باز نہیں آئیں گے (اس روش سے) تو وہی بےانصاف ہیں
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

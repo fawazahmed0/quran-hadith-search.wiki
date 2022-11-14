@@ -3176,6 +3176,12 @@ Haqeeqat yeh hai ke Allah ne momino se unke nafs (jaan) aur unke maal jannat ke 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اللہ نے خرید لی مسلمانوں سے ان کی جان اور ان کا مال اس قیمت پر کہ انکے لئے جنت ہے لڑتے ہیں اللہ کی راہ میں پھر مارتے ہیں اور مرتے ہیں وعدہ ہو چکا اسکے ذمہ پر سچا توریت اور انجیل اور قرآن میں اور کون ہے قول کا پورا اللہ سے زیادہ سو خوشیاں کرو اس معاملہ پر جو تم نے کیا ہے اس سے اور یہ یہی ہے بڑی کامیابی [۱۲۶]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 بے شک اللہ تعالیٰ نے مؤمنین سے ان کی جانیں خرید لی ہیں اور ان کے مال بھی اس قیمت پر کہ ان کے لیے بہشت ہے وہ اللہ کی راہ میں جنگ کرتے ہیں پس وہ مارتے بھی ہیں اور خود بھی مارے جاتے ہیں (ان سے) یہ وعدہ اس (اللہ تعالیٰ) کے ذمہ ہے تورات، انجیل اور قرآن (سب) میں اور اللہ سے بڑھ کر کون اپنے وعدہ کا پورا کرنے والا ہے؟ پس اے مسلمانو! تم اس سودے پر جو تم نے خدا سے کیا ہے خوشیاں مناؤ۔ یہی تو بڑی کامیابی ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Bila shuba Allah Taalaa ney musalmanon say unn ki janon ko aur unn kay maalon ko
 bilshuba Allah tala ne musalmano se un ki jano ko aur un ke malo ko us bath ke ewaz qarid liya hai ke un ko jannath milegi,wo log Allah ki rah mein ladte hai jis mein qatal karte hai aur qatl kiye jate hai,us par saccha wada kiya gaya hai taurath mein aur injeel mein aur Qur’an mein aur Allah se zyada apne ahad ko kaun pora karne wala hai,tuh tum log apni is bae17 par jis ka tum ne mamla tehraya hai khushi manao aur ye badi kamyabi hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+توبہ کرنے والے ، (اللہ کی ) عبادت کرنیوالے ، حمدوثنا کرنے والے روزہ رکھنے والے ، رکوع کرنے والے سجدہ کرنے والے ، نیکی کا حکم دینے والے اور برائی سے روکنے والے اور نگہبانی کرنیوالے اللہ کی (مقررہ) حدوں کی (اے میرے رسول!) خوشخبری سنادیجیے ان (کامل) مومنوں کو۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

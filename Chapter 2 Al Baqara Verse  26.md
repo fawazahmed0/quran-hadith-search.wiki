@@ -3176,6 +3176,12 @@ Haan, Allah issey hargiz nahin sharmata ke machhar ya issey bhi haqeer-tar (insi
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+بیشک اللہ شرماتا نہیں اس بات سے کہ بیان کرے کوئی مثال مچھر کی یا اس چیز کی جو اس سے بڑھکر ہے [۳۸] سو جو لوگ مومن ہیں وہ یقینًا جانتےہیں کہ یہ مثال ٹھیک ہے جو نازل ہوئی انکے رب کی طرف سے اور جو کافر ہیں سو کہتے ہیں کیا مطلب تھا اللہ کا اس مثال سے گمراہ کرتا ہے خدائے تعالیٰ اس مثال سے بہتیروں کو اور ہدایت کرتا ہے اس سے بہتیروں کو [۳۹] اور گمراہ نہیں کرتا اس مثل سے مگر بدکاروں کو
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 بے شک اللہ اس بات سے ہرگز نہیں شرماتا کہ (کسی مطلب کی وضاحت کے لئے) مچھر اور اس سے بھی بڑھ کر (کسی حقیر چیز) کی مثال بیان کرے۔ پس جو لوگ مؤمن ہیں وہ تو جانتے ہیں کہ یہ (مثال یقینا) حق ہے ان کے پروردگار کی طرف سے اور جو کافر ہیں وہ کہتے ہیں کہ ایسی مثال سے اللہ کا کیا مقصد ہے؟ اللہ ایسی مثال سے بہت سوں کو گمراہی میں چھوڑ دیتا ہے اور بہت سوں کو ہدایت کرتا ہے اور وہ گمراہی میں نہیں چھوڑتا مگر فاسقوں (نافرمانوں) کو۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Yaqeenan Allah Taalaa kissi misal kay biyan kerney say nahi sharmata khuwa macha
 yaqinan Allah ta’ala kisi misaal ke bayaan karne se nahi sharmaata, qwaah macchar ki ho ya us se bhi halki cheez ki, imaan waale to ose apne rub ki jaanib se sahih samajhte hai aur kuffaar kehte hai ke is misaal se Allah ne kya muraad5 li hai? us ke zariye beshtar ko gumraah karta hai aur aksar logo ko raah raasth par laata hai aur gumraah to sirf faasiqo ko hee karta hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+بے شک اللہ حیا نہیں فرماتا اس سے کہ زکر کرے کوئی مثال مچھر کی ہو یا س سے بھی حقیر چیز کی تو جو ایمان لائے وہ خوب جانتے ہیں کہ یہ مثال حق ہے ان کے رب کی طرف سے (اُتری ہے ) اور جنھوں نے کفر کیا سو وہ کہتے ہیں کیا قصد کیا اللہ نے اس مثال کے زکر سے گمراہ کرتا ہے اللہ اسے بہتیروں کو اور ہدایت دیتا ہے اس سے بہتروں کو اور نہیں گمراہ کرتا اس سے مگر نافرمانوں کو
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

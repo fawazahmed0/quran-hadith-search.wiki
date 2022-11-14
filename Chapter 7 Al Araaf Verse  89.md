@@ -3176,6 +3176,12 @@ Hum Allah par jhoot ghadne waley hongey agar tumhari millat mein palat aayein ja
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+بیشک ہم نے بہتان باندھا اللہ پر جھوٹا اگر لوٹ آئیں تمہارے دین میں [۱۱۰] بعد اس کی کہ نجات دے چکا ہم کو اللہ اس سے [۱۱۱] اور ہمارا کام نہیں کہ لوٹ آئیں اس میں مگر یہ کہ چاہے اللہ رب ہمارا گھیرے ہوئے ہے ہمارا پروردگار سب چیزوں کو اپنے علم میں اللہ ہی پر ہم نے بھروسا کیا اے ہمارے رب فیصلہ کر ہم میں اور ہماری قوم میں انصاف کے ساتھ اور تو سب سےبہتر فیصلہ کرنے والا ہے [۱۱۲]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 جب اللہ نے ہمیں تمہارے مذہب سے نجات دے دی ہے۔ اگر اس کے بعد بھی ہم تمہارے مذہب میں واپس آجائیں تو پھر تو ہم نے اللہ پر جھوٹا بہتان باندھا۔ اور ہمارے لئے یہ ممکن نہیں ہے کہ ہم لوٹ آئیں مگر یہ کہ اللہ جو ہمارا پروردگار ہے چاہے ہمارا پروردگار اپنے علم سے ہر چیز کا احاطہ کئے ہوئے ہے۔ ہمارا اللہ ہی پر بھروسہ ہے۔ اے ہمارے پروردگار! تو ہی ہمارے اور ہماری قوم کے درمیان حق کے ساتھ فیصلہ کر دے۔ اور تو بہترین فیصلہ کرنے والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Hum Allah Taalaa per bari jhooti tohmat laganey walay hojayen gay agar hum tumha
 hum to Allah ta’ala par badi jhooti tuhmath lagaane waale ho jayenge agar hum tumhaare deen mein aa jaaye us ke baadh ke Allah ta’ala ne hum ko us se najaath di, aur hum se mumkin nahi ke tumhaare maz-hab mein phir aa jaaye, lekin haan ye ke Allah hee ne jo hamaara maalik hai muqaddar kiya ho, hamaare rab ka ilm har cheez ko moheeth hai, hum Allah hee par bharosa rakhte hai, aye hamaare parvardigaar! hamaare aur hamaari khaum ke darmiyaan haq ke mawaafiq faisla kar de aur tu sab se accha faisla karne waala hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+پھر تو ہم نے ضرور بہتا ن باندھا اللہ تعالیٰ پر جھوٹا اگر ہم لوٹ آئیں گے تمھارے دین میں اس کے بعد کہ جب نجات دے دی ہمیں اللہ نے اس سے اور نہیں کوئی وجہ ہمارے لیے کہ ہم لوٹ آئیں اس میں مگر یہ کہ چاہے اللہ تعالیٰ جو پروردگار ہے ہمارا گھیرے ہوئے ہے ہمارا رب ہر چیز کو اپنے علم سے صرف اللہ پر ہم نے بھروسہ کیا ہے اے ہمارے رب فیصلہ فرمادے ہمارے درمیان اور ہماری قوم کے درمیان حق کے ساتھ اور تو سب سے بہتر فیصلہ فرمانے والا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

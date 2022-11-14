@@ -3176,6 +3176,12 @@ Inko Nooh ka qissa sunao, us waqt ka qissa jab usne apni qaum se kaha tha ke “
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور سنا ان کو حال نوح کا [۱۰۰] جب کہا اپنی قوم کو اے قوم اگر بھاری ہوا ہے تم پر میرا کھڑا ہونا اور نصیحت کرنا اللہ کی آیتوں سےتو میں نے اللہ پر بھروسہ کیا اب تم سب مل کر مقرر کرو اپنا کام اور جمع کرو اپنے شریکوں کو پھر نہ رہے تم کو اپنے کام میں شبہ پھر کر گذرو میرے ساتھ اور مجھ کو مہلت نہ دو [۱۰۱]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور (اے رسول(ص)) انہیں (کفار کو) نوح کا حال سنائیں جب کہ انہوں نے اپنی قوم سے کہا تھا کہ اے میری قوم! اگر (تمہارے درمیان) میرا قیام کرنا اور آیاتِ الٰہیہ کا یاد دلانا (اور ان کے ساتھ پند و نصیحت کرنا) شاق گزرتا ہے تو میرا بھروسہ صرف اللہ پر ہے تو تم (میرے خلاف) اپنے خود ساختہ شریکوں کو بھی ساتھ ملا کر کوئی متفقہ فیصلہ کرلو اور (پھر خوب سوچ سمجھ لو تاکہ) تمہارا فیصلہ تم پر پوشیدہ نہ رہے اور تمہیں اس میں کوئی تذبذب باقی نہ رہے پھر میرے ساتھ جو کرنا ہے کر گزرو اور مجھے ذرا بھی مہلت نہ دو۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur aap inn ko nooh (alh-e-salam) ka qissa parh ker sunaiye jab kay unhon ney ap
 aur aap un ko nuh(alaihissalam) ka qissa pad kar sunaiyye,jab ke unhone apni khaom se farmaya ke,ae meri khaom! agar tum ko mera rehna aur ehkaam e ilahi ki nasihath karna bhaari maalom hota hai to mera to Allah hee par bharosa hai,tum apni tadbeer maa apne shurka ke poqta karlo, phir tumhari tadbir tumhari ghutan ka baes na honi chahiye,phir mere sath kar guzro aur mujh ko mahullath na do
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+بانہیمہ اگر تم منہ موڑے رہو تو نہیں طلب کیا میں نے تم سے کچھ اجر نہیں میرا جر مگر اللہ کے ذمہ اور مجھے حکم دیا گیا ہے کہ میں ہوجاؤں مسلمانوں سے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

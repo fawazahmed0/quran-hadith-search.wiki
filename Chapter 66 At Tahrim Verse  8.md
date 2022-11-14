@@ -3176,6 +3176,12 @@ Aey logon jo iman laye ho, Allah se tauba karo, khalis tauba, baeed (door) nahin
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو توبہ کرو اللہ کی طرف صاف دل کی توبہ [۱۳] امید ہے تمہارا رب اتار دے تم پر سے تمہاری برائیاں اور داخل کرے تم کو باغوں میں جنکے نیچے بہتی ہیں نہریں جس دن کہ اللہ ذلیل نہ کرے گا نبی کو اور اُن لوگوں کو جو یقین لاتے ہیں اُسکے ساتھ [۱۴] اُنکی روشنی دوڑتی ہے اُنکے آگے اور اُنکے داہنے [۱۵] کہتے ہیں اے رب ہمارے پوری کر دے ہماری روشنی اور معاف کر ہم کو بیشک تو سب کچھ کر سکتا ہے [۱۶]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے ایمان والو! اللہ کی بارگاہ میں (سچے دل سے) خالص توبہ کرو۔ امید ہے کہ تمہارا پروردگار تم سے تمہاری برائیاں دور کر دے گا اور تمہیں ایسے بہشتوں میں داخل کرے گا جن کے نیچے نہریں جاری ہیں جس دن خدا (اپنے) نبی(ص) کو اور ان لوگوں کو جو آپ(ص) کے ساتھ ایمان لائے ہیں رسوا نہیں کرے گا (اس دن) ان کا نور ان کے آگے اور ان کے دائیں جانب تیز تیز چل رہا ہوگا (اور) وہ کہہ رہے ہوں گۓ اے ہمارے پروردگار! ہمارے لئے ہمارا نور مکمل کر اور ہماری مغفرت فرما بےشک تو ہر چیز پر بڑی قدرت رکھتا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aey eman walo! Tum Allah kay samney sachi khalis tauba kero. Qareeb hai kay tumh
 aye imaan waalo! tum Allah ke saamne sacchi qaalis tauba karo, qareeb hai ke tumhaara rab tumhaare gunaah door karde aur tumhe aisi jannato mein daakhil kare jin ke niche nehre jaaari hai, jis din Allah ta’ala Nabi ko aur imaan daaro ko jo un ke saath hai ruswa na karega, un ka noor un ke saamne aur un ke daaye daud raha hoga, ye duaye karte honge, aye hamaare rab hamein kaamil noor ata farma aur hamein baqsh de, yaqinan tu har cheez par qaadir hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو! اللہ کی جناب میں سچے دل سے توبہ کرو امید ہے تمہارا رب دور کردے گا تم سے تمہاری برائیاں اور تمہیں داخل کرے گا ایسے باغات میں جن میں نہریں بہ رہی ہوں گی اس روز رسوا نہیں کرے گا اللہ تعالیٰ اپنے نبی کو اور ان لوگوں کو جو آپ کے ساتھ ایمان لائے اس روز ان کا نور ایمان دوڑتا ہوگا ان کے آگے آگے اور ان کے دائیں جانب وہ عرض کریں گے اے ہمارے رب مکمل فرما دے ہمارے لیے ہمارا نور اور بخش دے ہمیں بےشک تو ہر چیز پر پوری طرح قادر ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

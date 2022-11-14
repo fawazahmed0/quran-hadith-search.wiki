@@ -3176,6 +3176,12 @@ Ya phir misaal ke taur par us shaks ko dekho jiska guzar ek aisi basti par hua j
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+یا نہ دیکھا تو نے اس شخص کو کہ گذرا وہ ایک شہر پر اور وہ گرا پڑا تھا اپنی چھتوں پر بولا کیونکر زندہ کرے گا اس کو اللہ مر گئے پیچھے پھر مردہ رکھا اس شخص کو اللہ نے سو برس پھر اٹھایا اس کو [۴۲۱] کہا تو کتنی دیر یہاں رہا بولا میں رہا ایک دن یا ایک دن سے کچھ کم [۴۲۲] کہا نہیں بلکہ تو رہا سو برس اب دیکھ اپنا کھانا اور پینا سڑ نہیں گیا اور دیکھ اپنے گدھے کو اور ہم نے تجھ کو نمونہ بنانا چاہا لوگوں کے واسطے اور دیکھ ہڈیوں کی طرف کہ ہم ان کو کس طرح ابھار کر جوڑ دیتےہیں پھر ان پر پہناتے ہیں گوشت [۴۲۳] پھر جب اس پر ظاہر ہوا یہ حال تو کہہ اٹھا کہ مجھ کو معلوم ہے کہ بیشک اللہ ہر چیز پر قادر ہے [۴۲۴]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 یا اسی طرح تم نے وہ آدمی نہیں دیکھا (اس کے حال پر غور نہیں کیا) جو ایک ایسے گاؤں سے گزرا جس کے در و دیوار کا ملبہ اس کی گری ہوئی چھتوں پر گر پڑا تھا۔ (اپنی چھتوں پر اوندھی گری پڑی تھی)۔ اس (آدمی) نے (یہ منظر دیکھ کر) کہا اللہ اس گاؤں (اس کے رہنے والوں) کو کیوں کر اس کی موت کے بعد زندہ کرے گا؟ اس پر اللہ نے اسے سو سال تک کے لئے موت دے دی۔ پھر اسے زندہ کیا۔ اور کہا (پوچھا) تم کتنی دیر اس طرح پڑے رہے ہو؟ کہا ایک دن یا دن کا کچھ حصہ! ۔ فرمایا بلکہ تم سو سال پڑے رہے ہو۔ ذرا اپنے کھانے پینے کی چیزوں کو دیکھو کہ ذرا بھی خراب نہیں ہوئی ہیں۔ (دوسری طرف) ذرا اپنے گدھے کو دیکھو (کہ کس طرح گل سڑ گیا ہے؟) یہ (سب کچھ) اس لئے کیا ہے کہ تمہیں لوگوں کے لئے (اپنی قدرت کی) نشانی بناؤں۔ اور (گدھے) کی سڑی گلی ہڈیوں کو ہم کس طرح انہیں (جوڑ جاڑ کر) کھڑا کرتے ہیں اور پھر کس طرح ان پر گوشت چڑھاتے ہیں۔ (اور اسے زندہ کرتے ہیں) جب اس (آدمی) پر یہ بات واضح ہوگئی۔ تو (بے ساختہ) کہا میں یقین سے جانتا ہوں کہ اللہ ہر شئی پر قادر ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Ya uss shaks ki manind kay jiss ka guzar uss basti per hua jo chatt kay bal ondh
 ya us shaqs ke maanind73 ke jis ka guzar us basti par hoa jo chath ke bal aundhi padi hoyi thi,wo kehne laga us ki mauth ke baadh Allah ta’ala ose kis tarah zinda karega? to Allah ta’ala ne ose maar diya, sau saal ke liye phir ose uthaaya, pocha kitni muddat tujh par guzri? kehne laga ek din ya din ka kuch hissa, farmaaya balke tu sau saal tak raha, phir ab tu apne khaane pine ko dekh, ke bilkul qaraab nahi hoa, aur apne ghadhe ko bhi dekh, hum tujhe logo ke liye ek nishaani banaate hai, tu dekh ke hum haddiyo ko kis taraah uthaate hai phir un par gosht chadaate hai, jab ye sab zaaher ho chuka to kehne laga main jaanta hoon ke Allah ta’ala har cheez par qaadir hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+یا (کیا نہ دیکھا) اس شخص کو جو گزر ا ایک بستی پر درآں حال کہ وہ گری پڑی تھی اپنی چھتوں کے بل کہنے لگا کہ کیونکر زندہ کرے گا اسے اللہ تعالیٰ اس کے ہلاک ہونے کے بعد۔ سو مردہ رکھا اسے اللہ تعالیٰ نے سو سال تک پھر زندہ کیا اسے فرمایا کتنی مدت تو یہاں ٹھیرا رہا اس نے عرض کی کہ میں ٹھیرا ہوں گا ایک دن یا د کا کچھ حصہ اللہ نے فرمایا نہیں بلکہ ٹھیرا رہا ہے تو سو سال اب (ذرا) دیکھ اپنے کھانے اور اپنے پینے کے سامان کی طرف یہ باسی نہیں ہوا اور دیکھ اپنے گدھے کو اور یہ سب اس لیے کہ ہم بنائیں تجھے نشان لوگوں کے لیے اور دیکھ ان ہڈیوں کو کہ ہم کیسے جوڑتے ہیں انھیں پھر (کیسے) ہم پہناتے ہیں انھیں گوشت پھر جب حقیقت روشن ہوگئی اس کے لیے (تو) اس نے کہا میں جان گیا ہون کہ بےشک اللہ تعالیٰ ہر چیز پر قدرت رکھتا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

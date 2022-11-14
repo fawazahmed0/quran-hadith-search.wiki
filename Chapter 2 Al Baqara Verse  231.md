@@ -3176,6 +3176,12 @@ Aur jab tum auraton ko talaq dedo aur unki iddat poori honay ko aa jaye, to ya b
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور جب طلاق دی تم نے عورتوں کو پھر پہنچیں اپنی عدت تک [۳۸۰] تو رکھ لو ان کو موافق دستور کے یا چھوڑ دو ان کو بھلی طرف سے اور نہ روکے رکھو ان کو ستانے کے لئے تاکہ ان پر زیادتی کرو [۳۸۱] اور جو ایسا کرے گا وہ بیشک اپنا ہی نقصان کرے گا اور مت ٹھہراؤ اللہ کے احکام کو ہنسی اور یاد کرو اللہ کا احسان جو تم پر ہے اور اس کو کہ جو اتاری تم پر کتاب اور علم کی باتیں کہ تم کو نصیحت کرتا ہے اسکے ساتھ اور ڈرتے رہو اللہ سے اور جان رکھو کہ اللہ سب کچھ جانتا ہے [۳۸۲]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور جب تم عورتوں کو طلاق دو اور وہ اپنی میعاد (عدت کے خاتمہ) کے قریب پہنچ جائیں تو یا تو انہیں اچھے طریقے سے (اپنے پاس) رکھو۔ یا اچھے طریقے سے انہیں رخصت کر دو اور انہیں ضرر و زیاں پہنچانے اور زیادتی کرنے کیلئے نہ روکو اور جو ایسا کرے گا وہ اپنے نفس پر ظلم کرے گا۔ اور خدا کے آیات و احکام کا ہنسی مذاق نہ بناؤ اور خدا کے اس انعام و احسان کو یاد کرو جو اس نے تم پر کیا ہے اور جو اس نے کتاب و حکمت تم پر نازل کی ہے۔ اس کے ذریعہ سے تمہیں نصیحت کرتا ہے اور اللہ (کی نافرمانی) سے ڈرو اور خوب جان لو کہ خدا ہر شی کا جاننے والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Jab tum aurton ko tallaq do aur woh apni iddat khatam kerney per aayen to abb en
 jab tum aurto ko talaaq do aur wo apni iddath58 qatam karne par aaye, to ab unhe acchi taraah basaao, ya bhalaayi ke saath alag kardo, aur unhe takleef pahochne ki gharz se zulm wa zyaadati ke liye na ruko, jo shaqs aisa kare us ne apni jaan par zulm kiya, tum Allah ke ehkaam ko hasi khel na banaao, aur Allah ka ehsaan jo tum par hai yaad karo aur jo kuch kitaab wa hikmath us ne naazil farmaayi hai jis se tumhe nasihath kar raha hai ose bhi, aur Allah ta’ala se darte raha karo aur jaan rakho ke Allah ta’ala har cheez ko jaanta hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور جب تم طلاق دیدو عورتوں کو اور وہ پوری کر لیں اپنی عدت پس یا تو روک لو انہیں بھلائی کے ساتھ یا چھوڑ دو انہیں بھلائی کے ساتھ اور نہ روکو انہیں تکلیف دینے کی غرض سے تاکہ زیادتی کرو۔ اور جو کوئی کرے گا اس طرح تو وہ ظلم کریگا اپنی ہی جان پر اور نہ بنا لو اللہ کی آیتوں کو مذاق اور یاد کرو اللہ کی نعمت کو جو تم پر ہے اور (یاد کرو) جو اس نے نازل فرمایا تم پر قرآن اور حکم وہ نصیحت فرماتا ہے تمہیں اس سے۔ اور ڈرتے رہو اللہ سے اور خوب جان لو کہ اللہ تعالیٰ ہر چیز کو خوب جاننے والا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

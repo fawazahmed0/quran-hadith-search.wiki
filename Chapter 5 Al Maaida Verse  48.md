@@ -3176,6 +3176,12 @@ Phir (aey Muhammad!) humne tumhari taraf yeh kitab bheji jo haqq lekar aayi hai 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور تجھ پر اتاری ہم نے کتاب سچی تصدیق کرنے والی سابقہ کتابوں کی اور ان کے مضامیں پر نگہبان [۱۵۱] سو تو حکم کر ان میں موافق اسکے جو کہ اتارا اللہ نے [۱۵۲] اور انکی خوشی پر مت چل چھوڑ کر سیدھا راستہ جو تیرے پاس آیا [۱۵۳] ہر ایک کو تم میں سے دیا ہم نے ایک دستور اور راہ [۱۵۴] اور اللہ چاہتا تو تم کو ایک دین پر کر دیتا لیکن تم کو آزمانا چاہتا ہے اپنے دیے ہوئے حکموں میں [۱۵۵] سو تم دوڑ کر لو خوبیاں [۱۵۶] اللہ کے پاس تم سب کو پہنچنا ہے پھر جتا دے گا جس بات میں تم کو اختلاف تھا [۱۵۷]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور (اے رسول(ص)) ہم نے آپ کی طرف حق کے ساتھ کتاب نازل کی ہے۔ جو تصدیق کرتی ہے۔ ان (آسمانی) کتابوں کی جو اس سے پہلے موجود ہیں اور ان کی محافظ و نگہبان ہے۔ لہٰذا آپ ان کے درمیان وہی فیصلہ کریں جو اللہ نے نازل کیا ہے اور اس حق سے منہ موڑ کر جو آپ کے پاس آگیا ہے۔ ان کی خواہشات کی پیروی نہ کریں، ہم نے تم میں سے ہر ایک کے لئے ایک شریعت اور ایک راہ مقرر کی ہے اور اگر خدا (زبردستی) چاہتا، تو تم سب کو ایک ہی (شریعت) کی ایک ہی امت بنا دیتا۔ مگر وہ چاہتا ہے کہ تمہیں آزمائے (ان احکام میں) جو (مختلف اوقات میں) تمہیں دیتا رہا ہے بس تم نیکیوں میں ایک دوسرے سے بڑھنے کی کوشش کرو۔ تم سب کی بازگشت اللہ ہی کی طرف ہے، پھر وہ تمہیں آگاہ کرے گا۔ ان باتوں سے جن میں تم اختلاف کرتے ہو۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur hum ney aap ki taraf haq kay sath yeh kitab nazil farmaee hai jo apney say a
 aur hum ne aap ki taraf haq ke sath ye kitab nazil farmai hai jo apne se agli ktabo ki tasdiq karne wali hai aur un ki muhafiz hai,is liye aap un ke aapas ke mamlath mein isi Allah ki utari hoi kitab ke sath hukm ki jiye,is haq se hut kar un ki qwahisho ke piche na jaiye,tum mein se har ek ke liye hum ne ek dastor aur rah muqarrar kar di hai,agar manzor e maula hota tuh tum sub ko ek hee ummath bana deta,lekin us ki chahath hai ke jo tumhe diya hai us mein tumhe azmae,tum nekiyo ki taraf jaldi karo,tum sub ka rujo9 Allah hee ki taraf hai,phir wo tumhe har wo chiz bata dega jis mein tum eqtilaf karte rehte ho
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور (اے حبیب (صلی اللہ علیہ وسلم) ) اتاری ہم نے آپ کی طرف یہ کتاب (قرآن) سچائی کے ساتھ تصدیق کرنے والی ہے جو اس سے پہلے (آسمانی) کتاب ہے اور (یہ قرآن) محافظ ہے اس پر تو آپ فیصلہ فرمادیں ان کے درمیاں اس سے جو نازل فرمایا اللہ تعالیٰ نے اور آپ نہ پیروی کریں ان کی خواہشات کی اس حق کو چھوڑ کر جو آپ کے پاس آیا ہے ہر ایک کے لیے بنائی ہے ہم نے تم میں سے ایک شریعت اور عمل کی راہ اور اگر چاہتا اللہ تعالیٰ تو بنا دیتا تم (سب کو ) ایک ہی امت لیکن آزمانا چاہتا ہے تمھیں اس چیز میں سے جو اس نے دی ہے تم کو تو آگے بڑھنے کی کوشش کرو نیکیوں میں اللہ کی طرف ہی لوٹ کر آنا ہے تم سب نے پھر وہ آگا ہ کرے گا تمھیں جن باتوں میں تم جھگڑا کرتے تھے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

@@ -3176,6 +3176,12 @@ Unke dilon mein ek dusre ke khilaf jo kuch kadurat (rancour) hogi usey hum nikal
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور نکال لیں گے ہم جو کچھ ان کے دلوں میں خفگی تھی [۵۱] بہتی ہوں گی ان کے نیچے نہریں اور وہ کہیں گے شکر اللہ کا جس نے ہم کو یہاں تک پہنچا دیا اور ہم نہ تھے راہ پانے والے اگر نہ ہدایت کرتا ہم کو اللہ بیشک لائے تھے رسول ہمارے رب کے سچی بات [۵۲] اور آواز آئے گی کہ یہ جنت ہے وارث ہوئے تم اس کے بدلے میں اپنے اعمال کے [۵۳]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور جو کچھ ان کے دلوں میں کدورت ہوگی ہم اسے باہر نکال دیں گے ان کے نیچے سے نہریں بہتی ہوں گی۔ اور وہ شکر کرتے ہوئے کہیں گے ہر قسم کی تعریف اس اللہ کے لئے ہے جس نے ہمیں اس منزلِ مقصود تک پہنچایا اور ہم کبھی یہاں تک نہیں پہنچ سکتے تھے اگر وہ ہمیں نہ پہنچاتا۔ یقینا ہمارے پروردگار کے رسول حق کے ساتھ آئے اور انہیں ندا دی جائے گی کہ یہ بہشت ہے جس کے تم اپنے ان اعمال کی بدولت وارث بنائے گئے ہو۔ جو تم انجام دیا کرتے تھے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur jo kuch inn kay dilon mein (keena) tha hum uss ko door ker den gay. Inn kay 
 aur jo kuch un ke dilo mein (kina) tha hum us ko door kar denge, un ke niche nehre jaari hogi, aur wo log kahenge ke Allah ka (laakh laakh) shukr hai jis ne hum ko is muqaam tak pahonchaaya aur hamaari kabhi rasaayi na hoti, agar Allah ta’ala hum ko na pahonchaata, waqeyi hamaare rab ke paghambar sacchi baatein le kar aaye thein, aur un se pukaar kar kaha jayega ke is jannath ke tum waaris banaaye gaye ho apne amaal ke badhle
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور ہم نکال لیں گے جو کچھ ان کے سینوں میں کینہ ہے رواں ہوں گی ان کے نیچے سے نہریں اور کہیں گے ساری تعریفیں اللہ کیلیے ہیں جس نے راہ دکھائی ہمیں اس بہشت کی اور ہم ہدایت یافتہ نہیں ہوسکتے تھے اگر نہ ہدایت دیتا ہمیں اللہ تعالیٰ ۔ بےشک آئے ہمارے رب کے رسول حق کے ساتھ اور ان (خوش نصیبوں) کو آواز دی جائے گی کہ یہی وہ جنت ہے، وارث بنائے گئے ہو تم جس کے بوجہ ان عملوں کے جو تم کیا کرتے تھے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

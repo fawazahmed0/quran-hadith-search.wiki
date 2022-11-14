@@ -3176,6 +3176,12 @@ Aur isi ajeeb karishme se humne unhein utha bithaya taa-ke zara aapas mein puch-
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور اسی طرح ان کو جگا دیا ہم نے کہ آپس میں پوچھنے لگے ایک بولا ان میں کتنی دیر ٹھہرےتم بولے ہم ٹھہرے ایک دن یا دن سے کم بولے تمہارا رب ہی خوب جانے جتنی دیر تم رہے ہو اب بھیجو اپنے میں سے ایک کو یہ روپیہ دے کر اپنا اس شہر میں پھر دیکھے کونسا کھانا ستھرا ہے سو لائے تمہارے پاس اس میں سے کھانا اور نرمی سے جائے اور جتا نہ دے تمہاری خبر کسی کو
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور (جس طرح انہیں اپنی قدرت سے سلایا تھا) اسی طرح ہم نے انہیں اٹھایا تاکہ آپس میں سوال و جواب کریں۔ چنانچہ ان میں سے ایک کہنے والے نے کہا کہ تم کتنی دیر ٹھہرے ہوگے؟ دوسروں نے کہا ہم ایک دن ٹھہرے ہوں گے یا دن کا کچھ حصہ (پھر) بولے تمہارا پروردگار ہی بہتر جانتا ہے کہ تم کتنا ٹھہرے؟ اچھا اب اپنے میں سے کسی کو چاندی کا یہ سکہ دے کر شہر میں بھیجو۔ وہ (جا کر) دیکھے کہ کون سا کھانا زیادہ پاک و پاکیزہ ہے۔ تو وہ اس میں سے کچھ کھانا تمہارے لئے لائے۔ اور اسے چاہیے کہ ہوش و تدبر سے کام لے اور کسی کو تمہاری خبر نہ ہونے دے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Issi tarah hum ney unhen jaga ker utha diya kay aapas meinpooch gooch kerlen. Ai
 isi tarah hum ne inhe jaga kar utha diya, ke aapas mein pooch gaj karle, ek kehne waale ne kaha ke kyo bhai tum kitni der tehre rahe? unhone jawaab diya ke ek din ya ek din se bhi kam, kehne lage ke tumhaare tehre rehne ka ba-qoobi ilm Allah ta’ala hee ko hai, ab to tum apne mein se kisi ko apni ye chaandi de kar shaher bhejo, wo qoob dekh bhaal le ke shaher ka kaun sa khaana pakiza tar hai, phir osi mein se tumhaare khaane ke liye le aaye, aur wo bahuth ehtiyaath aur narmi barte aur kisi ko tumhaari qabar na hone de
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور اسی طرح ہم نے انھیں بیدار کر دیا تاکہ وہ ایک دوسرے سے آپس میں پوچھیں ۔ کہنے لگا ایک کہنے والا ان سے کہ تم یہاں کتنی مدت ٹھہرے ہو؟ بعض نے کہا ہم ٹھہرے ہونگے ایک دِن یا دِن کا کچھ حصہ۔ دوسروں نے کہا تمھار ا رب بہتر جانتاہے جتنی مدت تم ٹھہرے ہو۔ پس بھیجو کسی کو اپنے ساتھیوں سے اپنے ایک سِکّہ کے ساتھ شہر کی طرف پس وہ دیکھے کہ کس کے ہاں عمدہ پاکیزہ کھانا ملتا ہے پس وہ لے آئے تھمارے پاس کھاناوہاں سے۔ اسے چاہیے کہ خوش خلقی سے کام لے اور کسی کوتمھاری خبر نہ ہونے دے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

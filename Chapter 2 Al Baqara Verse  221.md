@@ -3176,6 +3176,12 @@ Tum mushrik auraton se hargiz nikah na karna jab tak ke woh iman na le aayein, e
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور نکاح مت کرو مشرک عورتوں سے جب تک ایمان نہ لے آئیں اور البتہ لونڈی مسلمان بہتر ہے مشرک بی بی سے اگرچہ وہ تم کو بھلی لگے اور نکاح نہ کر دو مشرکین سے جب تک وہ ایمان نے لے آویں اور البتہ غلام مسلمان بہتر ہے مشرک سے اگرچہ وہ تم کو بھلا لگے [۳۵۸] وہ بلاتےہیں دوزخ کی طرف [۳۵۹] اور اللہ بلاتا ہے جنت کی اور بخشش کی طرف اپنے حکم سے اور بتلاتا ہے اپنے حکم لوگوں کو تاکہ وہ نصیحت قبول کریں
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 (اے مسلمانو!) خبردار مشرک عورتوں سے اس وقت تک نکاح نہ کرو۔ جب تک وہ ایمان نہ لے آئیں۔ (کیونکہ) ایک مؤمنہ کنیز مشرکہ (آزاد عورت) سے اچھی ہے اگرچہ (حسن و جمال میں) تمہیں کتنی ہی بھلی معلوم ہو۔ اور مشرک مردوں کے نکاح میں اس وقت تک نہ دو جب تک وہ ایمان نہ لے آئیں۔ بے شک مسلمان غلام مشرک (آزاد شوہر) سے بہتر ہے۔ اگرچہ وہ (مشرک) تمہیں کتنا ہی بھلا معلوم ہو۔ یہ لوگ تمہیں آگ کی طرف بلاتے ہیں اور خدا اپنے حکم سے (تمہیں) جنت اور مغفرت (بخشش) کی طرف بلاتا ہے۔ اور اپنے احکام کو لوگوں کے سامنے واضح طور پر بیان کرتا ہے تاکہ وہ نصیحت قبول کریں (اثر لیں)۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur shirk kerney wali aurton say tawaqt-e-kay woh eman na layen tum nikkah na ke
 aur shirk karne waali aurto se ta waqt ye ke51 wo imaan na laaye tum nikaah na karo, imaan waali laundi bhi shirk karne waali azaad aurath se bahuth behtar hai, go tumhe mushrika hee acchi lagti ho, aur na shirk karne waale mardo ke nikaah mein apni aurto ko do jab tak wo imaan na laaye, imaan waala ghulaam azaad mushrik se behtar hai, go mushrik tumhe accha lage, ye log jahannam ki taraf bulaate hai aur Allah jannath ki taraf aur apni baqshish ki taraf apne hukm se bulaata hai, wo apni aayate logo ke liye bayaan farma raha hai, ta ke wo nasihath haasil kare
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور نہ نکا ح کرو مشرک عورتوں کے ساتھ یہاں تک کہ وہ ایمان لے آئیں۔ اور بےشک مسلمان لونڈی بہتر ہے (آزاد) مشرک عورت سے اگرچہ وہ بہت پسند آئے تمہیں۔ اور نہ نکاح کردیا کرو (اپنی عورتوں کا ) مشرکوں سے یہاں تک کہ وہ ایمان لائیں اور بیشک مومن غلام بہتر ہے (آزاد) مشرک سے، اگرچہ وہ پسند آئے تمہیں وہ لوگ تو بلاتے ہیں دوزخ کی طرف اور اللہ تعالیٰ بلاتا ہے جنت کی اور مغفرت کی طرف اپنی توفیق سے اور کھول کر بیان کرتا ہے اللہ تعالیٰ اپنے حکم لوگوں کے لیے تاکہ وہ نصیحت حاصل کریں
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

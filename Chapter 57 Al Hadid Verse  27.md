@@ -3176,6 +3176,12 @@ Unke baad humne pai dar pai (succession) apne Rasool bheje, aur in sabke baad Is
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+پھر پیچھے بھیجے اُنکے قدموں پر اپنے رسول [۴۹] اور پیچھے بھیجا ہم نے عیسٰی مریم کے بیٹے کو اور اُسکو ہم نے دی انجیل [۵۰] اور رکھ دی اُس کے ساتھ چلنے والوں کے دل میں نرمی اور مہربانی [۵۱] اور ایک ترک کرنا دنیا کا جو انہوں نے نئی بات نکالی تھی ہم نے نہیں لکھا تھا یہ اُن پر مگر کیاچاہنے کو اللہ کی رضامندی پھر نہ نباہا اُسکو جیسا چاہئے تھا نباہنا [۵۲] پھر دیا ہم نے اُن لوگوں کو جو اُن میں ایماندار تھے اُنکا بدلا اور بہت اُن میں نافرمان ہں [۵۳]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 پھر ہم نے انہی کے نقشِ قدم پر اپنے اور رسول(ع) بھیجے اور انہی کے پیچھے عیسیٰ (ع) بن مریم (ع) کو بھیجا اور انہیں انجیل عطا کی اور جن لوگوں نے ان کی پیروی کی ہم نے ان کے دلوں میں شفقت اور رحمت رکھ دی اور رہبانیت انہوں نے خود ایجاد کی ہم نے اسے ان پر فرض نہیں کیا تھا۔ ہاں البتہ انہوں نے اسے خدا کی خوشنودی کی خاطر اسے اختیار کیا تھا پھر انہوں نے اس کی پوری رعایت نہ کی تو جو لوگ ان میں ایمان لائے ہم نے ان کو ان کا اجر عطا کیا اور ان میں سے اکثر لوگ فاسق (نافرمان) ہیں۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Inn kay baad phir bhi hum apney rasoolon ko pay-dar-pay bhejtay rahey aur inn ka
 un ke baadh phir hum apne rasulo ko pay dar pay bhejte rahe aur un ke baadh Isa bin maryam(alaihissalaam) ko bheja aur unhe injeel ata farmaayi aur un ke maanne waalo ke dilo mein shafaqqath aur rahem payda kar diya, haan ruhbaaniyath (tarke dunya) to un logo ne az khud ejaadh karli thi, hum ne un par ose waajib na kiya tha, siwaye Allah ki raza joyi ke, so unhone us ki puri ria’yath na ki, phir bhi hum ne un mein se jo imaan laaye thein, unhe un ka ajr diya aur un mein zyaada tar log na farmaan hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+پھر ہم نے ان کے پیچھے انہیں کی راہ پر اور رسول بھیجے اور ان کے پیچھے عیسیٰ ابن مریم کو اور انہیں انجیل عطا فرمائی۔ اور ہم نے رکھ دی ان لوگوں کے دلوں میں جو عیسیٰ کے تابعدار تھے ، شفقت اور رحمت اور رہبانیت کو انہوں نے خود ایجاد کیا تھا ہم نے اسے ان پر فرض نہیں کیا تھا البتہ انہوں نے رضائے الہی کے حصول کے لیے اسے اختیار کیا تھا پھر اسے وہ نباہ نہ سکے جیسے اس کے نباہنے کا حق تھا پس ہم نے عطا فرمایا جو ان میں سے ایمان لے آئے تھے (ان کے حسن عمل اور حسن نیت ) کا اجر اور ان میں سے اکثر فاسق (وفاجر) تھے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

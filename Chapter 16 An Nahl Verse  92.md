@@ -3176,6 +3176,12 @@ Tumhari halat us aurat ki si na ho jaye jisne aap hi mehnat se soot kaata (spun 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور مت رہو جیسے وہ عورت کہ توڑا اس نے اپنا سوت کاتا ہوا محنت (مضبوط کرنے ) کے بعد ٹکڑے ٹکڑے [۱۵۳] کہ ٹھہراؤ اپنی قسموں کو دخل دینے کا بہانہ ایک دوسرے میں (آپس میں) اس واسطے کہ ایک فرقہ ہو چڑھا ہوا دوسرے سے [۱۵۴] یہ تو اللہ پر کھتا ہے تمکو اس سے [۱۵۵] اور آئندہ کھول دے گا اللہ تم کو قیامت کے دن جس بات میں تم جھگڑ رہے تھے [۱۵۶]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 خبردار تم اس عورت کی مانند نہ ہو جانا جس نے بڑی مضبوطی سے سوت کاتنے کے بعد اسے ٹکڑے ٹکڑے کر دیا تم اپنی قسموں کو اپنے درمیان مکر و فریب کا ذریعہ بناتے ہو۔ تاکہ ایک گروہ دوسرے سے زیادہ فائدہ حاصل کرے اور اللہ اس بات سے تمہاری آزمائش کرتا ہے اور یقیناً قیامت کے دن وہ تمہارے لئے وہ حکمت ظاہر کر دے گا جس میں تم اختلاف کرتے ہو۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur uss aurat ki tarah na hojao jiss ney apna soot mazboot kaatney kay baad tukr
 aur us aurath ki tarah na ho jao jis ne apna sooth mazbooth kaathne ke baadh tukde tukde kar ke tood dala ke tum apni qasmo ko aapas ke makar ka baayes tehraao, is liye ke ek gruh dosre gruh se bada chada ho jaye, baath sirf yahi hai ke us ke ahad se Allah tumhe aazma raha hai, yaqinan Allah ta’ala tumhaare liye qayamath ke din har us cheez ko khol kar bayaan kar dega jis mein tum eqtelaaf kar rahe thein
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور نہ ہو جاؤ اس عورت کی مانندجس نے توڑ ڈالا اپنے سوت کو مضبوط کاتنے کے بعد (اور اسے) پارہ پارہ کر ڈالا تم بناتے ہو اپنی قسموں کو ایک دوسرے کے فریب دینے کا ذریعہ تاکہ اس طرح ہو جائے ایک گروہ زیادہ فائدہ اٹھانے والا دوسرے گروہ سے صرف آزماتا ہے تمھیں اللہ تعالیٰ ان قسموں سے اور واضح فرما دیگا تمھارے لیے قیامت کے روز ان باتوں کو جن میں تم اختلاف کیا کرتے تھے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

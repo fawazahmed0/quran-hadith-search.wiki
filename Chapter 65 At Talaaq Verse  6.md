@@ -3176,6 +3176,12 @@ Unko ( zamana-e-iddat mein ) usi jagah rakkho jahan tum rehtey ho, jaisi kuch bh
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اُنکو گھر دو رہنے کے واسطے جہاں تم آپ رہو اپنے مقدور کے موافق [۱۸] اور ایذا دینا نہ چاہو اُنکو تاکہ تنگ پکڑو اُنکو [۱۹] اور اگر رکھتی ہوں پیٹ میں بچہ تو اُن پر خرچ کرو جب تک جنیں پیٹ کا بچہ [۲۰] پھر اگر وہ دودھ پلائیں تمہاری خاطر تو دو اُنکو اُن کا بدلا اور سکھاؤ آپس میں نیکی [۲۱] اور اگر ضد کرو آپس میں تو دودھ پلائے گی اُسکی خاطر اور کوئی عورت [۲۲]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ان (مطلقہ عورتوں) کو (زمانۂ عدت میں) وہاں رکھو جہاں اپنی حیثیت کے مطابق تم خود رہتے ہو اور انہیں ضرر و زیاں نہ پہنچاؤ تاکہ ان پر تنگی کرو۔ اور اگر وہ حاملہ ہوں تو پھر ان پر خرچ کرو یہاں تک ان کا وضعِ حمل ہو جائے پھر اگر تمہارے لئے (بچہ) کو دودھ پلائیں تو تم انہیں ان کی اجرت دو اور منا سب طریقہ پر باہم طے کر لو اور اگر تمہیں باہم کوئی دشواری پیش آئے (اور باہمی اتفاق نہ ہو سکے) تو پھر کوئی اور عورت اسے دودھ پلائے گی۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Tum apni taqat kay mutabiq jahan tum rehtay ho wahan inn (tallaq wali) aurton ko
 tum apni taaqath ke mutaabiq jahaa tum rehte ho, wahaa un (talaaq waali) aurto ko rakho aur unhe tang karne ke liye takleef na pahonchaao aur agar wo hamal se ho, to jab tak baccha payda ho le unhe qarch dete raha karo, phir agar tumhaare kehne se wahi doodh pilaaye to, tum unhe un ki ujrath de do aur baaham munaasib taur par mashwera kar liya karo aur agar tum aapas mein kash ma kash karo to, us ke kehne se koyi aur doodh pilaayegi
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+انہیں ٹھہراؤ جہاں تم خود سکونت پذیر ہو اپنی حیثیت کے مطابق اور انہیں ضرر نہ پہنچاؤ تاکہ تم انہیں تنگ کرو اور اگر وہ حاملہ ہوں تو ان پر خرچ کرتے رہو یہاں تک کہ وہ بچہ جنیں۔ پھر اگر وہ (بچے کو) دودھ پلائیں تمہاری خاطر تو تم انہیں ان کی اجرت دو اور اجرت کے بارے میں آپس میں مشورہ کرلیا کرو دستور کے مطابق ۔ اور اگر تم آپس میں طے نہ کرسکو تو اسے کوئی دوسری دودھ پلائے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

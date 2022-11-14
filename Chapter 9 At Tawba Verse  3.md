@@ -3176,6 +3176,12 @@ Ittila-e-aam hai Allah aur uske Rasool ki taraf se hajj e Akbar ke din tamaam lo
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور سنا دینا ہے اللہ کی طرف سے اور اس کے رسول کی لوگوں کو دن بڑے حج کے [۳] کہ اللہ الگ ہے مشرکوں سے اور اس کا رسول سو اگر تم توبہ کرو تو تمہارے لئے بہتر ہے اور اگر نہ مانو تو جان لو کہ تم ہرگز نہ تھکا سکو گے اللہ کو اور خوشخبری سنادے کافروں کو عذاب دردناک کی [۴]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اللہ اور اس کے رسول کی طرف سے تمام لوگوں کو حجِ اکبر والے دن اعلانِ عام ہے کہ اللہ اور اس کا رسول مشرکین سے بری و بیزار ہیں۔ اب اگر تم (کفر و شرارت سے) توبہ کرلو تو یہ تمہارے لئے بہتر ہے اور اگر تم نے اس سے روگردانی کی تو پھر جان لو کہ تم اللہ کو عاجز نہیں کر سکتے اور (اے نبی) کافروں کو دردناک عذاب کی خوش خبری سنا دو۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Allah aur uss kay rasool ki taraf say logon ko baray hajj kay din saaf itlaa hai
 Allah aur us ke rasol ki taraf se logo ko bade haj ke din saaf ittela hai ke Allah mushriko se bezar hai aur us ka rasol bhi, agar ab bhi tum tauba karlo tuh tumhare haq mein behtar hai aur agar rugardani karo tuh jan lo ke tum Allah ko hara nahi sakte aur kafiro ko dukh ki mar ki qabar pahocha dijiye
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+بجز ان مشرکوں کے جن سے تم نے معاہدہ کیا پھر انھوں نے نہ کی تمھارے ساتھ ذرہ بھر اور نہ انھوں نے مدد کی تمھارے خلاف کسی کی۔ تو پورا کرو ان سے ان کا معاہدہ ان کی مدت (مقررہ) تک۔ بیشک اللہ تعالیٰ دوست رکھتا ہے پرہیزگاروں کو۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

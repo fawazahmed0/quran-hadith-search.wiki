@@ -3176,6 +3176,12 @@ Skazhy: «YA znakhodzhu v odkrovenni, yake dano meni, tilʹky zaboronu vzhyvanny
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+تو کہہ دے کہ میں نہیں پاتا اس وحی میں کہ مجھ کو پہنچی ہے کسی چیز کو حرام کھانے والے پر جو اس کو کھاوے مگر یہ کہ وہ چیز مردار ہو یا بہتا ہوا خون یا گوشت سور کا کہ وہ ناپاک ہے یا ناجائز ذبیحہ جس پر نام پکارا جاوے اللہ کے سوا کسی اور کا پھر جو کوئی بھوک سے بے اختیار ہو جاوے نہ نافرمانی کرے اور نہ زیادتی تو تیرا رب بڑا معاف کرنے والا ہے نہایت مہربان [۱۹۸]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 کہہ دیجئے جو وحی میرے پاس آئی ہے میں اس میں کوئی چیز ایسی نہیں پاتا جو کھانے والے پر حرام ہو سوا اس کے کہ مردار ہو یا بہایا ہوا خون ہو یا سور کا گوشت ہو یہ سب رجس اور گندگی ہے یا پھر فسق ہو (نافرمانی کا ذریعہ ہو یعنی) جو اللہ کے سوا کسی اور نام پر ذبح کیا گیا ہو (یا غیر اللہ کے لیے نامزد کیا گیا ہو) ہاں البتہ اگر کوئی مجبور ہو جائے جبکہ وہ نہ باغی و سرکش ہو اور نہ ہی حد سے تجاوز کرنے والا ہو تو یقینا تمہارا پروردگار بڑا بخشنے والا بڑا رحم کرنے والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aap keh dijiye kay jo kuch ehkaam ba-zariya wahee meray pass aaye hain unn mein 
 aap keh di jiye ke jo kuch ehkaam ba-zariye wahi mere paas aaye, un mein to main koyi haraam nahi paata, kisi khaane waale ke liye jo us ko khaaye magar ye ke murdaar ho, ya ke behta hoa qoon ho ya qinzeer ka gosht ho, kyo ke wo bil-kul na-paak hai, ya jo shirk ka zariye ho ke ghairuallah ke liye naam-zadh kar diya gaya ho, phir jo shaqs majboor ho jaaye bashart ye ke na to taalib lazzath ho aur na tajaawoz karne waala ho, to waqeyi aap ka rab ghafoor ur raheem hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+آپ فرمائیے میں نہیں پاتا اس (کتاب) میں جو وحی کی گئی ہے میری طرف کوئی چیز حرام کھانے والے پر جو کھاتا ہے اسے مگر یہ کہ مردار ہو یا (رگوں کا) بہتا ہوا خون یا سؤر کا گوشت کیونکہ وہ سخت گندہ ہے یا جو نافرمانی کا باعث ہو (یعنی) وہ جانور جس پر ذبح کے وقت بلند کیا جائے غیر خدا کا نام پھر جو شخض لاچار ہوجائے نہ نافرمانی کرنے والا ہو اور نہ تجاوز کرنے والا ہو (حد ضرورت سے) تو بےشک آپ کا رب بہت بخشنے والا بہت رحم فرمانے والا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

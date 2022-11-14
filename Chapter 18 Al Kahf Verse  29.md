@@ -3176,6 +3176,12 @@ Saaf kehdo ke yeh haqq hai tumhare Rubb ki taraf se, ab jiska jee chahe maan ley
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور کہہ سچی بات ہے تمہارے رب کی طرف سے پھر جو کوئی چاہے مانے اور جو کوئی چاہے نہ مانے [۳۳] ہم نے تیار کر رکھی ہے گنہگاروں کے واسطے آگ کہ گھیر رہی ہیں انکو اسکی قناتیں [۳۴] اور اگر فریاد کریں گے تو ملے گا پانی جیسے پیپ بھون ڈالے منہ کو کیا برا پینا ہے اور کیا برا آرام [۳۵]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور آپ کہہ دیجئے کہ حق تمہارے پروردگار کی طرف سے ہے تو جو چاہے ایمان لائے اور جو چاہے کفر اختیار کرے۔ بے شک ہم نے ظالموں کیلئے ایسی آگ تیار کر رکھی ہے جس کی قناطیں انہیں گھیر لیں گی اور اگر وہ فریاد کریں گے تو ان کی فریاد رسی ایسے پانی سے کی جائے گی جو پگھلے ہوئے تانبے کی طرح ہوگا۔ جو چہروں کو بھون ڈالے گا کیا بری چیز ہے پینے کی۔ اور کیا بری آرام گاہ ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur ailaan ker dey kay yeh sirasar bar-haq quran tumharay rab ki taraf say hai. 
 aur elaan karde ke ye sara-sar barhaq Qur’an tumhaare rub ki taraf se hai, ab jo chaahe imaan laaye aur jo chaahe kufr kare, zaalimo ke liye hum ne wo aag tayaar kar rakhi hai jis ki qannaate unhe gher lengi, agar wo faryaad rasi chaahenge to un ki faryaad rasi us paani se ki jayegi jo tel ki talchat jaisa hoga, jo chehre bhoon dega, bada hee bura paani hai aur badi buri araam gaah(dozakh) hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور فرمائیے حق تمھارے رب کی طرف سے ہے پس جس کا جی چاہے وہ ایمان لے آئے اور جس کا جی چاہے کفر کرتا رہے۔ بیشک ہم نے تیار کر رکھی ہے ظالموں کے لیے آگ گھیر لیا ہے انھیں اس آگ کی دیوار نے ۔ اور اگر وہ فریاد کرینگے تو انکی فریاد رسی کی جائیگی ایسے پانی کے ساتھ جو پیپ کی طرح (غلیظ ) ہے (اور اتنا گرم کہ) بُھون ڈالتا ہے چہروں کو یہ مشروب بڑا ناگوار ہے اور یہ قرار گاہ بڑی تکلیف دہ ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

@@ -3176,6 +3176,12 @@ Aur (aey paighambar), jo log is kitab par iman le aaye aur (iske mutabiq) apne a
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور خوشخبری دے ان لوگوں کو جو ایمان لائے اور اچھے کام کئے کہ ان کے واسطے باغ ہیں کہ بہتی ہیں ان کے نیچے نہریں جب ملے گا ان کو وہاں کا کوئی پھل کھانے کو تو کہیں گے یہ تو وہی ہے جو ملا تھا ہم کو اس سے پہلے اور دیئے جائیں گے ان کو پھل ایک صورت کے [۳۶] اور انکے لئے وہاں عورتیں ہوں گی پاکیزہ اور وہ وہیں ہمیشہ رہیں گے[۳۷]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور (اے رسول) ان لوگوں کو خوشخبری دے دو جو ایمان لائے اور نیک عمل کئے۔ کہ ان کے لئے (بہشت کے) ایسے باغ ہیں کہ جن کے نیچے سے نہریں جاری ہیں۔ جب بھی انہیں ان (باغات) سے کوئی پھل کھانے کو ملے گا تو وہ (اس کی صورت دیکھ کر) کہیں گے کہ یہ تو وہی ہے جو اس سے پہلے ہمیں (دنیا میں) کھانے کو مل چکا ہے۔ حالانکہ انہیں جو دیا گیا ہے وہ (صورت میں دنیا کے پھل سے) ملتا جلتا ہے (مگر ذائقہ الگ ہوگا) اور ان کے لئے وہاں پاکیزہ بیویاں ہوں گی اور وہ ان (بہشتوں) میں ہمیشہ ہمیشہ رہیں گے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur eman walon aur nek amal kerney walon ko unn jannaton ki khushkhabriyan do ji
 aur imaan waalo aur nek amal karne waalo ko un jannato ki khush qabryaa do, jin ke niche nehre beh rahi hai, jab kabhi wo phalo ka rizkh diye jayenge aur hum-shakal laye jayenge to kahenge ye wahi hai jo hum is se pehle diye gaye thein, aur un ke liye biwiya hai saaf suthri aur wo un jannatho mein hamesha rehne wale hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور خوشخبری دیجیے انھیں جو ایمان لائے اور کیے نیک عمل (کہ) یقیناً ان کے لیے باغات ہیں بہتی ہیں ان کے نیچے نہریں جب کھلایا جائے گا انھیں ان باغوں سے کوئی پھل (تو صورت دیکھ کر ) کہیں گے یہ تو وہی ہے جو ہمیں پہلے کھلایا گیا تھا اور دیا گیا انھیں پھل (صورت میں ) ملتا جلتا اور ان کے لیے جنت میں پاکیزہ بیویاں ہوں گی۔ اور وہ ان میں ہمیشہ رہیں گے ۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

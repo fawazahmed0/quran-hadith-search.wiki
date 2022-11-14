@@ -3176,6 +3176,12 @@ Jis roz Allah in sab logon ko gher kar jama karega, us roz woh Jinno se khitab k
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور جس دن جمع کرے گا ان سب کو فرمائے گا اے جماعت جنات کی تم نے بہت کچھ تابع کر لئے اپنے آدمیوں میں سے [۱۷۳] اور کہیں گے ان کے دوستدار آدمیوں میں سے اے رب ہمارے کام نکالا ہم میں ایک نے دوسرے سے اور ہم پہنچے اپنے اس وعدہ کو جو تو نے ہمارے لئے مقرر کیا تھا [۱۷۴] فرماوے گا آگ ہے گھر تمہارا رہا کرو گے اسی میں مگر جب چاہے اللہ [۱۷۵] البتہ تیرا رب حکمت والا خبردار ہے [۱۷۶]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور (وہ دن یاد کرو) جس دن وہ (اللہ) سب (جن و انس) کو محشر میں جمع کرے گا (اور جنات سے خطاب کرکے فرمائے گا) کہ اے گروہِ جن! تم نے بہت انسانوں کو گمراہ کیا (اس وقت) وہ آدمی جو ان (جنات) کے دوست و رفیق ہوں گے کہیں گے اے ہمارے پروردگار! ہم سب نے ایک دوسرے سے خوب فائدہ اٹھایا اور اب ہم اپنی اس میعاد کو پہنچ گئے ہیں جو تو نے ہمارے لئے مقرر کی تھی۔ اللہ فرمائے گا اب تمہارا ٹھکانہ دوزخ ہے جس میں تم ہمیشہ رہوگے۔ سوائے اس کے جسے اللہ (بچانا) چاہے گا۔ بے شک تمہارا پروردگار حکیم و علیم ہے (بڑی حکمت اور بڑے علم والا ہے)۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur jiss roz Allah Taalaa tamam khalaeeq ko jama keray ga (kahey ga) aey jamat j
 aur jis roz Allah ta’ala tamaam khalaayeq ko jama karega (kahega) aye jamaath jinnaath ki! tum ne insaano mein se bahuth se apna liye, jo insaan un ke saath talluq rakhne waale thein wo kahenge ke aye hamaare parvardigaar! hum mein ek ne dosre se fayeda haasil kiya tha aur hum apni is mu-ayyan miyaad tak, aa paahonche, jo tu ne hamaare liye mu-ayyan farmaayi, Allah farmayega ke tum sab ka thikaana dozakh hai jis mein hamesha rahoge, haan agar Allah hee ko manzoor ho to dosri baath hai, be-shak aap ka rab badi hikmath waala bada ilm waala hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور جس دن جمع کرے گا اللہ تعالیٰ ان سب کو (اور فرمائے گا) اے جنوں کے گروہ! بہت گمراہ کیا تم نے انسانوں کو اور کہیں گے ا کے دوست انسانوں میں سے اے ہمارے رب ! فائدہ اٹھایا ہم نے ایک دوسرے سے اور پہنچ گئے ہم اپنی اس معیاد کو جو تونے ہمارے لیے مقرر کی تھی اللہ فرمائے گا آگ تمھارا ٹھکانہ ہے ہمیشہ رہو گے اس میں مگر جسے اللہ تعالیٰ (نجات دینا) چاہے بےشک آپ کا رب بڑا دانا سب کچھ جاننے والا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

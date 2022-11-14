@@ -3176,6 +3176,12 @@ Aey logon jo iman laye ho, kafiron ki si baatein na karo jinke azeez o aqarib ag
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو تم نہ ہو ان کی طرح جو کافر ہوئے [۲۴۰] اور کہتےہیں اپنے بھائیوں کو [۲۴۱] جب وہ سفر کو نکلیں ملک میں یا ہوں جہاد میں اگر رہتے ہمارے پاس تو نہ مرتے اور نہ مارے جاتے تاکہ اللہ ڈالے اس گمان سے افسوس ان کے دلوں میں [۲۴۲] اور اللہ ہی جلاتا ہے اور مارتا ہے [۲۴۳] اور اللہ تمہارے سب کام دیکھتا ہے [۲۴۴]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے ایمان والو! کافروں کی طرح نہ ہو جاؤ جو اپنے ان بھائی بندوں کے بارے میں کہتے ہیں جو سفر میں گئے۔ یا جہاد کے لیے نکلے (اور وہاں وفات پا گئے) کہ اگر وہ ہمارے پاس ہوتے تو نہ (طبعی موت) مرتے اور نہ قتل کئے جاتے۔ یہ لوگ یہ بات اس لئے کہتے ہیں کہ خدا اسے ان کے دلوں میں رنج و حسرت کا باعث بنا دے۔ حالانکہ اللہ ہی زندہ رکھتا ہے اور مارتا ہے۔ اور تم جو کچھ بھی کرتے ہو اللہ اسے خوب دیکھ رہا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aey eman walo! Tum unn logon ki tarah na ho jana jinhon ney kufur kiya aur apney
 aye imaan waalo! tum un logo ki tarah na ho jaana jinhone kufr kiya aur apne bhaiyyo ke haq mein jab ke wo safar mein ho ya jihaad mein ho, kaha ke agar ye hamaare paas hote to na marte, aur na maare jaate, us ki wajeh ye thi ke us qayaal ko Allah ta’ala un ki dili hasrath ka sabab bana de, Allah ta’ala jilaata hai aur maarta hai aur Allah tumhaare amaal ko dekh raha hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو! نہ ہوجاؤ ان لوگوں کی طرح جنھوں نے کفر اختیار کیا اور جو کہتے تھے اپنے بھائیوں کو جب وہ سفر کرتے کسی علاقہ میں یا ہوتے تھے جہاد کرنے والے کہ اگر وہ ہوتے ہمارے پاس تو نہ مرتے اور نہ مارے جاتے تاکہ بنائے اللہ تعالیٰ اس (خیال باطل) کو حسرت (کا باعث) ان کے دلوں میں اور (درحقیقت) اللہ ہی زندہ کرتا ہے اور مارتا ہے اور اللہ تعالیٰ جو کچھ تم کرتے ہو دیکھ رہا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

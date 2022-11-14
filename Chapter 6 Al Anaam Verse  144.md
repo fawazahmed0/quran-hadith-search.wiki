@@ -3176,6 +3176,12 @@ Aur isi tarah do ount ki qisam se hain aur do gai (cow) ki qisam se. Pucho, inke
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور پیدا کئے اونٹ میں سے دو اور گائے میں سے دو پوچھ تو دونوں نر حرام کئے ہیں یا دونوں مادہ یا وہ بچہ کہ اس پر مشتمل ہیں بچہ دان دونوں مادہ کے کیا تم حاضر تھے جس وقت تم کو اللہ نے یہ حکم دیا تھا پھر اس سے زیادہ ظالم کون جو بہتان باندھے اللہ پر جھوٹا تاکہ لوگوں کو گمراہ کرے بلاتحقیق بیشک اللہ ہدایت نہیں کرتا ظالم لوگوں کو [۱۹۷]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اس طرح دو قسمیں اونٹ سے اور دو قسمیں گائے سے۔ کہو اس (اللہ) نے دونوں قسموں کے نروں کو حرام کیا ہے یا دونوں قسم کی ماداؤں کو؟ یا جو دونوں ماداؤں کے پیٹ میں ہے؟ کیا تم اس وقت موجود تھے جب اللہ نے تمہیں اس بات کا حکم دیا تھا؟ تو اس شخص سے بڑھ کر کون ظالم ہوگا جو اللہ پر جھوٹا الزام لگائے تاکہ کسی علم کے بغیر لوگوں کو گمراہ کرے بے شک اللہ ظالم قوم کو ہدایت نہیں کرتا (اسے منزلِ مقصود تک نہیں پہنچاتا)۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur oont mein do qisam aur gaye mein do qisam aap kahiye kay kiya Allah Taalaa n
 aur oont mein do qism aur gaaye mein do qism, aap kahiye ke Allah ta’ala ne un duno naro ko haraam kiya hai ya duno maada ko? ya us ko jis ko duno maada pet mein liye hoye ho? kya tum haazir thein jis waqt Allah ta’ala ne tum ko us ka hukm diya? to us se zyaada kaun zaalim hoga jo Allah ta’ala par bila daleel jhoti tuhmath lagaaye ta ke logo ko gumraah kare, yaqinan Allah ta’ala zaalim logo ko raasta nahi dikh laata
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور اونٹ سے دو (نر و مادہ) اور گائے سے دو (نرو مادہ) آپ پوچھئے کیا دونوں نر حرام کیے ہیں یا دونوں مادہ یا جسے لیے ہوئے ہیں (اپنے اندر) دو ماداؤں کے رحم۔ کیا تم تھے موجود جب وصیت کی تمھیں اللہ نے اس بات کی تو اس شخص سے زیادہ ظالم کون ہے جو بہتان باندھے اللہ تعالیٰ پر جھوٹا تاکہ گمراہ کرے لوگوں کو اپنی جہالت سے بےشک اللہ تعالیٰ ہدایت نہیں دیتا اس قوم کو جو ظالم ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

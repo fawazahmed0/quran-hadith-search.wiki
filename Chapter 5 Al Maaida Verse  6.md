@@ -3176,6 +3176,12 @@ Aey logon jo iman laye ho, jab tum namaz ke liye utho to chahiye ke apne mooh au
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو [۳۴] جب تم اٹھو [۳۵] نماز کو تو دھو لو اپنے منہ اور ہاتھ کہنیوں تک اور مل لو اپنے سر کو [۳۶] اور پاؤں ٹخنوں تک [۳۷] اور اگر تم کو جنابت ہو تو خوب طرح پاک ہو [۳۸] اور اگر تم بیمار ہو یا سفر میں یا کوئی تم میں آیا ہے جائے ضرور سے یا پاس گئے ہو عورتوں کے پھر نہ پاؤ تم پانی تو قصد کرو مٹی پاک کا اور مل لو اپنے منہ اور ہاتھ اس سے [۳۹] اللہ نہیں چاہتا کہ تم پر تنگی کرے [۴۰] لیکن چاہتا ہے کہ تم کو پاک کرے [۴۱] اور پورا کرے اپنا احسان تم پر تاکہ تم احسان مانو [۴۲]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے ایمان والو! جب نماز کے لیے کھڑے ہونے لگو تو اپنے چہروں اور کہنیوں سمیت اپنے ہاتھوں کو دھوؤ۔ اور سروں کے بعض حصہ کا اور ٹخنوں تک پاؤں کا مسح کرو۔ اور اگر تم جنابت کی حالت میں ہو تو پھر غسل کرو اور اگر تم بیمار ہو یا سفر میں ہو یا تم میں سے کوئی بیت الخلاء سے آیا ہو۔ یا تم نے عورتوں سے مقاربت کی ہو۔ اور پھر تمہیں پانی نہ ملے تو پاک مٹی سے تیمم کر لو۔ یعنی اپنے چہروں اور ہاتھوں پر اس سے مسح کر لو (مَل لو) اللہ نہیں چاہتا کہ تم پر کوئی سختی کرے۔ وہ تو چاہتا ہے کہ تمہیں پاک صاف رکھے اور اپنی نعمت تم پر تمام کر دے تاکہ تم اس کا شکر ادا کرو۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aey eman walo! Jab tum namaz kay liye utho to apney mun ko aur apney haathon ko 
 ae iman walo! jab tum namaz ke liye uto tuh apne muh ko aur apne hatho ko kuhniyo sameth dhulo,apne saro ka masah karo,aur apne pao ko taqno sameth dhulo aur agar tum janabath ki halath mein ho tuh ghusol karlo,haan agar tum bimar ho ya safar ki halath mein ho ya tum mein se koi haajath zarori se farigh ho kar aya ho,ya tum aurto se mile ho aur tumhe pani na mile tuh tum pak mitthi se temum karlo,ose apne chehro aur hatho par mal lo,Allah tala tum par kisi qism ki tangi dalna nahi chahta, balke us ka irada tumhe paak karne ka aur tumhe apni bharpor nemath dene ka hai,ta ke tum shukar ada karte raho
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو! جب تم اٹھو نماز ادا کرنے کے لیے تو (پہلے) دھولو اپنے چہرے اور اپنے بازؤ کہنیوں تک اور مسح کرو اپنے سروں پر اور دھولو اپنے پاؤں ٹخنوں تک اور اگر ہو تم جنبی تو (سارا بدن ) پاک کرلو اور اگر ہو تم بیمار یا سفر پر یا آئے کوئی تم میں سے قضائے حاجت کے بعد یا صحبت کی ہو تم نے عورتوں سے پھر نہ پاؤ تم پانی تو تمیم کرو پاک مٹی سے یعنی مسح کرلو اپنے چہروں اور اپنے بازؤں پر اس سے نہیں چاہتا اللہ تعالیٰ کہ رکھے تم پر کچھ تنگی بلکہ وہ تو یہ چاہتا ہے کہ خوب پاک صاف کرے تمھیں اور پوری کردے اپنی نعمت تم پر تاکہ تم شکر ادا کرتے رہو ۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

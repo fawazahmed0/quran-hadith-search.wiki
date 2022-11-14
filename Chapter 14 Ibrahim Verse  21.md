@@ -3176,6 +3176,12 @@ Aur yeh log jab ikatthey Allah ke saamne be-naqab hongey to us waqt in mein se j
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+سامنے کھڑے ہوں گے اللہ کے سارے [۳۳] پھر کہیں گے کمزور بڑائی والوں کو ہم تو تمہارے تابع تھے سو کیا بچاؤ گے ہم کو اللہ کے کسی عذاب سے کچھ[۳۴] وہ کہیں گے اگر ہدایت (راہ پر لانا) کرتا ہم کو اللہ تو البتہ ہم تم کو ہدایت (راہ پر لاتے) کرتے اب برابر ہے ہمارےحق میں ہم بے قراری کریں یا صبر کریں ہم کو نہیں خلاصی [۳۵]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور (قیامت کے دن) وہ سب ایک ساتھ اللہ کی بارگاہ میں حاضر ہوں گے۔ تو جو کمزور (پیروکار) ہوں گے وہ ان سے کہیں گے جو بڑے (سردار) بنے ہوئے تھے کہ ہم تو (زندگی بھر) تمہارے پیروکار تھے تو تم آج ہمیں اللہ کے عذاب سے کچھ بچا سکتے ہو؟ وہ (بڑے) کہیں گے اگر اللہ ہمیں ہدایت دیتا تو ہم بھی تمہیں ہدایت دیتے اب ہمارے لئے برابر ہے جزع فزع کریں یا صبر کریں۔ آج ہمارے لئے چھٹکارا حاصل کرنے کی کوئی سبیل نہیں ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Sab kay sab Allah kay samney roo-baroo kharay hongay uss waqt kamzor log baraee 
 sab ke sab Allah ke saamne ru ba ru khade honge, us waqt kamzoor log badaai walo se kahenge ke hum to tumhaare taabedaar thein, to kya tum Allah ke azaabo mein se kuch azaab hum se door kar sakne wale ho? wo jawaab denge ke agar Allah hamein hidaayath deta to hum bhi zaroor tumhari rehnumaayi karte, ab to hum par be-qaraari karna aur sabr karna duno hee baraabar hai, hamare liye koi chutkara nahi
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور شیطان کہے گا جب (سب کی قسمت کا) فیصلہ ہوچکے گا کہ بیشک اللہ تعالیٰ نے جو وعدہ تم سے کیا تھا وہ وعدہ سچا تھا۔ اور میں نے بھی تم سے وعدہ کیا تھا پس میں نے تم سے کوئی وعدہ خلافی کی۔ اور نہیں تھا میرا تم پر کچھ زور مگر یہ کہ میں نے تم کو (کفر) کی دعوت دی اور تم نے (فوراً) قبول کرلی میری دعوت۔ سو تم مجھے ملامت نہ کرو بلکہ اپنے آپ کو ملامت کرو نہ میں آج تمھاری فریاد رسی کرسکتا ہوں اور نہ تم میری فریاد رسی کرسکتے ہو میں انکار کرتا ہوں اس امر سے کہ تم نے مجھے شریک بنایا اس سے پہلے بیشک ظالموں کے لیے دردناک عذاب ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

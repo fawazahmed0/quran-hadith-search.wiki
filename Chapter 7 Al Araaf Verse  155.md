@@ -3176,6 +3176,12 @@ Aur usne apni qaum ke satter (seventy) aadmiyon ko muntakhab kiya taa-ke woh (us
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور چن لئے موسٰی نے اپنی قوم میں سے ستر مرد ہمارے وعدہ کے وقت پر لانے کو پھر جب ان کو زلزلہ نے پکڑا تو بولا اے رب میرے اگر تو چاہتا تو پہلے ہی ہلاک کر دیتا انکو اور مجھ کو کیا ہم کو ہلاک کرتا ہے اس کام پر جو کیا ہماری قوم کے احمقوں نے یہ سب تیری آزمائش ہے بچلا دے اس میں جسکو تو چاہے اور سیدھا رکھے جس کو چاہے تو ہی ہے ہمارا تھامنے والا سو بخش دے ہم کو اور رحمت کر ہم پر اور تو سب سے بہتر بخشنے والا ہے [۱۸۸]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ہمارے مقرر کردہ وقت پر حاضر ہونے کے لیے موسیٰ نے اپنی قوم کے ستر آدمیوں کو منتخب کیا پھر جب ایک سخت زلزلہ نے انہیں آپکڑا (اور وہ ہلاک ہوگئے) تو موسیٰ نے کہا اے میرے پروردگار اگر تو چاہتا تو ان سب کو پہلے ہی ہلاک کر دیتا اور مجھے بھی۔ کیا تو ایسی بات کی وجہ سے جو ہمارے چند احمقوں نے کی ہے ہم سب کو ہلاک کرتا ہے؟ یہ نہیں ہے مگر تیری طرف سے ایک آزمائش! اس کی وجہ سے تو جسے چاہتا ہے (توفیق سلب کرکے) گمراہی میں چھوڑ دیتا ہے اور جسے چاہتا ہے ہدایت کرتا ہے تو ہی ہمارا ولی و سرپرست ہے۔ ہمیں بخش دے اور ہم پر رحم فرما اور تو بہترین مغفرت کرنے والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur musa (alh-e-salam) ney sattar aadmi apni qom mein say humaray waqt-e-moyyen 
 aur Mosa(alaihissalaam) ne sattar aadmi apni khaum mein se hamaare waqte mu-ayyan ke liye muntaqab kiye, so jab un ko zalzale ne aa pakda to Mosa(alaihissalaam) arz karne lage ke aye mere parvardigaar agar tujh ko ye manzoor hota to us se qabl hee un ko aur mujh ko halaak kar deta, kya to hum mein se chandh be-waqufo ki harkath par sab ko halaak kar dega? ye waqea mahez teri taraf se ek imtehaan hai, aise imtehanaath se jis ko to chaahe gumraahi mein daal de aur jis ko chaahe hidaayath par qaayem rakhe, tu hee tuh hamaara kaar-saaz hai, pas hum par maghfirath aur rehmath farma aur tu sab maafi dene waalo se zyaada accha hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور چن لیے موسیٰ نے اپنی قوم سے ستر آدمی ہمارے وعدہ ملاقات کے لیے b پھر جب پکڑ لیا انھیں زلزلہ (کے جھٹکوں) نے تو موسیٰ نے کہا اے میرے رب! اگر تو چاہتا تو ہلاک کردیتا انھیں اس سے پہلے اور مجھے بھی۔ کیا تو ہلاک کرتا ہے ہمیں بوجہ اس (غلطی) کے جو کی (چند) احمقوں نے ہم سے نہیں ہے یہ مگر تیری آزمائش تو گمراہ کرتا ہے اس سے جس کو چاہتا ہے اور ہدایت دیتا ہے جسے چاہتا ہے تو ہی ہمارا کار فرما ہے بخش دے ہم کو اور رحم فرما ہم پر اور تو سب سے بہتر بخشنے والا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

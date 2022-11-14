@@ -3176,6 +3176,12 @@ Hajj ke mahine sabko maloom hain , jo shaks in muqakkar mahino mein hajj ki niya
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+حج کے چند مہینے ہیں معلوم [۳۱۲] پھر جس نے لازم کر لیا ان میں حج تو بے حجاب ہونا جائز نہیں عورت سے اور نہ گناہ کرنا اور نہ جھگڑا کرنا حج کے زمانہ میں اور جو کچھ تم کرتے ہو نیکی اللہ اس کو جانتا ہے [۲۱۳] اور زاد راہ لے لیا کرو کہ بیشک بہتر فائدہ زاد راہ کا بچنا ہے سوال سے اور مجھ سے ڈرتے رہو اے عقلمندو [۳۱۴]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 حج کے چند خاص جانے پہچانے مقررہ مہینے ہیں۔ تو جو شخص ان (مہینوں) میں (اپنے اوپر) حج کی پابندی احرام باندھ کر فرض کر لے تو پھر حج کے دوران نہ (بیوی سے) مباشرت کرے۔ نہ (خدا کی) نافرمانی کرے اور نہ (کسی سے) لڑائی جھگڑا کرے اور تم جو کچھ نیکی کا کام کروگے تو خدا اسے جانتا ہے اور (آخرت کے سفر کے لئے) زادِ راہ مہیا کرو (اور سمجھ لو) کہ بہترین زادِ راہ تقویٰ (پرہیزگاری) ہے۔ اور اے عقل مندو! مجھ سے (میری نافرمانی سے) ڈرو۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Hajj kay maheenay muqarrar hain iss liye jo shaks inn mein hajj lazim ker ley wo
 haj ke mahine muqarrar hai, is liye jo shaqs in mein haj laazim karle, wo apni biwi se mel milap karne, gunah karne aur ladaayi jhagde karne se bachta rahe, tum jo neki karoge us se Allah ta’ala ba qabar hai, aur apne saath safar qarch le liya karo, sub se behtar tosha Allah ta’ala ka darr hai, aur aye aqal-mando mujh se darte raha karo
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+حج کے چند مہینے ہیں جو معلوم ہیں پس جو نیت کرلے ان میں حج کی تو اسے جائز نہیں بےحیائی کی بات اور نہ نافرمانی اور نہ جھگڑا ۔ حج کے دنوں میں اور جو تم نیک کام کرو اللہ تعالیٰ اسے جانتا ہے، اور سفر کا توشہ تیار کرو اور سب سے بہت توشہ تو پرہیزگاری ہے اور ڈرتے رہو مجھ سے اے عقلمندو ! ۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

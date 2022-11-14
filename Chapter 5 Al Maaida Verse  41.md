@@ -3176,6 +3176,12 @@ Aey paigambar! Tumhare liye baais-e-ranjh (grieve) na hon woh log jo kufr ki raa
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے رسول غم نہ کر ان کو جو دوڑ کر گرتے ہیں کفر میں[۱۳۰] وہ لوگ جو کہتے ہیں ہم مسلمان ہیں اپنے منہ سے اور ان کے دل مسلمان نہیں اور وہ جو یہودی ہیں [۱۳۱] جاسوسی کرتے ہیں جھوٹ بولنے کے لئے وہ جاسوس ہیں دوسری جماعت کے جو تجھ تک نہیں آئے [۱۳۲] بدل ڈالتے ہیں بات کو اس کا ٹھکانہ چھوڑ کر [۱۳۳] کہتے ہیں اگر تم کو یہ حکم ملے تو قبول کر لینا اور یہ حکم نہ ملے تو بچتے رہنا [۱۳۴] اور جس اللہ نے گمراہ کرنا چاہا سو تو اس کے لئے کچھ نہیں کر سکتا اللہ کے ہاں [۱۳۵] یہ وہی لوگ ہیں جن کو اللہ نےنہ چاہا کہ دل پاک کرےان کے [۱۳۶] ان کو دنیا میں ذلت ہے اور ان کو آخرت میں بڑا عذاب ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے رسول! وہ لوگ آپ کو غمگین نہ کریں جو کفر کی طرف تیزگامی سے بڑھ رہے ہوں۔ خواہ یہ ان لوگوں میں سے ہوں جو منہ سے تو کہتے ہیں کہ ہم ایمان لائے، مگر ان کے دل ایمان نہیں لائے اور یا ان میں سے ہوں جو یہودی ہیں جھوٹ کے بڑے سننے والے ہیں اور سن گن لیتے ہیں دوسرے لوگوں کے لئے جو آپ کے پاس نہیں آئے۔ وہ (کتاب خدا کے) کلمات کو ان کے صحیح موقعوں سے ہٹا دیتے ہیں اور (تحریف کرنے کے بعد) کہتے ہیں کہ اگر تمہیں یہ حکم دیا جائے تو قبول کرو۔ اور اگر یہ نہ دیا جائے تو پرہیز کرو۔ اور اللہ جسے عذاب کرنا چاہے، تو آپ اس کے لئے کچھ نہیں کر سکتے۔ اللہ کے ہاں یہ وہ ہیں کہ اللہ نے (زبردستی) ان کے دلوں کو پاک کرنے کا ارادہ ہی نہیں کیا۔ ان کے لئے دنیا میں رسوائی ہے اور آخرت میں بہت بڑا عذاب ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aey rasool! Aap inn logon kay peechay na kurhiye jo kufur mein sabqat ker rahey 
 ae rasol! aap un logo ke piche na khadiye, jo kufr mein sabqath kar rahe hai,qaah wo un (munafiqo) mein se ho, jo zabani tuh iman ka dawa karte hai lekin haqiqatan un ke dil ba-imaan nahi, aur yahodiyo mein se kuch log aise hai jo ghalath batein sunne ke aadi hai aur un logo ke jasoos hai jo ab tak aap ke pas nahi aae,wo kalmath ke asli mauqe ko chod kar unhe muta-ghayyar6 kar diya karte hai,kehte hai ke agar tum yahi hukm diye jao tuh qubol kar lena aur agar ye hukm na diye jao tuh alag thalag rehna, aur jis ka qaraab karna Allah ko manzor ho tuh aap us ke liye khudaayi hidaayath mein se kisi chiz ke muqtar nahi,Allah tala ka irada un ke dilo ko pak karne ka nahi,un ke liye dunya mein bhi badi zillath aur roswai hai aur aqirath mein bhi un ke liye badi saqth saza hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے رسُول ! نہ غمگین کریں آپ کو وہ جو تیز رفتار ہیں کفر میں ان لوگوں سے جنھوں نے کہا ہم ایمان لائے (صرف ) اپنے منہ سے حالانکہ نہیں ایمان لائے تھے ان کے دل اور ان لوگوں سے جو یہودی ہیں جاسوسی کرنے والے ہیں جھوٹ بولنے کے لیے وہ جاسوس ہیں دوسری قوم کے جو نہیں آئی آپ کے پاس دل دیتے ہیں اللہ کی باتوں کو اس کے صحیح موقعوں سے کہتے ہیں اگر تمھیں دیا جائے یہ حکم تو مان لو اسے اور اگر نہ دیا جائے تمھیں یہ حکم تو بچو اور جس کو ارادہ فرمالے اللہ تعالیٰ فتنہ میں ڈالنے کا تو نہیں طاقت رکھتا تو اس کے لیے اللہ سے کسی چیز کی یہ وہی لوگ ہیں کہ نہیں اراد فرمایا اللہ تعالیٰ نے کہ پاک کرے ان کے دلوں کو ان کے لیے دنیا میں ذلت ہے اور ان کے لیے آخرت میں بڑا عذاب ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

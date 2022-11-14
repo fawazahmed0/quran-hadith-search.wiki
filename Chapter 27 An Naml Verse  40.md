@@ -3176,6 +3176,12 @@ Jis shaks ke paas kitaab ka ilam tha woh bola “main aapki palakh jhapakne se p
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+بولا وہ شخص جس کے پاس تھا ایک علم کتاب کا میں لائے دیتا ہوں تیرے پاس اسکو پہلے اس سے کہ پھر آئے تیری طرف تیری آنکھ [۴۷] پھر جب دیکھا اسکو دھرا ہوا اپنے پاس کہا یہ میرے رب کا فضل ہے [۴۸] میرے جانچنے کو کہ میں شکر کرتا ہوں یا ناشکری [۴۹] اور جو کوئی شکر کرے سو شکر کرے اپنے واسطے اور جو کوئی ناشکری کرے سو میرا رب بے پروا ہے کرم والا [۵۰]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اس شخص نے کہا جس کے پاس کتاب کا کچھ علم تھا میں اسے آپ کے پاس لے آؤں گا اس سے پہلے کہ آپ کی آنکھ جھپکے پھر جب سلیمان نے اسے اپنے پاس رکھا ہوا دیکھا تو کہا کہ یہ میرے پروردگار کا فضل و کرم ہے تاکہ وہ مجھے آزمائے کہ میں اس کا شکر ادا کرتا ہوں یا ناشکری کرتا ہوں اور جو کوئی شکر کرتا ہے تو وہ اپنے فائدہ کیلئے شکر کرتا ہے اور جو ناشکری کرتا ہے تو وہ (اپنا نقصان کرتا ہے) میرا پروردگار بے نیاز اور کریم ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Jiss kay pass kitab ka ilm tha woh bol utha kay aap palak jhapkayen uss say bhi 
 jis ke paas kitaab ka ilm tha wo bol utha ke aap palak jhapkaaye, us se bhi pehle main ose aap ke paas pahoncha sakta hoon, jab aap se ose apne paas maujoodh paya to farmaane lage ke yahi mere rab ka fazl hai, ta ke wo mujhe azmaaye ke main shukr guzaari karta hoon ya na shukri, shukr guzaar apne hee na’fe ke liye shukr guzaari karta hai aur jo na shukri kare to wo mera parvardigaar (be parvaah aur buzrug) ghani aur kareem hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور بےشک میں اس کو اٹھا لانے کی طاقت بھی رکھتا ہوں (اور) امین بھی ہوں ۔ عرض کی اس نے جس کے پاس کتاب کا علم تھا (اجازت ہو تو) میں لے آتا ہوں اسے آپ کے پاس اس سے پہلے کہ آپکی آنکھ جھپکے پھر جب آپ نے دیکھا کہ وہ رکھا ہوا ہے آپ کے نزدیک تو وہ فرمانے لگے یہ میرے رب کا فضل (وکرم) ہے تاکہ وہ آزمائے مجھے کہ آیا میں شکر کرتا ہوں یا نا شکری۔ اور جس نے شکر کیا تو وہ شکر کرتا ہے اپنے بھلے کے لیے اور جو ناشکری کرتا ہے (وہ اپنا نقصان کرتا ہے) بلاشبہ میرا رب غنی بھی ہے (اور ) کریم بھی
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

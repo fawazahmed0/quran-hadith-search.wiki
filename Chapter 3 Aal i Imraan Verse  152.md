@@ -3176,6 +3176,12 @@ Allah ne (taeed o nusrat ka) jo wada tumse kiya tha woh to usne poora kardiya, i
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور اللہ تو سچا کر چکا تم سے اپنا وعدہ جب تم قتل کرنے لگے انکو اسکے حکم سے [۲۲۲] یہاں تک کہ جب تم نے نامردی کی اور کام میں جھگڑا ڈالا اور نافرمانی کی [۲۲۳] بعد اس کے کہ تم کو دکھا چکا تمہاری خوشی کی چیز کوئی تم میں سے چاہتا تھا دنیا اور کوئی تم میں چاہتا تھا آخرت [۲۲۴] پھر تم کو الٹ دیا ان پر سے تاکہ تم کو آزماوے [۲۲۵] اور وہ تو تم کو معاف کر چکا [۲۲۶] اور اللہ کا فضل ہے ایمان والوں پر [۲۲۷]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 خدا نے (جنگ احد میں) اپنا وعدہ (نصرت) اس وقت سچا کر دکھایا جب تم اس کے حکم سے ان (کافروں) کا قلع قمع کر رہے تھے یہاں تک کہ جب تم نے کمزوری دکھائی تو تم نے حکم عدولی کی۔ (یہ اس لئے کہ) تم میں کچھ دنیا کے طلب گار تھے اور کچھ آخرت کے طلبگار تھے پھر اس نے تمہیں ان کے مقابلے میں پسپا کر دیا تاکہ تمہارے ایمان و اخلاص کی آزمائش کرے۔ اور (پھر بھی) تمہیں معاف کر دیا۔ اور اللہ اہل ایمان پر بڑا فضل کرنے والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Allah Taalaa ney tum say apna wada sacha ker dikhaya jabkay tum uss kay hukum sa
 Allah ta’ala ne tum se apna waada saccha kar dikhaaya, jab ke tum us ke hukm se unhe kaat rahe thein yahaa tak ke jab tum ne pasth-himmati eqtiyaar ki aur kaam mein jhagadne lage aur nafarmaani ki, us ke baadh ke us ne tumhaari chaahath ki cheez tumhe dikhaadi, tum mein se baaz dunya chaahte thein aur baaz ka iraada aaqirath ka tha, to phir us ne tumhe un se pher diya, ta ke tum ko azmaaye aur yaqinan us ne tumhaari laghzish29 se darguzar farma liya aur imaan waalo par Allah ta’ala bade fazl waala hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور بےشک سچ کر دیکھایا اللہ نے تم سے اپنا وعدہ جب کہ تم قتل کررہے تھے کافروں کو اس کے حکم سے یہاں تک کہ جب تم بزدل ہوگئے اور جھگڑنے لگے (رسول (صلی اللہ علیہ وسلم) کے) حکم کے بارے میں اور نافرمانی کی تم نے اس کے بعد کہ اللہ نے دیکھا دیا تھا تمھیں جو تم پسند کرتے تھے بعض تم سے طلبگار ہیں دنیا کے اور بعض تم میں سے طلبگار ہیں آخرت کے پھر پیچھے ہٹا دیا تمھیں ان کے تعاقب سے تاکہ آزمائے تمھیں اور بےشک اس نے معاف فرمادیا تم کو اور اللہ تعالیٰ بہت فضل و کرم فرمانے والا ہے مومنوں پر۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

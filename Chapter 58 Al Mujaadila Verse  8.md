@@ -3176,6 +3176,12 @@ Kya tumne dekha nahin un logon ko jinhein sargoshiyan karne se mana kardiya gaya
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+تو نے نہ دیکھا اُن لوگوں کو جنکو منع ہوئی کانا پھوسی پھر بھی وہی کرتے ہیں جو منع ہو چکا ہے اور کان میں باتیں کرتے ہیں گناہ کی اور زیادتی کی اور رسول کی نافرمانی کی [۱۵] اور جب آئیں تیرے پاس تجھ کو وہ دعا دیں جو دعا نہیں دی تجھ کو اللہ نے اور کہتے ہیں اپنے دل میں کیوں نہیں عذاب کرتا ہم کو اللہ اُس پر جو ہم کہتے ہیں کافی ہے اُنکو دوزخ داخل ہوں گے اس میں سو بری جگہ پہنچے [۱۶]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 کیا تم نے ان لوگوں کی طرف نہیں دیکھاجنہیں (اسلام کے خلاف) سرگوشیاں کرنے سے منع کیا گیا تھا وہ پھر وہی کام کرتے ہیں جس سے ان کو منع کیا گیا تھا اور وہ گناہ، ظلم و زیادتی اور رسول(ص) کی نافرمانی کی سرگوشیاں (خفیہ میٹنگیں) کرتے ہیں اور جب آپ(ص) کے پاس آتے ہیں تو آپ(ص) کو کس طرح سلام کرتے ہیں جس طرح اللہ نے آپ(ص) کو سلام نہیں کیا اور اپنے دلوں میں کہتے ہیں کہ (اگر یہ برحق نبی(ص) ہیں تو) اللہ ہماری ان باتوں پر ہم پر عذاب کیوں نازل نہیں کرتا؟ ان کے لئے جہنم کافی ہے جس میں وہ پڑیں گے (اور اس کی تپش اٹھائیں گے) سو وہ کیا برا ٹھکانہ ہے؟
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Kiya tu ney unn logon ko nahi dekha? Jinhen kaana phoosi say rok diya gaya tha w
 kya tu ne un logo ko nahi dekha, jinhe kaana phosi se rok diya gaya tha, wo phir bhi us roke hoye kaam ko dobara karte hai aur aapas mein gunaah ki aur zulm wa zyaadati ki aur na farmaaniye paighambar ki sargoshiyaa karte hai aur jab tere paas aate hai to, tujhe un lafzo mein salaam karte hai, jin lafzo mein Allah ta’ala ne nahi kaha, aur apne dil mein kehte hai ke Allah ta’ala hamein us par jo hum kehte hai saza kyo nahi deta, un ke liye jahannam kaafi (saza) hai jis mein ye jayenge, so wo bura thikaana hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+کیا تم نے نہیں دیکھا ان لوگوں کی طرف جنہیں (اسلام کے خلاف) سرگوشیوں سے روکا گیا پھر دوبارہ وہی کرتے ہیں جس سے انہیں روکا گیا اور سرگوشیاں کرتے ہیں گناہ، ظلم اور رسول کی نافرمانی کے بارے میں اور جب آپ کی خدمت میں آتے ہیں تو آپ کو اس طرح سلام دیتے ہیں جیسے اللہ نے آپ کو سلام نہیں دیا اور وہ کہا کرتے ہیں آپس میں کہ ( اگر یہ سچے رسول ہیں) تو اللہ تعالیٰ ہماری ان باتوں پر ہمیں عذاب کیوں نہیں دیتا۔ کافی ہے انہیں جہنم اس میں داخل ہوں گے اور وہ بہت برا ٹھکانا ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

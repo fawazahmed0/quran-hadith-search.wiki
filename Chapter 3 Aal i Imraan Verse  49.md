@@ -3176,6 +3176,12 @@ Aur bani Israel ki taraf apna Rasool muqarrar karega” (aur jab woh bahaisiyat 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور کرے گا اس کو پیغمبر بنی اسرائیل کی طرف بیشک میں آیا ہوں تمہارےپاس نشانیاں لے کر تمہارے رب کی طرف سے [۷۹] کہ میں بنا دیتا ہوں تم کو گارے سے پرندہ کی شکل پھر اس میں پھونک مارتا ہوں تو ہو جاتا ہے وہ اڑتا جانور اللہ کے حکم سے [۸۰] اور اچھا کرتا ہوں مادر زاد اندھے کو اور کوڑھی کو اور جلاتا ہوں مردے اللہ کے حکم سے [۸۱] اور بتا دیتا ہوں تم کو جو کھا کر آؤ اور جو رکھ آؤ اپنے گھر میں [۸۲] اس میں نشانی پوری ہے تم کو اگر تم یقین رکھتے ہو
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اسے بنی اسرائیل کی طرف اپنا رسول بنائے گا۔ (اور جب وہ مبعوث ہوگا تو کہے گا کہ) میں تمہارے پاس تمہارے پروردگار کی طرف سے معجزہ لے کر آیا ہوں کہ میں تمہارے لئے مٹی سے پرندہ کی صورت بناتا ہوں اور اس میں پھونک مارتا ہوں تو وہ خدا کے حکم سے پرندہ بن جاتا ہے۔ اور میں خدا کے حکم سے مادر زاد اندھے اور کوڑھی کو شفا دیتا ہوں اور مردوں کو زندہ کرتا ہوں۔ اور جو کچھ تم کھاتے ہو۔ اور اپنے گھروں میں جمع کرتے ہو وہ تمہیں بتاتا ہوں بے شک اس میں تمہارے لئے (خدا کی قدرت اور میری نبوت کی) بڑی نشانی ہے اگر تم ایمان لانے والے ہو۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur woh bani isareel ki taraf rasool hoga kay mein tumharay pass tumharay rab ki
 aur wo bani israel ki taraf rasool hoga, ke main tumhaare paas tumhaare rab ki nishaani laaya hoon, main tumhaare liye parinde ki shakal ki tarah mitthi ka parinda banaata hoon, phir us mein phuk maarta hoon, to wo Allah ta’ala ke hukm se parinda ban jaata hai aur Allah ta’ala ke hukm se main maadar zaath andhe ko aur kodih ko accha kar deta hoon aur murdo ko zinda karta hoon, aur jo kuch tum khaao aur jo apne gharo mein zaqira karo, main tumhe bata deta hoon, us mein tumhaare liye badi nishaani hai agar tum imaan laane waale ho
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور (بھیجے گا اسے) رسول بنا کر بنی اسرائیل کی طرف (وہ انھیں آکر کہے گا ) کہ میں آگیا ہوں تمہارے پاس ایک معجزہ لے کر تمہارے رب کی طرف سے (وہ معجزہ یہ ہے کہ) میں بنا دیتا ہوں تمہارے لیے کیچڑ سے پرندے کی سی صورت پھر پھونکتا ہوں اس (بے جان صورت) میں تو وہ فورا! ہوجاتی ہے پرندہ اللہ کے حکم سے اور میں تندرست کردیتا ہوں مادر زاد اندھے کو اور (لاعلاج) کوڑھی کو اور میں زندہ کرتا ہوں مردے کو اللہ کے حکم سے اور بتلاتا ہوں تمھیں جو کچھ تم کھاتے ہو اور جو کچھ تم جمع کر رکھتے ہو اپنے گھروں میں بےشک ان معجزوں میں (میری صداقت کی ) بڑی نشانی ہے تمہارے لیے اگر تم ایمان دار ہو۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

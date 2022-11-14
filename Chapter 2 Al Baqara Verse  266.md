@@ -3176,6 +3176,12 @@ Kya tum mein se koi yeh pasand karta hai ke uske paas ek hara bhara baagh ho, ne
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+کیا پسند آتا ہے تم میں سے کسی کو یہ کہ ہووے اس کا ایک باغ کھجور اور انگور کا بہتی ہوں نیچے اس کے نہریں اس کو اس باغ میں اور بھی سب طرح کا میوہ حاصل ہو اور آ گیا اس پر بڑھاپا اور اس کی اولاد ہیں ضعیف تب آ پڑا اس باغ پر ایک بگولا جس میں آگ تھی جس سے وہ باغ جل گیا یوں سمجھاتا ہے تم کو اللہ آیتیں تاکہ تم غور کرو [۴۳۴]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 تم میں سے کوئی بھی یہ بات پسند کرے گا کہ اس کے پاس کھجوروں، انگوروں کا ہرا بھرا گھنا باغ ہو جس کے نیچے نہریں جاری ہوں اور اس کے لئے اس میں ہر قسم کے پھل اور میوے موجود ہوں اور اسے بڑھاپا گھیر لے۔ جبکہ اس کی (چھوٹی چھوٹی) کمزور و ناتواں اولاد ہو اور اچانک اس (باغ) کو ایک ایسا بگولہ اپنی لپیٹ میں لے لے جس میں آگ ہو جس سے وہ باغ جل کر رہ جائے۔ اس طرح خدا تمہارے لئے اپنے احکام کھول کر بیان کرتا ہے تاکہ تم غور و فکر کرو۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Kiya tum mein say koi yeh bhi chahata hai kay uss ka khujooron aur angooron ka b
 kya tum mein se koyi bhi ye chaahta hai ke us ka khajuro aur anguro ka baagh ho jis mein nehre beh rahi ho aur har qism ke phal maujood ho, us shaqs ka bhudaapa aa gaya ho, us ke nanhe nanhe se bacche bhi ho, aur achaanak baagh ko bagola lag jaaye jis mein aag bhi ho, pas wo baagh jal jaaye, isi tarah Allah ta’ala tumhaare liye aayate bayaan karta hai ta ke tum ghaur wa fikr karo
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+کیا پسند کرتا ہے کوئی تم میں سے کہ ہو اس کا ایک باغ کھجوروں اور انگوروں کا بہتی ہو اس کے نیچے ندیاں ( کھجور و انگورکے علاوہ) اس کے لیے اس میں ہر قسم کے اور پھل بھی ہوں اور آلیا ہو اسے بڑھاپے نے اور اس کی اولاد بھی کمزور ہو (تو کیا وہ پسند کرتا ہے ) کہ پہنچے اس کے باغ کو بگولہ جس میں آگ ہو پھر وہ باغ جل بھن جائے ایسے ہی کھول کر بیان کرتا ہے اللہ تعالیٰ تمہارے لیے (اپنی ) آیتیں تاکہ تم غور و فکر کرو۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

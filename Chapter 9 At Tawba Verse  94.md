@@ -3176,6 +3176,12 @@ Tum jab palat kar inke paas pahunchoge to yeh tarah tarah ke uzraat (excuses) pe
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+بہانے لائیں گے تمہارے پاس جب تم پھر کر جاؤ گے ان کی طرف تو کہہ بہانے مت بناؤ ہم ہر گز نہ مانیں گے تمہاری بات ہم کو بتا چکا ہے اللہ تمہارے احوال اور ابھی دیکھے گا اللہ تمہارےکام اور اس کا رسول پھر تم لوٹائے جاؤ گے طرف اس جاننے والے چھپے اور کھلے کی سو وہ بتائے گا تم کو جو تم کر رہے تھے [۱۰۵]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 جب تم لوگ (جہاد سے) لوٹ کر ان کے پاس جاؤگے۔ تو وہ (منافقین) طرح طرح کے عذر پیش کریں گے۔ (اے رسول(ص)) تم کہہ دو بہانے نہ بناؤ۔ ہم ہرگز تمہاری کسی بات پر اعتبار نہیں کریں گے۔ (کیونکہ) اللہ تعالیٰ نے ہمیں تمہارے حالات بتا دیئے ہیں۔ اب آئندہ اللہ تمہارا طرزِ عمل دیکھے گا اور اس کا رسول بھی پھر تم غائب اور حاضر کے جاننے والے (خدا) کی طرف لوٹائے جاؤگے وہ تمہیں بتلائے گا جو کچھ تم (دنیا میں) کرتے رہے ہو۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Yeh log tumharay samney uzur paish keren gay jab tum inn kay pass wapis jaogay. 
 ye log tumhare samne uzr pesh karenge jab tum un ke paas wapas jaoge,aap keh dijiye ke ye uzr pesh mat karo,hum kabhi tum ko saccha na samjhenge,Allah tala hum ko tumhari qabar de chuka hai aur aindah bhi Allah aur us ka rasol tumhari karguzari dekh lenge phir aise ke paas lautae jaoge jo poshida aur zaaher sub ka janne wala hai,phir wo tum ko bata dega jo kuch tum karte thein
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+قسمیں کھائیں گے اللہ کی تمھارے سامنے جب تم لوٹو گے ان کی طرف تاکہ تم معاف کردو انھیں سو منہ پھیر لو ان سے یقیناً وہ ناپاک ہیں اور ان کا ٹھکانا دوزخ ہے ، بدلہ اس کا جو وہ کمایا کرتے تھے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

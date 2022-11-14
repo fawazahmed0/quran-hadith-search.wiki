@@ -3176,6 +3176,12 @@ Aur (aey Nabi)! Jab tum musalmaano ke darmiyan ho aur (halat e jung mein) unhein
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور جب تو ان میں موجود ہو پھر نماز میں کھڑا کرے تو چاہئے ایک جماعت ان کی کھڑی ہو تیرے ساتھ اور ساتھ لے لیویں اپنے ہتھیار پھر جب یہ سجدہ کریں تو ہٹ جاویں تیرے پاس سے اور آوے دوسری جماعت جس نے نماز نہیں پڑھی وہ نماز پڑھیں تیرے ساتھ اور ساتھ لیویں اپنا بچاؤ اور ہتھیار کافر چاہتے ہیں کسی طرح تم بے خبر ہو اپنے ہتھیاروں سے اور اسباب سے تاکہ تم پر حملہ کریں یکبارگی [۱۵۷] اور تم پر کچھ گناہ نہیں اگر تم کو تکلیف ہو مینہ سے یا تم بیمار ہو کہ اتار رکھو اپنے ہتھیار اور ساتھ لے لو اپنا بچاؤ [۱۵۸] بیشک اللہ نے تیار کر رکھا ہے کافروں کے واسطے عذاب ذلت کا [۱۵۹]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے رسول(ص) جب آپ(ص) ان (مسلمانوں) میں ہوں اور انہیں نماز (باجماعت) پڑھانے لگیں تو چاہیے کہ ان کا ایک گروہ آپ کے ساتھ کھڑا ہو۔ اور وہ لوگ اپنے ہتھیار لئے رہیں۔ اور جب یہ سجدہ کر چکیں (نماز پڑھ چکیں) تو یہ (پشت پناہی کے لیے) تمہارے پیچھے چلے جائیں اور پھر وہ دوسرا گروہ جس نے ہنوز نماز نہیں پڑھی ہے۔ آجائے اور آپ کے ساتھ نماز پڑھے۔ اور چوکنا رہے اور اپنا اسلحہ لئے رہے، کفار کی تو یہ خواہش ہے کہ تم اپنے ہتھیاروں اور اپنے سازوسامان سے (ذرا) غافل ہو جاؤ اور وہ تم پر یکبارگی ٹوٹ پڑیں۔ اور اگر تمہیں بارش سے تکلیف ہو یا تم بیمار ہو تو کوئی مضائقہ نہیں ہے کہ تم اپنے ہتھیاروں کو رکھ دو۔ ہاں اپنی حفاظت کا خیال رکھو (چوکنا رہو) بے شک اللہ نے کافروں کے لئے رسوا کن عذاب مہیا کر رکھا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Jab tum inn mein ho aur inn kay liye namaz khari kero to chahaiye kay inn ki aik
 jab tum un mein ho aur un ke liye namaaz khadi karo to chaahiye ke un ki ek jamaath tumhaare saath apne hatyaar liye khadi ho,phir jab ye sajda kar chuke to ye hat kar tumhaare piche aa jaaye aur wo dosri jamaath jis ne namaaz nahi padi, wo aa jaaye aur tere saath namaaz ada kare aur apna bachaao aur apne hatyaar liye rahe,kaafir chaahte hai ke kisi tarah tum apne hatyaaro aur apne samaan se be-qabar ho jaao to wo tum par achaanak dhaaba bol de, haan apne hatyaar utaar rakhne mein us waqth tum par koyi gunaah nahi ke tumhe takleef ho ya ba-wajeh baarish ke, ya ba-sabab bimaar ho jaane ke aur apne bachaao ki chize saath liye raho,yaqinan Allah ta’ala ne munkiro ke liye zillath ki maar tayyaar kar rakhi hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور (اے حبیب (صلی اللہ علیہ وسلم) !) جب آپ ان میں موجود ہوں اور قائم کریں آپ ان کے لیے نماز تو چاہیے کہ کھڑا ہوا یک گروہ ان سے آپ کے ساتھ اور وہ پکڑ رکھیں اپنے ہتھیار پس جب سجدہ کرچکیں توہ وہ ہوجائیں تمہارے پیچھے اور آجائے دوسرا گورہ جن نے (ابھی) نماز نہیں پڑھی پس (اب) وہ نماز پڑھیں آپ کے ساتھ اور لیے رہیں اپنے بچاؤ کا سامان اور اپنے ہتھیار تمنا کرتے ہیں کافر اگر تم غافل ہو جاؤ اپنے اسلحہ سے اور اپنے سازوسامان سے تو وہ ٹوٹ پڑیں تم پر ایک بارگی اور نہیں کوئی حرج تم پر اگر ہو تنھیں تکلیف بارش کی وجہ سے یا ہو تم بیمار تو اتار دو اپنے ہتھیار مگر (دُشمن کی نقل و حرکت سے) ہوشیار رہو بےشک اللہ تعالیٰ نے تیار کر رکھا ہے کافروں کے لیے عذاب رسوا کرنے والا۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

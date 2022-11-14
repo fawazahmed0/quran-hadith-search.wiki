@@ -3176,6 +3176,12 @@ Aey Nabi, humne tumhare liye halal kardi tumhari woh biwiyan jinke mehar tumne a
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے نبی ہم نے حلال رکھیں تجھ کو تیری عورتیں جن کے مہر تو دے چکا ہے اور جو مال ہو تیرے ہاتھ کا جو ہاتھ لگا دے تیرے اللہ [۷۱] اور تیرے چچا کی بیٹیاں اور پھوپھیوں کی بیٹیاں اور تیرے ماموں کی بیٹیاں اور تیری خالاؤں کی بیٹیاں جنہوں نے وطن چھوڑا تیرے ساتھ اور جو عورت ہو مسلمان اگر بخشدے اپنی جان نبی کو اگر نبی چاہے کہ اس کو نکاح میں لائے یہ خاص ہے تیرے لیے سوائے سب مسلمانوں کے ہم کو معلوم ہے جو مقرر کر دیا ہے ہم نے ان پر انکی عوتوں کے حق میں اور انکے ہاتھ کے مال میں تا نہ رہے تجھ پر تنگی اور ہے اللہ بخشنے والا مہربان [۷۲]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے نبی(ص)! ہم نے آپ کیلئے آپ کی وہ بیویاں حلال کر دی ہیں جن کے مہر آپ نے ادا کر دیئے ہیں اور وہ مملوکہ کنیزیں جو اللہ نے بطورِ غنیمت آپ کو عطا کی ہیں اور آپ کے چچا کی بیٹیاں اور آپ کی پھوپھیوں کی بیٹیاں اور آپ کے ماموں کی بیٹیاں اور آپ کی خالاؤں کی بیٹیاں جنہوں نے آپ کے ساتھ ہجرت کی ہے (یہ سب بھی حلال ہیں) اور اس مؤمن عورت کو بھی (حلال کیا ہے) اگر وہ اپنا نفس نبی(ص) کو ھبہ کر دے بشرطیکہ نبی(ص) بھی اس سے نکاح کرنا چاہیں یہ (اجازت) صرف آپ کیلئے ہے دوسرے مؤمنوں کیلئے نہیں ہے ہم جانتے ہیں جو (احکام) ہم نے ان پر ان کی بیویوں اور مملوکہ کنیزوں کے بارے میں مقرر کئے ہیں تاکہ آپ پر کسی قسم کی تنگی نہ ہو اور اللہ بڑا بخشنے والا، بڑا رحم کرنے والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aey nabi hum ney teray liye teri woh biwiyan halal kerdi hain jinehn tum unn kay
 aye Nabi!(sallallahu alaihi wasallam) hum ne tere liye, teri wo biwiya halaal kardi hai, jinhe tu un ke meher de chuka hai aur wo laundiya bhi, jo Allah ta’ala ne ghanimath mein tujhe di hai aur tere chacha ki ladkiya aur phopiyo ki betiya aur tere mamuo ki betiya aur teri qalaao ki betiyaa bhi, jinhone tere saath hijrath ki hai aur wo ba imaan aurath jo apna nafs nabi ko hiba karde, ye is surath mein ke khud nabi bhi us se nikaah karna chaahe, ye qaas taur par sirf tere liye hee hai aur momino ke liye nahi, hum ose ba qoobi jaante hai, jo hum ne un par un ki biwiyo aur laundiyo ke baare mein (ehkaam) muqarrar kar rakhe hai, ye is liye ke tujh par harj waaqe na ho, Allah ta’ala bahuth baqshne waala aur bade rahem waala hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے نبی (مکّرم) ہم نے حلال کر دی ہیں آپ کے لیے آپکی ازواج جن کے مہر آپ نے ادا کر دئیے ہیں اور آپ کی کنیزیں جو اللہ نے بطور غنیمت آپ کو عطا کی ہیں اور آپ کے چچا کی بیٹیاں اور آپ کی پھُو پھیوں کی بیٹیاں اور آپ کے ماموں کی بیٹیاں اور آپ کے خالاؤں کی بیٹیاں جنہوں نے ہجرت کی آپ کے ساتھ اور مومن عورت اگر وہ اپنی جان نبی کی نذر کر دے اگر نبی اس سے نکاح کرنا چاہے۔ یہ (اجازت) صرف آپ کے لیے ہے، دوسرے مومنوں کے لیے نہیں۔ ہمیں خوب علم ہے جو ہم نے مقرّر کیا ہے مسلمانوں پر ان کی بیویوں اور کنیزوں کے بارے میں تاکہ آپ پر کسی قسم کی تنگی نہ ہو اور اللہ تعالیٰ بہت بخشنے والا ، ہمیشہ رحم فرمانے والا ہیّ
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

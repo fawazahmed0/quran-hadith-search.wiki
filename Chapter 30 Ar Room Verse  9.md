@@ -3176,6 +3176,12 @@ Aur kya yeh log kabhi zameen mein chaley phirey nahin hain ke inhein un logon ka
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+کیا انہوں نے سیر نہیں کی ملک کی جو دیکھیں انجام کیسا ہوا ان سے پہلوں کا ان سے زیادہ تھے زور میں اور جوتا انہوں نے زمین کو اور بسایا اس کو ان کے بسانے سے زیادہ اور پہنچے ان کے پاس رسول انکے لے کر کھلے حکم [۱۰] سو اللہ نہ تھا ان پر ظلم کرنے والا لیکن وہ اپنا آپ برا کرتے تھے [۱۱]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 آیا یہ لوگ زمین میں چلتے پھرتے نہیں ہیں کہ دیکھتے کہ جو لوگ ان سے پہلے تھے ان کا انجام کیا ہوا؟ وہ قوت میں ان سے زیادہ مضبوط تھے اور انہوں نے ان سے زیادہ زمین کو جَوتا بویا اور آباد کیا تھا۔ اور ان کے پاس ان کے رسول واضح نشانیاں لے کر آئے تو اللہ ایسا نہ تھا کہ ان پر ظلم کرتا لیکن وہ خود اپنے آپ پر ظلم کیا کرتے تھے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Kiya enhon ney zamin mein chal phir ker yeh nahi dekha kay inn say pehlay logon 
 kya unhone zameen mein chal phir kar, ye nahi dekha ke un se pehle logo ka anjaam kaisa (bura) hoa? wo un se bahuth zyaada tawaana (aur taaqatwar) thein aur unhone (bhi) zameen boyi joti thi aur un se zyaada abaadh ki thi, aur un ke paas un ke rasool roushan dalaayel le kar aaye thein, ye to na mumkin tha ke Allah ta’ala un par zulm karta, lekin (dar asl) wo khud apni jaanu par zulm karte thein
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+کیا انہوں نے سیر و سیاحت نہیں کی زمین میں تاکہ وہ دیکھتے کیسا ہوا انجام ان لوگوں کا جو ان سے پہلے تھے وہ زیادہ تھے ان سے زور میں اور انہوں نے خوب ہل چلائے زمین میں اور انہوں نے اسے آباد کیا اس سے زیادہ جتنا انہوں نے آباد کیا اور آئے ان کے پاس ان کے رسول روشن نشانیاں لے کر ۔ پس نہ تھی اللہ کی یہ شان کہ وہ ان پر ظلم کرتا، بلکہ وہ خود ہی اپنے آپ پر ظلم کرتے رہتے تھے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

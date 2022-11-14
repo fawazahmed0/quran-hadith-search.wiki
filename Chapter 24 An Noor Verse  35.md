@@ -3176,6 +3176,12 @@ Allah aasmano aur zameen ka noor hai ( kayinaat mein) uske noor ki misaal aisi h
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اللہ روشنی ہے آسمانوں اور زمین کی [۶۶] مثال اس کی روشنی کی جیسے ایک طاق اس میں ہو ایک چراغ وہ چراغ دھرا ہو ایک شیشہ میں وہ شیشہ ہے جیسے ایک تارہ چمکتا ہوا تیل جلتا ہے اس میں ایک برکت کے درخت کا وہ زیتون ہے نہ مشرق کی طرف ہے اور نہ مغرب کی طرف قریب ہے اس کا تیل کہ روشن ہو جائے اگرچہ نہ لگی ہو اس میں آگ روشنی پر روشنی اللہ راہ دکھلا دیتا ہے اپنی روشنی کی جس کو چاہے اور بیان کرتا ہے اللہ مثالیں لوگوں کے واسطے اور اللہ سب چیز کو جانتا ہے [۶۷]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اللہ آسمانوں اور زمین کا نور ہے۔ اس کے نور کی مثال یہ ہے جیسے ایک طاق میں چراغ رکھا ہوا ہو (اور) چراغ شیشہ کی قندیل میں ہو۔ اور (وہ) قندیل گویا موتی کی طرح چمکتا ہوا ایک ستارہ ہے (اور وہ چراغ) زیتون کے بابرکت درخت (کے تیل) سے روشن کیا جاتا ہے۔ جو نہ شرقی ہے نہ غربی قریب ہے کہ اس کا تیل خود بخود بھڑک اٹھے اگرچہ آگ نے اسے چھوا بھی نہ ہو۔ یہ نور بالائے نور ہے۔ اللہ جس کو چاہتا ہے اپنے نور کی طرف ہدایت فرماتا ہے۔ اور اللہ لوگوں کیلئے مثالیں بیان کرتا ہے۔ اور اللہ ہر چیز کا بڑا جاننے والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Allah noor hai aasmanon ka aur zamin ka uss kay noor ki misal misil aik taaq kay
 Allah noor hai asmaano ka aur zameen ka, us ke noor ki misaal misl ek taaq ke hai jis mein chiraagh ho aur chiraagh sheeshe ki qandil mein ho aur sheesha misl chamakte hoye roushan sitaare ke ho, wo chiraagh ek ba barkath daraqth zaitoon ke tel se jalaya jata ho, jo daraqth na mashriqi hai na maghribi, khud wo tel qareeb hai ke aap hee roushni dene lage, agar che ose aag na bhi chuye, noor par noor hai, Allah ta’ala apne noor ki taraf rehnumaayi karta hai jise chaahe logo (ke samjhaane) ko ye misaale Allah ta’ala bayaan farma raha hai aur Allah ta’ala har cheez ke haal se ba qoobi waaqif hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اللہ نور ہے آسمانوں اور زمین کا اس کے نور کی مثال ایسی ہے جیسے ایک طاق ہو اس میں چراغ ہو وہ چراغ شیشہ کے ( ایک فانوس) میں ہو ۔ وہ فانوس گویا ایک ستارہ ہے جو موتی کی طرح چمک رہا ہے جو روشن کیا گیا ہے برکت والے زیتون کے درخت سے جو نہ شرقی ہے نہ غربی ہے ۔ قریب ہے اس کا تیل روشن ہو جائے اگرچہ اسے آگ نہ چھوئے ۔ (یہ) نور ہی نور ہے پہنچا دیتا ہے اللہ تعالیٰ اپنے نور کی طرف جس کو چاہتا ہے اور بیان فرماتا ہے اللہ تعالیٰ طرح طرح کی مثالیں لوگوں (کی ہدایت) کے لیے اور اللہ ہر چیز کو خوب جاننے والا ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

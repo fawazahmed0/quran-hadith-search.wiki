@@ -3176,6 +3176,12 @@ Neki yeh nahin hai ke tumne apne chehre mashriq (east) ki taraf karliye ya magri
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+نیکی کچھ یہی نہیں کہ منہ کرو اپنا مشرق کی طرف یا مغرب کی [۲۵۶] لیکن بڑی نیکی تو یہ ہے جو کوئی ایمان لائے اللہ پر اور قیامت کے دن پر اور فرشتوں پر اور سب کتابوں پر اور پیغمبروں پر اور دے مال اس کی محبت پر رشتہ داروں کو اور یتیموں کو اور محتاجوں کو اور مسافروں کو اور مانگنے والوں کو اور گردنیں چھڑانے میں اور قائم رکھے نماز اور دیا کرے زکوٰۃ اور پورا کرنے والے اپنے اقرار کو جب عہد کریں اور صبر کرنے والے سختی میں اور تکلیف میں اور لڑائی کے وقت [۲۵۷] یہی لوگ ہیں سچے اور یہی ہیں پرہیزگار [۲۵۸]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 نیکی صرف یہی تو نہیں ہے کہ تم (نماز میں) اپنے منہ مشرق اور مغرب کی طرف پھیر لو۔ بلکہ (حقیقی) نیکی تو یہ ہے کہ آدمی خدا پر، روزِ آخرت پر، فرشتوں پر، (اللہ کی) کتابوں پر اور سب پیغمبروں پر ایمان لائے۔ اور اس (خدا) کی محبت میں اپنا مال (باوجودِ مال کی محبت کے) رشتہ داروں، یتیموں، مسکینوں، مسافروں، مانگنے والوں اور (غلاموں، کنیزوں اور مقروضوں کی) گردنیں چھڑانے میں صرف کرے، نماز قائم کرے، زکوٰۃ ادا کرے (دراصل) نیک لوگ تو وہ ہوتے ہیں کہ جب کوئی عہد کر لیں تو اپنا عہد و پیمان پورا کرتے ہیں اور تنگ دستی ہو یا بیماری اور تکلیف ہو یا ہنگام جنگ ہو وہ بہرحال ثابت قدم رہتے ہیں، یہی وہ لوگ ہیں جو (سچے) ہیں اور یہی متقی و پرہیزگار ہیں۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Sari achaee mashriq-o-maghrib ki taraf mun kerney mein hi nahi bulkay acha woh s
 sari acchaayi mashriq aur maghrib ki taraf mu karne mein hee nahi, balke haqiqatan accha wo shaqs hai jo Allah ta’ala par,qayaamath ke din par farishto par, kitabullah par aur nabiyo par imaan rakhne waala ho, jo maal se muhabbath karne ke ba wajoodh qaraabat-daaro, yatimo, miskino, musafiro aur sawal karne waale ko de, ghulaamo ko azaad kare namaaz ki paabandi aur zakaath ki adayegi kare, jab waada kare tab ose pura kare, tangdasti, dukh dard aur ladaayi ke waqth sabr kare, yahi sacche log hai aur yahi parhezgar hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+نیکی (بس یہی ) نہیں کہ (نماز میں ) تم پھیر لو اپنے رخ ف مشرق کی طرف اور مغرب کی طرف بلکہ ف نیکی (کا کمال ) تو یہ ہے کہ کوئی شخص ایمان لائے اللہ پر اور روز قیامت پر اور فرشتون پر اور کتاب پر اور سب نبیوں پر اور دے اپنا مال اللہ کی محبت سے رشتہ داروں اور یتیموں اور مسکینوں اور مسافروں اور مانگنے والوں کو اور (خرچ کرے ) غلام آزاد کرنے میں اور صحیح صحیح ادا کیا کرے نماز اور دیا کرے زکوٰۃ اور جو پورا کرنے والے ہیں اپنے وعدوں کو جب کسی سے وعدہ کرتے ہیں اور کمال نیک ہیں ف جو صبر کرتے ہیں مصیبت میں اور سختی میں اور جہاد کے وقت یہی لوگ ہیں جو راستباز ہیں اور یہی لوگ حقیقی پرہیزگار ہیں
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

@@ -3176,6 +3176,12 @@ Yeh tumhare mooh ka baar baar asmaan ki taraf uthna hum dekh rahey hain, lo hum 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+بیشک ہم دیکھتے ہیں باربار اٹھنا تیرے منہ کا آسمان کی طرف سو البتہ پھیر یں گے ہم تجھ کو جس قبلہ کی طرف تو راضی ہے [۲۰۵] اب پھیر منہ اپنا طرف مسجد الحرام کے [۲۰۶] اور جس جگہ تم ہوا کرو پھیرو منہ اسی کی طرف [۲۰۷] اور جن کو ملی ہے کتاب البتہ جانتے ہیں کہ یہ ہی ٹھیک ہے انکے رب کی طرف سے اور اللہ بے خبر نہیں ان کاموں سے جو وہ کرتے ہیں [۲۰۸]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے رسول(ص)) تحویل قبلہ کی خاطر) تیرا بار بار آسمان کی طرف منہ کرنا ہم دیکھ رہے ہیں۔ تو ضرور اب ہم تمہیں موڑ دیں گے اس قبلہ کی طرف جو تمہیں پسند ہے۔ بس اپنا رخ مسجد الحرام کی طرف موڑ دیجئے۔ اور (اے اہل ایمان) تم جہاں کہیں بھی ہو اپنے منہ (نماز پڑھتے وقت) اسی طرف کیا کرو۔ جن لوگوں کو (آسمانی) کتاب (تورات وغیرہ) دی گئی ہے وہ بخوبی جانتے ہیں کہ یہ (تحویل قبلہ کا فیصلہ) ان کے پروردگار کی طرف سے ہے اور یہ حق ہے۔ اور جو کچھ (یہ لوگ) کر رہے ہیں اللہ اس سے بے خبر نہیں ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Hum aap kay chehray ko baar baar aasman ki taraf uthtay uthtay huye dekh rahey h
 hum aap ke chehre ko baar baar asmaan ki taraf uthte hoye dekh rahe hai, ab hum aap ko us qible ki janib mutawajje21 karenge jis se aap khush ho jaaye, aap apna mu masjid haraam ki taraf pher le aur aap jahaa kahi ho apna mu osi taraf phera kare, ahale kitaab ko is baath ke Allah ki taraf se barhaq hone ka qatayi22 ilm hai, aur Allah ta’ala un amaal se ghaafil nahi jo ye karte hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ہم دیکھ رہے ہیں ف بار بار آپ کا منہ کرنا آسمان کی طرف تو ہم ضرور پھیر دیں گے آپ کو اس قبلہ کی طرف جسے آپ پسند کرتے ہیں (لو) اب پھیر لو اپنا چہرہ مسجد حرام کی طرف ف (اے مسلمانو! ) جہاں کہیں تم ہو پھیر لیا کرو اپنے منہ اس کی طرف اور بےشک وہ جنہیں کتاب دی گئی ف ضرور جانتے ہیں کہ یہ حکم برحق ہے ان کے رب کی طرف سے اور نہیں اللہ تعالیٰ بےخبر ان کا موں سے جو وہ کرتے ہیں
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

@@ -3176,6 +3176,12 @@ Aur woh waqiya bhi pesh e nazar rahey, jab Ibrahim ne kaha tha ke: “ mere maal
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور یاد کر جب کہا ابراہیم نے اے پروردگار میرے دکھلا دے مجھ کو کہ کیونکر زندہ کرے گا تو مردے فرمایا کیا تو نے یقین نہیں کیا کہا کیوں نہیں لیکن اس واسطے چاہتا ہوں کہ تسکین ہو جاوے میرے دل کو [۴۲۵] فرمایا تو پکڑ لے چار جانور اڑنے والے پھر انکو ہلا لے اپنے ساتھ پھر رکھ دے ہر پہاڑ پر ان کے بدن کا ایک ایک ٹکڑا پھر ان کو بلا چلے آویں گے تیرے پاس دوڑتے [۴۲۶] اور جان لے کہ بیشک اللہ زبردست ہے حکمت والا [۴۲۷]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے رسول(ص)) وہ واقعہ یاد کرو۔ جب ابراہیم (ع) نے کہا: اے پروردگار! مجھے دکھلا کہ تو مُردوں کو کیوں کر زندہ کرتا ہے؟ خدا نے فرمایا: کیا تمہارا (اس پر) ایمان نہیں ہے؟ کہا: کیوں نہیں؟ (ایمان تو ہے) مگر چاہتا ہوں کہ (آنکھوں سے دیکھوں) تاکہ (دل) کو اطمینان ہو جائے (اور اسے قرار آئے) فرمایا: چار پرندے لو۔ اور انہیں اپنے پاس اکٹھا کرو اور اپنے سے مانوس بناؤ۔ پھر (انہیں ٹکڑے ٹکڑے کرکے) ہر پہاڑ پر ایک ٹکڑا رکھ دو۔ پھر انہیں آواز دو۔ تو وہ دوڑتے ہوئے تمہارے پاس آئیں گے اور خوب جان لو کہ خدا زبردست اور حکمت والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur jab ibrahim (alh-e-salam) ney kaha aey meray perwerdigar! Mujhay dikha tu mu
 aur jab Ibraheem (alaihissalaam) ne kaha ke aye mere parvardigaar! mujhe dikha, tu murdo ko kis tarah zinda karega? (janaab baari ta’ala ne) farmaaya kya tumhe imaan nahi? jawaab diya imaan to hai lekin mere dil ki taskeen74 ho jayegi, farmaaya chaar parinde lo un ke tukde kar daalo phir har pahaad par un ka ek ek tukda rakh do phir unhe pukaaro, tumhaare paas daudte hoye aa jayenge, aur jaan rakho ke Allah ta’ala ghaalib aur hikmato waala hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور یاد کرو جب عرض کی ابراہیم (علیہ السلام) نے اے میرے پروردگار دکھا مجھے کہ تو کیسے زدہ فرماتا ہے مردوں کو فرمایا (اے ابراہیم ( علیہ السلام) ) کیا تم اس پر یقین نہیں رکھتے عرض کی ایمان تو ہے لیکن (یہ سوال اس لیے ہے) تاکہ مطمئن ہوجائے میرا دل فرمایا تو پکڑلے چار پرندے پھر مانوس کرلے انھیں اپنے ساتھ پھر رکھ دے ہر پہاڑ پر ان کا ایک ایک ٹکڑا پھر بلا انھیں چلے آئیں گے تیرے پاس دوڑتے ہوئے اور جان لے یقیناً اللہ تعالیٰ سب پر غالب بڑا دانا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

@@ -3176,6 +3176,12 @@ Jo baap chahte hon ke unki aulad poori muddat e razaat tak doodh piye, to Maaein
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور بچے والی عورتیں دودھ پلاویں اپنے بچوں کو دو برس پوری جو کوئی چاہے کہ پوری کرے دودھ کی مدت [۳۸۶] اور لڑکے والے یعنی باپ پر ہے کھانا اور کپڑا ان عورتوں کا موافق دستور کے تکلیف نہیں دی جاتی کسی کو مگر اس کی گنجائش کے موافق نہ نقصان دیا جاوے ماں کو اس کے بچہ کی وجہ سے اور نہ اس کو کہ جس کا وہ بچہ ہے یعنی باپ کو اسکے بچہ کی وجہ سے [۳۸۷] اور وارثوں پر بھی یہ لازم ہے [۳۸۸] پھر اگر ماں باپ چاہیں کہ دودھ چھڑا لیں یعنی دو برس کے اندر ہی اپنی رضا اور مشورہ سے تو ان پر کچھ گناہ نہیں [۳۸۹] اور اگر تم لوگ چاہو کہ دودھ پلواؤ کسی دایہ سے اپنی اولاد کو تو بھی تم پر کچھ گناہ نہیں جبکہ حوالہ کر دو جو تم نے دینا ٹھہرایا تھا موافق دستور کے [۳۹۰] اور ڈرو اللہ سے اور جان رکھو کہ اللہ تمہارے سب کاموں کو خوب دیکھتا ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور (طلاق کے بعد) جو شخص (اپنی اولاد کو) پوری مدت تک دودھ پلوانا چاہے تو مائیں اپنی اولاد کو کامل دو برس تک دودھ پلائیں گی۔ اور بچہ کے باپ پر (اس دوران) ان (ماؤں) کا کھانا اور کپڑا مناسب و معروف طریقہ پر لازم ہوگا۔ کسی بھی شخص کو اس کی وسعت و آسائش سے زیادہ تکلیف نہیں دی جا سکتی۔ نہ تو ماں کو نقصان پہنچایا جائے اس کے بچہ کی وجہ سے اور نہ ہی باپ کو زیاں پہنچایا جائے اس کے بچہ کے سبب سے اور (اگر باپ نہ ہو تو پھر) وارث پر (دودھ پلانے اور نان و نفقہ کی) یہی ذمہ داری ہے۔ اور اگر دونوں (ماں باپ اس مدت سے پہلے) باہمی مشورہ و رضامندی سے بچہ کا دودھ چھڑانا چاہیں تو ان پر کوئی گناہ نہیں ہے۔ اور اگر تم اپنی اولاد کو (کسی دایہ سے) دودھ پلوانا چاہو تو اس میں کوئی جرم نہیں ہے بشرطیکہ جو مناسب طریقہ سے دینا ٹھہرایا ہے (ان کے) حوالے کر دو۔ اور خدا (کی نافرمانی سے) ڈرو اور خوب جان لو کہ تم جو کچھ کرتے ہو۔ اللہ اسے خوب دیکھ رہا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Mayen apni aulad ko do saal kamil doodh pilayen jin ka irada doodh pilaney ki mu
 maaye apni aulaad ko do saal kaamil doodh pilaaye jin ka iraada doodh pilaane ki muddath bilkul puri karne ka ho aur jin ke bacche hai un ke zimme un ka roti kapda hai jo mutaabiq dastoor ke ho, har shaqs utni hee takleef diya jaata hai jitni us ki taaqat ho, maa ko us ke bacche ki wajeh se ya baap ko us ki aulaad ki wajeh se koyi zarar na pahochaaya jaaye, waaris par bhi isi jaisi zimmedaari hai, phir agar duno (yani maa baap) apni raza mandi aur ba-hami mashwere se doodh chodaana chaahe to duno par kuch gunaah nahi aur agar tumhaara iraada apni aulaad ko doodh pilwaane ka ho to bhi tum par koyi gunaah nahi, jab ke tum un ko mutaabiq dastoor ke jo dena ho wo un ke hawaale kardo, Allah ta’ala se darte raho aur jaante raho ke Allah ta’ala tumhaare amaal ki dekh bhaal kar raha hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور مائیں دودھ پلائیں اپنی اولاد کو پورے دو سال ( یہ مدت) اس کے لیے ہے جو پورا کرنا چاہتا ہے دودھ کی مدت۔ اور جس کا بچہ ہے اس کے ذمہ ہے کھانا ان ماؤں کا اور ان کا لباس مناسب طریقہ سے۔ تلیف نہیں دی جاتی کسی شخص کو مگر اسکی حیثیت کے مطابق نہ ضرر پہنچایا جاجے کیس ماں کو اسکے لڑکے کے باعث اور نہ کسی باپ کو (ضرر پہنچا یا جائے) اسکے لڑکے کے باعث اور وارث پر بھی اسی قسم کی ذمہ داری ہے۔ پس اگر دونوں ارادہ کرلیں دودھ چھڑانے کا اپنی مرضی اور مشورہ سے تو کوئی گناہ نہیں دونوں پر اور اگر تم چاہو کہ دودھ پلواؤ (دایہ سے) اپنی اولاد کو پھر کوئی گناہ نہیں تم پر جبکہ تم ادا کردو جو دینا ٹھرایا تھا تم نے مناسب طریقہ سے اور ڈرتے رہو اللہ سے اور (خوب) جان لو کہ یقیناً اللہ تعالیٰ جو کچھ تم کررہے ہو اسے دیکھنے والا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

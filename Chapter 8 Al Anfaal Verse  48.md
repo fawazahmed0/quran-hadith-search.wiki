@@ -3176,6 +3176,12 @@ Zara khayal karo us waqt ka jabke shaytan ne in logon ke kartoot inki nigahon me
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور جس وقت خوشنما کر دیا شیطان نے انکی نظروں میں ان کے عملوں کو اور بولا کہ کوئی بھی غالب نہ ہوگا تم پر آج کے دن لوگوں میں سے اور میں تمہارا حمایتی ہوں پھر جب سامنے ہوئیں دونوں فوجیں تو وہ الٹا پھرا اپنی ایڑیوں پر اور بولا میں تمہارے ساتھ نہیں ہو ں میں دیکھتا ہوں جو تم نہیں دیکھتے میں ڈرتا ہوں اللہ سے اور اللہ کا عذاب سخت ہے [۵۶]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور وہ وقت یاد کرو جب شیطان نے ان کے اعمال ان کے لئے آراستہ کر دیئے (انہیں خوشنما کرکے دکھایا) اور کہا آج کے دن لوگوں میں سے کوئی بھی تم پر غالب آنے والا نہیں ہے۔ اور میں تمہارا حامی ہوں۔ پھر جب دونوں جماعتیں آمنے سامنے ہوئیں تو وہ الٹے پاؤں واپس ہوا اور کہا میں تم سے بری الذمہ ہوں۔ میں وہ کچھ دیکھ رہا ہوں جو تم نہیں دیکھ رہے میں اللہ سے ڈرتا ہوں۔ اور اللہ بڑی سخت سزا دینے والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Jabkay unn kay aemaal ko shetan zeenat daar dikha raha tha aur keh raha tha kay 
 jab ke un ke amaal ko shaitan un he zinatdar dikha raha tha aur keh raha tha ke logo mein se koi bhi aaj tum par ghalib nahi aa sakta,main khud bhi tumhara himayati ho,lekin jab duno jamate namodar hoi tuh apni ediyo ke bal piche hat gaya aur kehne laga main tuh tum se bari ho,mein wo dekh raha ho,jo tum nahi dekh rahe,main Allah se darta ho aur Allah tala saqt azaab wala hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور یاد کرو جب آراستہ کردیے انکے لیے شیطان نے ان کے اعمال اور (انھیں) کہا کوئی غالب نہیں آسکتا تم پر آج ان لوگوں میں سے اور میں نگہبان ہوں تمھارا تو جب آمنے سامنے ہوئیں دونوں فوجیں تو وہ الٹے پاؤں بھاگا ، اور بولا میں بری الذمہ ہوں تم سے ۔ میں دیکھ رہا ہوں وہ جو تم نہیں دیکھ رہے ۔ میں تو ڈرتا ہوں اللہ سے اور اللہ تعالیٰ سخت عذاب دینے والا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

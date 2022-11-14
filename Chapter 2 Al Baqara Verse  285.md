@@ -3176,6 +3176,12 @@ Rasool us hidayat par iman laya hai jo uske Rubb ki taraf se uspar nazil hui hai
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+مان لیا رسول نے جو کچھ اترا اس پر اس کے رب کی طرف سے اور مسلمانوں نے بھی سب نے مانا اللہ کو اور اس کے فرشتوں کو اور اس کی کتابوں کو اور اس کے رسولوں کو کہتے ہیں کہ ہم جدا نہیں کرتے کسی کو اس کے پیغمبروں میں سے اور کہہ اٹھے کہ ہم نےسنا اور قبول کیا تیری بخشش چاہتے ہیں اے ہمارے رب اور تیری ہی طرف لوٹ کر جانا ہے [۴۶۰]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 رسول(ص) ان تمام باتوں پر ایمان رکھتا ہے جو ان کے پروردگار کی طرف سے ان پر اتاری گئی ہیں اور مؤمنین بھی (سب) خدا پر اس کے ملائکہ پر، اس کی کتابوں پر اور اس کے رسولوں پر ایمان رکھتے ہیں۔ (وہ کہتے ہیں کہ) ہم خدا کے رسولوں میں تفریق نہیں کرتے اور کہتے ہیں کہ ہم نے فرمانِ الٰہی سنا اور اس کی اطاعت کی! پروردگار ہمیں تیری مغفرت درکار ہے۔ اور تیری ہی طرف پلٹ کر آنا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Rasool eman laya uss cheez pe jo uss per Allah Taalaa ki janib say utri aur momi
 rasool imaan laaya us cheez par jo us ki taraf Allah ta’ala ki jaanib se utri aur momin bhi imaan laaye, ye sab Allah ta’ala aur us ke farishto par aur us ki kitaabo par aur us ke rasulo par imaan laaye, us ke rasulo mein se kisi mein hum tafreeq79 nahi karte, unhone keh diya ke hum ne suna aur ita’ath ki, hum teri baqshish talab karte hai, aye hamaare rab! aur hamein teri hee taraf lautna hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ایمان لایا جو رسول (کریم) اس (کتاب) پر جو اتاری گئی اس کی طرف اس کے رب ک طرف سے اور ( ایمان لائے ) مومن یہ سب دل سے مانتے ہیں اللہ کو اور اس کے فرشتوں کو اور اس کی کتابوں کو اوراُس کے رسولوں کو (نیز کہتے ہیں) ہم فرق نہیں کرتے کسی میں اس کے رسولوں سے اور انھوں نے کہا ہم نے سنا اور ہم نے اطاعت کی ہم طالب ہیں تیری بخشش کے اے ہامرے رب! اور تیری ہی طرف ہمہیں لوٹنا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

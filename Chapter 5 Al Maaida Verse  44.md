@@ -3176,6 +3176,12 @@ Humne Taurat nazil ki jismein hidayat aur roshni thi. Sarey Nabi jo muslim thay,
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ہم نےنازل کی توریت کہ اس میں ہدایت اور روشنی ہے [۱۴۰] اس پر حکم کرتے تھے پیغمبر جو کہ حکم بردار تھے اللہ کے یہود کو اور حکم کرتے تھے درویش اور عالم [۱۴۱] اس واسطے کہ وہ نگہبان ٹھہرائے گئے تھے اللہ کی کتاب پر اور اس کی خبر گیری پر مقرر تھے [۱۴۲] سو تم نہ ڈرو لوگوں سے اور مجھ سے ڈرو اور مت خریدو میری آیتوں پر مول تھوڑا [۱۴۳] اور جو کوئی حکم نہ کرے اس کے موافق جو کہ اللہ نے اتارا سو وہی لوگ ہیں کافر [۱۴۴]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ہم نے توراۃ نازل کی جس میں ہدایت اور نور (روشنی) تھی اس کے مطابق یہودیوں کے لئے فیصلے کرتے تھے۔ وہ تمام نبی جو اللہ کے مطیع و فرمانبردار تھے اللہ والے علماء و احبار بھی اس کے مطابق فیصلے کرتے تھے جس کی حفاظت کے وہ ذمہ دار بنائے گئے تھے اور جس کے وہ گواہ تھے۔ پس تم لوگوں سے نہ ڈرو۔ بلکہ مجھ سے ڈرو۔ اور میری آیات کو تھوڑی سی قیمت کے عوض فروخت نہ کرو اور جو اللہ کے نازل کردہ قانون کے مطابق فیصلہ نہ کریں، وہ کافر ہیں۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Hum ney toraat nazil farmaee hai jiss mein hidayat-o-noor hai yahudiyon mein iss
 hum ne taurath nazil faramai hai,jis mein hidayath wa noor hai,yahodiyo mein isi taurath ke sath Allah tala ke manne wale ambiya (alaihissalam)aur ahalullaah aur ulema faisle karte thein, kyo ke unhe Allah ki us kitab ki hifazath ka hukm diya gaya tha aur wo us par eqrari gawah thein,ab tumhe chahiye ke logo se na daro aur sirf mera darr rakho,meri ayato ko thode thode mol par na becho,jo log Allah ki utari hoi wahi ke sath faisle na kare wo (pure aur puqta)kafir hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+بے شک اتاری ہم نے تورات اس میں ہدایت اور نور ہے حکم دیتے رہے اس کے مطابق انبیاء جو (ہمارے) فرماں بردار تھے یہودیوں کو اور (اسی کے مطابق حکم دیتے رہے) اللہ والے اور علماء اس واسطے کہ محافظ ٹھیرائے گئے تھے اللہ کی کتاب کے اور وہ تھے اس پر گواہ پس نہ ڈرا کرو لوگوں سے اور ڈرا کرو مجھ سے اور نہ بیچا کرو میری آیتوں کو تھوڑی سے قیمت سے اور جو فیصلہ نہ کرے اس (کتاب) کے مطابق جسے نازل فرمایا اللہ نے تو وہی لوگ کافر ہیں۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

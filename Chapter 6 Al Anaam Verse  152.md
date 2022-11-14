@@ -3176,6 +3176,12 @@ Aur yeh ke yateem ke maal ke qareeb na jao magar aisey tareeqe se jo behtareen h
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور پاس نہ جاؤ یتیم کے مال کے مگر اس طرح سے کہ بہتر ہو یہاں تک کہ پہنچ جاوے اپنی جوانی کو [۲۰۷] اور پورا کرو ماپ اور تول کو انصاف سے ہم کسی کے ذمہ وہی چیز لازم کرتے ہیں جسکی اسکو طاقت ہو [۲۰۸] اور جب بات کہو تو حق کی کہو اگرچہ وہ اپنا قریب ہی ہو [۲۰۹] اور اللہ کا عہد پورا کرو [۲۱۰] تم کو یہ حکم کر دیا ہے تاکہ تم نصیحت پکڑو
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 (۶) اور یتیم کے مال کے قریب نہ جاؤ مگر ایسے طریقہ سے جو بہترین ہو یہاں تک کہ وہ اپنے سنِ رشد و کمال تک پہنچ جائے۔ (۷) اور ناپ تول انصاف کے ساتھ پوری کرو۔ ہم کسی شخص کو اس کی وسعت سے زیادہ تکلیف نہیں دیتے۔ (۸) اور جب کوئی بات کہو تو عدل و انصاف کے ساتھ۔ اگرچہ وہ (شخص) تمہارا قرابتدار ہی کیوں نہ ہو۔ (۹) اور اللہ کے عہد و پیمان کو پورا کرو۔ یہ وہ ہے جس کی اس (اللہ) نے تمہیں وصیت کی ہے شاید کہ تم عبرت حاصل کرو۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur yateem kay maal kay pass na jao magar aisay tareeqay say jo kay mustehsan ha
 aur yateem ke maal ke paas na jaao magar aise tariqe se jo ke mus-tahsan hai yaha tak ke wo apne sanne-rushdh23 ko pahonch jaaye aur naap tol puri puri karo insaaf ke saath, hum kisi shaqs ko us ki taaqath se zyaada takleef nahi dete aur jab tum baath karo to insaaf karo go wo shaqs qaraabat-daar hee ho aur Allah ta’ala se jo ahad kiya us ko pura karo, in ka Allah ta’ala ne tum ko taakidi hukm diya hai ta ke tum yaad rakho
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور مت قریب جاؤ یتیم کے مال کے مگر اس طریقہ سے جو بہت اچھا ہو یہاں تک کہ وہ اپنی جوانی کو پہنچ جائے اور پورا کرو ناپ اور تول انصاف کے ساتھ ہم نہیں تکلیف دیتے کسی کو مگر اس کی طاقت کے برابر۔ اور جب کھبی بات کہو تو انصاف کی کہو اگرچہ ہو (معاملہ) رشتہ دار کا اور اللہ سے کیے ہوئے وعدہ کو پورا کرو یہ ہیں وہ باتیں جن کا اللہ نے حکم دیا ہے تمھیں تاکہ تم نصیحت قبول کرو۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

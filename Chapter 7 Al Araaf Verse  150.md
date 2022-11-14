@@ -3176,6 +3176,12 @@ Udhar se Moosa gussey aur ranjj mein bhara hua apni qaum ki taraf palta. Aatey h
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور جب لوٹ آیا موسٰی اپنی قوم میں غصہ میں بھرا ہوا افسوسناک [۱۸۰] بولا کیا بری نیابت کی تم نے میری میرےبعد [۱۸۱] کیوں جلدی کی تم نےاپنے رب کےحکم سے [۱۸۲] اور ڈالدیں وہ تختیاں اور پکڑا سر اپنے بھائی کا لگا کھینچنے اس کو اپنی طرف [۱۸۳] وہ بولا کہ اے میری ماں کے جنے لوگوں نے مجھ کو کمزور سمجھا اور قریب تھے کہ مجھ کو مار ڈالیں سو مت ہنسا مجھ پر دشمنوں کو اور نہ ملا مجھ کو گنہگار لوگوں میں [۱۸۴]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور جب موسیٰ خشمناک اور افسوس کرتے ہوئے اپنی قوم کے پاس واپس آئے۔ تو فرمایا: اے قوم! تم نے میرے بعد بہت ہی بری جانشینی کی۔ کیا تم نے اپنے پروردگار کا حکم آنے سے پہلے جلد بازی کر لی (وعدہ خداوندی چالیس راتوں کے پورا ہونے کی انتظار بھی نہ کی) اور پھر (للہی جوش میں آخر تورات کی) تختیاں (ہاتھ سے) پھینک دیں اور اپنے بھائی (ہارون) کا سر ہاتھ میں لے کر اپنی طرف کھینچنے لگے۔ انہوں نے کہا اے میرے ماں جائے! قوم نے مجھے کمزور اور بے بس کر دیا تھا اور قریب تھا کہ مجھے قتل کر ڈالیں پس تم مجھ پر دشمنوں کو ہنسنے کا موقع نہ دو۔ اور نہ ہی مجھے ظالم گروہ کے ساتھ شامل کرو۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur jab musa (alh-e-salam) apni qom ki taraf wapis aaye gussay aur ranj mein bha
 aur jab Mosa (alaihissalaam) apni khaum ki taraf waapas aaye, ghussa aur ranj mein bhare hoye, to faramaaya ke tum ne mere baadh ye badi bori jaanashini ki? kya apne rab ke hukm se pehle hee tum ne jald baazi kar li aur jaldi se taqtiya ek taraf rakhi aur apne bhai ka sar pakad kar un ko apni taraf ghasitne lage, Haroon(alaihissalaam) ne kaha ke aye mere ma jaaye! 17 Un logo ne mujh ko be-haqiqath samjha aur qareeb tha ke mujh ko qatl kar daale, to tum mujh par dushmano ko math hasaao aur mujh ko un zaalimo ke zel18 mein math shumaar karo
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور جب واپس آئے موسیٰ اپنی قوم کی طرف خشمناک (اور ) غمگین ہو کر ( تو) بولے (اے قوم!) بہت بری جانشینی کی ہے تم نے میری میرے بعد کیا تم نے جلد بازی کی اپنے رب کے فرمان سے اور (غصہ سے) پھینک دی تختیاں اور پکڑ لیا سر اپنے بھائی کا (اور ) کھنیچا اسے اپنی طرف ہارون نے کہا انے میری ماں جائے! اس قوم نے کمزور و بےبس بنادیا مجھے اور قریب تھا کہ قتل کردیں مجھے سو نہ ہنساؤ مجھ پر دشمنوں کو اور نہ شمار کرو مجھے اس ظالم قوم کے ساتھ۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

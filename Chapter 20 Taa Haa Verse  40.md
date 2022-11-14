@@ -3176,6 +3176,12 @@ Yaad kar jabke teri behan chal rahi thi, phir jaa kar kehti hai, “main tumhein
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+جب چلنے لگی تیری بہن اور کہنے لگی میں بتاؤں تمکو ایسا شخص جو اُسکو پالے پھر پہنچا دیا ہم نے تجھ کو تیری ماں کے پاس کہ ٹھنڈی رہے اُسکی آنکھ اور غم نہ کھائے [۳۴] اور تو نے مار ڈالا ایک شخص کو پھر بچا دیا ہم نے تجھ کو اُس غم سے [۳۵] اور جانچا ہم نے تجھ کو ایک ذرا جانچنا [۳۶] پھر ٹھہرا رہا تو کئ برس مدین والوں میں پھر آیا تو تقدیر سے اے موسٰی
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور وہ وقت یاد کرو جب تمہاری بہن چل رہی تھی اور (فرعون کے اہل خانہ سے) کہہ رہی تھی کہ کیا میں تم لوگوں کو ایسی (دایہ) بتاؤں جو اس کی پرورش کرے؟ اور اس طرح ہم نے تمہیں تمہاری ماں کی طرف لوٹا دیا تاکہ اس کی آنکھ ٹھنڈی ہو اور رنجیدہ نہ ہو اور تم نے ایک شخص کو قتل کر دیا تھا تو ہم نے تمہیں اس غم سے نجات دی اور ہم نے تمہاری ہر طرح آزمائش کی۔ پھر تم کئی برس تک مدین کے لوگوں میں رہے اور پھر اے موسیٰ! تم اپنے معین وقت پر (یہاں) آگئے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Yaad kar jabke teri behan chal rahi thi, phir jaa kar kehti hai, “main tumhein
 (yaad kar) jab ke teri behen chal rahi thi aur keh rahi thi ke agar tum kaho to main ose bata do, jo us ki nigehbaani kare, is tadhbeer se hum ne tujhe phir teri maa ke paas pahonchaaya, ke us ki aankhe thandi rahe aur wo ghamgeen na ho, aur tu ne ek shaqs ko maar daala tha, us par bhi hum ne tujhe gham se bacha liya, gharz hum ne tujhe acchi tarah aazmaa liya, phir tu kayi saal tak madyan ke logo mein tehra raha, phir taqdeere ilaahi ke mutaabiq, aye Mosa!(alaihissalaam) tu ayaa
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+یاد کرو جب چلتے چلتے آئی آپ کی بہن اور کہنے لگی (فرعون کے اہل خانہ سے) کیا میں بتاؤں تمھیں وہ آدمی جو اس کی پرورش کر سکے پس (یوں) ہم نے آپکو لوٹا دیا آپ کی ماں کی طرف تاکہ ( آپ کو دیکھ کر) اپنی آنکھ ٹھنڈی کرے اور غمناک نہ ہو او (ر تمھیں یاد ہے جب) تو نے مار ڈالا تھا ایک شخص کو پس ہم نے نجات دی تمھیں غم و اندوہ سے اور ہم نے تمھیں اچھی طرح جانچ لیا تھا پھر تم ٹھہرے رہے کئی سال اہل مدین میں پھر تم آ گئے ایک مقررہ وعدہ پر اے موسیٰ
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

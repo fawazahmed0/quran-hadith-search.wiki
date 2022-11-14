@@ -3176,6 +3176,12 @@ Aur (qurbani ke) ounton (camels) ko humne tumhare liye shaaer-Allah (symbols of 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور کعبہ کے چڑھانے کے اونٹ ٹھہرائے ہیں ہم نے تمہارے واسطے نشانی اللہ کے نام کی تمہارے واسطے اس میں بھلائی ہے سو پڑھو اُن پر نام اللہ کا قطار باندھ کر پھر جب گر پڑے اُنکی کروٹ تو کھاؤ اُس میں سے[۶۱] اور کھلاؤ صبر سے بیٹھے کو اوربیقراری کرتے کو [۶۲] اسی طرح تمہارے بس میں کر دیا ہم نے اُن جانوروں کو تاکہ تم احسان مانو [۶۳]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور ہم نے قربانی کے اونٹوں کو تمہارے لئے شعائر اللہ سے قرار دیا ہے۔ ان میں تمہارے لئے بھلائی ہے پس تم ان کو صف بستہ کھڑا کرکے خدا کا نام لو۔ اور جب وہ کروٹ کے بل گر پڑیں تو ان میں سے خود بھی کھاؤ اور بے سوال اور سوالی کو بھی کھلاؤ اسی طرح ہم نے ان جانوروں کو تمہارے لئے مسخر کیا ہے تاکہ تم شکرگزار (بندے) بن جاؤ۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Qurbani kay oont hum ney tumharay liye Allah Taalaa ki nishaniyan muqarrar ker d
 qurbaani ke oonto ko, hum ne tumhaare liye Allah ta’ala ki nishaaniyo mein shaamil kar diya hai, un mein tumhe nafa hai, pas unhe khada kar ke un par Allah ka naam lo, phir jab un ke pehlo zameen se lag jaaye, ose (khud bhi) khaao aur miskeen, sawaal se rukne waalo aur sawaal karne waalo ko bhi khilaao, isi tarah hum ne chau paayo ko tumhaare ma tehet kar diya hai, ke tum shukr guzaari karo
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور قربانی کے فربہ جانوروں کو ہم نے بنایا ہے تمھارے لیے اللہ تعالیٰ کی نشانیوں میں سے ، تمھارے لیے ان میں بھلائی ہے پس لو اللہ تعالیٰ کا نام ان پر اس حال میں کہ ان کا ایک پاؤں بندھا ہو اور تین پر کھڑے ہوں ۔ پس جب وہ گِر پڑیں کسی پہلو پر تو خود بھی کھاؤ اس سے نیز کھلاؤ قناعت کرنیوالے فقیر کو اور بھیک مانگنے والے کو اس طرح ہم نے فرمانبردار بنا دیا ان جانوروں کو تمہارے لیے تاکہ تم (اس احسان کا) شکریہ ادا کرو
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

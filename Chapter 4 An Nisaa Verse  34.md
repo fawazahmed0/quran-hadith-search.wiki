@@ -3176,6 +3176,12 @@ Mard auraton par qawwam (protectors and maintainers) hain, is bina par ke Allah 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+مرد حاکم ہیں عورتوں پر اس واسطے کہ بڑائی دی اللہ نے ایک کو ایک پر اور اس واسطے کہ خرچ کیے انہوں نے اپنے مال [۶۴] پھر جو عورتیں نیک ہیں سو تابعدار ہیں نگہبانی کرتی ہیں پیٹھ پیچھے اللہ کی حفاظت سے [۶۵] اور جن کی بدخوئی کا ڈر ہو تم کو تو ان کو سمجھاؤ اور جدا کرو سونے میں اور مارو [۶۶] پھر اگر کہا مانیں تمہارا تو مت تلاش کرو ان پر راہ الزام کی بیشک اللہ ہے سب سے اوپر بڑا [۶۷]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 مرد عورتوں کے محافظ و منتظم (حاکم) ہیں (ایک) اس لئے کہ اللہ نے بعض (مردوں) کو بعض (عورتوں) پر فضیلت دی ہے اور (دوسرے) اس لئے کہ مرد (عورتوں پر) اپنے مال سے خرچ کرتے ہیں۔ سو نیک عورتیں تو اطاعت گزار ہوتی ہیں اور جس طرح اللہ نے (شوہروں کے ذریعہ) ان کی حفاظت کی ہے۔ اسی طرح پیٹھ پیچھے (شوہروں کے مال اور اپنی ناموس کی) حفاظت کرنے والی ہوتی ہیں اور وہ عورتیں جن کی سرکشی کا تمہیں اندیشہ ہو انہیں (نرمی سے) سمجھاؤ (بعد ازاں) انہیں ان کی خواب گاہوں میں چھوڑ دو اور (آخرکار)۔ انہیں مارو۔ پھر اگر وہ تمہاری اطاعت کرنے لگیں تو پھر ان کے خلاف کوئی اور اقدام کرنے کے راستے تلاش نہ کرو۔ یقینا اللہ (اپنی کبریائی میں) سب سے بالا اور بڑا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Mard aurton per haakim hain iss waja say kay Allah Taalaa ney aik ko doosray per
 mard aurto par haakim hai is wajeh se ke Allah ta’ala ne ek ko dosre par fazilath di hai aur is wajeh se ke mardo ne apne maal qarch kiye hai,pas nek farma-bardaar aurte qaawind ki adam maujodgi mein ba-hifaazath ilaahi nigehdaasht rakhne waaliya hai aur jin aurto ki na-farmaani aur badh-dimaaghi ka tumhe khauf ho unhe nasihath karo aur unhe alag bistaro par chohd do aur unhe maar ki saza do, phir agar wo tabedaari kare, to un par koyi raasta talaash na karo,be’shak Allah ta’ala badi bulandi aur badaayi waala hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+مرد محافظ و نگران ہیں عورتوں پر اس وجہ سے کہ فضیلت دی ہے اللہ تعالیٰ نے مردوں کو عورتوں پر اور اس وجہ سے مرد خرچ کرتے ہیں اپنے مالوں سے (عورتوں کی ضرورت و آرام کے لیے) تو نیک عورتیں اطاعت گزار ہوتی ہیں حفاظت کرنے والی ہوتی ہیں (مردوں) کی غیر حاضری میں اللہ کی حفاظت سے اور وہ عورتیں اندیشہ ہو تمھیں ان کی نافرمانی کا تو (پہلے نرمی سے) انھیں سمجھاؤ اور پھر الگ کردو انھیں خواب گاہوں سے اور (پھر بھی باز نہ آئیں تو ) مارو انھیں پھر اگر وہ اطاعت کرنے لگیں تمہاری تو نہ تلاش کرو ان پر (ظلم کرنے کی) راہ یقیناً اللہ تعالیٰ (عظمت و کبریائی میں ) سب سے بالا سب سے بڑا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

@@ -3176,6 +3176,12 @@ Aur jab faisla chuka diya jayega to shaytan kahega “ haqeeqat yeh hai ke Allah
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور بولا شیطان جب فیصل ہو چکا سب کام بیشک اللہ نے تم کو دیا تھا سچا وعدہ اور میں نے تم سے وعدہ کیا پھر (سو) جھوٹا کیا اور میری تم پر کچھ حکومت نہ تھی مگر یہ کہ میں نے بلایا تم کو پھر تم نے مان لیا میری بات کو سو الزام نہ دو مجھ کو اور الزام دو اپنے آپ کو نہ میں تمہاری فریاد کو پہنچوں نہ تم میری فریاد کو پہنچو میں منکر ہوں (مجھ کو قبول نہیں) جو تم نے مجھ کو شریک بنایا تھا اس سے پہلے البتہ جو ظالم ہیں انکے لئے ہے عذاب دردناک [۳۶]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور جب (ہر قسم کا) فیصلہ ہو جائے گا تو اس وقت شیطان کہے گا کہ بے شک اللہ نے تم سے جو وعدہ کیا تھا وہ سچا تھا اور میں نے بھی تم سے وعدہ کیا تھا مگر میں نے تم سے وعدہ خلافی کی اور مجھے تم پر کوئی تسلط (زور) تو تھا نہیں سوائے اس کے کہ میں نے تمہیں (کفر اور گناہ کی) دعوت دی اور تم نے میری دعوت قبول کر لی پس تم مجھے ملامت نہ کرو (بلکہ) خود اپنے آپ کو ملامت کرو (آج) نہ میں تمہاری فریاد رسی کر سکتا ہوں۔ اور نہ تم میری فریاد رسی کر سکتے ہو اس سے پہلے (دنیا میں) جو تم نے مجھے (خدا کا) شریک بنایا تھا میں اس سے بیزار ہوں بے شک ظالموں کے لئے دردناک عذاب ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Jab aur kaam ka faisla ker diya hayega to shetan kahey ga kay Allah ney to tumhe
 jab aur kaam ka faisla kar diya jayega to shaitaan kahega ke Allah ne to tumhe saccha waada diya tha aur main ne tum se jo waade kiye thein un ka qilaaf kiya, mera tum par koyi dabaao to tha hee nahi, haan main ne tumhe pukaara aur tum ne meri maan li, pas tum mujhe ilzaam na lagaao, balke khud apne aap ko malaamath karo, na main tumhara fariyaad ras aur na tum meri fariyaad ko pahonchne wale, main to sare se maanta hee nahi ke tum mujhe is se pehle Allah ka shareek maante rahe, yaqinan zaalimo ke liye dardnaak azaab hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور داخل کیا جائے گا ان لوگوں کو جو ایمان لائے اور جنھوں نے نیک عمل کیے باغات میں رواں ہونگی جن کے نیجے ندیاں وہ ان میں ہمیشہ رہیں گے اپنے رب کے حکم سے انکی دعا وہاں ایک دوسرے کو یہ ہوگی کہ تم سلامت رہو
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

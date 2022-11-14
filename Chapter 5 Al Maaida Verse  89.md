@@ -3176,6 +3176,12 @@ Tum log jo mohmal (utter vainly) kasamein kha lete ho unpar Allah giraft nahin k
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+نہیں پکڑتا اللہ تم کو تمہاری بیہودہ قسموں پر [۲۱۶] لیکن پکڑتا ہے اس پر جس قسم کو تم نے مضبوط باندھا سو اس کا کفارہ کھانا دینا ہے دس محتاجوں کو اوسط درجہ کا کھانا جو دیتے ہو اپنے گھر والوں کو [۲۱۷] یا کپڑا پہنا دینا دس محتاجوں کو [۲۱۸] یا ایک گردن آزاد کرنی [۲۱۹] پھر جس کو میسر نہ ہوتو روزے رکھنے ہیں تین دن کے [۲۲۰] یہ کفارہ ہے تمہاری قسموں کا جب قسم کھا بیٹھو اور حفاطت رکھو اپنی قسموں کی [۲۲۱] اسی طرح بیان کرتا ہے اللہ تمہارے لئے اپنے حکم تاکہ تم احسان مانو [۲۲۲]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اللہ تم سے تمہاری لایعنی قَسموں پر مواخذہ (بازپرس) نہیں کرے گا۔ مگر جو قسمیں تم نے قصداً کھائی ہیں (اور اس طرح مضبوط کی ہیں) تو ان پر ضرور تم سے مواخذہ کرے گا۔ اور (ایسی قسم توڑنے کا) کفارہ یہ ہے: (۱)دس مسکینوں کو کھانا کھلانا اوسط درجے کا جو تم اپنے گھر والوں کو کھلاتے ہو۔ (۲) یا انہیں کپڑے پہناؤ۔ (۳) یا پھر ایک غلام آزاد کرو۔ اور جس کو اس کا مقدور نہ ہو تو وہ تین روزہ رکھے۔ یہ تمہاری قَسموں کا کفارہ ہے جب تم قَسم کھاؤ اور اپنی قَسموں کی حفاظت کرو (خیال رکھو) اسی طرح اللہ تمہارے لئے اپنے آیات و احکام کھول کر بیان کرتا ہے تاکہ تم شکر گزار بنو۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Allah Taalaa tumhari qasmon mein laghv qasam per tum say moaakhiza nahi farmata 
 Allah ta’ala tumhaari qasmo mein lagho qasam par tum se mu-aaqeza13 nahi farmaata, lekin mu-aaqeza us par farmaata hai, ke tum jin qasmo ko mazbooth kardo, us ka kaffaara das muhtaajo ko khaana dena hai, ausad darje ka jo apne ghar waalo ko khilaate ho ya un ko kapda dena ya ek ghulaam ya laundi ko azaad karna hai, aur jis ko maqdoor14 na ho to teen din ke roze hai, ye tumhaari qasmo ka kaffaara hai, jab ke tum qasam khaalo aur apni qasmo ka qayaal rakho! isi tarah Allah ta’ala tumhaare waaste apne ehkaam bayaan farmaata hai, ta ke tum shukr karo
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+نہ باز پرس کرے گا تم سے اللہ تعالیٰ تمھاری فضول قسموں پر لیکن باز پرس کرے گا تم سے ان قسموں پر جن کو تم پختہ کرچکے ہو تو اس (کے توڑنے) کا کفارہ یہ ہے کہ کھلایا جائے دس مسکینوں کو درمیانی قسم کا کھانا جو تم کھلاتے ہو اپنے گھر والوں کو یا کپڑے پہنائے جائیں انھیں یا آزاد کیا جائے غلام اور جو نہ پائے (ان میں سے کوئی چیز) تو وہ روزے رکھے تین دن یہ کفارہ ہے تمھاری قسموں کا جب تم قسم اٹھاؤ اور حفاظت کیا کرو اپنی قسموں کی اسی طرح کھول کر بیان فرماتا ہے اللہ تعالیٰ تمھارے لیے اپنی آیتیں تاکہ تم شکر یہ ادا کرو۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

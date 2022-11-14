@@ -3176,6 +3176,12 @@ Phir agar (do baar talaq dene ke baad shohar ne aurat ko teesri baar) talaq de d
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+پھر اگر اس عورت کو طلاق دی یعنی تیسری بار تو اب حلال نہیں اس کو وہ عورت اس کے بعد جب تک نکاح نہ کرے کسی خاوند سے اسکے سوا پھر اگر طلاق دیدے دوسرا خاوند تو کچھ گناہ نہیں ان دونوں پر کہ پھر باہم مل جاویں اگر خیال کریں کہ قائم رکھیں گے اللہ کا حکم اور یہ حدیں باندھی ہوئی ہیں اللہ کی بیان فرماتا ہے ان کو واسطے جاننے والوں کے [۳۷۹]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اب اگر (تیسری بار) طلاق (بائن) دے تو اس کے بعد (یہ عورت) اس مرد کے لئے اس وقت تک حلال نہ ہوگی جب تک کسی دوسرے شخص سے شادی نہ کرے۔ اب جب کہ وہ (دوسرا شوہر) اسے طلاق دے دے اور ان دونوں سابقہ میاں بیوی کا خیال ہو کہ وہ حدودِ الٰہیہ کو برقرار رکھ سکیں گے تو ان کے لئے کوئی گناہ نہیں ہے کہ وہ آپس میں (دوبارہ) شادی کر لیں۔ یہ خدا کی مقرر کردہ حدیں ہیں جنہیں وہ صاحبانِ علم کے لئے واضح طور پر بیان کرتا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Phir agar iss ko (teesri baar) tallaq dey dey to abb iss kay liye halal nahi jab
 phir agar us ko (tisri baar) talaaq dede, to ab us ke liye halaal nahi jab tak ke wo aurath us ke siva dosre se nikaah na kare, phir agar wo bhi talaaq dede, to un duno ko mel-jol kar lene mein koyi gunaah nahi, bashart ye ke, ye jaan le ke Allah ki hado ko qaayem rakh sakenge, ye Allah ta’ala ke hudoodh hai jinhe wo jaanne waalo ke liye bayaan farma raha hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+(دوبار طلاق دینے کے بعد) پھر اگر وہ طلاق دے اپنی بیوی کو تو وہ حلال نہ ہوگی اس پر اس کے بعد یہاں تک کہ نکاح کرے کسی اور خاوند کے ساتھ۔ پس اگر وہ (دوسرا) طلاق دے اسے تو کوئی حرج نہیں ان دونوں پر کہ رجوع کرلیں۔ بشرطیکہ انہیں خیال ہو کہ وہ قائم رکھ سکیں گے اللہ کی حدوں کو اور یہ حد یں ہیں اللہ کی وہ بیان فرماتا ہے انہیں ان لوگوں کے لیے جو علم رکھتے ہیں۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

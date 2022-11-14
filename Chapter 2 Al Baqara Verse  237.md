@@ -3176,6 +3176,12 @@ Aur agar tumne haath lagane se pehle talaq di ho, lekin mehar muqarrar kiya ja c
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور اگر طلاق دو ان کو ہاتھ لگانے سے پہلے اور ٹھہرا چکے تھے تم ان کے لئے مہر تو لازم ہوا آدھا اس کا کہ تم مقرر کر چکے تھے مگر یہ کہ درگذر کریں عورتیں یا درگذر کرے وہ شخص کہ اس کے اختیار میں ہے گرہ نکاح کی یعنی خاوند اور تم مرد درگذر کرو تو قریب ہے پرہیزگاری سے اور نہ بھلا دو احسان کرنا آپس میں بیشک اللہ جو کچھ تم کرتے ہو خوب دیکھتا ہے [۳۹۶]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اگر تم عورتوں کو ہاتھ لگانے سے پہلے طلاق دے دو۔ لیکن تم ان کا کچھ حق مہر معین کر چکے ہو۔ تو (اس صورت میں) اس مقررہ حق مہر کا آدھا لازم ہوگا۔ مگر یہ کہ وہ (عورتیں) خود معاف کر دیں یا وہ (ولی) معاف کر دے جس کے ہاتھ میں نکاح کا معاملہ ہے۔ اور اگر تم درگزر کرو (معاف کر دو) تو یہ پرہیزگاری کے زیادہ قریب ہے۔ اور باہمی معاملات میں احسان اور بھلائی کو نہ بھولو۔ بے شک تم جو کچھ کر رہے ہو خدا اسے خوب دیکھ رہا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur agar tum aurton ko iss say pehlay tallaq dey do kay tum ney unhen haath laga
 aur agar tum aurto ko isse pehle talaaq dedo ke tum ne unhe haath lagaaya ho aur tum ne un ka maher bhi muqarrar kar diya ho to muqarrara meher ka aadha meher dedo, ye aur baath hai ke wo khud maaf karde, ya wo shaqs maaf karde jis ke haath mein nikaah ki grah64 hai, tumhaara maaf kar dena taqwa se bahuth nazdeek hai aur aapas ki fazilath aur buzrugi65 ko faraamoosh66 na karo, yaqinan Allah ta’ala tumhaare amaal ko dekh raha hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور اگر تم طلاق دو انہیں اس سے پہلے کہ تم انہیں ہاتھ لگاؤ اور مقرر کرچکے تھے ان کے لیے مہر تو نصف مہر (ادا کرو) جو تم نے مقرر کیا ہے مگر یہ کہ وہ (اپنا حق ) معاف کردیں یا معاف کردے وہ جس کے ہاتھ میں نکاح کی گرہ ہے۔ اور (اے مردو) اگر تم معاف کردو تو یہ بہت قریب ہے تقویٰ سے اور نہ بھلایا کرو احسان کو آپس (کے لین دین) میں بیشک اللہ تعالیٰ جو کچھ تم کرتے ہو خوب دیکھنے والا ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

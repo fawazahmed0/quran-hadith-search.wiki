@@ -3176,6 +3176,12 @@ Zamana e iddat mein khwa tum un bewa aurton ke saath mangni ki irada ishare kana
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور کچھ گناہ نہیں تم پر اس میں کہ اشارہ میں کہو پیغام نکاح ان عورتوں کا یا پوشیدہ رکھو اپنے دل میں اللہ کو معلوم ہے کہ تم البتہ ان عورتوں کا ذکر کرو گے لیکن ان سے نکاح کا وعدہ نہ کر رکھو چھپ کر مگر یہی کہ کہدو کوئی بات رواج شریعت کے موافق اور نہ ارادہ کرو نکاح کا یہاں تک کہ پہنچ جاوے عدت مقررہ اپنی انتہا کو [۳۹۳] اور جان رکھو کہ اللہ کو معلوم ہے جو کچھ تمہارے دل میں ہے سو اس سے ڈرتے رہو اور جان رکھو کہ اللہ بخشنے والا اور تحمل کرنے والا ہے[۳۹۴]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اگر تم (عدت کے دوران) عورتوں کی اشارہ و کنایہ میں خواستگاری کرو (پیغام نکاح دو) یا اسے اپنے دلوں میں چھپائے رکھو تو اس میں تم پر کچھ گناہ نہیں ہے۔ اللہ کو معلوم ہے کہ تم جلد ان کو یاد کروگے (تو بے شک کرو) مگر ان سے کوئی خفیہ قول و قرار نہ کرو۔ سوا اس کے کہ مناسب طریقہ سے کوئی بات کرو۔ (اشارہ و کنایہ سے) اور جب تک مقررہ مدت پوری نہ ہو جائے۔ اس وقت تک عقد نکاح کا ارادہ بھی نہ کرو۔ اور خوب جان لو کہ خدا تمہارے دلوں کے اندر کی بات کو بھی خوب جانتا ہے۔ لہٰذا اس سے ڈرتے رہو اور خوب جان لو کہ خدا بخشنے والا اور حلیم و بردبار ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Tum per iss mein koi gunah nahi kay tum isharatan kanayatan inn aurton say nikka
 tum par is mein koyi gunaah nahi ke tum ishaaratan kinaayatan61 un aurto se nikaah ki baabat kaho ya apne dil mein poshida62 iraada karo, Allah ta’ala ko ilm hai ke tum zaroor un ko yaad karoge, lekin tum un se poshida waade na karlo, haan ye aur baath hai ke tum bhali baath bola karo, aur aqd nikaah jab tak ke iddath qatam na ho jaaye poqta na karo, jaan rakho ke Allah ta’ala ko tumhaare dilo ki baatho ka bhi ilm hai, tum us se khauf khaate raha karo aur ye bhi jaan rakho ke Allah ta’ala baqshish aur hilm63 waala hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور کوئی گناہ نہیں تم پر اس بات میں کہ اشارہ سے پیغام نکاح دو اِ ن عورتوں کو یا جو چھپائے ہو تم اپنے دلوں میں جانتا ہے اللہ تعالیٰ کہ تم ضرور اس کا ذکر کرو گے البتہ نہ وعدہ لینا ان سے خفیہ طور پر بھی مگر یہ کہ کہو (ان سے ) شریعت کے مطابق کوئی بات اور نہ پکی کرلو نکاح کی گرہ یہاں تک کہ پہنچ جائے عدت اپنی انتہا کو اور جان لو کہ یقیناً اللہ جانتا ہے جو تمہارے دلوں میں ہے سو اس ڈرتے رہو اور جان لو کہ بےشک اللہ تعالیٰ بہت بخشنے والا حلم والا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

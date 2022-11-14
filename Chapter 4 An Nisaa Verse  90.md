@@ -3176,6 +3176,12 @@ Albatta woh munafiq is hukum se mustasna (exception) hain jo kisi aisi qaum se j
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+مگر وہ لوگ جو ملاپ رکھتے ہیں ایک قوم سے کہ تم میں اور ان میں عہد ہے یا آئے ہیں تمہارے پاس کہ تنگ ہو گئے ہیں دل ان کے تمہاری لڑائی سے اور اپنی قوم کی لڑائی سے بھی اور اگر اللہ چاہتا تو ان کو تم پر زور دے دیتا تو ضرور لڑتے تم سےسو اگر یکسو رہیں وہ تم سے پھر تم سے نہ لڑیں اور پیش کریں تم پر صلح تو اللہ نے نہیں دی تم کو ان پر راہ [۱۴۴]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 سوا ان کے جو ان لوگوں سے جا ملیں جن کے اور تمہارے درمیان (جنگ نہ کرنے کا) معاہدہ ہے یا اس حالت میں تمہارے پاس آئیں کہ ان کے سینے (دل) میں تمہارے ساتھ یا اپنی قوم کے ساتھ جنگ کرنے سے تنگ آچکے ہوں (ایسے منافق قتل کے اس حکم سے مستثنیٰ ہیں) اگر خدا چاہتا تو ان کو تم پر مسلط کر دیتا اور وہ ضرور تم سے لڑتے تو پھر اگر وہ تم سے کنارہ کشی کر لیں اور تمہارے ساتھ جنگ نہ کریں اور صلح کا پیغام بھیجیں تو اللہ نے تمہارے لئے ان کے خلاف کوئی قدم اٹھانے کی کوئی راہ نہیں رکھی ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Siwaye unn kay jo uss qom say talluq rakhtay hon jin say tumhara mohaeeda ho chu
 sivaaye un ke jo us khaum se taalluq rakhte ho jin se tumhaara maaheda ho chuka hai ya jo tumhaare paas us haalath mein aaye ke tum se jung karne se bhi tang dil hai aur apni khaum se bhi jung karne se tang dil hai aur agar Allah ta’ala chaahta to unhe tum par musallath kar deta aur wo tum se yaqinan jung karte,pas agar ye log tum se kinaara kashi eqtiyaar karle aur tum se ladaayi na kare aure tumhari jaanib sulaah ka paighaam daale to Allah ta’ala ne tumhaare liye un par koyi raah ladaayi ki nahi ki
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+مگر ان کو (قتل نہ کرو) جو تعلق رکھتے ہیں اس قوم سے کہ تمہارے درمیان اور ان کے درمیان معاہدہ ہے یا آگئے ہوں تمہارے پاس اس ھال میں کہ تنگ ہوچکے ہوں ان کے سینے کہ جنگ کریں تم سے یا جنگ کریں اپنی قوم سے اور اگر چاہتا اللہ تعالیٰ تو مسلط کردیتا انھیں تم پر تو وہ ضرور لڑتے تم سے پھر اگر وہ کنارہ کرلیں تم سے اور جنگ نہ کریں تمہارے ساتھ اور بھیجیں تمہاری طرف صلح (کا پیغام) تو نہیں بنائی اللہ تعالیٰ نے تمہارے لیے ان پر (زیادتی کرنے کی) راہ ۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

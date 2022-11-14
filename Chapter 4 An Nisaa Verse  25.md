@@ -3176,6 +3176,12 @@ Aur jo shaks tum mein se itni maqdarat na rakhta ho ke khandani musalmaan aurato
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور جو کوئی نہ رکھے تم میں مقدور اس کا کہ نکاح میں لائے بیبیاں مسلمان تو نکاح کر لے ان سے جو تمہارے ہاتھ کا مال ہیں جو کہ تمہارے آپس کی لونڈیاں ہیں مسلمان [۴۹] اور اللہ کو خوب معلوم ہے تمہاری مسلمانی تم آپس میں ایک ہو [۵۰] سو ان سے نکاح کرو ان کے مالکوں کی اجازت سے اور دو ان کے مہر موافق دستور کے قید میں آنے والیاں ہوں نہ مستی نکالنے والیاں اور نہ چھپی یاری کرنے والیاں [۵۱] پھر جب قید نکاح میں آ چکیں تو اگر کریں بے حیائی کا کام تو ان پر آدھی سزا ہے بیبیوں کی سزا سے [۵۲] یہ اس کے واسطے ہے جو کوئی تم میں ڈرے تکلیف میں پڑنے سے اور صبر کرو تو بہتر ہے تمہارے حق میں اور اللہ بخشنے والا مہربان ہے [۵۳]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور تم میں سے جو شخص مالی حیثیت سے اس کی قدرت نہ رکھتا ہو کہ وہ (خاندانی) مسلمان آزاد عورتوں سے نکاح کر سکے۔ تو وہ ان مسلمان لونڈیوں سے (نکاح کرلے) جو تمہاری ملکیت میں ہوں اور اللہ تمہارے ایمان کو خوب جانتا ہے تم (اسلام کی حیثیت سے) سب ایک دوسرے سے ہو۔ پس ان (لونڈیوں) کے مالکوں کی اجازت سے نکاح کرو۔ اور بھلائی کے ساتھ ان کے حق مہر ادا کرو۔ تاکہ وہ (قید نکاح میں آکر) پاکدامن رہیں۔ اور شہوت رانی نہ کرتی پھریں۔ اور نہ ہی چوری چھپے آشنا بناتی پھریں۔ سو جب وہ قید نکاح میں محفوظ ہو جائیں تو اگر اب بدکاری کا ارتکاب کریں تو ان کے لئے آزاد عورتوں کی نصف سزا ہوگی۔ یہ رعایت (کہ خاندانی مسلمان آزاد عورت سے نکاح کرنے کی قدرت نہ ہو تو کنیز سے نکاح کرنے کا جواز) اس شخص کے لئے ہے جسے (نکاح نہ کرنے سے) بدکاری میں مبتلا ہونے کا اندیشہ ہو اور اگر ضبط سے کام لو تو یہ تمہارے لیے بہتر ہے اور اللہ بڑا بخشنے والا اور بڑا رحم کرنے والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur tum mein say jiss kissi ko aazad musalman aurton say nikkah kerney ki poori 
 aur tum mein se jis kisi ko azaad musalmaan aurato se nikaah karne ki puri wus-ath wa taaqath na ho to wo musalmaan laundiyo se jin ke tum maalik ho (apna nikaah karle) Allah tumhaare amaal ko ba-qoobi jaanne waala hai, tum sab aapas mein ek hee to ho,is liye un ke maaliko ki ijaazath se un se nikaah karlo,aur qaayede ke mutaabiq un ke meher un ko do,wo paak daaman ho, na ke elaaniya badh-kaari karne waaliya, na qofiya ashnaayi karne waaliya,pas jab ye laundiya nikaah mein aa jaaye phir agar wo behayaayi ka kaam kare to unhe aadhi saza hai,us saza se jo azaad aurto ki hai, kanizo se nikaah ka ye hukm tum mein se un logo ke liye hai jinhe gunaah aur takleef ka andesha ho,aur tumhaara zabth7 karna bahuth behtar hai aur Allah ta’ala bada baqshne waala aur badi rehmath waala hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور جو نہ رکھتا ہو تم میں سے اس کی طاقت کہ نکاح کرے آزاد مسلمان عورتوں سے تو وہ نکاح کرے جو تمہارے قبضہ میں ہیں تمہاری کنیزیں جو مسلمان ہیں اور اللہ تعالیٰ بہتر جانتا ہے تمہارے ایمان ( کی کیفیت) کو بعض تمہارا بعض (کی جنس) سے ہے تو نکاح کرلو ان سے ان کے سرپرستوں کی اجازت سے اور دو ان کو مہر ان کے دستور کے موافق (تاکہ نکاح سے ) وہ پاکدامن بن جائیں نہ (اعلانیہ) زنا کار اور نہ بنانے والی ہوں پوشیدہ یار اور جب وہ نکاح سے محفوظ ہوجائیں پھر اگر وہ ارتکاب کریں بدکاری کا تو ان پر اس سزا کا نصف ہے جو آزاد عورتوں کے لیے ہے یہ (لونڈیوں سے نکاح کی اجازت) اس کے لیے ہے جسے خطرہ ہو بدکاری میں مبتلا ہونے کا تم سے ۔ اور تمہارا صبر کرنا بہتر ہے تمہارے لیے اور اللہ تعالیٰ غفور رحیم ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

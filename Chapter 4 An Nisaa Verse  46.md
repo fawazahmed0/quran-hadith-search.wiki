@@ -3176,6 +3176,12 @@ Jo log Yahudi ban gaye hain unmein kuch log hain jo alfaz ko unke mahal se pher 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+بعضے لوگ یہودی پھیرتے ہیں بات کو اس کے ٹھکانے سے [۸۲] اور کہتے ہیں ہم نے سنا اور نہ مانا [۸۳] اور کہتے ہیں کہ سن نہ سنایا جائیو [۸۴] اور کہتے ہیں راعنا [۸۵] موڑ کر اپنی زبان کو اور عیب لگانے کو دین میں [۸۶] اور اگر وہ کہتے ہم نے سنا اور مانا اور سن اور ہم پر نظر کر تو بہتر ہوتا ان کے حق میں اور درست لیکن لعنت کی ان پر اللہ نے ان کے کفر کے سبب سو وہ ایمان نہیں لاتے مگر بہت کم [۸۷]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 یہودیوں میں سے کچھ ایسے بھی ہیں جو کلموں کو ان کے موقع و محل سے پھیر دیتے ہیں اور زبانوں کو توڑ موڑ کر اور دین پر اعتراض کرتے ہوئے کہتے ہیں کہ ’’سمعنا و عصینا‘‘ (ہم نے سنا مگر مانا نہیں) اور ’’اسمع غیر مسمع‘‘ (اور سنو تمہاری بات نہ سنی جائے) اور ’’راعنا‘‘ (ہمارا لحاظ کرو)۔ اگر وہ اس کی بجائے یوں کہتے ’’سمعنا و اطعنا‘‘ (ہم نے سنا اور مانا) اور ‘‘اسمع‘‘ (اور سنیئے) ‘‘وانظرنا‘‘ (اور ہماری طرف دیکھئے) تو یہ ان کے لئے بہتر اور زیادہ درست ہوتا۔ مگر اللہ نے کفر کی وجہ سے ان پر لعنت کی ہے (اپنی رحمت سے دور کر دیا ہے) اس لئے وہ بہت کم ایمان لائیں گے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Baaz yahud kalmaat ko unn ki theek jagah say hair pher ker detay hain aur kehtay
 baaz yahood kalimaath ko un ki theek jagah se her pher kar dete hai aur kehte hai ke hum ne suna aur na-farmaani ki aur sun us ke baghair ke tu suna jaaye aur hamaari riaayath kar! (lekin us kehne mein) apni zabaan ko pech9 dete hai aur deen mein taana dete hai aur agar ye log kehte ke hum ne suna aur humne farma-bardaari ki aur aap suniye aur hamein dekhiye to ye un ke liye bahuth behtar aur nihaayath hee munaasib tha,lekin Allah ta’ala ne un ke kufr ki wajeh se unhe laanath ki hai, pas ye bahuth hee kam imaan laate hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+کچھ لوگ جو یہودی ہیں پھیر دیتے ہیں (اللہ کے کلام کو ) اس کی آسلی جگہوں سے اور کہتے ہیں ہم نے سنا اور ہم نے نافرمانی کی اور (کہتے ہیں) سنو تم نہ سنائے جاؤ اور ( کہتے ہیں) ’’راعِنا‘‘ بل دیتے ہوئے اپنی زبانوں کو اور طعنہ زنی کرتے ہوئے دین مین اور اگر وہ (یوں) کہتے ہم نے (آپ کا ارشاد) سنا اور (اسے) مان لیا اور (ہماری عرض) سنیے اور نگاہِ (کرم) فرمائیے ہم پر تو ہوتا بہت بہتر ان کے لیے اور بہت درست لیکن (اپنی رحمت سے) دور کردیا انھیں اللہ نے بوجہ ان کے کفر کے پس نہیں ایمان لائیں گے مگر تھوڑے سے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

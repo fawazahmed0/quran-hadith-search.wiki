@@ -3176,6 +3176,12 @@ Ibtida mein sab log ek hi tareeqe par thay (phir yeh haalat baqi na rahi aur ikh
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+تھے سب لوگو ایک دین پر پھر بھیجے اللہ نے پیغمبر خوشخبری سنانے والے اور ڈرانے والے اور اتاری انکےساتھ کتاب سچی کہ فیصلہ کرے لوگوں میں جس بات میں وہ جھگڑا کریں اور نہیں جھگڑا ڈالا کتاب میں مگر انہی لوگوں نے جن کو کتاب ملی تھی اس کے بعد کہ ان کو پہنچ چکے صاف حکم آپس کی ضد سے پھر اب ہدایت کی اللہ نے ایمان والوں کو اس سچی بات کی جس میں وہ جھگڑ رہے تھے اپنے حکم سے اور اللہ بتلاتا ہے جس کو چاہے سیدھا راستہ [۳۳۶]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 (پہلے) سب انسان ایک ہی دین (فطرت) پر تھے، (پھر جب ان میں باہمی اختلاف پیدا ہوئے) تو خدا نے انبیاء بھیجے۔ (جو نیکوکاروں کو) خوشخبری دینے والے (اور بدکاروں) کو ڈرانے والے تھے اور ان کے ساتھ برحق کتاب نازل کی (جس میں قانون تھا)۔ تاکہ لوگوں کے اختلاف کا فیصلہ کرے اور یہ اختلاف انہی لوگوں نے کیا جن کو وہ (کتاب) دی گئی تھی اور وہ بھی تب کہ جب کھلی ہوئی دلیلیں ان کے سامنے آچکی تھیں۔ محض بغاوت اور زیادتی کی بنا پر۔ تو خدا نے اپنے حکم سے ایمان والوں کو ان اختلافی باتوں میں راہِ حق کی طرف راہنمائی فرمائی۔ اور خدا جسے چاہتا ہے سیدھے راستے کی طرف راہنمائی فرماتا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Dar-asal log aik hi giroh thay Allah Taalaa ney nabiyon ko khushkhabri denay aur
 dar asl log ek hee gruh38 thein, Allah ta’ala ne nabiyo ko khush qabriya dene aur daraane waala bana kar bheja aur un ke saath sacchi kitabein naazil farmaayi, ta ke logo ke har eqtelaafi amr39 ka faisla ho jaaye, aur sirf unhee logo ne jinhe kitaab di gayi thi apne paas dalaayel40 aa chukne ke baadh aapas ke baghz wa eenaad41 ki wajeh se us mein eqtelaaf kiya, is liye Allah paak ne imaan waalo ki is eqtelaaf mein bhi haq ki taraf apni mashiyath42 se rehbari ki aur Allah jis ko chaahe sidhi raah ki taraf rehbari karta hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+(ابتدا میں) سب لوگ ایک ہی دین پر تھے (پھر جب انمیں اختلاف پیدا ہوگیا) تو بھیجے اللہ نے انبیاء خوشخبری سنا نے والے اور ڈرانے والے اور نازل فرمائی ان کے ساتھ کتاب برحق تاکہ فیصلہ کردے لوگوں کے درمیان جن باتوں میں جھگڑنے لگے گے اور کسی نے اختلاف نہیں کیا اس میں بجز ان لوگوں کے جنہیں کتاب دی گئی تھی بعد ازاں کہ آگئی تھیں ان کے پاس روشن دلیلیں (اسکی وجہ) ایک دوسرے سے حسد تھا۔ پس اللہ نے ہدایت بخشی انھیں جو ایمان لائے تھے ان سچی باتوں پر جن میں وہ اختلاف کیا کرتے تھے اپنی توفیق سے اور اللہ تعالیٰ ہدایت دیتا ہے جسے چاہتا ہے سیدے راستے کی طرف۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

@@ -3176,6 +3176,12 @@ Aey logon jo iman laye ho, jab tum nashey ki halat mein ho to namaz ke qareeb na
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو نزدیک نہ جاؤ نماز کے جس وقت کہ تم نشہ میں ہو یہاں تک کہ سمجھنے لگو جو کہتے ہو اور نہ اس وقت کہ غسل کی حاجت ہو مگر راہ چلتے ہوئے یہاں تک کہ غسل کر لو [۷۸] اور اگر تم مریض ہو یا سفر میں یا آیا ہے کوئی شخص جائے ضرور سے یا پاس گئے ہو عورتوں کے پھر نہ ملا تم کو پانی تو ارادہ کرو زمین پاک کا پھر ملو اپنے منہ کو اور ہاتھوں کو [۷۹] بیشک اللہ ہے معاف کرنے والا بخشنے والا [۸۰]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے ایمان والو۔ نماز کے قریب مت جاؤ جبکہ نشہ کی حالت میں ہو یہاں تک کہ (نشہ اتر جائے اور) تمہیں معلوم ہو کہ تم کیا کہہ رہے ہو؟ اور نہ ہی جنابت کی حالت میں (نماز کے قریب جاؤ) یہاں تک کہ غسل کر لو۔ الا یہ کہ تم راستے سے گزر رہے ہو (سفر میں ہو)۔ اور اگر تم بیمار ہو یا سفر میں ہو یا تم سے کوئی بیت الخلاء سے ہو کے آئے۔ یا تم نے عورتوں سے مباشرت کی ہو اور تمہیں پانی نہ ملے تو پھر پاک مٹی سے تیمم کر لو۔ کہ (اس سے) اپنے چہروں اور ہاتھوں کے کچھ حصہ پر مسح کرلو۔ بے شک اللہ بڑا معاف کرنے والا ہے، بڑا بخشنے والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aey eman walo! Jab tum nashay mein mast ho namaz kay qarib bhi na jao jab tak ka
 ae imaan waalo! jab tum nashe mein masth ho, namaaz ke qareeb bhi na jaao, jab tak ke apni baath ko samajhne na lago aur janaabath ki haalath mein jab tak ke ghusul na karlo,haan agar raah chalte guzar jaane waale ho to aur baath hai,aur agar tum bimaar ho ya safar mein ho ya tum mein se koyi qaza haajath se aaya ho ya tum ne aurto se mubaasherath ki ho aur tumhe paani na mile to paak mitthi ka qasd8 karo aur apne muh aur apne haath mal lo,be-shak Allah ta’ala maaf karne waala baqshne waala hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو! نہ قریب جاؤ نماز کہ جب کہ تم نشہ کی حالت میں ہو یہاں تک کہ تم سمجھنے لگو جو (زبان) سے کہتے ہو اور نہ جنابت کی حالت میں مگر یہ کہ تم سفر کررہے ہو یہاں تک کہ تم غسل کرلو اور اگر ہو تم بیمار یا سفر میں یا آئے کوئی تم میں سے قضائے حاجت سے یا ہاتھ لگایا ہو تم نے (اپنی ) عورتوں کو پھر نہ پاؤ تم پانی تو ( اس صورت میں ) تیمم کرلو پاک مٹی سے اور (اس کا طریقہ یہ ہے کہ ) ہاتھ پھیرو اپنے چہروں پر اور اپنے بازؤں پر بیشک اللہ تعالیٰ معاف فرمانے والا بڑا بخشنے والا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

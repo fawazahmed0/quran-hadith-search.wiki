@@ -3176,6 +3176,12 @@ Jab unhein hamari saaf saaf baatein sunayi jati hain to woh log jo humse milne k
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور جب پڑھی جاتی ہیں ان کے سامنے آیتیں ہماری واضح کہتے ہیں وہ لوگ جن کو امید نہیں ہم سے ملاقات کی لے آ کوئی قرآن اس کے سوا یا اس کو بدل ڈال [۲۷] تو کہہ دے میرا کام نہیں کہ اس کو بدل ڈالوں اپنی طرف سے میں تابعداری کرتا ہوں اسی کی جو حکم آئے میری طرف میں ڈرتا ہوں اگر نافرمانی کروں اپنے رب کی بڑے دن کے عذاب سے [۲۸]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور جب انہیں ہماری آیاتِ بینات (واضح آیتیں) پڑھ کر سنائی جاتی ہیں تو جو لوگ مرنے کے بعد ہماری بارگاہ میں حاضری کی توقع نہیں رکھتے وہ کہتے ہیں کہ اس کے علاوہ کوئی اور قرآن لاؤ یا اس میں رد و بدل کر دو۔ آپ کہہ دیجیے! کہ مجھے یہ حق نہیں ہے کہ میں اپنی طرف سے اس میں کچھ رد و بدل کر دوں! میں تو بس اسی کی پیروی کرتا ہوں جو میری طرف وحی کی جاتی ہے اگر میں اپنے پروردگار کی نافرمانی کروں تو میں ایک بڑے دن کے عذاب سے ڈرتا ہوں۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur jab inn kay samney humari aayaten parhi jati hain jo bilkul saaf saaf hain t
 aur jab un ke samne hamari ayate padi jati hai jo bilkul saaaf saaf hai tuh ye log jin ko hamare paas ane ki ummid nahi hai yo kehte hai ke is ke siva koi dosra Qur’an laiyye, ya is mein kuch tarmim kar dijiye, aap(sallallahualaihiwassallam) yo keh dijiye ke mujhe ye haq nahi ke main apni taraf se is mein tarmim kardo, bus main tuh osi ka itteba karonga jo mere paas wahi ke zariye se pahocha hai, agar main apne rab ki na-farmaani karo, to main ek bade din ke azaab ka nadesha rakhta hoon
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+آپ فرمادیجیے اگر چاہتا اللہ تعالیٰ تو میں نہ پڑھتا اسے تم پر اور نہ ہی وہ آگا ہ کرتا تمھیں اس سے۔ میں تو گزار چکا ہوں تمھارے درمیاں عمر (کا ایک حصہ) اس سے پہلے ۔ کیا تم (اتنا بھی) نہیں سمجھتے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

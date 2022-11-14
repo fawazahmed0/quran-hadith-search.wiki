@@ -3176,6 +3176,12 @@ Aey logon jo iman laye ho, agar tum mein se koi apne deen se phirta hai (to phir
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو جو کوئی تم میں پھرے گا اپنے دین سے تو اللہ عنقریب لاوے گا ایسی قوم کو کہ اللہ انکو چاہتا ہے اور وہ اس کو چاہتے ہیں نرم دل ہیں مسلمانوں پر زبردست ہیں کافروں پر لڑتے ہیں اللہ کی راہ میں اور ڈرتے نہیں کسی کے الزام سے [۱۶۸] یہ فضل ہے اللہ کا دے گا جس کو چاہے اور اللہ کشائش والا ہے خبردار [۱۶۹]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے ایمان والو! جو تم میں سے اپنے دین سے مرتد ہو جائے (پھر جائے) تو خدا کو کیا پروا؟ ﷲ عنقریب ایسے لوگوں کو لے آئے گا جن سے وہ محبت کرتا ہوگا اور وہ اس سے محبت کرتے ہوں گے۔ وہ مؤمنوں پر نرم اور کافروں پر سخت ہوں گے وہ اللہ کی راہ میں جہاد کریں گے اور کسی ملامت کرنے والے کی ملامت کی پرواہ نہ کریں گے۔ یہ اللہ کا فضل ہے، جسے چاہتا ہے، عطا کرتا ہے اور اللہ بڑا وسعت والا بڑا جاننے والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aey eman walo! Tum mein say jo shaks apney deen say phir jaye to Allah Taalaa bo
 ae iman walo tum mein se jo shaqs apne deen se phir jae,tuh Allah tala bahuth jald aisi khaom ko laega jo Allah ki mehbob hogi aur wo bhi Allah se muhabbath rakhti hogi,wo narm dil honge musalmano par aur saqth aur tez honge kuffar par,Allah ki rah mein jihad karenge aur kisi malamath karne wale ki malamath ki parwah bhi na karenge,ye hai Allah tala ka fazl,jise chahe de,Allah tala badi wus-ath wala aur zabardast ilm wala hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو! جو پھر گیا تم میں سے اپنے دین سے (تو اس کی بدنصیبی) سو عنقریب لے آئے گا اللہ تعالیٰ ایک ایسی قوم محبت کرتا ہے اللہ ان سے اور وہ محبت کرتے ہیں اس سے جو نرم ہوں گے ایماندروں کے لیے بہت سخت ہوں گے کافروں پر جہاد کریں گے اللہ کی راہ مین اور نہ ڈریں گے کسی ملامت کرنے والے کی ملامت سے ۔ یہ (محض) اللہ کا فضل (وکرم) ہے نوازتا ہے اس سے جسے چاہتا ہے اور اللہ تعالیٰ بڑی کشادہ رحمت والا سب کچھ جاننے والا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

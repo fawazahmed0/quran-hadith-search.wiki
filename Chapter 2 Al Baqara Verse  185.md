@@ -3176,6 +3176,12 @@ Ramazan woh mahina hai jismein Quran nazil kiya gaya jo Insaano ke liye sarasar 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+مہینہ رمضان کا ہے جس میں نازل ہوا قرآن ہدایت ہے واسطے لوگوں کو اور دلیلیں روشن راہ پانے کی اور حق کو باطل سے جدا کرنے کی [۲۷۹] سو جو کوئی پائے تم میں سے اس مہینہ کو تو ضرور روزے رکھے اسکے [۲۸۰] اور جو کوئی ہو بیمار یا مسافر تو اس کو گنتی پوری کرنی چاہیئے اور دنوں سے [۲۸۱] اللہ چاہتا ہے تم پر آسانی اور نہیں چاہتا تم پر دشواری اور اس واسطے کہ تم پوری کرو گنتی اور تاکہ بڑائی کرو اللہ کی اس بات پر کہ تم کو ہدایت کی اور تاکہ تم احسان مانو [۲۸۲]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ماہ رمضان وہ (مقدس) مہینہ ہے جس میں قرآن نازل کیا گیا جو تمام انسانوں کے لئے ہدایت ہے اور اس میں راہنمائی اور حق و باطل میں امتیاز کی کھلی ہوئی نشانیاں ہیں جو اس (مہینہ) میں (وطن میں) حاضر ہو (یا جو اسے پائے) تو وہ روزے رکھے اور جو بیمار ہو یا سفر میں ہو تو اتنے ہی روزے کسی اور وقت میں (رکھے)۔ اللہ تمہاری آسانی و آسائش چاہتا ہے تمہاری تنگی و سختی نہیں چاہتا اور یہ بھی (چاہتا ہے) کہ تم (روزوں کی) تعداد مکمل کرو۔ اور اس (احسان) پر کہ اس نے تمہیں سیدھا راستہ دکھایا تم اس کی کبریائی و بڑائی کا اظہار کرو۔ تاکہ تم شکر گزار (بندے) بن جاؤ۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Maah-e-ramzan woh hai jiss mein quran utaara gaya jo logon ko hidayat kerney wal
 maahe ramzaan wo hai jis mein Qur’aan utaara gaya jo logo ko hidaayath karne waala hai aur jis mein hidaayath ki aur haq wa baatil ki tameez ki nishaaniya hai, tum mein se jo shaqs is mahine ko paaye ose roze rakhna chahiye, haan jo bimaar ho ya musaafir ho ose dosre dino mein ye ginti puri karni chahiye, Allah ta’ala ka iraada tumhaare sath asaani ka hai,saqti ka nahi, wo chaahta hai ke tum ginti puri karlo aur Allah ta’ala ki di hoyi hidaayath par us ki badaayi bayaan karo aur us ka shukar karo
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ماہ رمضان المبارک جس میں اتارا گیا قرآن ف اس حال میں کہ یہ راہ حق دکھاتا ہے لوگوں کو اور (اس میں ) روشن دلیلیں ہیں ہدایت کی اور حق وباطل میں تمیز کر نے کی۔ سو جو کوئی پائے ف تم میں سے اس مہینہ کو تو وہ یہ مہینہ روزے رکھے۔ اور جو کوئی ف بیمار ہو، یا سفر میں ہو تو اتنے روزے اور دنوں میں رکھ لے۔ اللہ تعالیٰ چاہتا ہے تمہارے لئے سہولت اور نہیں چاہتا ف تمہارے لئے دشواری اور (چاہتا ہے کہ ) تم گنتی پوری کر لیا کرو۔ اور اللہ کی بڑائی بیان کیا کرو اس پر کہ اس نے تمہیں ہدایت دی اور تاکہ تم شکر گزاری کیا کرو
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

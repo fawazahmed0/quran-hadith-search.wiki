@@ -3176,6 +3176,12 @@ Agar tum safar ki haalat mein ho aur dastawez likhne ke liye koi kaatib (scribe)
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور اگر تم سفر میں ہو اور نہ پاؤ کوئی لکھنے والا تو گرو ہاتھ میں رکھنی چاہیئے پھر اگر اعتبار کرے ایک دوسرے کا تو چاہئے کہ پورا ادا کرے وہ شخص کہ جس پر اعتبار کیا اپنی امانت کو اور ڈرتا رہے اللہ سے جو رب ہے اس کا اور مت چھپاؤ گواہی کو اور جو شخص اس کو چھپاوے تو بیشک گنہگار ہے دل اس کا اور اللہ تمہارے کاموں کو خوب جانتا ہے [۴۵۸]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اگر تم سفر میں ہو اور تمہیں کاتب نہ ملے تو رہن باقبضہ رکھ لو۔ اور اگر تم میں سے ایک کو دوسرے پر اعتبار ہو۔ تو جس پر اعتبار کیا گیا ہے۔ اسے چاہیے کہ اپنی امانت واپس کر دے اور اپنے پروردگار (کی مخالفت) سے ڈرے۔ اور گواہی کو نہ چھپاؤ۔ اور جو اسے چھپائے گا اس کا دل گنہگار ہوگا۔ اور تم جو کچھ کرتے ہو اللہ اس کو خوب جانتا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur agar tum safar mein ho aur likhney wala na pao to rehan qabzay mein rakh liy
 aur agar tum safar mein ho aur likhne waala na paao to rehen qabza mein rakh liya karo, haan agar aapas mein ek dosre se mutma-in ho, to jise amaanat di gayi hai wo ose adaa karde aur Allah ta’ala se darta rahe jo us ka rab hai aur gawaahi ko na chupaao, aur jo ose chupaale wo gunehgaar dil waala hai aur jo kuch tum karte ho ose Allah ta’ala qoob jaanta hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور اگر تم سفر میں ہو اور نہ پاؤ کوئی لکھنے والا تو کوئی چیز گروی رکھ لیا کرو اور اس کا قبضہ دے دیا کرو پھر اگر اعتبار کرلے کوئی تم میں سے دوسرے پر پس چاہیے کہ ادا کردے وہ جس پر اعتبار کیا گیا ہے اپنی امانت کو اور ضروری ہے کہ ڈرتا رہے اللہ سے جو اس کا رب ہے، اور مت چھپاؤ گواہی کو اور جو شخص چھپاتا ہے اسے تو یقیناً گنہگار ہے اس کا ضمیر اور اللہ تعالیٰ جو کچھ تم کرتے ہو خوب جاننے والا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

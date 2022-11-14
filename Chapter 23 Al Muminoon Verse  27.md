@@ -3176,6 +3176,12 @@ Humne uspar wahee ki ke “hamari nigrani mein aur hamari wahee ke mutabiq kasht
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+پھر ہم نے حکم بھیجا اُسکو کہ بنا کشتی ہماری آنکھوں کے سامنے اور ہمارے حکم سے پھر جب پہنچے ہمارا حکم اور ابلے تنور تو تو ڈال لے کشتی میں ہر چیز کا جوڑا دو دو اور اپنے گھر کے لوگ [۲۹] مگر جسکی قسمت میں پہلے سے ٹھہر چکی ہے بات [۳۰] اور مجھ سے بات نہ کر ان ظالموں کے واسطے بیشک اُنکو ڈوبنا ہے [۳۱]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 سو ہم نے ان کی طرف وحی بھیجی کہ تم ہماری نگرانی اور ہماری وحی کے مطابق کشتی بناؤ۔ پس جب ہمارا عذاب آجائے۔ اور تنور سے پانی ابلنے لگے تو ہر قسم کے نر اور مادہ (جانوروں) میں سے جوڑا جوڑا (اس میں) داخل کرلو۔ اور اپنے گھر والوں کو بھی سوا ان کے جن کے خلاف پہلے سے فیصلہ ہو چکا ہے۔ اور ظالموں کے بارے میں مجھ سے کوئی بات نہ کرنا کیونکہ یہ اب یقیناً غرق ہونے والے ہیں۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ To hum ney unn ki taraf wahee bheji kay tu humari aankhon kay samney humari wahe
 to hum ne un ki taraf wahi bheji, ke tu hamaari aankho ke saamne hamaari wahi ke mutaabiq ek kashti bana, jab hamara hukm aa jaaye aur tanvvor ubal pade, to , tu har qism ka ek ek joda us mein rakh le aur apne ahal ko bhi, magar un mein se jin ki baabath hamaari baath pehle guzar chuki hai, qabardaar jin logo ne zulm kiya hai, un ke baare mein, mujh se kuch kalaam na karna, wo to sab duboye jayenge
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+تو ہم نے وحی بھیجی ان کی طرف کہ بناؤ ایک کشتی ہماری نگاہوں کے سامنے اور ہمارے حکم کے مطابق۔ پھر جب آجائے ہمارا عذاب اور (پانی) اُبل پڑے تنور سے تو داخل کر لو اس میں ہر جوڑے میں سے دو دو اور اپنے گھر والوں کو بجز ان کے جن کے بارے میں پہلے فیصلہ ہو چکا ہے ان میں سے ، اور گفتگو نہ کرنا میرے ساتھ ان کے متعلق جنھوں نے ظلم کیا وہ تو ضرور غرق کیے جائیں گے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

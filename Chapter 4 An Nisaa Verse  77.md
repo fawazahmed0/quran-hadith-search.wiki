@@ -3176,6 +3176,12 @@ Tumne un logon ko bhi dekha jinse kaha gaya tha ke apne haath rokey rakkho aur n
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+کیا تو نے نہ دیکھا ان لوگوں کو جن کو حکم ہوا تھا کہ اپنے ہاتھ تھامے رکھو اور قائم رکھو نماز اور دیتے رہو زکوٰۃ [۱۲۲] پھر جب حکم ہوا ان پر لڑائی کا اسی وقت ان میں ایک جماعت ڈرنےلگی لوگوں سے جیسا ڈر ہو اللہ کا یا اس سے بھی زیادہ ڈر اور کہنے لگے اے رب ہمارے کیوں فرض کی ہم پر لڑائی کیوں نہ چھوڑے رکھا ہم کو تھوڑی مدت تک [۱۲۳] کہہ دےکہ فائدہ دنیا کا تھوڑا ہے اور آخرت بہتر ہے پرہیزگار کو اور تمہارا حق نہ رہے گا ایک تاگے برابر [۱۲۴]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 کیا تم نے ان لوگوں کو نہیں دیکھا جن سے کہا گیا تھا کہ اپنے ہاتھ روکے رہو اور نماز پڑھو اور زکوٰۃ ادا کرو۔ پھر جب ان پر جدال و قتال فرض کر دیا گیا۔ تو ان میں سے ایک گروہ انسانوں سے اس طرح ڈرنے لگا، جیسے اللہ سے ڈرنا چاہیے یا اس سے بھی زیادہ۔ اور کہنے لگا پروردگار! تو نے کیوں (اتنا جلدی) ہم پر جہاد فرض کر دیا۔ اور تھوڑی مدت تک ہمیں مہلت کیوں نہ دی؟ (اے نبی) کہہ دیجیے کہ دنیا کا سامان بہت تھوڑا ہے اور جو متقی و پرہیزگار ہے اس کے لئے آخرت بہت بہتر ہے اور تم پر کھجور کی گھٹلی کے ریشہ برابر (ذرہ بھی) ظلم نہیں کیا جائے گا۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Kiya tum ney unhen nahi dekha jinhen hukum kiya gaya tha kay apney haathon ko ro
 kya tum ne unhe nahi dekha jinhe hukm kiya gaya tha ke apne haatho ko roke rakho aur namaaze padte raho aur zakaath ada karte raho,phir jab unhe jihaad ka hukm diya gaya to osi waqt un ki ek jamaath logo se is qadar darne lagi jaise Allah ta’ala ka dar ho, balke us se bhi zyaada,aur kehne lage aye hamaare rab! tu ne hum par jihaad kyo farz kar diya? kyo hamein thodi si zindagi aur na jine di? aap keh dijiye ke dunya ki soodh-mandhi 13 to bahuth hee kam hai aur parhezgaaro ke liye to aaqirath hee behtar hai,aur tum par ek dhaage ke baraabar bhi sitam rawa na rakha jayega
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+کیا نہیں دیکھا آپ نے ان لوگوں کی طرف جنھیں جب کہا گیا کہ روکو اپنے ہاتھوں کو اور قائم کرو نماز اور ادا کرو زکوٰۃ (ان باتوں کو تو مان لیا) پھر جب فرض کیا گیا ان پر جہاد تب ایک گروہ ان میں سے ڈرنے لگ گیا لوگوں سے جیسے ڈرا جاتا ہے خدا سے یا س سے بھی زیادہ اور کہنے لگے اے ہمارے پروردگار ! کیوں فرض کردیا تونے ہم پر جہاد (اور) کیوں نہ مہلت دی تونے ہمیں تھوڑی مدت تک ( اے ترجمان حقیقت انھیں) کہو دنیا کا سامن بہت قلیل ہے اور آخرت زیادہ بہتر ہے اس کے لیے جو تقویٰ اختیار کیے ہے اور نہیں ظلم کیا جائے گا تم پر کھجور کی گٹھلی کے ریشہ کے برابر۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

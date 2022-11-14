@@ -3176,6 +3176,12 @@ Log puchte hain maah e haraam mein ladna kaisa hai? Kaho: ismein ladna bahut bur
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+تجھ سے پوچھتے ہیں مہینہ حرام کو کہ اس میں لڑنا کیسا [۲۴۳] کہہ دے لڑائی اس میں بڑا گناہ ہے [۳۴۴] اور روکنا اللہ کی راہ سے اور اس کو نہ ماننا اور مسجد الحرام سے روکنا اور نکال دینا اسکے لوگوں کو وہاں سے اس سے بھی زیادہ گناہ ہے اللہ کے نزدیک [۳۴۵] اور لوگوں کو دین سے بچلانا قتل سے بھی بڑھ کر ہے [۳۴۶] اور کفار تو ہمیشہ تم سے لڑتے ہی رہیں گے یہاں تک کہ تم کو پھیر دیں تمہارے دین سے اگر قابو پاویں [۳۴۷] اور جو کوئی پھرے تم میں سے اپنے دین سے پھر مر جاوے حالت کفر ہی میں تو ایسوں کے ضائع ہوئے عمل دنیا اور آخرت میں اور وہ لوگ رہنے والے ہیں دوزخ میں وہ اس میں ہمیشہ رہیں گے [۳۴۸]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 (مشرک) لوگ آپ سے حرمت والے مہینے میں جنگ کرنے کے متعلق سوال کرتے ہیں۔ کہہ دیجیے اس میں جنگ کرنا بڑا جرم ہے (مگر) خدا کی راہ سے روکنا، اور اس کا انکار کرنا اور مسجد (کی حرمت) کا انکار کرنا (اور لوگوں کو اس سے روکنا) اور اس کے باشندوں کو وہاں سے نکالنا۔ خدا کے نزدیک اس (جنگ) سے بھی بڑا جرم ہے۔ اور فتنہ گری قتل سے بھی زیادہ سنگین گناہ ہے۔ اور وہ لوگ برابر تم سے لڑتے رہیں گے یہاں تک کہ اگر ان کا بس چلے تو وہ تمہیں تمہارے دین سے ہی پلٹا دیں۔ (مگر یاد رکھو) کہ تم میں سے جو بھی اپنے دین سے پھر کر کفر کی حالت میں مرے گا۔ تو یہ وہ بدنصیب لوگ ہیں جن کے اعمال دنیا و آخرت میں رائیگاں ہو جائیں گے۔ یہی لوگ دوزخی ہیں جو ہمیشہ ہمیشہ اس میں رہیں گے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Log aap say hurmat walay maheenon mein laraee ki babat sawal kertay hain aap keh
 log aap se hurmath waale mahino45 mein ladaayi ki baabath46 sawaal karte hai, aap kehdi jiye ke un mein ladaayi karna bada gunaah hai, lekin Allah ki raah se rokna, us ke saath kufr karna, aur masjid haraam se rokna, wahaa ke rehne waalo ko wahaa se nikaalna, Allah ke nazdeek is se bhi bada gunaah hai, ye fitna qatal se bhi bada gunaah hai, ye log tum se ladaayi bhidaayi karte hee rahenge yahaa tak ke agar un se ho sake to tumhe tumhaare deen se murtad47 karde aur tum se jo log apne deen se palat jaaye aur osi kufr ki haalath mein mare un ke amaal dunyaawi aur uqravi sub ghaarath ho jayenge, ye log jahannami honge aur hamesha hamesha jahannam mein hee rahenge
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وہ پوچھتے ہیں آپ سے کہ ماہ حرام میں جنگ کرنے کا حکم کیا ہے آپ فرمائیے کہ لڑائی کرنا اس میں بڑا گناہ ہے لیکن روک دینا اللہ کی راہ سے اور کفر کرنا اس کے ساتھ اور (روک دینا) مسجد حرام سے اور نکال دینا اسمیں بسنے والوں کو اس ، اسے بھی بڑے گناہ ہیں اللہ کے نزدیک اور فتنہ (و فساد) قتل سے بھی بڑا گنا ہے۔ اور ہمیشہ لڑتے رہیں گے تم سے یہاں تک کہ پھیر دیں تمہیں تمہارے دین سے اگر بن پڑے اور جو پھر سے تم میں سے اپنے دین سے پھر مرجائے حالت کفر پر تو یہی وہ (بدنصیب) ہیں کہ ضائع ہوگئے ان کے عمل دینا و آخرت میں اور یہی دوزخی ہیں، وہ اس میں ہمیشہ رہنے والے ہیں۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

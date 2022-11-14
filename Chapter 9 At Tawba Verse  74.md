@@ -3176,6 +3176,12 @@ Yeh log khuda ki kasam kha kha kar kehte hain ke humne woh baat nahin kahi, hala
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+قسمیں کھاتے ہیں اللہ کی کہ ہم نے نہیں کہا اور بیشک کہا ہے انہوں نے لفظ کفر کا اور منکر ہو گئے مسلمان ہو کر [۸۰] اور قصد کیا تھا اس چیز کا جو ان کو نہ ملی [۸۱] اور یہ سب کچھ اسی کا بدلہ تھا کہ دولتمند کر دیا ان کو اللہ نے اور اسکے رسول نے اپنے فضل سےسو اگر توبہ کر لیں تو بھلا ہے ان کے حق میں اور اگر نہ مانیں گے تو عذاب دے گا انکو اللہ عذاب دردناک دنیا اور آخرت میں اور نہیں ان کا روئے زمین پر کوئی حمایتی اور نہ مددگار [۸۲]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وہ تمہارے سامنے اللہ کی قَسمیں کھاتے ہیں کہ انہوں نے (وہ بات) نہیں کہی۔ حالانکہ انہوں نے یقینا کفر کا کلمہ کہا ہے۔ اور اسلام لانے کے بعد کفر اختیار کیا ہے اور انہوں نے وہ کام کرنے کا قصد کیا ہے جسے وہ کر نہ سکے ان کی یہ سب خشمناکی اور عیب جوئی صرف اس وجہ سے ہے کہ خدا و رسول نے (مالِ غنیمت دے کر) ان کو تونگر کر دیا ہے۔ سو اگر وہ اب بھی توبہ کر لیں تو یہ ان کے لئے بہتر ہے اور اگر وہ روگردانی کریں تو اللہ انہیں دنیا و آخرت میں دردناک عذاب دے گا۔ اور تمام روئے زمین پر ان کا کوئی حامی اور یار و مددگار نہ ہوگا۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Yeh Allah ki qasmen kha ker kehtay hain kay enhon ney nahi kaha halankay yaqeena
 ye Allah ki qasme kha kar kehte hai ke unhone nahi kaha,halan ke yaqinan kufr ka kalma un ki zaban se nikal chuka hai aur ye apne islam ke badh kafir ho gae hai aur unhone us kaam ka qasd bhi kiya jo pora na kar sa ke,ye sirf isi bath ka inteqam le rahe hai ke inhe Allah ne apne fazl se aur us ke rasol(saws) ne daulath mandh kar diya,agar ye ab bhi tauba karle tuh ye un ke haq mein behtar hai aur agar muh mude rahe tuh Allah tala unhe dunya wa aqirath mein dardnak azaab dega aur zamin bhar mein un ka koi himayati aur madadgar na khada hoga
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور کچھ ان میں سے وہ ہیں جنھوں نے وعدہ کیا اللہ کے ساتھ کہ اگر اس نے دیا ہمیں اپنے فضل سے تو ہم دل کھول کر خیرات دیں گے اور ضرور ہوجائیں گے نیکو کاروں میں ۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

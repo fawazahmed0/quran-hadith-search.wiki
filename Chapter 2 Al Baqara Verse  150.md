@@ -3176,6 +3176,12 @@ Aur jahan se bhi tumhara guzar ho apna rukh masjid e haraam ki taraf phera karo,
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور جہاں سے تو نکلے منہ کر اپنا مسجدالحرام کی طرف اور جس جگہ تم ہوا کرو منہ کرو اسی کی طرف [۲۱۳] تاکہ نہ رہے لوگوں کو تم سے جگھڑنے کا موقع مگر جو ان میں بے انصاف ہیں سو ان سے [یعنی انکے اعتراضوں سے] مت ڈرو اور مجھ سے ڈرو [۲۱۴] اور اس واسطے کہ کامل کروں تم پر فضل اپنا اور تاکہ تم پاؤ راہ سیدھی [۲۱۵]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور آپ جب بھی کہیں نکلیں تو (نماز کے وقت) اپنا منہ مسجد الحرام کی طرف ہی موڑیں اور (اے مسلمانو!) تم بھی جہاں کہیں ہو (نماز کے وقت) اپنے مونہوں کو اسی (مسجد الحرام) کی طرف ہی کر لیا کرو۔ (اس حکم کی بار بار تکرار سے ایک غرض یہ ہے کہ) تاکہ لوگوں (مخالفین) کو تمہارے خلاف کوئی دلیل نہ ملے۔ سوا ان لوگوں کے لیے جو ظالم ہیں (کہ ان کی زبان تو کسی طرح بھی بند نہیں ہو سکتی)۔ تو تم ان سے نہ ڈرو بلکہ مجھ سے ڈرو (دوسری غرض یہ ہے) کہ تم پر میری نعمت تام و تمام ہو جائے (اور تیسری غرض یہ ہے) کہ شاید تم ہدایت یافتہ ہو جاؤ ۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur jiss jagah say aap niklen apna mun masjid-e-haram ki taraf pher len aur jaha
 aur jis jagah se aap nikle apna mu masjid haraam ki taraf pherle aur jaha kahi tum ho apne chehre osi taraf kiya karo, ta ke logo ki koi hujjath23 tum par baaqi na reh jaaye, sivaaye un logo ke jinhone un mein se zulm kiya hai, tum un se na daro, mujh hee se daro aur ta ke main apni nemath tum par puri karo aur is liye bhi ke tum raahe rasth pao
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور جہاں سے آپ (باہر) نکلیں تو موڑ لیا کریں اپنا رخ (نماز کے وقت) مسجد حرام کی طرف اور (اے مسلمانو! ) جہاں کہیں تم ہو تو پھیر لیا کرو اپنے منہ اس کی طرف تاکہ نہ رہے لوگوں کو تم پر اعتراض (کی گنجائش) ف بجز ان لوگوں کے جو نا انصافی کریں ان سے سو نہ ڈرو تم ان سے (بلکہ صرف) مجھ سے ڈرا کرو تاکہ میں پورا کردوں اپنا انعام تم پر ف تاکہ تم راہ راست پر ثابت قدم رہو
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

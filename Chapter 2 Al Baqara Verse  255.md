@@ -3176,6 +3176,12 @@ Allah woh zinda e javed (hamesha rehne wali) hasti hai, jo tamaam qayinaat ko sa
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اللہ اس کے سوا کوئی معبود نہں زندہ ہے سب کا تھامنے والا [۴۱۶] نہیں پکڑ سکتی اس کو اونگھ اور نہ نیند اسی کا ہے جو کچھ آسمانوں اور زمین میں ہے ایسا کون ہے جو سفارش کرے اس کے پاس مگر اجازت سے جانتا ہے جو کچھ خلقت کے روبرو ہے اور جو کچھ انکے پیچھے ہے اور وہ سب احاطہ نہیں کر سکتے کسی چیز کا اس کی معلومات میں سے مگر جتنا کہ وہی چاہے گنجائش ہے اس کی کرسی میں تمام آسمانوں اور زمین کو اور گراں نہیں اس کو تھامنا ان کا اور وہی ہے سب سے برتر عظمت والا [۴۱۷]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اللہ (ہی وہ ذات) ہے۔ جس کے علاوہ کوئی الٰہ نہیں ہے۔ زندہ (جاوید) ہے۔ جو (ساری کائنات کا) بندوبست کرنے والا ہے۔ اسے نہ اونگھ آتی ہے اور نہ نیند۔ جو کچھ آسمانوں اور جو کچھ زمین میں ہے وہ سب اسی کا ہے۔ کون ہے جو اس کی (پیشگی) اجازت کے بغیر اس کی بارگاہ میں (کسی کی) سفارش کرے؟ جو کچھ بندوں کے سامنے ہے وہ اسے بھی جانتا ہے۔ اور جو کچھ ان کے پیچھے ہے اسے بھی جانتا ہے۔ اور وہ (بندے) اس کے علم میں سے کسی چیز (ذرا) پر بھی احاطہ نہیں کر سکتے۔ مگر جس قدر وہ چاہے۔ اس کی کرسی (علم و اقتدار) آسمان و زمین کو گھیرے ہوئے ہے۔ ان دونوں (آسمان و زمین) کی نگہداشت اس پر گراں نہیں گزرتی وہ برتر ہے اور بڑی عظمت والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Allah Taalaa hi mabood-e-bar haq hai jiss kay siwa koi mabood nahi jo zinda aur 
 Allah ta’ala hee maboodh bar-haq hai jis ke siva koyi maboodh nahi jo zinda aur sab ka thaamne waala hai, jise na oong aaye na neend, us ki milkiyath mein zameen aur asmaano ki tamaam cheeze hai, kaun hai jo us ki ijaazath ke baghair us ke saamne shifa’ath kar sake, wo jaanta hai jo un ke saamne hai aur jo un ke piche hai, aur wo us ke ilm mein se kisi cheez ka ehaata nahi kar sakte magar jitna wo chaahe, us ki kursi ki wus-ath ne zameen wa asmaan ko gher rakha hai aur Allah ta’ala un ki hifaazath se na thakta aur na uktaata70 hai, wo to bahuth buland aur bahuth bada hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اللہ (وہ ہے کہ) کوئی عبادت کے لائق نہیں بغیر اس کے زندہ ہے سب کو زندہ رکھنے والا ہے نہ اس کو اونگھ آتی ہے اور نہ نیند اُسی کا ہے جو کچھ آسمانوں میں ہے اور جو کچھ زمین میں ہے کون ہے جو سفارش کرسکے اسکے پاس بغیر اس کی اجازت کے جانتا ہے جو ان سے پہلے (ہوچکا) ہے اور جو ان کے بعد (ہونے والا) ہے اور وہ نہیں گھیر سکتے کسی چیز کو اس کے علم سے مگر جتنا وہ چاہے سما رکھا ہے اس کی کرسی نے آسمانوں اور زمین کو اور نہیں تھکاتی اسے زمین و آسمان کی حفاظت اور وہی ہے سب سے بلند عظمت والا ۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

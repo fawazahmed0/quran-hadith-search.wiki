@@ -3176,6 +3176,12 @@ Yeh Rasool (jo hamari taraf se Insaano ki hidayat par mamoor huey) humne unko ek
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+یہ سب رسول فضیلت دی ہم نے ان میں بعض کو بعض سے کوئی تو وہ ہے کہ کلام فرمایا اس سے اللہ نے اور بلند کئے بعضوں کے درجے اور دیے ہم نے عیسٰیؑ مریم کے بیٹے کو معجزے صریح اور قوت دی اس کو روح القدس یعنی جبریل سے [۴۱۲] اور اگر اللہ چاہتا تو نہ لڑتے وہ لوگ جو ہوئے ان پیغمبروں کے پیچھے بعد اس کے کہ پہنچ چکے ان کے پاس صاف حکم لیکن ان میں اختلاف پڑ گیا پھر کوئی تو ان میں ایمان لایا اور کوئی کافر رہا اور اگر چاہتا اللہ تو وہ باہم نہ لڑتے لیکن اللہ کرتا ہے جو چاہے [۴۱۳]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 یہ سب پیغمبر ہیں جن میں سے ہم نے بعض کو بعض پر فضیلت دی ہے۔ ان میں سے بعض وہ ہیں جن سے خدا نے کلام کیا اور ان میں سے بعض کے درجے بلند کئے۔ اور ہم نے عیسیٰ بن مریم کو کئی معجزے دیئے۔ اور روح القدس کے ذریعہ سے ان کی تائید کی اور اگر خدا (جبراً) چاہتا تو ان (پیغمبروں) کے بعد آنے والے لوگ اپنے پاس معجزے آجانے کے بعد آپس میں نہ لڑتے۔ لیکن انہوں نے آپس میں اختلاف کیا۔ پھر ان میں سے کچھ ایمان لائے اور بعض نے کفر اختیار کیا۔ اور اگر خدا (جبراً) چاہتا تو یہ لوگ آپس میں نہ لڑتے۔ مگر خدا جو چاہتا ہے وہی کرتا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Yeh rasool hain jin mein say hum ney baaz ko baaz per fazilat di hai inn mein sa
 ye rasool hai jin mein se hum ne baaz ko baaz par fazilath di hai, in mein se baaz wo hai jin se Allah ta’ala ne baath cheeth ki hai aur baaz ke darje bulandh kiye hai, aur hum ne Isa bin Maryam ko maujezaath ataa farmaaye aur ruhul qudos se un ki tayeed ki, agar Allah ta’ala chaahta to un ke baadh waale apne paas daleel aa jaane ke baadh hargiz aapas mein ladaayi bhidaayi na karte, lekin un logo ne eqtelaaf kiya, un mein se baaz to momin hoye aur baaz kaafir, aur agar Allah ta’ala chaahta to ye aapas mein na ladte, lekin Allah ta’ala jo chaahta hai karta hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+یہ آیتیں ہیں اللہ کی ہم پڑھتے ہیں انھیں آپ پر (اے حبیب) ٹھیک ٹھیک اور یقیناً آپ رسولوں میں سے ہیں۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

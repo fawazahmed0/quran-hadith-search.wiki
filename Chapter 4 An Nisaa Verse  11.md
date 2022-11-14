@@ -3176,6 +3176,12 @@ Tumhari aulad ke barey mein Allah tumhein hidayat karta hai ke : Mard ka hissa d
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+حکم کرتا ہے تم کو اللہ تمہاری اولاد کے حق میں کہ ایک مرد کا حصہ ہے برابر ہے دو عورتوں کے [۱۹] پھر اگر صرف عورتیں ہی ہوں دو سے زیادہ تو ان کے لئے ہے دو تہائی اس مال سےجو چھوڑ مرا اور اگر ایک ہی ہو تو اس کے لئے آدھا ہے [۲۰] اور میت کے ماں باپ کو ہر ایک کے لئے دونوں میں سے چھٹا حصہ ہے اس مال سے جو کہ چھوڑ مرا اگر میت کے اولاد ہے [۲۱] اور اگر اس کے اولاد نہیں اور وارث ہیں اسکے ماں باپ تو اس کی ماں کا ہے تہائی [۲۲] پھر اگر میت کے کئ بھائی ہیں تو اس کی ماں کا ہے چھٹا حصہ [۲۳] بعد وصیت کے جو کر مرا یا بعد ادائے قرض کے [۲۴] تمہارے باپ اور بیٹے تم کو معلوم نہیں کون نفع پہنچائے تم کو زیادہ حصہ مقرر کیا ہوا اللہ کا ہے بیشک اللہ خبردار ہے حکمت والا [۲۵]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اللہ تمہاری اولاد کے بارے میں تمہیں ہدایت کرتا ہے کہ لڑکے کا حصہ برابر ہے دو لڑکیوں کے اب اگر لڑکیاں ہی وارث ہوں اور ہوں بھی دو سے اوپر تو ان کو دو تہائی ترکہ دیا جائے گا اور ایک لڑکی (وارث) ہو تو اسے آدھا ترکہ دیا جائے گا۔ اور اگر میت صاحب اولاد ہو تو اس کے والدین میں سے ہر ایک کے لئے ترکہ کا چھٹا حصہ ہوگا (اور باقی اولاد کا) اور اگر بے اولاد ہو۔ اور اس کے والدین ہی اس کے وارث ہوں تو اس کی ماں کو تیسرا حصہ ملے گا (باقی ۳/۲ باپ کو ملے گا) اور اگر اس (مرنے والے) کے بھائی (بہن) ہوں تو پھر اس کی ماں کو چھٹا حصہ ملے گا (باقی ۶/۵ بہن بھائیوں کو ملے گا) مگر یہ تقسیم اس وقت ہوگی، جب میت کی وصیت پوری کر دی جائے۔ جو وہ کر گیا ہو اور اس کا قرضہ ادا کر دیا جائے گا جو اس پر ہو۔ تم نہیں جانتے کہ تمہارے ماں باپ یا تمہاری اولاد میں سے نفع رسانی کے لحاظ سے کون تمہارے زیادہ قریب ہے۔ یہ حصے اللہ کی طرف سے مقرر ہیں، یقینا اللہ بڑا جاننے والا اور بڑا حکمت والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Allah Taalaa tumhen tumhari aulad kay baray mein hukum kerta hai kay aik larkay 
 Allah ta’ala tumhe tumhaari aulaad ke baare mein hukm karta hai ke ek ladke ka hissa do ladkiyo ke baraabar hai aur agar sirf ladkiya hee ho, aur do se zyaada ho to unhe maal matruka5 ka do-tihaayi milega, aur agar ek hee ladki ho, to us ke liye adhaa hai aur mayyath ke maa baap mein se har ek ke liye us ke chohde hoye maal ka cheta hissa hai, agar us ki (mayyath) ki aulad ho,aur agar aulaad na ho aur maa baap waaris hote ho to us ki maa ke liye tisra hissa hai,haan agar mayyath ke kayi bhai ho to phir us ki maa ka cheta hissa hai,ye hisse us wasiyath (ki takmil) ke baadh hai jo marne waala kar gaya ho, ya adhaaye qarz ke baadh, tumhaare baap ho ya tumhaare bete,tumhe nahi maalom ke un mein kaun tumhe nafa pahochaane mein zyaada qareeb hai,ye hisse Allah ta’ala ki taraf se muqarrar karda hai,beshak Allah ta’ala pure ilm aur kaamil hikmato waala hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+حکم دیتا ہے تمھیں اللہ تمہاری اولا (کی میراث) کے بارے میں ایک مرد (لڑکے) کا (حصہ) برابر ہے دو عورتوں (لڑکیوں) کے حصہ کے پھر اگر ہوں صرف لڑکیاں دو سے زائد تو ان کے لیے دو تہائی ہے جو میت نے چھوڑا اور اگر ہو ایک ہی لڑکی تو اس کے لیے نصف ہے اور میت کے ماں باپ میں سے ہر ایک کو چھٹا حصہ ملے گا اس سے جو میت نے چھوڑا بشرطیکہ میت کی اولاد ہو اور اگر نہ ہو اس کی اولاد اور اس کے وارث صرف ماں باپ ہی ہوں تو اس کی ماں کا تیسرا حصہ ہے (باقی سب باپ کا ) اور اگر میت کے بہن بھائی بھی ہوں تو ماں کا چھٹا حصہ ہے (اور یہ تقسیم) اس وصیت کو پورا کرنے کے بعد ہے جو میت نے کی اور قرض ادا کرنے کے بعد ۔ تمہارے باپ اور تمہارے بیٹے تم نہیں جانتے کون اس میں سے زیادہ قریب ہے تمھیں نفع پہنچانے میں یہ حصے مقرر ہیں اللہ تعالیٰ کی طرف سے بےشک اللہ تعالیٰ (تمہاری مصلحتوں کو) جاننے والا ہے بڑا دانا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

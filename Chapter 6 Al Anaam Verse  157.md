@@ -3176,6 +3176,12 @@ Aur ab tum yeh bahana bhi nahin kar sakte ke agar humpar kitab nazil ki gayi hot
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+یا کہنے لگو کہ اگر ہم پر اترتی کتاب تو ہم تو راہ پر چلتے ان سے بہتر سو آ چکی تمہارے پاس حجت تمہارے رب کی طرف سے اور ہدایت اور رحمت [۲۱۵] اب اس سے زیادہ ظالم کون جو جھٹلاوے اللہ کی آیتوں کو اور ان سے کتراوے ہم سزا دیں گے ان کو جو ہماری آیتوں سے کتراتے ہیں برا عذاب بدلے میں اس کترانے کے [۲۱۶]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 یا یہ (نہ) کہو کہ اگر ہم پر کتاب نازل کی گئی ہوتی تو ہم ان لوگوں سے زیادہ راہِ راست پر ہوتے۔ تو اب (تمہارے تمام عذر بہانے قطع کرنے کے لیے) تمہارے پروردگار کی طرف سے کھلی ہوئی دلیل اور ہدایت و رحمت (قرآن کی صورت میں) آگئی ہے سو اب اس سے بڑھ کر ظالم کون ہوگا جو آیاتِ الٰہی کو جھٹلائے اور ان سے روگردانی کرے۔ ہم عنقریب ان لوگوں کو جو ہماری آیات سے روگردانی کرتے ہیں۔ بڑے عذاب کی سزا دیں گے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Ya yun na kaho kay agar hum per koi kitab nazil hoti to hum inn say bhi ziyada r
 ya yo na kaho ke agar hum par koyi kitaab naazil hoti to hum un se bhi zyaada raahe raasth par hote, so ab tumhaare paas tumhaare rab ke paas se ek kitaab waaze aur rehnumaayi ka zariya aur rehmath aa chuki hai, ab us shaqs se zyaada zaalim kaun hoga jo hamaari aayato ko jhota bataaye aur us se roke, hum jald hee un logo ko jo ke hamaari aayato se rokte hai, un ke us rokne ke sabab saqth saza denge
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+یا یہ نہ کہو کہ اگر اتاری گئی ہوتی ہم پر کتاب تو ہوتے ہم زیادہ ہدایت پانے والے ان سے بےشک آگئی ہے تمھارے پاس روشن دلیل اپنے رب کی رف اور سراسر ہدایت اور رحمت تو کون زیادہ ظالم ہے اس سے جس نے جھٹلایا اللہ تعالیٰ کی آیتوں کو اور منہ پھیرا ان سے عنقریب ہم سزا دیں گے انھیں جو منہ موڑتے ہیں ہماری آیتوں سے برے عذاب سے اس وجہ سے کہ وہ منہ پھیرا کرتے تھے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

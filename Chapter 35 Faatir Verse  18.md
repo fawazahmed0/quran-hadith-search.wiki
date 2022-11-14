@@ -3176,6 +3176,12 @@ Koi bojh uthane wala kisi dusre ka bojh na uthayega.Aur agar koi lada hua (heavi
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور نہ اٹھائے گا کوئی اٹھانے والا بوجھ دوسرے کا اور اگر پکارے کوئی بوجھل اپنا بوجھ بٹانے کو کوئی نہ اٹھائے اس میں سے ذرا بھی اگر چہ ہو قرابتی [۲۶] تو تو ڈر سنا دیتا ہے انکو جو ڈرتے ہیں اپنے رب سے بن دیکھے اور قائم رکھتے ہیں نماز [۲۷] او جو کوئی سنورے گا تو یہی ہے کہ سنورے گا اپنے فائدہ کو اور اللہ کی طرف ہے سب کو پھر جانا [۲۸]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور کوئی بوجھ اٹھانے والا (گنہگار) کسی دوسرے کا بوجھ نہیں اٹھائے گا اور اگر کوئی بھاری بوجھ والا اس کے اٹھانے کیلئے (کسی کو) بلائے گا تو اس میں سے کچھ بھی نہ اٹھایا جائے گا اگرچہ وہ رشتہ دار ہی کیوں نہ ہو؟ (اے رسول(ص)!) آپ صرف انہی لوگوں کو ڈرا سکتے ہیں جو بے دیکھے اپنے پروردگار سے ڈرتے ہیں اور جو (باقاعدہ) نماز پڑھتے ہیں اور جو (گناہوں سے) پاکیزگی اختیار کرتا ہے تو وہ اپنے ہی فائدہ کیلئے پاکباز رہتا ہے (آخرکار) اللہ ہی کی طرف (سب کی) بازگشت ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Koi bhi bojh uthaney wala doosray ka bojh nahi uthaye ga agar koi giran baar doo
 koyi bhi boojh uthaane waala dosre ka boojh nahi uthaayega, agar koyi gira-baar1 dosre ko apna boojh uthaane ke liye bulaayega to wo us mein se kuch bhi na uthaayega, go qaraabat-daar hee ho, tu sirf unhee ko agaah kar sakta hai jo ghayebana taur par apne rab se darte hai aur namaazo ki paabandi karte hai aur jo bhi paak ho jaaye, wo apne hee nafe ke liye paak hoga, lautna Allah hee ki taraf hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور بوجھ نہیں اٹھائے گا کوئی گنہگار کسی دوسرے کا بوجھ اور اگر بلائے گا پشت پر بوجھ اٹھانے والا (کسی کو) اپنا بوجھ اٹھانے کے لیے ، تو نہ اٹھائی جا سکے گی اس کے بوجھ سے کوئی شے اگرچہ کوئی قریبی رشتہ دار ہی ہو آپ صرف ان کو ڈرا سکتے ہیں جو اپنے رب سے بِن دیکھے ڈرتے ہیں اور صحیح صحیح ادا کرتے ہیں نماز اور جو پاکیزگی اختیار کرتا ہے سو وہ اپنی بھلائی کے لیے ہی اختیار کرتا ہے اور (یاد رکھوآخر کار) اللہ کی طرف ہی لوٹنا ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

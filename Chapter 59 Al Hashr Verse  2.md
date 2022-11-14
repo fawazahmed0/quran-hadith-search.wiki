@@ -3176,6 +3176,12 @@ Wahi hai jisne ehle kitaab kafiron ko pehle hi hamle mein unke gharon se nikaal 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وہی ہے جس نے نکال دیا اُنکو جو منکر ہیں کتاب والوں میں اُنکے گھروں سے [۲] پہلے ہی اجتماع پر لشکر کے [۳] تم نہ اٹکل کرتے تھے کہ نکلیں گے اور وہ خیال کرتے تھے کہ اُنکو بچا لیں گے اُنکے قلعے اللہ کے ہاتھ سے پھر پہنچا اُن پر اللہ جہاں سے اُنکو خیال نہ تھا اور ڈال دی اُنکے دلوں میں دھاک [۴] اجاڑنے لگے اپنے گھر اپنے ہاتھوں اور مسلمانوں کے ہاتھوں [۵] سو عبرت پکڑو اے آنکھ والو [۶]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وہ وہی ہے جس نے اہلِ کتاب کے کافروں (بنی نضیر) کو پہلی بار اکٹھا کر کے ان کے گھروں سے نکال دیا۔ تمہیں گمان بھی نہ تھا کہ وہ نکل جائیںگے اور وہ بھی خیال کرتے تھے کہ ان کے قلعے انہیں اللہ (کی گر فت) سے بچا لیں گے تو اللہ (کا قہر) ایسی جگہ سےایا جہاں سے ان کو خیال بھی نہیں تھا اور اس نے ان کے دلوں میں (رسول(ص) کا) رعب ڈال دیا تو وہ اپنے ہی ہاتھوں سے اپنے گھروں کو خراب و برباد کر رہے تھے اور اہلِ ایمان کے ہاتھوں سے بھی عبرت حاصل کرو اے دیدۂ بینا رکھنے والو۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Wohi hai jiss ney ehal-e-kitab mein say kafiron ko unn kay gharon say pehlay has
 wahi hai jis ne ahle kitaab mein se kaafiro ko un ke gharo se pehle hashr ke waqt nikaala, tumhaara gumaan (bhi) na tha ke wo niklenge aur wo khud (bhi) samajh rahe thein ke un ke (sangeen) qile unhe Allah ke azaab se bacha lenge, pas un par Allah ka azaab aisi jageh se aa pada ke unhe gumaan bhi na tha aur un ke dilo mein Allah ne rob daal diya aur wo apne gharo ko apne hee haatho ujaad rahe thein aur musalmaano ke haatho (barbaadh karwa rahe thein) pas aye aankho waalo! ibrath haasil karo
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وہی تو ہے جو باھر نکال لا یا اہل کتاب کے کافروں کو ان کے گھروں سے پہلی جلاوطنی کے وقت تم نے کبھی یہ خیال بھی نہ کیا تھا کہ وہ نکل جائیں گے اور وہ بھی گمان کرتے تھے کہ انہیں ان کے قلعے بچالیں گے اللہ (کے قہر) سے پس آیا ان پر اللہ (کا قہر) اس جگہ سے جس کا انہیں خیال بھی نہ آیا تھا اور اللہ نے ڈال دیا ان کے دلوں میں رعب چنانچہ وہ برباد کر رہے ہیں اپنے گھروں کو اپنے ہاتھوں سے اور اہل ایمان کے ہاتھوں سے پس عبرت حاصل کرو اے دیدۂ بینا رکھنے والو
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

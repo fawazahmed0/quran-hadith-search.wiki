@@ -3176,6 +3176,12 @@ Allah ki khushnudi ke liye jab hajj aur umra ki niyat karo to usey poora karo au
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اورپورا کرو حج اور عمرہ اللہ کے واسطے [۳۰۶] پھر اگر تم روک دیے جاؤ تو تم پر ہے جو کچھ کہ میسر ہو قربانی سے اور حجامت نہ کرو اپنے سروں کی جب تک پہنچ نہ چکے قربانی اپنے ٹھکانے پر [۳۰۷] پھر جو کوئی تم میں سے بیمار ہو یا اس کو تکلیف ہو سر کی تو بدلا دیوے روزے یا خیرات یا قربانی[۳۰۸] پھر جب تمہاری خاطر جمع ہو تو جو کوئی فائدہ اٹھائے عمرہ کو ملا کر حج کے ساتھ تو اس پر ہے جو کچھ میسر ہو قربانی سے [۳۰۹] پھر جس کو قربانی نہ ملے تو روزے رکھے تین حج کےدنوں میں اور سات روزے جب لوٹو یہ دس روزےہو ئے پورے [۳۱۰] یہ حکم اس کے لئے ہے جسکے گھر والے نہ رہتے ہوں مسجد الحرام کے پاس [۳۱۱] اور ڈرتے رہو اللہ سے اور جان لو کہ بیشک اللہ کا عذاب سخت ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور خدا کی (خوشنودی) کے واسطے حج و عمرہ کو تمام کرو۔ اور اگر کسی مجبوری میں گھر جاؤ تو پھر جو قربانی میسر ہو وہی کرو مگر اپنے سر اس وقت تک نہ منڈواؤ جب تک قربانی اپنے ٹھکانہ تک نہ پہنچ جائے (جہاں اسے ذبح یا نحر کرنا ہے) اور جب تم میں سے کوئی شخص بیمار ہو یا اس کے سر میں کوئی تکلیف ہو اور سر منڈوالے تو اس کا فدیہ (بدلہ) روزہ، خیرات یا قربانی ہے۔ پھر جب تمہیں امن و اطمینان حاصل ہو جائے تو جو شخص (حج تمتع کا) عمرہ کرکے حج کے موقع تک لذائذ سے فائدہ اٹھائے۔ تو وہ لازمی طور پر ممکنہ قربانی کرے۔ اور جسے قربانی نہ مل سکے تو وہ تین روزے تو حج کے دوران رکھے اور سات اس وقت جب واپس جائے۔ یہ ہو جائیں گے مکمل دس (روزے) یہ (حج تمتع) اس کے لئے ہے جس کے اہل و عیال مسجد الحرام کے باشندہ نہ ہوں۔ (حدود حرم کے اندر نہ رہتے ہوں) اور اللہ (کی نافرمانی) سے ڈرو اور سمجھ لو کہ خدا سخت سزا دینے والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Hajj aur umray ko Allah Taalaa kay liye poora kero haan agar tum rok liye jao to
 haj aur umre ko Allah tala ke liye pura karo, haan agar tum rok liye jaao to jo qurbaani mayassar ho ose kar daalo, aur apne sar na mundwaao jab tak ke qurbaani, qurbaan gaah tak na pahonch jaaye, albatta tum mein se jo bimaar ho, ya us ke sar mein koyi takleef ho (jis ki wajeh se sar mundaale) to us par fidya hai, qwaah roze rakh le,qwaah sadqa de de, qwaah qurbani kare, pas jab tum aman ki haalath mein ho jaao to jo shaqs umre se le kar haj tak tamatto29 kare, pas ose jo qurbaani mayassar ho ose kar daale, jise taaqath hee na ho wo teen roze to haj ke dino mein rakh le aur saath waapsi mein, ye pure das ho gae, ye hukm un ke liye hai jo masjid haraam ke rehne waale na ho, logo! Allah se darte raho aur jaan lo ke Allah ta’ala saqth azaab waala hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور پورا کرو حج اور عمرہ اللہ (کی رضا) کے لیے پھر اگر تم گھر جاؤ تو قربانی کا جانور جو آسانی سے مل جائے (وہ بھیجدو) اور نہ منڈاؤ اپنے سر یہاں تک کہ پہنچ جائے قربانی کا جانور اپنے ٹھکانے پر۔ پس جو شخص تم میں سے بیمار ہو یا اسے کچھ تکلیف ہو سر میں (اور وہ سر منڈالے) تو وہ فدیہ دیدے روزوں سے یا خیرات سے یا قربانی سے ، اور جب تم امن میں ہوجاؤ(اور حج سے پہلے مکہ پہنچ جاؤ) تو جو فائدہ اٹھانا چاہے عمرہ کا حج کے ساتھ تو جو اسے میسر ہو قربانی دے پھر جسے قربانی کی طاقت نہ ہو تو وہ تین دن روزے رکھے حج کے وقت اور سات جب تم گھر لوٹ آؤیہ پورے دس (روزے) ہوئے۔ یہ رعایت اس کے لیے ہے جس کے گھر والے مسجد حرام کے قریب نہ ہوں۔ اور ڈرا کرو اللہ سے اور جان لو کہ بیشک اللہ تعالیٰ سخت سزا دینے والا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

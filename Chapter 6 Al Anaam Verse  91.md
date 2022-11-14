@@ -3176,6 +3176,12 @@ In logon ne Allah ka bahut galat andaza lagaya jab kaha ke Allah ne kisi bashar 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور نہیں پہچانا انہوں نے اللہ کو پورا پہچاننا جب کہنے لگے کہ نہیں اتاری اللہ نے کسی انسان پر کوئی چیز [۱۱۴] پوچھ تو کس نے اتاری وہ کتاب جو موسٰی لے کر آیا تھا روشن تھی اور ہدایت تھی لوگوں کے واسطے جس کو تم نے ورق ورق کر کے لوگوں کو دکھلایا اور بہت سی باتوں کو تم نے چھپا رکھا اور تم کو سکھلا دیں جن کو نہ جانتے تھے تم اور نہ تمہارے باپ دادے [۱۱۵] تو کہہ دے کہ اللہ نےاتاری پھر چھوڑ دے ان کو اپنی خرافات میں کھیلتے رہیں [۱۱۶]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ان لوگوں نے اللہ کی اس طرح قدر نہیں کی جس طرح قدر کرنے کا حق تھا۔ جب انہوں نے یہ کہا کہ اللہ نے کسی بشر پر کوئی چیز نازل نہیں کی ان سے کہیے کہ وہ کتاب کس نے نازل کی تھی جسے موسیٰ لے کر آئے تھے؟ جو لوگوں کے لئے روشنی اور ہدایت (کا ذریعہ) تھی؟ جسے تم نے ورق ورق کر رکھا ہے۔ اس کا کچھ حصہ تو تم ظاہر کرتے ہو (مگر) بہت سا حصہ چھپاتے ہو۔ حالانکہ تمہیں وہ باتیں سکھائی گئیں ہیں جو نہ تمہیں معلوم تھیں اور نہ تمہارے باپ دادا کو کہیے اللہ نے (وہ کتاب نازل کی تھی)۔ پھر ان کو چھوڑ دیجیے کہ وہ اپنی بے ہودہ نکتہ چینی میں کھیلتے رہیں۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur inn logon ney Allah ki jaisi qadar kerna wajib thi wesi qadar na ki jab kay 
 aur un logo ne Allah ki jaisi qadar karna waajib thi waisi qadar na ki, jab ke yo keh diya ke Allah ne kisi bashar par koyi cheez nazil nahi ki, aap ye kahiye ke wo kitaab kis ne naazil ki hai jis ko Mosa laaye thein, jis ki kaifiyath ye hai ke wo noor hai aur logo ke liye wo hidaayath hai jis ko tum ne un mutafarriq auraaq mein rakh choda hai, jin ko zaaher karte ho aur bahuth si baatho ko chupaate ho aur tum ko bahuth si aisi baatein bataayi gayi hai jin ko tum na jaante thein aur na tumhaare bade, aap keh di jiye ke Allah ne naazil faramaaya hai, phir un ko un ke qurafaath mein khelte rehne di jiye
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور نہ قدر پہچانی انھوں نے اللہ کی جیسے حق تھا اس کی قدر پہچاننے کا جب کہا انھوں نے کہ نہیں اتاری اللہ نے کسی آدمی پر کوئی چیز (یعنی وحی) آپ پوچھئیے کس نے اتاری تھی وہ کتاب جسے لے آئے تھے موسیٰ ( علیہ السلام) (جو سراسر) نور تھی اور (سراپا) ہدایت تھی لوگوں کے لیے تم نے بنا لیا ہے اسے الگ الگ کاغذ ظاہر کرتے ہو اسے اور چھپالیتے ہو (اس کا ) بہت سا (حصہ) اور تمھیں سکھایا گیا جو نہ تم جانتے تھے اور نہ تمھارے باپ دادا آپ فرمادیجیے اللہ ! پھر چھوڑ دیجیے انھیں (تاکہ) وہ اپنی بیہودہ باتوں میں کھیلتے رہیں۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

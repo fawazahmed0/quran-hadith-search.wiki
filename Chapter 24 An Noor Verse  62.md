@@ -3176,6 +3176,12 @@ Momin to asal mein wahi hain jo Allah aur uske Rasool ko dilse maane aur jab kis
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ایمان والے وہ ہیں جو یقین لائے اللہ پر اور اسکے رسول پر اور جب ہوتے ہیں اس کے ساتھ کسی جمع ہونے کے کام میں تو چلے نہیں جاتے جب تک اس سے اجازت نہ لے لیں جو لوگ تجھ سے اجازت لیتے ہیں وہی ہیں جو مانتے ہیں اللہ کو اور اس کے رسول کو [۱۱۵] پھر جب اجازت مانگیں تجھ سے اپنے کسی کام کے لئے تو اجازت دے جس کو ان میں سے تو چاہے اور معافی مانگ انکے واسطے اللہ سے اللہ بخشنے والا مہربان ہے [۱۱۶]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 مؤمن تو صرف وہ لوگ ہیں جو اللہ اور اس کے رسول(ص) پر ایمان رکھتے ہیں اور جب کسی اجتماعی معاملہ میں رسول کے ساتھ ہوتے ہیں تو جب تک آپ سے اجازت نہیں لیتے کہیں نہیں جاتے۔ بےشک جو لوگ آپ سے اجازت مانگتے ہیں وہی اللہ اور اس کے رسول پر ایمان رکھتے ہیں۔ پس جب وہ آپ سے اپنے کسی کام کیلئے اجازت مانگیں تو آپ ان میں سے جسے چاہیں اجازت دے دیں اور ان کیلئے اللہ سے مغفرت طلب کریں۔ بیشک اللہ بڑا بخشنے والا، بڑا رحم کرنے والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Ba-emaan log to wohi hain jo Allah Taalaa per aur uss kay rasool per yaqeen rakh
 ba imaan log to wahi hai jo Allah ta’ala par aur us ke rasool par yaqeen rakhte hai aur jab aise maamle mein jis mein logo ke jama hone ki zarurath hoti hai, nabi ke saath hote hai, to jab tak aap se ijaazath na le kahi nahi jaate, jo log aise mauqe par aap se ijaazath le lete hai, haqiqath mein yahi hai jo Allah ta’ala par aur us ke rasool par imaan la chuke hai, pas jab aise log aap se apne kisi kaam ke liye ijaazath talab kare to aap un mein se jise chaahe ijaazath de de, aur un ke liye Allah ta’ala se baqshish ki dua maange, beshak Allah baqshne waala meherbaan hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+پس سچے مومن تو وہ ہیں جو ایمان لائے ہیں اللہ تعالیٰ پر اور اس کے رسول پر اور جب ہوتے ہیں آپ کے ساتھ کسی اجتماعی کام کے لیے تو (وہاں سے ) چلے نہیں جاتے جب تک کہ آپ سے اجازت نہ لے لیں بلاشبہ وہ لوگ جو اجازت طلب کرتے ہیں آپ سے یہی وہ لوگ ہیں جو ایمان لاتے ہیں اللہ کے ساتھ اور اس کے رسول کے ساتھ ، پس جب وہ اجازت مانگیں آپ سے اپنے کسی کام کے لیے تو اجازت دیجیے ان میں سے جسے آپ چاہیں اور مغفرت طلب کیجیے ان کے لیے اللہ تعالیٰ سے ۔ بیشک اللہ تعالیٰ غفور رحیم ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

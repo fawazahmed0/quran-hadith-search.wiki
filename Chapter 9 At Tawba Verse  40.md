@@ -3176,6 +3176,12 @@ Tumne agar Nabi ki madad na ki to kuch parwah nahin, Allah uski madad us waqt ka
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اگر تم نہ مدد کرو گے رسول کی تو اس کی مدد کی ہے اللہ نے جس وقت اس کو نکالا تھا کافروں نے کہ وہ دوسرا تھا دو میں کا جب وہ دونوں تھے غار میں جب وہ کہہ رہا تھا اپنے رفیق سے تو غم نہ کھا بیشک اللہ ہمارے ساتھ ہے پھر اللہ نے اتاری اپنی طرف سے اس پر تسکین اور اسکی مدد کو وہ فوجیں بھیجیں کہ تم نے نہیں دیکھیں اور نیچے ڈالی کافروں کی اور اللہ کی بات ہمیشہ اوپر ہے اور اللہ زبردست ہے حکمت والا [۴۱]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اگر تم ان (رسول(ص)) کی نصرت نہیں کروگے (تو نہ کرو) اللہ نے ان کی اس وقت نصرت کی جب کافروں نے ان کو (وطن سے) نکال دیا تھا۔ اور آپ دو میں سے دوسرے تھے۔ جب دونوں غار میں تھے اس وقت وہ اپنے ساتھی سے کہہ رہے تھے کہ غمگین نہ ہو یقینا اللہ ہمارے ساتھ ہے۔ سو اللہ نے ان (رسول(ص)) پر اپنی تسکین نازل کی اور ان کی ایسے لشکروں سے مدد کی جن کو تم نے نہیں دیکھا۔ اور اللہ نے کافروں کے بول کو نیچا کر دیا اور اللہ کا بول ہی بالا ہے۔ اور اللہ زبردست ہے بڑا حکمت والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Agar tum inn (nabi PBUH) ki madad na kero yo Allah hi ney inn ki madad ki uss wa
 agar tum un(nabi saws) ki madad na karo tuh Allah hee ne un ki madad ki us waqt jab ke unhe kafiro ne (des se) nikal diya tha,do mein se dosra jab ke wo duno ghaar mein thein,jab ye apne sathi se keh rahe thein ke gham na kar Allah hamare sath hai,pus janaab bari ne apni taraf se taskin7 us par nazil farma kar un lashkaro se us ki madad ki jinhe tum ne dekha hee nahi,us ne kafiro ki bath pasth kardi aur buland wa aziz tuh Allah ka kalma hee hai,Allah ghalib hai hikmath wala hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+(جہاد کے لیے) نکلو (ہر حال میں ) ہلکے ہو یا بوجھل اور جہاد کرو اپنے مالوں اور اپنی جانوں سے اللہ کی راہ میں ۔ یہ بہتر ہے تمھارے لیے اگر تم (اپنا نفع و نقصان ) جانتے ہو۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

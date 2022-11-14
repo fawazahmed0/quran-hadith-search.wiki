@@ -3176,6 +3176,12 @@ Khoob jaan lo ke yeh duniya ki zindagi iske siwa kuch nahin ke ek khel aur dil-l
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+جان رکھو کہ دنیا کی زندگانی یہی ہے کھیل اور تماشا اور بناؤ اور بڑائیاں کرنی آپس میں اور بہتایت ڈھونڈنی مال کی اور اولاد کی جیسے حالت ایک مینہ کی جو خوش لگا کسانوں کو اُس کا سبزہ پھر زور پر آتا ہے پھر تو دیکھے زرد ہو گیا پھر ہو جاتا ہے روندا ہوا گھاس اور آخرت میں سخب عذاب ہے اور معافی بھی ہے اللہ سے اور رضامندی اور دنیا کی زندگانی تو یہی ہے مال دغا کا [۳۳]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور خوب جان لو کہ دنیا کی زندگی کھیل تماشہ، ظاہری زیب و زینت، باہمی فخر و مباہات اورمال و اولاد میں ایک دوسرے سے بڑھ جانے کی کوشش ہے اس کے سو اکچھ نہیں ہے۔ اس (کے عارضی ہو نے) کی مثال ایسی ہے جیسے بارش کہ اس کی نباتات (پیداوار) کافروں (کسانوں) کو حیرت میں ڈال دیتی ہے پھر وہ خشک ہو کر پکنے لگتی ہے تو تم دیکھتے ہو کہ وہ زرد ہو گئی ہے پھر وہ ریزہ ریزہ ہوجاتی ہے اور (کفار کیلئے) آخرت میں سخت عذاب ہے اور (مؤمنین کیلئے) اللہ کی طرف سے بخشش اور خوشنودی ہے اور دنیاوی زندگی دھوکے کے ساز و سامان کے سوا کچھ نہیں ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Khoob jaan rakho kay duniya ki zindagi sirf khel tamasha zeenat aor aapas main f
 qoob jaan rakho ke dunya ki zindagi sirf khel tamaasha, zeenath aur aapas mein faqr (wa ghuroor) aur maal wa aulaad mein ek ka dosre se apne aap ko zyaada batlaana hai, jaise baarish aur us ki paydawaar kisaano ko acchi maloom hoti hai, phir jab wo khushk ho jaati hai to zard rang mein us ko tum dekhte ho, phir wo bilkul chura chura ho jaati hai aur aaqirath mein saqth azaab aur Allah ki maghfirath aur raza mandhi hai, aur dunya ki zindagi bajuz dhuke ke samaan ke aur kuch bhi to nahi
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+خوب جان لو! کہ دنیوی زندگی محض کھیل، تماشا اور (سامان) آرائش ہے اور آپس میں (حسب ونسب پر) اترانا اور ایک دوسرے سے زیادہ مال اور اولاد حاصل کرنا ہے اس کی مثال یوں سمجھو جیسے بادل برسے اور نہال کردے کسانوں کو اس کی (شاداب وسرسبز) کھیتی۔ پھر وہ (یکایک) سوکھنے لگے تو تو اسے دیکھے کہ اس کا رنگ زرد پڑ گیا ہے پھر وہ ریزہ ریزہ ہوجائے اور (دنیا پرستوں کے لیے) آخرت میں سخت عذاب ہوگا (اور خدا پرستوں کے لیے) اللہ کی بخشش اور (اس کی ) خوشنودی ہوگی اور نہیں ہے دنیوی زندگی مگر نرا دھوکہ
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

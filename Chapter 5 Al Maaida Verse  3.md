@@ -3176,6 +3176,12 @@ Tumpar haram kiya gaya murdar(carrion/dead meat), khoon, suwar ka gosht, woh jaa
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+حرام ہوا تم پر مردہ جانور [۱۴] اور لہو [۱۵] اور گوشت سور کا اور جس جانور پر نام پکارا جائے اللہ کے سوا کسی اور کا اور جو مر گیا ہو گلا گھونٹنے سے یاچوٹ سے یا اونچے سے گر کر یا سینگ مارنے سے اور جس کو کھایا ہو درندہ نے مگر جس کو تم نےذبح کر لیا اور حرام ہے جو ذبح ہوا کسی تھان پر [۱۶] اور یہ کہ تقسیم کرو جوئے کے تیروں سے [۱۷] یہ گناہ کا کام ہے آج ناامید ہو گئے کافر تمہارے دین سے سو ان سے مت ڈرو اور مجھ سے ڈرو [۱۸] آج میں پورا کر چکا تمہارے لئے دین تمہارا [۱۹] اور پورا کیا تم پر میں نے احسان اپنا [۲۰] اور پسند کیا میں نے تمہارے واسطےاسلام کو دین [۲۱] پھر جو کوئی لاچار ہو جاوے بھوک میں لیکن گناہ پر مائل نہ ہو تو اللہ بخشنے والا مہربان ہے [۲۲]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 تم پر حرام کیا گیا ہے۔ مردار، خون، خنزیر کا گوشت اور وہ جانور جس پر ذبح کے وقت غیر خدا کا نام لیا جائے۔ اور گلا گھوٹا ہوا، یا جو چوٹ لگنے سے یا بلندی سے گر کر، یا سینگ لگنے سے مر جائے یا جسے کسی درندہ نے کھایا ہو۔ سوائے اس کے جسے تم نے ذبح کر لیا ہو۔ اور وہ (بھی حرام ہے) جو قربان کیا جائے بتوں پر (یا کسی آستانے پر) نیز (وہ بھی حرام ہے) جو قرعہ کے تیروں سے تقسیم کیا جائے۔ یہ سب کام فسق (گناہ) ہیں۔ آج میں نے تمہارے لئے دین کو مکمل کر دیا ہے۔ اور اپنی نعمت تم پر تمام کر دی ہے اور تمہارے لئے دین کی حیثیت سے اسلام کو پسند کر لیا ہے ہاں جو بھوک کی شدت سے مجبور ہو جائے (اور حرام چیزوں سے کوئی کھا لے) جبکہ گناہ کی طرف راغب نہ ہو تو اللہ بڑا بخشنے والا بڑا رحم کرنے والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Tum per haram kiya gaya murdaar aur khoon aur khinzeer ka gosht aur jiss per All
 tum par haraam kiya gaya murdar aur qoon aur qinzir ka gosht aur jis par Allah ke siva dosre ka nam pukara gaya ho,aur jo gala ghutne se mara ho, aur jo kisi zarb se mar gaya ho, aur jo onchi jagah se gir kar mara ho, aur jo kisi ke sing marne se mara ho,aur jise darindo ne phad khaya ho,lekin ose tum zubah kar dalo tuh haraam nahi,aur jo astano par zubah kiya gaya ho,aur ye ke qura ke tiro se faal-geri karo, ye sub budhtarin gunah hai,aaj kuffar tumhare deen se na’ummid ho gae,qabardar!tum un se na darna aur mujh se darte rehna,aaj mein ne tumhare liye deen ko kamil kar diya aur tum par apna in’aam bharpor kar diya aur tumhare liye Islam ke deen hone par raza mand ho gaya,pus jo shaqs shiddath ki bhok mein be-qarar ho jae,basharth ye ke kisi gunah ki taraf us ka mailan na ho,tuh yaqinan Allah tala maaf karne wala aur bahuth bada meherban hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+حرام کیے گئے ہیں تم پر مردار ، خون، سور کا گوشت اور جس پر ذبح کے وقت غیر خدا کا نام لیا جائے اور گلا گھونٹنے سے مرا ہوا، چوٹ سے مرا ہوا، اُوپر سے نیچے گر کر مرا ہوا، سینگ لگنے سے مرا ہوا اور جسے کھایا ہو کسی درندے نے سوائے اس کے جسے تم ذبح کرلو اور (حرام ہے) جو ذبح کیا گیا ہو تھانوں پر (اور یہ بھی حرام ہے ) کہ تم تقسیم کرو جوئے کے تیروں سے یہ سب نافرمانی کے کام ہیں آج مایوس ہوگئے ہیں جنھوں نے کفر اختیار کیا تھا تمھارے دین سے سو نہ ڈرو تم ان سے اور ڈرو مجھ سے آج میں نے مکمل کردیا ہے تمھارے لیے تمھارا دین اور پوری کردی ہے تم پر اپنی نعمت اور میں نے پسند کرلیا تمھارے لیے اسلام کو بطور دین پس جو لاچار ہوجائے بھوک میں درآں حا لیکہ نہ جھکنے والا گناہ کی طرف تو یقیناً اللہ تعالیٰ بہت بخشنے والا بہت رحم فرمانے والا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

@@ -3176,6 +3176,12 @@ Kya tumko khabar nahin hai ke zameen aur aasmano ki har cheez ka Allah ko ilm ha
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+تو نے نہیں دیکھا کہ اللہ کو معلوم ہے جو کچھ ہے آسمانوں میں اور جو کچھ ہے زمین میں کہیں نہیں ہوتا مشورہ تین کا جہاں وہ نہیں ہوتا ان میں چوتھا اور نہ پانچ کا جہاں وہ نہیں ہوتا اُن میں چھٹا اور نہ اُس سے کم اور نہ زیادہ جہاں وہ نہیں ہوتا اُنکے ساتھ جہاں کہیں ہوں [۱۴] پھرجتلا دے گا اُنکو جو کچھ انہوں نے کیا قیامت کے دن بیشک اللہ کو معلوم ہے ہر چیز
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 کیا تم نے نہیں دیکھا (غور نہیں کیا) کہ اللہ وہ سب کچھ جانتا ہے جو آسمانوں میں ہے اور جو کچھ زمین میں ہے کہیں بھی تین آدمیوں کی سرگوشی نہیں ہوتی مگر وہ ان کا چوتھا ہوتاہے اور نہ پانچ کی ہوتی ہے مگر وہ ان کا چھٹا ہوتا ہے اور نہ اس سے کم اور نہ زیادہ مگر یہ کہ وہ جہاں بھی ہوں اللہ ان کے ساتھ ہوتا ہے پھر وہ قیامت کے دن انہیں بتائے گا کہ انہوں نے کیا کچھ کیا ہے؟ یقیناً اللہ ہر چیز کا بڑا جاننے والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Kiya tu ney nahi dekha kay Allah aasmanon ki aur zamin ki her cheez say waqif ha
 kya tu ne nahi dekha ke, Allah asmaano ki aur zameen ki har cheez se waaqif hai, teen aadmiyo ki sargoshi nahi hoti, magar Allah un ka chautha hota hai aur na paanch ki magar un ka cheta wo hota hai, aur na us se kam ki aur na zyaada ki, magar wo saath hee hota hai, jahaan bhi wo ho, phir qayaamath ke din unhe un ke amaal se agaah karega, beshak Allah ta’ala har cheez se waaqif hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+کیا تم نے نہیں دیکھا کہ یقیناً اللہ تعالیٰ جانتا ہے جو کچھ آسمانوں میں اور جو کچھ زمین میں ہے۔ نہیں ہوتی کوئی سرگوشی تین آدمیوں میں مگر وہ ان کا چوتھا ہوتا ہے اور نہ پانچ میں مگر وہ ان کا چھٹا ہوتا ہے اور نہ اس سے کم میں اور نہ زیادہ میں مگر وہ ان کے ساتھ ہوتا ہے جہاں کہیں وہ ہوں۔ پھر وہ انہیں آگاہ کرے گا جو (کرتوت) وہ کرتے رہے قیامت کے دن بےشک اللہ تعالیٰ ہر چیز کو خوب جاننے والا ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

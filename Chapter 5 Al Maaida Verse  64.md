@@ -3176,6 +3176,12 @@ Yahudi kehte hain Allah ke haath bandhey huey hain. Baandhey gaye inke haath, au
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور یہود کہتے ہیں اللہ کا ہاتھ بند ہو گیا [۱۸۰] انہی کے ہاتھ بند ہو جاویں [۱۸۱] اور لعنت ہےانکو اس کہنے پر بلکہ اس کے تو دونوں ہاتھ کھلے ہوئے ہیں [۱۸۲] خرچ کرتا ہے جس طرح چاہے [۱۸۳] اور ان میں بہتوں کو بڑھے گی اس کلام سے جو تجھ پر اترا تیرے رب کی طرف سے شرارت اور انکار [۱۸۴] اور ہم نے ڈال رکھی ہے ان میں دشمنی اور بیر قیامت کے دن تک [۱۸۵] جب کبھی آگ سلگاتے ہیں لڑائی کے لئے اللہ اس کو بجھا دیتا ہے اور دوڑتے ہیں ملک میں فساد کرتے ہوئے اور اللہ پسند نہیں کرتا فساد کرنے والوں کو [۱۸۶]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 یہودی کہتے ہیں کہ خدا کا ہاتھ بندھا ہوا ہے (کچھ نہیں کر سکتا) ان کے ہاتھ بندھیں اور اس (بے ادبانہ) قول کی وجہ سے ان پر لعنت ہو۔ بلکہ اس کے ہاتھ کھلے ہوئے ہیں۔ وہ جس طرح چاہتا ہے خرچ کرتا ہے اور جو آپ کے پروردگار کی طرف سے آپ پر نازل کیا گیا ہے۔ وہ ان میں سے بہت سوں کی سرکشی اور کفر میں اضافہ کرتا ہے اور ہم نے ان کے درمیان قیامت تک دشمنی اور بغض و کینہ ڈال دیا ہے۔ وہ جب بھی لڑائی کی آگ بھڑکاتے ہیں۔ تو اللہ اسے بجھا دیتا ہے اور یہ زمین میں فساد برپا کرنے کی سعی و کوشش کرتے ہیں اور اللہ فساد برپا کرنے والوں کو پسند نہیں کرتا۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur yahudiyon ney kaha Allah Taalaa kay haath bandhay huye hain aur inn kay iss 
 aur yahodiyo ne kaha ke Allah ta’ala ke haath baandhe hoye hai, un hee ke haath baandhe hoye hai aur un ke is khaul ki wajeh se un par laanath ki gayi, balke Allah ta’ala ke duno haath khule hoye hai, jis taraah chaahta hai qarch karta hai aur jo kuch teri taraf tere rab ki jaanib se utaara jaata hai wo un mein se aksar ko to sarkashi aur kufr mein aur bada deta hai, aur hum ne un mein aapas mein hee qayaamath tak ke liye adaawath aur baghz daal diya hai,wo jab kabhi ladaayi ki aag ko bhadkaana chaahte hai to Allah ta’ala ose boja deta hai, ye mulk bhar mein shar wa fasaad machaate phirte hai aur Allah ta’ala fasaadiyo se muhabbath nahi karta
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور کہا یہود نے کہ اللہ کا ہاتھ جکڑا ہوا ہے جکڑے جائیں ان کے ہاتھ اور پھٹکار ہو ان پر بوجہ اس (گستاخانہ) قول کے بلکہ اس کے تو دونوں ہاتھ کھلے ہوئے ہیں خرچ کرتا ہے جیسے چاہتا ہے اور ضرور بڑھادے گا اکثر کو ا میں سے جو نازل کیا گیا آپ کی طرف آپ کے رب سے سرکشی اور انکار میں۔ اور ہم نے ڈال دی ہے ان میں دُشمنی اور بغض روز قیامت تک جب کبھی وہ بھڑکاتے ہیں آگ لڑائی کی بجھا دیتا ہے اسے اللہ تعالیٰ اور یہ کوشش کرتے ہیں زمین میں فساد برپا کرنے کی۔ اور اللہ تعالیٰ نہیں پسند فرماتا فسادیوں کو۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

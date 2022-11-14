@@ -3176,6 +3176,12 @@ Haqeeqat yeh hai ke mahino ki tadaad jab se Allah ne aasmaan o zameen ko paida k
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+مہینوں کی گنتی اللہ کے نزدیک بارہ مہینے ہیں اللہ کےحکم میں جس دن اس نے پیدا کئے تھے آسمان اور زمین ان میں چار مہینے ہیں ادب کے یہی ہے سیدھا دین [۳۶] سو ان میں ظلم مت کرو اپنے اوپر اور لڑو سب مشرکوں سے ہر حال میں جیسے وہ لڑتے ہیں تم سب سے ہر حال میں اور جان لو کہ اللہ ساتھ ہے ڈرنے والوں کے [۳۷]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 بے شک اللہ کے نزدیک مہینوں کی تعداد نوشتہ خداوندی میں جب سے اللہ نے آسمانوں اور زمین کو پیدا کیا ہے بارہ ہے، جن میں سے چار مہینے حرمت والے ہیں۔ یہی دینِ مستقیم ہے۔ پس ان میں اپنے اوپر ظلم نہ کرو اور تمام مشرکین سے اسی طرح جنگ کرو جس طرح کہ وہ تم سب سے کرتے ہیں اور جان لو کہ بے شک اللہ پرہیزگاروں کے ساتھ ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Maheenon ki ginti Allah kay nazdeek kitab Allah mein baara ki hai ussi din say j
 mahino ki ginti Allah ke nazdik kitabullah mein bara ki hai,osi din se jab se asman aur zamin ko us ne paida kiya hai,un mein se char hurmath wa adab ke hai,yahi durust deen hai,tum un mahino mein apni jano par zulm na karo aur tum tamam mushriko se jihad karo jaise ke wo tum sub se ladte hai aur jan rakho ke Allah tala muttaqiyo ke sath hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+(حرمت والے مہینوں کو ) ہٹا دینا تو اور اضافہ کرنا ہے کفر میں۔ گمراہ کیے جاتے ہیں اس سے وہ لوگ جو کافر ہیں حلال کردیتے ہیں ایک ماہ کو ایک سال اور حرام کردیتے ہیں اسی کو دوسرے سال تاکہ پوری کریں گنتی ان مہینوں کی جنھیں حرام کیا ہے اللہ نے تاکہ اس حیلہ سے حلال کرلیں جسے حرام کیا ہے اللہ نے آراستہ کردیے گئے ہیں انکے لیے انکے برے عمال اور اللہ ہدایت نہیں دیتا اس قوم کو جو کفر اختیار کیے ہوئے ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

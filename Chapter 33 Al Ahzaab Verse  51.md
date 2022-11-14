@@ -3176,6 +3176,12 @@ Tumko ikhtiyar diya jata hai ke apni biwiyon mein se jisko chaho apne se alag ra
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+پیچھے رکھ دے تو جس کو چاہو ان میں اور جگہ دے اپنے پاس جس کو چاہے اور جس کو جی چاہے تیرا ان میں سے جن کو کنارے کر دیا تھا تو کچھ گناہ نہیں تجھ پر [۷۳] اس میں قریب ہے کہ ٹھنڈی رہیں آنکھیں انکی اور غم نہ کھائیں اور راضی رہیں اس پر جو تو نے دیا ان سب کی سب کو اور اللہ جانتا ہے جو کچھ تمہارے دلوں میں ہے اور ہے اللہ سب کچھ جاننے والا تحمل والا [۷۴]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 (آپ کو اختیار ہے کہ) اپنی ازواج میں سے جس کو چاہیں دور کر دیں اور جس کو چاہیں اپنے پاس رکھیں اور جن کو آپ نے علیٰحدہ کر دیا تھا اگر ان میں سے کسی کو (دوبارہ) طلب کرنا چاہیں تو اس میں بھی آپ کیلئے کوئی مضائقہ نہیں ہے یہ (اختیار جو آپ کو دیا گیا ہے) اس سے قریب تر ہے کہ ان (ازواج) کی آنکھیں ٹھنڈی ہوں اور وہ رنجیدہ نہ ہوں اور آپ انہیں جو کچھ عطا فرمائیں وہ سب کی سب اس پر خوش ہو جائیں اور جو کچھ تمہارے دلوں میں ہے اللہ اسے جانتا ہے اور (بے شک) اللہ بڑا جاننے والا (اور) بڑا بردبار ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Inn mein say jissay tu chahaye door rakh day aur jissay chahaye apnay pass rakh 
 un mein se jise tu chaahe door rakh de aur jise chaahe apne paas rakh le aur agar tu un mein se bhi kisi ko apne paas bulaale, jinhe tu ne alag kar rakha tha, to tujh par koyi gunaah nahi, us mein is baath ki zyaada tawaqqo hai ke, un aurto ki aankhe thandi rahe aur wo ranjida na ho, aur jo kuch bhi tu unhe de de, us par sab ki sab raazi rahe, tumhaare dilo mein jo kuch hai, ose Allah (qoob) jaanta hai, Allah ta’ala bada hee ilm aur hilm waala hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+(آپکو اختیار ہے) دُور کر دیں جس کو چاہیں اپنی ازواج سے اور اپنے پاس رکھیں جس کو آپ چاہیں ۔ اور اگر آپ (دوبارہ) طلب کریں جن کو آپ نے علحیدہ کر دیا تھا تب بھی آپ پر کوئی مضائقہ نہیں ۔ اس (رخصت) سے پوری توقع ہے کہ ان کی آنکھیں ٹھنڈی ہونگی اور وہ آزردہ خاطر نہ ہوں گی اور سب کی سب خوش رہیں گی جو کچھ آپ انہیں عطا فرمائینگے اور (اے لوگو!) اللہ تعالیٰ جانتا ہے جو تمھارے دلوں میں ہے اور اللہ تعالیٰ سب کچھ جاننے والا بڑا بردبار ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

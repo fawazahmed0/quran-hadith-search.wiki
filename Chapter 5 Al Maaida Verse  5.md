@@ -3176,6 +3176,12 @@ Aaj tumhare liye sari paak cheezein halal kardi gayi hain, ehle kitab ka khana t
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+آج حلال ہوئیں تم کو سب ستھری چیزیں [۲۶] اور اہل کتاب کا کھانا تم کو حلال ہے [۲۷] اور تمہارا کھانا ان کو حلال ہے [۲۸] اور حلال ہیں تم کو پاکدامن عورتیں مسلمان [۲۹] اور پاکدامن عورتیں ان میں سےجن کو دی گئ کتاب [۳۰] تم سے پہلےجب دو ان کو مہر ان کے قید میں لانے کو [۳۱] نہ مستی نکالنے کو اور نہ چھپی آشنائی کرنے کو [۳۲] اور جو منکر ہوا ایمان سے تو ضائع ہوئی محنت اس کی اور آخرت میں وہ ٹوٹے والوں میں ہے [۳۳]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 آج تمہارے لئے سب پاک و پاکیزہ چیزیں حلال کر دی گئی ہیں۔ اور اہل کتاب کا طعام (اناج) تمہارے لئے حلال ہے اور تمہارا طعام (اناج) ان کے لئے حلال ہے اور پاکدامن مسلمان عورتیں اور ان لوگوں (اہل کتاب) کی پاکدامن عورتیں جنہیں تم سے پہلے کتاب دی گئی ہے۔ (وہ تمہارے لئے حلال ہیں) بشرطیکہ تم ان کی اجرتیں (حق مہر) دے دو۔ اور وہ بھی اپنی پاکدامنی کے تحفظ کی خاطر نہ کہ آزاد شہوت رانی کی خاطر اور نہ ہی چوری چھپے ناجائز تعلقات قائم کرنے کے لیے۔ اور جو ایمان کا انکار کرے (اور کفر اختیار کرے) تو اس کے سب عمل اکارت ہوگئے اور وہ آخرت میں نقصان اٹھانے والوں میں ہوگا۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Kul pakeezah cheezen aaj tumharay liye halal ki gaeen aur ehal-e-kitab ka zabeeh
 kul pakiza chize aaj tumhare liye halal ki gai aur ahle kitab ka zabiha tumhare liye halal hai,aur paak daaman musalman aurte aur jo log tum se pehle kitab diye gae hai un ki paak daaman aurte bhi halal hai,jab ke tum un ka meher ada karo, is tarah ke tum un se ba-qaeda nikah karo,ye nahi ke elaniya zina karo ya poshida budhkari karo,munkirin iman ke amaal zaya aur akarath hai aur aqirath mein wo haarne walo mein se hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+آج حلال کردی گئیں ہیں تمھارے لیے پاکیزہ چیزیں اور کھان ان لگوں کا جنھیں دی گئی کتاب حلا ہے تمھارے لیے اور تمھارا کھانا حلال ان کے لیے اور (حلال ہیں) پاک دامن مومن عورتیں اور پاک دامن عورتیں ان لوگوں کی جنھیں دی گئی کتاب تم سے پہلے جب دے دو تم انھیں مہر ان کے پاکباز بنتے ہوئے نہ بدکاری کرتے ہوئے اور نہ چوری چھپے آشنا بناتے ہوئے اور جو انکار کرتا ہے ایمان کا تو بس ضائع ہوگیا اس کا عمل اور وہ آخرت میں نقصان اٹھانے والوں میں سے ہوگا۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

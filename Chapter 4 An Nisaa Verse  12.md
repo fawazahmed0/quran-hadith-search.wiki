@@ -3176,6 +3176,12 @@ Aur tumhari biwiyon ne jo kuch choda ho uska aadha hissa tumhein milega agar woh
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور تمہارا ہے آدھا مال جو کہ چھوڑ مریں تمہاری عورتیں اگر نہ ہو ان کے اولاد اور اگر ان کےاولاد ہے تو تمہارے واسطے چوتھائی ہے اس میں سے جو چھوڑ گئیں بعد وصیت کے جو کر گئیں یا بعد قرض کے [۲۶] اور عورتوں کے لئے چوتھائی مال ہے اس میں سے جو چھوڑ مرو تم اگر نہ ہو تمہارے اولاد اور اگر تمہارے اولاد ہے تو ان کے لئے آٹھواں حصہ ہے اس میں سے کہ جو کچھ تم نے چھوڑا بعد وصیت کے جو تم کر مرو یا قرض کے [۲۷] اور اگر وہ مرد کہ جس کی میراث ہے باپ بیٹا کچھ نہیں رکھتا یا عورت ہو ایسی ہی اور اس میت کے ایک بھائی ہے یا بہن ہے تودونوں میں سے ہر ایک کا چھٹا حصہ ہے [۲۸] اور اگر زیادہ ہوں اس سے تو سب شریک ہیں ایک تہائی میں بعد وصیت کے جو ہو چکی ہے یا قرض کے جب اوروں کا نقصان نہ کیا ہو [۲۹] یہ حکم ہے اللہ کا اور اللہ ہی سب کچھ جاننے والا تحمل کرنے والا [۳۰]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور جو ترکہ تمہاری بیویاں چھوڑ جائیں اس میں سے آدھا تمہارے لئے ہوگا اگر ان کی اولاد نہ ہو اور اگر ان کے اولاد ہو تو پھر تمہیں ان کے ترکہ کا چوتھا حصہ ملے گا۔ یہ تقسیم اس وصیت کو پورا کرنے کے بعد ہوگی، جو انہوں نے کی ہو اور اس قرضہ کی ادائیگی کے بعد جو ان کے ذمہ ہو۔ اور وہ (بیویاں) تمہارے ترکہ میں سے چوتھے حصہ کی حقدار ہوں گی۔ اگر تمہاری اولاد نہ ہو۔ اور اگر تمہارے اولاد ہو تو پھر ان کا آٹھواں حصہ ہوگا اور (یہ تقسیم) اس وصیت کو پورا کرنے کے بعد ہوگی جو تم نے کی ہو اور اس قرض کو ادا کرنے کے بعد جو تم نے چھوڑا ہو۔ اور اگر میت (جس کی وراثت تقسیم کی جانے والی ہے) کلالہ ہو یعنی مرد ہو یا عورت بے اولاد ہو اور اس کے ماں باپ نہ ہوں۔ مگر بھائی بہن ہوں تو اگر اس کا صرف ایک بھائی یا ایک بہن موجود ہو تو بھائی یا بہن کو چھٹا حصہ ملے گا۔ اور اگر بھائی بہن ایک سے زیادہ ہوں تو پھر وہ کل ترکہ کی ایک تہائی میں برابر کے شریک ہوں گے۔ مگر (یہ تقسیم) اس وصیت کو پورا کرنے اور قرضہ کے ادا کرنے کے بعد ہوگی جو کی گئی (جبکہ وصیت کرنے والا وارثوں کو) ضرر پہنچانے کے درپے نہ ہو۔ یہ اللہ کی طرف سے لازمی ہدایت ہے، اور اللہ بڑے علم و حلم والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Tumhari biwiyan jo kuch chor maren aur unn ki aulad na ho to aadhon aadh tumhara
 tumhaari biwiya jo kuch chohd mare aur un ki aulaad na ho to aadho-aadh (yaani adhaa) tumhaara hai aur agar un ki aulaad ho to un ke chohde hoye maal mein se tumhaare liye chauthaayi hissa hai, us wasiyath ki adaayegi ke baadh jo wo kar gayi ho ya qarz ke baadh,aur jo (tarka) tum chohd jaao us mein un ke liye chauthaayi hai aur agar tumhaari aulaad na ho,aur agar tumhaari aulaad ho to phir unhe tumhaare tarke ka aatwa hissa milega,us wasiyath ke baadh jo tum kar gaye ho aur qarz ki adayegi ke baadh,aur jin ki miraas li jaati hai wo mard ya aurath kalaala ho yani us ka baap beta na ho aur us ka ek bhai ya ek bahen ho,to un duno mein se har ek ka cheta hissa hai aur agar us se zyaada ho to ek tihaayi mein sab shareek hai, us wasiyath ke baadh jo ki jaaye aur qarz ke baadh jab ke auro ka nuqsaan na kiya gaya ho,ye muqarrar kiya hoa Allah ta’ala ki taraf se hai aur Allah ta’ala daana hai burdubaar hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور تمہارے لیے نصف ہے جو چھوڑ جائیں تمہاری بیویاں بشرطیکہ نہ ہو ان کی اولاد اور اگر ہو ان کی اولاد تو تمہارے لیے چوتھائی ہے اس سے جو وہ چھوڑ جائیں (یہ تقسیم) اس وصیت کے پورا کرنے کے بعد ہے جو وہ کرجائیں اور قرض ادا کرنے کے بعد اور تمہاری بیویوں کا چوتھا حصہ ہے اس سے ججو تم چھوڑو بشرطیکہ نہ ہو تمہاری اولاد اور اگر ہو تمہاری اولاد تو ان کا آٹھواں حصہ ہے اس سے جو تم پیچھے چھوڑ جاؤ(یہ تقسیم) اس وصیت کو پورا کرنے کے بعد ہے جو تم نے کی ہو اور (تمہارا) قرض ادا کرنے کے بعد ۔ اور اگر وہ شخص جس کی میراث تقسیم کی جانے والی ہے کلالہ وہ مرد ہو یا عورت اور اس کا بھائی یا بہن ہو تو ہر ایک کے لیے ان میں سے چھٹا حصہ ہے اور اگر وہ بہن بھائی ایک سے زیادہ ہوں تو سب شریک ہیں تہائی میں (یہ تقسیم) وصیت پوری کرنے کے بعد ہے جو کی گئی ہے اور قرض ادا کرنے کے بعد بشرطیکہ اس سے نقصان نہ پہنچایا گیا ہو۔ (یہ نظام وراثت) حکم ہے اللہ کی طر ف سے اور اللہ تعالیٰ سب کچھ جاننے والا بڑا برد بار ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

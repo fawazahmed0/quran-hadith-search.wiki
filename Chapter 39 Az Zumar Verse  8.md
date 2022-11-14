@@ -3176,6 +3176,12 @@ Insaan par jab koi aafat aati hai to woh apne Rubb ki taraf rujoo (return) karke
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور جب آ لگے انسان کو سختی پکارے اپنے رب کو رجوع ہو کر اسکی طرف پھر جب بخشے اسکو نعمت اپنی طرف سے بھول جائے اس کو کہ جس کے لئے پکار رہا تھا پہلے سے اور ٹھہرائے اللہ کی برابر اوروں کو تاکہ بہکائے اسکی راہ سے [۱۸] تو کہہ برت لے ساتھ اپنے کفر کے تھوڑے دنوں تو ہے دوزخ والوں میں [۱۹]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور جب انسان کو کوئی تکلیف پہنچتی ہے تو وہ دل سے رجوع کرکے اپنے پروردگار کو پکارتا ہے اور پھر جب وہ اپنی طرف سے اسے کوئی نعمت عطا کرتا ہے تو وہ اس (تکلیف) کو بھول جاتا ہے جس کیلئے وہ پہلے اسے پکار رہا تھا اور اللہ کیلئے ہمسر (شریک) ٹھہرانے لگتا ہے تاکہ اس کے راستہ سے (لوگوں کو) گمراہ کرے۔ آپ(ص) کہہ دیجئے! تھوڑے دن اپنے کفر (ناشکرے پن) سے فائدہ اٹھا لے (انجامِ کار) یقیناً تو دوزخ والوں سے ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur insan ko jab kabhi koi takleef phonchti hai to woh khoob rujoo hoker apnay r
 aur insaan ko jab kabhi koyi takleef pahonchti hai, to wo qoob rujo ho kar apne rab ko pukaarta hai, phir jab Allah ta’ala ose apne paas se nemath ata farma deta hai, to wo us se pehle jo dua karta tha, ose bilkul bhool jaata hai aur Allah ta’ala ke shareek muqarrar karne lagta hai, jis se (auro ko bhi) us ki raah se behkaaye, aap keh dijiye! ke apne kufr ka faayeda kuch din aur uthaalo (aaqir) tu dozakhiyo mein hone waala hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور جب پہنچتی ہے انسان کو کوئی تکلیف (اسوقت) پکارتا ہے اپنے رب کو دل سے رجوع کرتے ہوئے اس کی طرف پھر جب عطا کرتا ہے اسے نعمت اپنی (جناب) سے تو بھول جاتا ہے اس تکلیف کو جس کے لیے فریاد کرتا رہا تھا اس سے پہلے، اور بناتا ہے اللہ کو ہم مثل تاکہ بہکا دے اس کی راہ سے ۔ (اے مصطفی! آپ اسے) فرمائیے لطف اٹھا لے اپنے کفر سے تھوڑے دن بیشک تو دوزخیوں میں سے ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

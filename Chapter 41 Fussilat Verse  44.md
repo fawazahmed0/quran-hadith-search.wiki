@@ -3176,6 +3176,12 @@ Agar hum isko ajami(non arabic) Quraan bana kar bhejte to yeh log kehte “Kyun 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور اگر ہم اُسکو کرتے قرآن اوپری زبان کا تو کہتے اس کی باتیں کیوں نہ کھولی گئیں کیا اوپری زبان کی کتاب اور عربی لوگ [۵۹] تو کہہ یہ ایمان والوں کے لئے سوجھ ہے اور روگ کا دور کرنے والا [۶۰] اور جو یقین نہیں لاتے ان کے کانوں میں بوجھ ہے اور یہ قرآن انکے حق میں اندھاپا ہے [۶۱] انکو پکارتے ہیں دور کی جگہ سے [۶۲]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اگر ہم اس (قرآن) کو عجمی زبان میں بنا کر نازل کرتے تو یہ لوگ کہتے کہ اس کی آیتیں صاف صاف (کھول کر) کیوں بیان نہیں کی گئیں؟ آپ(ص) کہہ دیجئے کہ یہ ایمان لانے والوں کیلئے ہدایت اور شفا ہے اور جو ایمان نہیں لاتے ان کے کانوں میں گرانی (بہرہ پن) ہے اور وہ ان کے حق میں نابینائی ہے اور یہ لوگ (بہرہ پن کی وجہ سے گویا) بہت دور راستہ کی جگہ سے پکارے جا رہے ہیں۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur agar hum issay ajami zaban ka quran banatay to kehtay kay iss ki aayaten saa
 aur agar hum ose ajami zabaan ka Qur’aan banaate to, kehte ke is ki aayate saaf saaf bayaan kyo nahi ki gayi? ye kya ke ajami kitaab aur aap arabi rasool? aap keh dijiye! ke ye to imaan waalo ke liye hidaayath wa shifa hai aur jo imaan nahi laate, un ke kaano mein to (behrapan aur) boojh hai aur ye un par andha pan hai, ye log hai jo kisi bahuth door daraaz jageh se pukaare ja rahe hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور بالفرض اگر ہم اسے بنا کر بھیجتے قرآن عجمی زبان میں تو کہتے کیوں نہ کھول کر بیان کی گئیں اس کی آیتیں ۔ کیا اچنبھ ہے کتاب عجمی اور نبی عربی آپ فرمائیے یہ قرآن ایمان لانے والوں کے لیے تو ہدایت اور شفاء ہے اور جو ایمان نہیں لائے ان کے کانوں میں بہرہ پن ہے اور وہ ان پر (ہر حال میں ) مشتبہ رہتا ہے۔ انہیں گویا بلایا جاتا ہے دور کی جگہ سے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

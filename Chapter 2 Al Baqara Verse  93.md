@@ -3176,6 +3176,12 @@ Phir zara us misaq (covenant) ko yaad karo jo Tur (mount Tur) ko tumhare upar ut
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور جب ہم نے لیا قرار تمہارا اور بلند کیا تمہارے اوپر کوہ طور کو پکڑو جو ہم نے تم کو دیا زور سے اور سنو بولے سنا ہم نے اور نہ مانا اور پلائی گئ انکے دلوں میں محبت اسی بچھڑے کی بسبب انکے کفر کے [۱۴۲] کہدے کہ بری باتیں سکھاتا ہے تم کو ایمان تمہارا اگر تم ایمان والے ہو
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور (وہ وقت یاد کرو) کہ جب ہم نے تم سے عہد و پیمان لیا اور تمہارے اوپر کوہِ طور کو بلند کیا (اور کہا تھا کہ جو کچھ ہم نے تمہیں دیا ہے اسے مضبوطی سے پکڑو۔ اور جو کچھ اس میں ہے اسے غور سے) سنو تو (تمہارے اسلاف) نے زبان سے کہا کہ ہم نے سن تو لیا اور دل میں کہا ہم عمل نہیں کریں گے اور ان کے کفر کی وجہ سے ان کے دلوں میں گوسالہ کی محبت بیٹھ گئی تھی۔ (اے رسول) کہیے! اگر تم مؤمن ہو تو تمہارا ایمان تمہیں بہت ہی برے کاموں کا حکم دیتا ہے (یہ عجیب ایمان ہے)۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Jab hum ney tum say wada liya aur tum per toor ko khara ker diya (aur keh diya) 
 jab hum ne tum se waada liya aur tum par toor ko khada kar diya (aur keh diya) ke hamaari di hoyi cheez ko mazbooth thaamo aur suno! to unhone kaha hum ne suna aur nafarmaani ki aur un ke aur un ke dilo mein bachde ki muhabbath (goya) pila di gayi ba-sabab un ke kufr ke, un se keh di jiye ke tumhaara imaan tumhe bura hukm de raha hai, agar tum momin ho
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور یاد کرو جب ہم نے لیا تم سے پختہ وعدہ اور بلند کیا تمہارے سروں پر کوہ طور (اور تمہیں حکم دیا) کہ پکڑلو جو ہم نے تمہیں دیا مضبوطی سے اور (خوب غور سے ) سنو انہوں نے (زبان سے) کہا ہم نے سن لیا اور (دل میں کہا) نہیں مانا سیراب ہو چکے تھے ان کے دل بچھڑے (کے عشق) سے یہ ان کے پیہم انکار کی نحوست تھی فرمائیے بہت برا ہے جس کا حکم کرتا ہے تمہیں (یہ ) تمہارا (عجیب وغریب ) ایمان اگر تم ایمان دار ہو ف
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

@@ -3176,6 +3176,12 @@ Aur is deewar ka maamla yeh hai ke yeh do yateem ladkon ki hai jo is shehar mein
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور وہ جو دیوار تھی سو دو یتیم لڑکوں کی تھی اس شہر میں اور اسکے نیچے مال گڑا تھا ان کا اور ان کا باپ تھا نیک پھر چاہا تیرے رب نے کہ وہ پہنچ جائیں اپنی جوانی کو اور نکالیں اپنامال گڑا ہوا [۱۰۵] مہربانی سے تیرے رب کی اور میں نے یہ نہیں کیا اپنے حکم سے [۱۰۶] یہ ہے پھیر ان چیزوں کا جن پر تو صبر نہ کر سکا
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 باقی رہا دیوار کا معاملہ تو وہ اس شہر کے دو یتیم بچوں کی تھی اور اس کے نیچے ان بچوں کا خزانہ (دفن) تھا۔ اور ان کا باپ نیک آدمی تھا۔ تو تمہارے پروردگار نے چاہا کہ وہ بچے اپنی جوانی کو پہنچیں اور اپنا خزانہ نکالیں اور یہ سب کچھ پروردگار کی رحمت کی بناء پر ہوا ہے۔ اور میں نے جو کچھ کیا ہے اپنی مرضی سے نہیں کیا (بلکہ خدا کے حکم سے کیا) یہ ہے حقیقت ان باتوں کی جن پر تم صبر نہ کر سکے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Deewar ka qissa yeh hai kay iss shehar mein do yateem bachay hain jin ka khazana
 diwaar ka qissa ye hai ke us shahar mein do yateem bacche hain, jin ka qazaana un ki is diwaar ke niche dafan hain, un ka baap bada nek shaqs tha, to tere rub ki chaahath thi ke ye duno yateem apni jawaani ki umr mein aa kar apna ye qazaana tere rub ki meherbani aur rehmath se nikaal le, main ne apni raay se koyi kaam nahi kiya, ye thi asl haqiqath un waaqeyaath ki, jin par aap se sabr na ho saka
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+باقی رہی دیوار ( تو اس کی حقیقت یہ ہے کہ ) وہ شہر کے دو یتیم بچوں کی تھی اور اس کے نیچے ان کا خزانہ (دفن ) تھا اور ان کا باپ بڑا نیک شخص تھا پس آپ کے رب نے ارادہ فرمایا کہ وہ دونوں بچے اپنی جوانی کو پہنچیں اور نکال لیں اپنا دفینہ یہ (ان پر) ان کے رب کی خاص رحمت تھی اور (جو کچھ میں نے کیا) میں نے اپنی مرضی سے نہیں کیا یہ حقیقت ہے ان امور کی جن پر آپ سے صبر نہ ہو سکا
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

@@ -3176,6 +3176,12 @@ Aakhir e kaar uske Rubb ne us ladki ko ba-khushi qabool farma liya , usey badi a
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+پھر قبول کیا اس کو اس کے رب نے اچھی طرح کا قبول اور بڑھایا ا سکو اچھی طرح بڑھانا اور سپرد کی زکریا کو [۵۷] جس وقت آتے اس کے پاس زکریا حجرے میں پاتے اس کے پاس کچھ کھانا [۵۸] کہا اے مریم کہاں سے آیا تیرے پاس یہ کہنے لگی یہ اللہ کے پاس سے آتا ہے اللہ رزق دیتا ہے جس کو چاہے بے قیاس [۵۹]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 تو اس کے پروردگار نے اس لڑکی (مریم) کو احسن طریقہ سے قبول فرما لیا۔ اور اچھی طرح اس کی نشوونما کا انتظام کیا (یعنی) جناب زکریا کو اس کا کفیل (اور سرپرست) بنایا۔ جب بھی زکریا محرابِ عبادت میں اس (مریم) کے پاس آتے تھے تو اس کے پاس کھانے کی کوئی چیز موجود پاتے۔ (اور) پوچھتے: اے مریم! یہ تمہارے پاس کہاں سے آیا ہے؟ وہ جواب دیتی۔ یہ خدا کے یہاں سے آیا ہے۔ بے شک خدا جسے چاہتا ہے اسے بے حساب رزق عطا فرماتا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Pus issay uss kay perwerdigar ney achi tarah qabool farmaya aur ussay behtareen 
 pas ose us ke parvardigaar ne acchi tarah qubool farmaaya aur ose behetreen parvarish di, us ki khair qabar lene waala Zakariya(alaihissalaam) ko banaaya, jab kabhi Zakariya(alaihissalaam) un ke hujre mein jaate, un ke paas rozi rakhi hoyi paate, wo pochte aye Maryam! ye rozi tumhaare paas kahaa se aayi? wo jawaab deti ke ye Allah ta’ala ke paas se hai, beshak Allah ta’ala jise chaahe be-shumaar rozi de
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+پھر قبول فرمایا اسے اس کے رب نے بڑی ہی اچھی قبولیت کے ساتھ اور پروان چڑھایا اسے اچھا پروان چڑھانا اور نگراں بنادیا اس کا زکریا کو جب بھی جاتے مریم کے پاس زکریا (اس کی) عبادت گاہ میں (تو) موجود پاتے اس کے پاس کھانے کی چیزیں (ایک بار) بولے اے مریم! کہاں سے تمہارے لیے آتا ہے یہ (رزق) مریم بولیں۔ یہ اللہ تعالیٰ کے پاس سے آتا ہے بےشک اللہ تعالیٰ رزق دیتا ہے جسے چاہتا ہے بےحساب۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

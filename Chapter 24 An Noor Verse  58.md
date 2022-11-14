@@ -3176,6 +3176,12 @@ Aey logon jo iman laaye ho, lazim hai ke tumhare mamluk (your slaves) aur tumhar
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو اجازت لیکر آئیں تم سے جو تمہارےہاتھ کے مال ہیں [۱۰۶] اور جو کہ نہیں پہنچے تم میں عقل کی حد کو تین بار فجر کی نماز سے پہلے اور جب اتار رکھتے ہو اپنے کپڑے دوپہر میں اور عشاء کی نماز سے پیچھے یہ تین وقت بدن کھلنے کے ہیں تمہارے [۱۰۷] کچھ تنگی نہیں تم پر اور ان پر ان وقتوں کے پیچھے پھرا ہی کرتے ہو ایک دوسرے کے پاس [۱۰۸] یوں کھولتا ہے اللہ تمہارے آگے باتیں اور اللہ سب کچھ جاننے والا حکمت والا ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے ایمان والو! چاہیے کہ تمہارے غلام اور وہ بچے جو ابھی حدِ بلوغ کو نہیں پہنچے (گھروں میں داخل ہوتے وقت) تین بار تم سے اجازت طلب کریں۔ نمازِ صبح سے پہلے، اور جس وقت تم دوپہر کو اپنے کپڑے اتار دیتے ہو اور نماز عشاء کے بعد۔ یہ تین وقت (آرام کرنے کیلئے) تمہارے لئے پردے کے وقت ہیں ان اوقات کے علاوہ تم پر اور ان پر کوئی حرج نہیں ہے تم لوگ ایک دوسرے کے پاس بار بار چکر لگاتے رہتے ہو۔ اسی طرح اللہ آیتوں کو کھول کر بیان کرتا ہے اور اللہ بڑا جاننے والا، بڑا حکمت والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ eman walo! Tum say tumhari milkiyat kay ghulamon ko aur unhen bhi jo tum mein sa
 imaan waalo! tum se tumhaari milkiyath ke ghulaamo ko aur unhe bhi jo tum mein se bulughath ko na pahonche ho (apne aane ki) teen waqto mein ijaazath haasil karni zaruri hai, namaaze fajr se pehle aur zuhar ke waqt jab ke tum apne kapde utaar rakhte ho aur eisha ki namaaz ke baadh, ye teeno waqt tumhaari (khalwath) aur parde ke hai, in waqto ke ma siva, na to tum par koyi gunaah hai aur na un par, tum sab aapas mein ek dosre ke paas ba-kasrath aane jaane waale ho(hee) Allah is tarah khol khol kar apne ehkaam tum se bayaan farma raha hai, Allah ta’ala pure ilm aur kaamil hikmath wala hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو! اذن طلب کیا کریں تم سے (گھروں میں داخل ہوتے وقت) تمھارے غلام اور وہ (لڑکے) جو ابھی جوانی کو نہیں پہنچے ، تم میں سے تین مرتبہ، نماز فجر سے پہلے، اور جب تم اپنے کپڑے اتارتے ہو دوپہر کو اور نماز عشاء کے بعد یہ تین پردے کے وقت ہیں تمھارے لیے ۔ یہ تم پر اور نہ ان پر کوئی حرج ہے ان اوقات کے علاوہ۔ کثرت سے آنا جانا رہتا ہے تمھارا ایک دوسرے کے پاس یوں صاف صاف بیان فرماتا ہے اللہ تعالیٰ تمھارے لیے (اپنے) احکام۔ اور اللہ تعالیٰ علیم حکیم ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

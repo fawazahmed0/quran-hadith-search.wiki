@@ -3176,6 +3176,12 @@ Aur Madiyan walon ki taraf humne unke bhai Shoaib ko bheja. Usne kaha “ aey bi
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور مدین کی طرف بھیجا ان کےبھائی شعیب کو [۱۰۲] بولا اے میری قوم بندگی کرو اللہ کی کوئی نہیں تمہارا معبود اسکے سوا تمہارے پاس پہنچ چکی ہے دلیل تمہارے رب کی طرف سے [۱۰۳] سو پوری کرو ماپ اور تول اور مت گھٹا کر دو لوگوں کو ان کی چیزیں اور مت خرابی ڈالو زمین میں اس کی اصلاح کے بعد یہ بہتر ہےتمہارےلئے اگر تم ایمان والے ہو [۱۰۴]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور ہم نے مدین کی طرف ان کے (قومی) بھائی شعیب کو بھیجا۔ انہوں نے کہا اے میری قوم! اللہ ہی کی عبادت کرو۔ اس کے سوا تمہارا کوئی الٰہ نہیں ہے۔ یقینا تمہارے پاس تمہارے پروردگار کی طرف سے کھلا نشان بھی آچکا ہے۔ پس ناپ تول پوری کیا کرو اور لوگوں کو ان کی (خرید کردہ) چیزیں کم نہ دیا کرو۔ اور زمین میں اس کی اصلاح کے بعد فساد نہ پھیلاؤ۔ یہ بات تمہارے لئے بہتر ہے اگر تم ایمان والے ہو۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur hum ney madiyan ki taraf unn kay bhai shoaib (alh-e-salam) ko bheja. Unhon n
 aur hum ne madyan ki taraf un ke bhai Shoib (alaihissalaam) ko bheja, unhone farmaaya aye meri khaum! tum Allah ki ibaadath karo, us ke siva koyi tumhaara maboodh nahi, tumhaare paas tumhaare parvardigaar ki taraf se waaze daleel aa chuki hai, pas tum naap aur tol pura pura kiya karo aur logo ko un ki chize kam kar ke math do aur roye zameen mein, us ke baadh ke us ki durusti kardi gayi, fasaadh math phailaao, ye tumhaare liye naafe hai agar tum tasdeeq karo
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور (ہم نے بھیجا) مدین کی طرف ان کے بھائی شعیب ( علیہ السلام) کو انھوں نے کہا اے میری قوم! عبادت کرو اللہ تعالیٰ کی نہیں ہے تمھار ا کوئی خدا اس کے بغیر بےشک آگئی تمھارے پاس روشن دلیل تمھارے رب کی طرف سے تو پورا کرو ناپ اور تول کو اور نہ گھٹا کر دو لوگوں کو ان کی چیزیں اور نہ فساد برپا کرو زمین میں اس کی اصلاح کے بعد یہ بہتر ہے تمھارے لیے اگر تم ایمان لانے والے ہو۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

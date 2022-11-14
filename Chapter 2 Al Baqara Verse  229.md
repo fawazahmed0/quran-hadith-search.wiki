@@ -3176,6 +3176,12 @@ Talaq do baar hai, phir ya to seedhi tarah aurat ko rok liya jaye ya bhale taree
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+طلاق رجعی ہے دو بار تک اسکے بعد رکھ لینا موافق دستور کے یا چھوڑ دینا بھلی طرح سے [۳۷۵] اور تم کو روا نہیں کہ لے لو کچھ اپنا دیا ہوا عورتوں سے مگر جبکہ خاوند عورت دونوں ڈریں اس بات سے کہ قائم نہ رکھ سکیں گے حکم اللہ کا [۳۷۶] پھر اگر تم لوگ ڈرو اس بات سے کہ وہ دونوں قائم نہ رکھ سکیں گے اللہ کا حکم تو کچھ گناہ نہیں دونوں پر اس میں کہ عورت بدلہ دیکر چھوٹ جاوے [۳۷۷] یہ اللہ کی باندھی ہوئی حدیں ہیں سو ان سے آگے مت بڑھو اور جو کوئی بڑھ چلے اللہ کی باندھی ہوئی حدوں سےسو وہی لوگ ہیں ظالم [۳۷۸]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور طلاق (رجعی) دو ہی مرتبہ ہے اس کے بعد یا تو اچھے طریقہ سے روک لیا جائے گا یا بھلائی کے ساتھ رخصت کر دیا جائے گا۔ اور تمہارے لئے جائز نہیں ہے کہ جو کچھ انہیں (بطورِ زر مہر اور ہدیہ و تحفہ) دے چکے ہو اس میں سے کچھ واپس لو مگر یہ کہ ان دونوں (میاں بیوی) کو اندیشہ ہو کہ وہ خدا کی قائم کردہ حدود کو قائم نہیں رکھ سکیں گے تو پھر (اے مسلمانو!) تمہیں بھی یہ خوف ہو کہ وہ حدودِ الٰہیہ کو قائم نہیں رکھ سکیں گے تو (اس صورت میں) عورت کو (بطورِ فدیہ خلع) کچھ معاوضہ دینا چاہیے (اور دے کر اپنی جان چھڑانا چاہیے) تو اس میں دونوں پر کوئی گناہ نہیں ہے۔ یہ خدا کی مقرر کردہ حدیں ہیں ان سے آگے نہ بڑھو۔ اور جو لوگ خدا کی مقرر کی ہوئی حدوں سے آگے بڑھتے ہیں وہی لوگ ظالم ہیں۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Yeh tallaqen do martaba hain phir ya to achai say rokna ya umdagi kay sath chor 
 ye talaaqe do martaba hai, phir ya to acchaayi se rokna, ya umdagi56 ke saath chohd dena hai, aur tumhe halaal nahi ke tum ne unhe jo de diya hai us mein se kuch bhi lo, haan ye aur baath hai ke duno ko Allah ki hade qaayem na rakh sakne ka khauf ho, is liye agar tumhe dar ho ke ye duno Allah ki hade qaayem na rakh sakenge to aurath rehaayi paane ke liye kuch de daale, is mein duno par gunaah nahi, ye Allah ki hudoodh hai, qabardaar in se aage na badna aur jo log Allah ki hado se tajaawuz57 kar jaaye wo zaalim hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+طلاق دوبار ہے پھر یا روک لینا ہے بھلائی کے ساتھ یا چھوڑدینا ہے احسان کے ساتھ اور جائز نہیں تمارے لیے کہ لو تم اس سے جو تم نے دیا ہے انہیں کچھ بھی بجز اس کے کہ دونوں اندیشہ ہو کہ وہ قائم نہ رکھ سکیں گے اللہ کی حدو کو تو کوئی حرج نہیں ان پر کہ عورت کچھ فدیہ دیگر جان چھڑالے۔ یہ حدیں ہیں اللہ کی سو ان سے آگے نہ بڑھو اور جو کوئی آگے بڑھتا ہے اللہ کی حدو سے سو وہی لوگ ظالم ہیں۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

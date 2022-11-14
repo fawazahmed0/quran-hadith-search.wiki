@@ -3176,6 +3176,12 @@ Dawood ne jawab diya: “is shaks ne apni dumbiyon (ewes) ke saath teri dumbi mi
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+بولا وہ بے انصافی کرتا ہے تجھ پر کہ مانگتا ہے تیری دنبی ملانے کو اپنی دنبیوں میں [۲۴] اور اکثر شریک زیادتی کرتے ہیں ایک دوسرے پر مگر جو یقین لائے ہیں اور کام کئے نیک اور تھوڑے لوگ ہیں ایسے [۲۵] اور خیال میں آیا داؤد کے کہ ہم نے اس کو جانچا پھر گناہ بخشوانے لگا اپنے رب سے اور گر پڑا جھک کر اور رجوع ہوا
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 داؤد(ع) نے کہا اس شخص نے اتنی دنبیوں کے ساتھ تیری دنبی ملانے کا مطالبہ کرکے تجھ پر ظلم کیا ہے اور اکثر شرکاء اسی طرح ایک دوسرے پر زیادتی کرتے ہیں سوائے ان کے جو ایمان لاتے ہیں اور نیک عمل کرتے ہیں اور ایسے لوگ بہت کم ہیں اور (یہ بات کہتے ہوئے) داؤد (ع) نے خیال کیا کہ ہم نے ان کا امتحان لیا ہے تو انہوں نے اپنے پروردگار سے مغفرت طلب کی اور اس کے حضور جھک گئے اور توبہ و انابہ کرنے لگے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aap ney farmaya! Iss ka apni dunbiyon kay sath teri aik dunbi mila lenay ka sawa
 aap ne farmaya is ka apni dumbiyo ke saath teri ek dumbi milaane ka sawaal, beshak tere upar ek zulm hai aur aksar hisse daar aur shareek (aise hee hote hai ke) ek dosre par zulm karte hai, sivaaye un ke jo imaan laaye aur jinhone nek amal kiye aur aise log bahuth hee kam hai aur (hazrath) Dawoodh(alaihissalaam) samajh gaye ke hum ne unhe azmaaya hai, phir to apne rub se isteghfaar karne lage aur aajizi karte hoye gir pade aur (puri tarah) rujo kiya
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+آپ نے فرمایا بےشک اس نے ظلم کیا ہے تم پر یہ مطالبہ کر کے تیری دنبی کو اپنی دنبی میں ملا دے اور اکثر حصہ دار زیادتی کرتے ہیں ایک دوسرے پر سوائے ان حصہ داروں کے جو ایمان لائے اور نیک کام کرتے رہے اور ایسے لوگ بہت تھوڑے ہیں ۔ اور فوراً خیال آگیا داؤد کو ہم نے اسے آزمایا ہے سو وہ معافی مانگنے لگ گئے اپنے رب سے اور گِر پڑے رکوع میں اور (دل وجان سے) اس کی طرف متوجہ ہو گئے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

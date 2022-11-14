@@ -3176,6 +3176,12 @@ Yeh log tumse puchte hain ke aakhir woh qayamat ki ghadi kab nazil hogi? Kaho“
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+تجھ سے پوچھتے ہیں قیامت کو کہ کب ہے اسکے قائم ہونے کا وقت تو کہہ اسکی خبر تو میرے رب ہی کے پاس ہے وہی کھول دکھائے گا اس کو اسکے وقت پر وہ بھاری بات ہے آسمانوں اور زمین میں جب تم پر آئے گی تو بیخبر آئے گی [۲۲۷] تجھ سے پوچھنے لگتے ہیں کہ گویا تو اسکی تلاش میں لگا ہوا ہے تو کہہ دے اس کی خبر ہے خاص اللہ کے پاس لیکن اکثر لوگ نہیں سمجھتے [۲۲۸]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 (اے رسول) لوگ آپ سے قیامت کی گھڑی کے متعلق سوال کرتے ہیں کہ اس کا وقوع کب ہوگا؟ کہہ دو کہ اس کا علم تو میرے پروردگار کے ہی پاس ہے اسے اس کا وقت آنے پر وہی ظاہر کرے گا۔ وہ گھڑی آسمانوں اور زمین میں بڑی بھاری ہے (وہ بڑا بھاری حادثہ ہے جو ان میں رونما ہوگا) وہ نہیں آئے گی تمہارے پاس مگر اچانک۔ لوگ اس طرح آپ سے پوچھتے ہیں جیسے آپ اس کی تحقیق اور کاوش میں لگے ہوئے ہیں؟ کہہ دو۔ کہ اس کا علم تو بس اللہ ہی کے پاس ہے۔ لیکن اکثر لوگ یہ حقیقت جانتے نہیں ہیں۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Yeh log aap say qayamat kay mutalliq sawal kertay hain kay iss ka waqoo kabb hog
 ye log aap se qayaamath ke mutaalleq sawaal karte hai ke us ka waqo kab hoga? aap farma di jiye ke us ka ilm sirf mere rab hee paas hai, us ke waqt par us ko siva Allah ke koyi aur zaaher na karega, wo asmaano aur zameen mein bada bhaari (haadesa) hoga, wo tum par mahez achaanak aa padegi, wo aap se is tarah pochte hai jaise goya aap us ki tahqiqaath kar chuke hai, aap farma di jiye ke us ka ilm qaas Allah hee ke paas hai, lekin aksar log nahi jaante
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وہ دریافت کرتے ہیں آپ سے قیامت کے متعلق کہ کب ہوگا اس کا وقوع آپ کہئیے کہ اس کا علم تو میرے رب ہی کے پاس ہے نہیں ظاہر کرے گا اسے اپنے وقت پر مگر وہی یہ (حادثہ) بہت گراں ہے آسمانوں اور زمین میں نہ آئے گی تم پر مگر اچانک وہ پوچھتے ہیں آپ سے گویا آپ خوب تحقیق کرچکے ہیں اس کے متعلق آپ فرمائیے اس کا علم تو اللہ ہی کے پاس ہے لیکن اکثر لوگ نہیں جانتے ۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

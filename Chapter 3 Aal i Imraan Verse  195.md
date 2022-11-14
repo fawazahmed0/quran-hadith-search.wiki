@@ -3176,6 +3176,12 @@ Jawab mein unke Rubb ne farmaya, “ mai tum mein se kisi ka amal zaya karne wal
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+پھر قبول کی ان کی دعا انکے رب نے کہ میں ضائع نہیں کرتا محنت کسی محنت کرنے والے کی تم میں سے مرد ہو یا عورت تم آپس میں ایک ہو [۲۹۷] پھر وہ لوگ کہ ہجرت کی انہوں نے اور نکالے گئے اپنے گھروں سے اور ستائے گئے میری راہ میں اور لڑے اور مارے گئے البتہ دور کروں گا میں ان سے برائیاں ان کی اور داخل کروں گا ان کو باغوں میں جن کے نیچے بہتی ہیں نہریں [۲۹۸] یہ بدلہ ہے اللہ کےہاں سے اور اللہ کے ہاں ہے اچھا بدلہ [۲۹۹]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 سو ان کے پروردگار نے ان کی دعا و پکار کو قبول کر لیا (اور فرمایا) میں کسی عمل کرنے والے کے عمل کو خواہ مرد ہو یا عورت کبھی ضائع نہیں کرتا۔ تم سب ایک دوسرے کے ہم جنس ہی تو ہو۔ سو جن لوگوں نے ہجرت کی اور اپنے گھروں سے نکالے گئے۔ اور میری راہ میں انہیں ایذائیں دی گئیں۔ اور (دین کی خاطر) لڑے اور مارے گئے، تو میں ان کی برائیاں مٹا دوں گا اور ان کو ایسے بہشتوں میں داخل کروں گا جن کے نیچے نہریں بہتی ہوں گی۔ یہ ہے اللہ کے ہاں ان کی جزا۔ اور اللہ کے پاس بہترین ثواب و جزاء ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Pus unn kay rab ney unn ki dua qabool farma li kay tum say kissi kaam kerney wal
 pas un ke rab ne un ki dua qubool farma li, ke tum mein se kisi kaam karne waale ke kaam ko qaah wo mard ho ya aurath, main hargiz zaaya nahi karta, tum aapas mein ek dosre ke hum jins ho, is liye wo log jinhone hijrath ki aur apne gharo se nikaal diye gaye aur jinhe meri raah mein eza di gayi aur jinhone jihaad kiya aur shaheed kiye gaye, main zaroor zaroor un ki buraiyya un se door kar donga, aur bil-yaqeen unhe un jannato mein le jaonga, jin ke niche nehre beh rahi hai, ye hai sawaab Allah ta’ala ki taraf se aur Allah ta’ala hee ke paas behetreen sawaab hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+تو قبول فرمالی ان کی التجا ان کے پروردگار نے ( اور فرمایا) کہ میں ضائع نہیں کرتا عمل کسی عمل کرنے والے کا تم سے خواہ مرد ہو یا عورت بعض تمہارا جز ہے بعض کی تو وہ جنھوں نے ہجرت کی اور نکالے گئے اپنے وطن سے اور ستائے گئے میری راہ میں اور (دین کے لیے) لڑے اور مارے گئے تو ضرور میں مٹادوں گا ان (کے نامہ عل) سے انکے گناہ اور ضرور داخل کرونگا انھیں باغوں میں بہتی ہیں جن کے نیچے نہریں (یہ) جزا ہے (ان کے اعمال حسنہ ) کی اللہ کے ہاں اور اللہ ہی کے پاس بہترین ثواب ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

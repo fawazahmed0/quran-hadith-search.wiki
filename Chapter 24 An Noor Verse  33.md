@@ -3176,6 +3176,12 @@ Aur jo nikah ka mauqa na paayein unhein chahiye ke iffat-maabi (continence/paak 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور اپنے آپ کو تھامتے رہیں جن کو نہیں ملتا سامان نکاح کا جب تک کہ مقدور دے ان کو اللہ اپنے فضل سے [۶۰] اور جو لوگ چاہیں لکھت آزادی کی مال دے کر ان میں سے کہ جو تمہارے ہاتھ کے مال ہیں (جن کے مالک ہیں تمہارےہاتھ) تو انکو لکھ کر دیدو اگر سمجھو ان میں کچھ نیکی [۶۱] اور دو ان کو اللہ کے مال سے جو اس نے تم کو دیا ہے [۶۲] اور نہ زبردستی کرو اپنی چھوکریوں پر بدکاری کے واسطے اگر وہ چاہیں قید سے رہنا کہ تم کمانا چاہو اسباب دنیا کی زندگانی کا [۶۳] اور جو کوئی ان پر زبردستی کرے گا تو اللہ ان کی بے بسی کے پیچھے بخشنے والا مہربان ہے [۶۴]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور جو لوگ نکاح کرنے کی قدرت نہیں رکھتے انہیں چاہیے کہ عفت اور ضبط نفس سے کام لیں۔ یہاں تک کہ اللہ انہیں اپنے فضل سے غنی کر دے اور تمہارے مملوکہ غلاموں اور کنیزوں میں سے جو مکاتب بننے کے خواہشمند ہوں۔ تو اگر تمہیں ان میں کوئی بھلائی معلوم ہو تو ان سے مکاتبہ کرلو۔ اور تم اللہ کے مال میں سے انہیں عطا کرو اور اپنی جوان کنیزوں کو محض دنیوی رنگ کا کچھ سامان حاصل کرنے کیلئے بدکاری پر مجبور نہ کرو جبکہ وہ پاکدامن رہنا چاہتی ہوں اگر کوئی انہیں مجبور کرے تو بیشک ان کو مجبور کرنے کے بعد بھی اللہ بڑا بخشنے والا، بڑا رحم کرنے والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur unn logon ko pak daman rehna chahaye jo apna nikah kerney ka maqdoor nahi ra
 aur un logo ko paak daaman rehna chahiye jo apna nikaah karne ka maqdoor nahi rakhte, yahaan tak ke Allah ta’ala unhe apne fazl se maal daar bana de, tumhaare ghulaamo mein se jo koyi kuch tumhe de kar azaadi ki tehreer karaani chaahe, to tum aisi tehreer unhe kar diya karo, agar tum ko un mein koyi bhalaayi nazar aati ho, aur Allah ne jo maal tumhe de rakha hai, us mein se unhe bhi do, tumhaari jo laundiya paak daaman rehna chahti hai, unhe dunya ki zindagi ke faayede ki gharz se badh-kaari par majboor na karo, aur jo unhe majboor karde, to Allah ta’ala un par jabar ke baadh baqsh dene waala aur meherbaani karne wala hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور چاہیے کہ پاکدامن بنے رہیں وہ لوگ جو نہیں پاتے شادی کی قدرت یہاں تک کہ غنی کر دے انھیں اللہ تعالیٰ اپنے فضل سے ۔ اور جو مکاتب بننا چاہیں تمھارے غلاموں سے تو مکاتب بنا لو انھیں اگر تم جانو ان میں کوئی بھلائی اور (زر مکاتبت ادا کرنے میں ) مدد کرو ان کی اللہ تعالیٰ کے مال سے جو اس نے تمھیں عطا کیا ہے اور نہ مجبور کرو اپنی لونڈیوں کی بدکاری پر اگر وہ پاکدامن رہنا چاہیں تاکہ تم حاصل کرو (اس بدکاری سے) دُنیوی زندگی کا کچھ سامان ۔ اور جو (کمینہ خصلت) پر مجبور کرتا ہے انھیں (عصمت فروشی پر) تو بیشک اللہ تعالیٰ ان کے مجبور کیے جانے کے بعد (انکی لغزشوں کو) بخشنے والا (اور ان پر) رحم فرمانیوالا ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

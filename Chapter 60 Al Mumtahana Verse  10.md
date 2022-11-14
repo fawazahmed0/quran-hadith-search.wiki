@@ -3176,6 +3176,12 @@ Aey logon jo iman laye ho, jab momin auratein hijrat karke tumhare paas aayein t
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو جب آئیں تمہارے پاس ایمان والی عورتیں وطن چھوڑ کر تو ان کو جانچ لو اللہ خوب جانتا ہے انکے ایمان کو [۲۲] پھر اگر جانو کہ وہ ایمان پر ہیں تو مت پھیرو اُنکو کافروں کی طرف نہ یہ عورتیں حلال ہیں اُن کافروں کو اور نہ وہ کافر حلال ہیں ان عورتوں کو اور دیدو اُن کافروں کو جو ان کا خرچ ہوا ہو اور گناہ نہیں تم کو کہ نکاح کر لو اُن عورتوں سے جب اُنکو دو انُکے مہر [۲۳] اور نہ رکھو اپنے قبضہ میں ناموس کافر عورتوں کے اور تم مانگ لو جو تم نے خرچ کیا اور وہ کافر مانگ لیں جو انہوں نے خرچ کیا یہ اللہ کا فیصلہ ہے تم میں فیصلہ کرتا ہے اور اللہ سب کچھ جاننے والا حکمت والا ہے [۲۴]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے ایمان والو! جب مؤمن عورتیں ہجرت کر کے تمہارے پاس آئیں تو ان کا امتحان لے لیا کرو اللہ ان کے ایمان کی (اصلیت) کو بہتر جانتا ہے پس اگر تمہیں معلوم ہو جائے کہ وہ مؤمن ہیں تو پھر انہیں کافروں کی طرف واپس نہ کرو۔ نہ وہ (مؤمن عورتیں) ان (کافروں) کیلئے حلال ہیں اور نہ وہ (کافر) ان عورتوں کیلئے حلال ہیں اور ان (کافر شوہروں) نے (حق مہر وغیرہ کے سلسلہ میں) جو کچھ خرچ کیا ہے وہ انہیں ادا کر دو اور تمہارے لئے کوئی مضائقہ نہیں ہے کہ تم ان سے نکاح کرو جبکہ تم ان کے مہر ان کو ادا کر دو اور تم (بھی) کافر عورتوں کو (اپنے نکاح میں) روکے نہ رکھو اور تم نے (ان پر جو مہر) خرچ کیا ہے وہ (ان سے) واپس مانگ لو اورکافر بھی (مسلمان بیویوں سے مہر واپس) مانگ لیں جو انہوں نے خرچ کیا ہے یہ اللہ کا فیصلہ ہے جو تمہارے درمیان فیصلہ کرتا ہے اور اللہ بڑا جاننے والا، بڑا حکمت والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aey eman walo! Jab tumharay pass momin aurten hijrat ker kay aayen to tum unn ka
 aye imaan waalo jab tumhaare paas momin aurte hijrath kar ke aaye to tum un ka imtehaan lo, dar asl un ke imaan ko ba qoobi jaanne waala to Allah hee hai, lekin agar wo tumhe imaan waaliya maloom ho, to ab tum unhe kaafiro ki taraf waapas na karo, ye un ke liye halaal nahi aur na wo un ke liye halaal hai aur jo qarch un kaafiro ka hoa ho, wo unhe adaa kardo, un aurto ko un ke meher de kar un se nikaah kar lene mein tum par koyi gunaah nahi, aur kaafir aurto ki naamoos1 apne qabze mein na rakho aur jo kuch tum ne qarch kiya ho, maang lo aur jo kuch un kaafiro ne qarch kiya ho wo bhi maang le, ye Allah ka faisla hai, jo tumhaare darmiyaan kar raha hai, Allah ta’ala bade ilm aur (hikmath waala hai)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو! جب آجائیں تمہارے پاس مومن عورتیں ہجرت کرکے تو ان کی جانچ پڑتال کرلو اللہ تعالی خوب جانتا ہے ان کے ایمان کو پس اگر تمہیں معلوم ہوجائے کہ وہ مومن ہیں تو انہیں کفار کی طرف مت واپس کرو نہ وہ حلال ہیں کفار کے لیے اور نہ وہ (کفار) حلال ہیں مومنات کے لیے اور دے دو کفار کو جو مہر انہوں نے خرچ کیے اور تم پر کوئی حرج نہیں کہ تم ان عورتوں سے نکاح کرلو جب تم انہیں ان کے مہر ادا کردو۔ اور (اسی طرح) تم بھی نہ روکے رکھو (اپنے نکاح میں) کافر عورتوں کو اور مانگ لو جو تم نے (ان پر) خرچ کیا اور کفار بھی مانگ لیں جو انہوں نے خرچ کیا۔ یہ اللہ کا فیصلہ ہے۔ وہ تمہارے درمیان فیصلہ فرماتا ہے اور اللہ (سب کچھ) جاننے والا بڑا دانا ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

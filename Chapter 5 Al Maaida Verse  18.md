@@ -3176,6 +3176,12 @@ Yahud aur nasara kehte hain ke hum Allah ke bete aur uske chahite (beloved) hain
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور کہتے ہیں یہود اور نصاریٰ ہم بیٹے ہیں اللہ کے اور اسکے پیارے [۷۷] تو کہہ پھر کیوں عذاب کرتا ہے تم کو تمہارے گناہوں پر [۷۸] کوئی نہیں بلکہ تم بھی ایک آدمی ہو اسکی مخلوق میں [۷۹] بخشے جس کو چاہے اور عذاب کرے جس کو چاہے [۸۰] اور اللہ ہی کے لئے ہے سلطنت آسمان اور زمین کی اور جو کچھ دونوں کے بیچ میں ہے اور اسکی کی طرف لوٹ کر جانا ہے [۸۱]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 یہود و نصاریٰ کہتے ہیں کہ ہم اللہ کے بیٹے اور اس کے چہیتے ہیں۔ ان سے کہو (پوچھو) پھر خدا تمہیں تمہارے گناہوں پر سزا کیوں دیتا ہے؟ (نہیں) بلکہ تم بھی اس کی مخلوقات میں سے محض بشر (انسان) ہو۔ وہ جسے چاہتا ہے، بخش دیتا ہے اور جسے چاہتا ہے۔ سزا دیتا ہے اور اللہ ہی کے لئے ہے، سلطنت آسمانوں کی، زمین کی اور جو کچھ ان کے درمیان ہے اس کی اور سب کی بازگشت اسی کی طرف ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Yahud-o-nasaara kehtay hain kay hum Allah kay betay aur uss kay dost hain aap ke
 yahod wa nasara kehte hai ke hum Allah ke bete aur us ke dosth hai,aap keh dijiye ke phir tumhe tumhare gunaho ke ba’es Allah kyo saza deta hai ?nahi balke tum bhi us ki maqloq mein se ek insan ho, wo jise chahta hai baqsh deta hai aur jise chahta hai azaab karta hai,zamin wa asman aur un ke darmiyan ki har chiz Allah tala ki milkiyath hai aur osi ki taraf lautna hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور کہا یہود اور نصاریٰ نے کہ ہم اللہ کے بیٹے ہیں اور اکے پیارے ہیں آپ فرمائیے (اگر تم سچے ہو) تو پھر کیوں عذاب دیتا ہے تمھیں تمھارے گناہوں پر بلکہ تم بشر ہو اس کی مخلوق سے بخش دیتا ہے جسے چاہتا ہے اور سزا دیتا ہے جسے چاہتا ہے اور اللہ ہی کے لیے ہے بادشاہی آسمانوں کی اور زمین کی اور جو کچھ ان کے درمیان ہے اور اسی کی طرف (سب نے) لوٹ کر جانا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

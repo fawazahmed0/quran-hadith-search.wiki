@@ -3176,6 +3176,12 @@ Jab woh hamare muqarrar kiye huey waqt par pahuncha aur uske Rubb ne ussey kalaa
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور جب پہنچا موسٰی ہمارے وعدہ پر اور کلام کیا اس سے اسکے رب نے بولا اے میرے رب تو مجھ کو دکھا کہ میں تجھ کو دیکھوں [۱۶۷] فرمایا تو مجھ کو ہر گز نہ دیکھے گا [۱۶۸] لیکن تو دیکھتا رہ پہاڑ کی طرف اگر وہ اپنی جگہ ٹھہرا رہا تو تو مجھ کو دیکھ لے گا [۱۶۹] پھر جب تجلی کی اسکے رب نے پہاڑ کی طرف کر دیا اس کو ڈھا کر برابر اور گر پڑ اموسٰی بےہوش ہو کر [۱۷۰] پھر جب ہوش میں آیا بولا تیری ذات پاک ہے میں نے توبہ کی تیری طرف اور میں سب سے پہلے یقین لایا [۱۷۱]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور جب جنابِ موسیٰ ہمارے مقرر کردہ وقت پر آگئے اور ان کے پروردگار نے ان سے کلام کیا۔ تو انہوں نے کہا پروردگار! مجھے اپنا جلوہ دکھا تاکہ میں تیری طرف نگاہ کر سکوں۔ ارشاد ہوا تم مجھے کبھی نہیں دیکھ سکوگے۔ مگر ہاں اس پہاڑ کی طرف دیکھو۔ اگر یہ (تجلئِ حق کے وقت) اپنی جگہ پر برقرار رہا تو پھر امید کرنا کہ مجھے دیکھ سکوگے پس جب ان کے پروردگار نے پہاڑ پر اپنی تجلی ڈالی تو اسے ریزہ ریزہ کر دیا اور موسیٰ غش کھا کر گر گئے۔ اور جب ہوش میں آئے تو بولے پاک ہے تیری ذات! میں تیرے حضور توبہ کرتا ہوں اور میں سب سے پہلا ایمان لانے والا ہوں (کہ تو نظر نہیں آتا)۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur jab musa (alh-e-salam) humaray waqt per aaye aur unn kay rab ney unn say baa
 aur jab Mosa(alaihissalaam) hamaare waqt par aaye aur un ke rab ne un se baatein ki, to arz kiya ke aye mere parvardigaar! apna didaar mujh ko kara di jiye, ke main aap ko ek nazar dekh lo, irshaad hoa ke tum mujh ko har giz nahi dekh sakte, lekin tum us pahaad ki taraf dekhte raho, wo agar apni jageh par bar-qaraar raha to tum bhi mujhe dekh sakoge, pas jab un ke rab ne pahaad par tajalli farmaayi to, tajalli ne us ke paraqche uda diye aur Mosa(alaihissalaam) be-hosh ho kar gir pade, phir jab hosh mein aaye to arz kiya beshak aap ki zaath munazzah15 hai, main aap ki janaab mein tauba karta hoon aur main sab se pehle aap par imaan laane waala hoon
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور جب آئے موسیٰ ہمارے مقرر کیے وقت پر اور گفتگو کی ان سے ان کے رب نے (تو اس وقت) عرض کی اے میرے رب! مجھے دیکھنے کی قوت دے تاکہ میں تیری طرف دیکھ سکوں اللہ نے فرمایا تم ہرگز نہیں دیکھ سکتے مجھے البتہ دیکھو اس پہاڑ کی طرف سو اگر یہ ٹھیرا رہا اپنی جگہ پر تم بھی دیکھ سکو گے مجھے پھر جب تجلی ڈالی ان کے رب نے پہاڑ پر تو کردیا اسے پاش پاش اور گر پڑے موسیٰ بےہوش ہو کر پھر جب آپ کو ہوش آیا تو عرض کی پاک ہے تو (ہر نقص سے) میں توبہ کرتا ہوں تیری جناب میں اور میں سب سے پہلا ایمان لانے والا ہوں۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

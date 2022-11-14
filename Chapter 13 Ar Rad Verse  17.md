@@ -3176,6 +3176,12 @@ Allah ne aasman se pani barsaya aur har nadi naala apne zarf ke mutabiq isey lek
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اتارا اس نے آسمان سے پانی پھر بہنے لگے نالےاپنی اپنی موافق پھر اوپر لے آیا وہ نالا جھاگ پھولا ہوا اور جس چیز کو دھونکتے ہیں آگ میں واسطے زیور کے یا اسباب کے اسمیں بھی جھاگ ہے ویسا ہی یوں بیان (ٹھہراتا ہے) کرتا ہے اللہ حق اور باطل کو سو وہ جھاگ تو جاتا رہتا ہے سوکھ کر اور وہ جو کام آتا ہے لوگوں کے سو باقی رہتا ہے زمین میں اس طرح بیان کرتا ہے اللہ مثالیں [۳۰]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اسی (اللہ) نے آسمان سے پانی برسایا جس سے ندی نالے اپنی مقدار کے مطابق بہنے لگے اور (میل کچیل سے جھاگ اٹھا تو) سیلاب کی رو نے اس ابھرے ہوئے جھاگ کو اٹھا لیا اور جن چیزوں (دھاتوں) کو لوگ زیور یا کوئی اور چیز (برتن وغیرہ) بنانے کے لیے آگ کے اندر تپاتے ہیں ان سے بھی ایسا ہی جھاگ اٹھتا ہے اسی طرح اللہ تعالیٰ حق و باطل کی مثال بیان کرتا ہے پس جو جھاگ ہے وہ تو رائیگاں چلا جاتا ہے اور جو چیز (پانی اور دھات) لوگوں کو فائدہ پہنچاتی ہے وہ زمین میں باقی رہ جاتی ہے اسی طرح اللہ تعالیٰ سمجھانے کے لیے مثالیں بیان کرتا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Ussi ney aasman say pani barsaya phir apni apni wusat kay mutabiq nalay beh nikl
 osi ne aasmaan se paani barsaaya, phir apni apni was’ath ke mutaabiq naale beh nikle phir paani ke rele ne upar chade jhaag ko uta liya aur us cheez mein bhi jis ko aag mein daal kar tapaate hai zewar ya saaz wa samaan ke liye isi tarah ke jhaag hai, isi tarah Allah ta’ala haq wa baatil ki misaal bayaan farmata hai, ab jhaag to na kaara ho kar chala jata hai lekin jo logo ko nafa dene waali cheez hai wo zameen mein tehri rehti hai, Allah ta’ala isi tarah misaale bayaan farmata hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ان لوگوں کے لیے جن لوگوں نے اپنے رب کا حکم مان لیا بھلائی ( ہی بھلائی) ہے ۔ اور جنھوں نے نہیں مانا اس کا حکم تو اگر ان کے ملک میں ہو جو کچھ زمین میں ہے سب کا سب اور اتنا ہی اور اسکے ساتھ ۔ تو وہ (عذاب سے بچنے کے لیے ) اسے بطور فدیہ دیدیں۔ یہی وہ (بد نصیب) ہیں جنکے لی سخت باز پرس ہوگی۔ اور انکا ٹھکانہ جہنم ہے۔ اور وہ بہت بری قرار گا ہ ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

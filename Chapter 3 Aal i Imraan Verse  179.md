@@ -3176,6 +3176,12 @@ Allah momino ko is haalat mein hargiz na rehne dega jismein tum is waqt paye jat
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اللہ وہ نہیں کہ چھوڑ دےمسلمانوں کو اس حالت پر جس پر تم ہو جب تک کہ جدا نہ کر دے ناپاک کو پاک سے اور اللہ نہیں ہے کہ تم کو خبر دے غیب کی لیکن اللہ چھانٹ لیتا ہے اپنے رسولوں میں جس کو چاہے [۲۷۰] سو تم یقین لاؤ اللہ پر اور اسکے رسولوں پر اور اگر تم یقین پر رہو اور پرہیزگاری پر تو تم کو بڑا ثواب ہے [۲۷۱]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اللہ مؤمنوں کو اس حال پر نہیں چھوڑے گا جس حال پر تم اب ہو۔ جب تک وہ ناپاک کو پاک سے الگ نہ کر دے اور اللہ کی یہ شان نہیں ہے کہ تمہیں غیب پر مطلع کرے۔ البتہ اللہ (غیب کی باتیں بتانے کے لیے) اپنے رسولوں میں سے جسے چاہتا ہے منتخب کرتا ہے۔ سو تم اللہ اور اس کے رسولوں پر ایمان لاؤ۔ اور اگر تم ایمان لاؤ۔ اور پرہیزگاری اختیار کرو تو تمہارے لئے بڑا اجر و ثواب ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Jiss haal per tum ho ussi per Allah eman walon ko na chor dey ga jab tak kay pak
 jis haal par tum ho osi par Allah imaan waalo ko na chod dega jab tak ke paak aur na-paak ko alag alag na karde aur na Allah ta’ala aisa hai ke tumhe ghaib se agaah karde, balke Allah ta’ala apne rasulo mein se jis ka chaahe inteqaab kar leta hai, is liye tum Allah ta’ala par aur us ke rasulo par imaan rakho, aur agar tum imaan laao aur taqwa karo to tumhaare liye bada bhaari ajr hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+نہیں ہے اللہ (کی شان) کہ چھوڑے رکھے مومنوں کو اس حال پر جس پر تم اب ہو جب تک الگ الگ نہ کردے پلید کو پاس سے اور نہیں ہے اللہ (کی شان) کہ آگاہ کرے تمھیں غیب پر البتہ اللہ (غیب کے علم کے لیے) چن لیتا ہے اپنے رسولوں سے جسے چاہتا ہے سو ایمان لاؤ اللہ پر اور اس کے رسولوں پر اور اگر تم ایمان لے آئے اور تقویٰ اختیار کیا تو تمہارے لیے اجر عظیم ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

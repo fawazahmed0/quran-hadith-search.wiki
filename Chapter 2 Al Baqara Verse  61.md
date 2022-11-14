@@ -3176,6 +3176,12 @@ Yaad karo, jab tumne kaha tha ke, “Aey Moosa, hum ek hi tarah ke khane par sab
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور جب کہا تم نے اے موسٰی ہم ہر گز صبر نہ کریں گے ایک ہی کھانے پر سو دعا مانگ ہمارے واسطے اپنے پروردگار سے کہ نکال دے ہمارے واسطے جو اگتا ہے زمین سے ترکاری اور ککڑی اور گیہوں اور مسور اور پیاز [۹۴] کہا موسٰی نے کیا لینا چاہتے وہ چیز جو ادنیٰ ہے اس کے بدلہ میں جو بہتر ہے [۹۵] اترو کسی شہر میں تو تم کو ملے جو مانگتے ہو [۹۶] اور ڈالی گئ ان پر ذلت اور محتاجی اور پھرے اللہ کا غضب لے کر [۹۷] یہ اس لئے ہوا کہ نہیں مانتے تھے احکام خداوندی کو اور خون کرتے تھے پیغمبروں کا ناحق یہ اس لئے کہ نافرمان تھے اور حد پر نہ رہتے تھے [۹۸]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور (وہ وقت بھی یاد کرو) جب تم نے کہا اے موسیٰ! ہم ایک ہی (قسم کے) کھانے پر ہرگز صبر نہیں کر سکتے۔ اس لئے آپ اپنے پروردگار سے ہمارے لئے دعا کیجئے کہ وہ (من و سلویٰ کی بجائے) ہمارے لئے وہ چیزیں نکالے (پیدا کرے) جو زمین اگاتی ہے جیسے ساگ پات، ترکاری، کھیرا، ککڑی، مسور اور لہسن پیاز۔ موسیٰ نے کہا کیا تم کمتر و کہتر چیز لینا چاہتے ہو اس کے بدلہ میں جو برتر و بہتر ہے۔ اچھا شہر میں اتر پڑو۔ بے شک (وہاں) تمہیں وہ کچھ مل جائے گا جو تم مانگتے ہو۔ اور (انجام کار) ان پر ذلت و خواری اور افلاس و ناداری مسلط ہوگئی۔ اور وہ (اللہ کی نشانیوں کا ) انکار کرتے تھے اور انبیاء کو ناحق قتل کرتے تھے (اور یہ اس لئے بھی ہوا) کہ وہ نافرمانی کرتے تھے اور حد سے بڑھ بڑھ جاتے تھے (سرکشی کرتے تھے)۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur jab tum ney kah aey musa! hum say aik hi qisam kay khaney per sabar na hosak
 aur jab tum ne kaha aye Moosa! hum se ek hee qism ke khaane par hargiz sabr na ho sakega, is liye apne rub se dua ki jiye ke wo hamein zameen ki paidawaar saag, kakdi, gyaho, masoor aur pyaaz de, aap ne farmaaya, behtar cheez ke badhle adna cheez kyo talab karte ho! accha shaher mein jaao waha tumhaari chaahath ki ye sub cheeze milengi, un par zillath wa maskani daal di gayi aur Allah ka ghazab le kar wo laute, ye is liye ke wo Allah ta’ala ki ayato ke saath kufr karte thein aur nabiyo ko na haq qatal karte thein, ye un ki na farmaaniyo aur zyaadatiyo ka natija hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور یاد کرو جب تم نے کہا اے موسیٰ علیہ السلام! ہم صبر نہیں کر سکتے ایک ہی طرح کے کھانے پر سو آپ دعا کیجئے ہمارے لئے اپنے پروردگار سے کہ نکالے ہمارے لئے وہ جن کو زمین اگاتی ہے (مثلاً ) ساگ اور ککڑی اور گیہوں اور مسور اور پیاز ، موسیٰ علیہ السلام نے کہا کیا تم لینا چاہتے ہو وہ چیز جو ادنیٰ ہے اس کے بدلہ میں جو عمدہ ہے (اچھا ) جا رہو کسی شہر میں تمہیں مل جائے گا جو تم نے مانگا اور مسلط کر دی گئی ان پر ذلت اور غربت ف اور مستحق ہوگئے غضب الٰہی کے یہ (سب کچھ) اس وجہ سے تھا کہ وہ انکار کرتے رہتے تھے اللہ کی آیتوں کا اور قتل کرتے تھے انبیاء کو ناحق ف یہ (سب کچھ) اس وجہ سے تھا کہ وہ نافرمان تھے اور حد سے بڑھ جایا کرتے تھے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

@@ -3176,6 +3176,12 @@ Insey pucho, aasman o zameen ka Rubb kaun hai? Kaho, Allah, phir insey kaho ke j
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+پوچھ کون ہے رب آسمان اور زمین کا کہدے اللہ ہے کہہ پھر کیا تم نے پکڑے ہیں اس کے سوا ایسے حمایتی جو مالک نہیں اپنے بھلے اور برے کے [۲۷] کہہ کیا برابر ہوتا ہے اندھا اور دیکھنے والا یا کہیں برابر ہے اندھیرا اور اجالا [۲۸]کیا ٹھہرائے ہیں انہوں نے اللہ کے لئے شریک کہ انہوں نے کچھ پیدا کیا ہے جیسے پیدا کیا اللہ نے پھر مشتبہ ہو گئ پیدائش انکی نظر میں کہہ اللہ ہے پیدا کرنے والا ہر چیز کا اور وہی ہے اکیلا زبردست [۲۹]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 (اے رسول) ان سے کہو (پوچھو) آسمانوں اور زمین کا پروردگار کون ہے؟ (خود ہی) بتائیے کہ اللہ (نیز) ان سے کہو۔ کیا تم نے اللہ کو چھوڑ کر کچھ کارساز بنا لئے ہیں؟ جو اپنے نفع و نقصان کا اختیار نہیں رکھتے کہہ دیجئے کہ کیا اندھا اور آنکھوں والا دونوں برابر ہیں اور کیا نور و ظلمت (اندھیرا اور اجالا) یکساں ہیں؟ کیا ان لوگوں نے اللہ کے کچھ ایسے شریک بنائے ہیں جنہوں نے اللہ کی طرح کچھ مخلوق خلق کی ہے؟ جس کی وجہ سے تخلیق کا یہ معاملہ ان پر مشتبہ ہوگیا ہے؟ کہہ دیجیئے کہ ہر چیز کا خالق اللہ ہی ہے وہ یگانہ ہے اور سب پر غالب ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aap poochiye kay asmanon aur zamin ka perwerdigar kaun hai? Keh dijiye! Allah . 
 aap pochiye ke aasmaano aur zameen ka parvardigaar kaun hai ? keh dijiye Allah, keh dijiye kya tum phir bhi us ke siva auro ko himaayati bana rahe ho jo kuch apni jaan ke bhi bhale bore ka eqtiyaar nahi rakhte, keh dijiye ke kya andhaa aur bina baraabar ho sakta hai ? ya kya andheriya aur roshni baraabar ho sakti hai, kya jinhe ye Allah ke shareek tehra rahe hai unhone bhi Allah ki tarah maqlooq paida ki hai ke un ki nazar mein paidaish mushtaba ho gayi ho, keh dijiye ke sirf Allah hee tamaam chizo ka khaaliq hai, wo akela hai aur zabardast ghaalib hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اس نے اتارا آسمان سے پانی پس بہنے لگیں وادیاں اپنے اپنے اندازے کے مطابق۔ تو اٹھالیا سیلاب کی رونے ابھرا ہوا جھاگ۔ اور جن چیزوں کو آگ کے اندر تپاتے ہیں زیور بنانے کے لیے یا دیگر سامان بنانے کے لیے اس میں بھی ویسا ہی جھاگ اٹھتا ہے یوں اللہ تعالیٰ مثال بیان فرماتا ہے حق اور باطل کی ۔ پس (بیکار) جھاگ تو رائیگاں چلا جاتا ہے اور جو چیز نفع بخش ہے لوگوں کے لیے تو وہ باقی رہے گی زمین میں یونہی اللہ تعالیٰ مثالیں بیان فرماتا ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

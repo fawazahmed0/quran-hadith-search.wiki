@@ -3176,6 +3176,12 @@ In logon se agar tum pucho ke zameen aur aasmaano ko kisne paida kiya hai to yeh
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور جو تو ان سے پوچھے کس نے بنائے آسمان اور زمین تو کہیں اللہ نے تو کہہ بھلا دیکھو تو جن کو پوجتے ہو اللہ کے سوائے اگر چاہے اللہ مجھ پر کچھ تکلیف تو وہ ایسے ہیں کہ کھول دیں تکلیف اسکی ڈالی ہوئی یا وہ چاہے مجھ پر مہربانی تو وہ ایسے ہیں کہ روک دیں اسکی مہربانی کو تو کہہ مجھ کو بس ہے اللہ اسی پر بھروسہ رکھتے ہیں بھروسہ رکھنے والے [۵۳]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور اگر آپ(ص) اُن سے پوچھیں کہ آسمانوں اور زمین کو کس نے پیدا کیا ہے؟ تو وہ یقینا کہیں گے کہ اللہ نے آپ(ص) کہیے! تمہارا کیا خیال ہے؟ جن کو تم اللہ کے سوا پکارتے ہو اگر اللہ مجھے کچھ نقصان پہنچانا چاہے تو کیا یہ اس کی جانب سے نقصان کو دور کر دیں گے؟ یا اگر اللہ مجھ پر کچھ رحمت کرنا چاہے تو کیا یہ اس کی رحمت کو روک سکتے ہیں؟ بس آپ(ص) کہہ دیجئے! کہ میرے لئے اللہ کافی ہے۔ بھروسہ کرنے والے اسی پر بھروسہ کرتے ہیں۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Agar aap inn say poochen kay aasman-o-zamin ko kiss ney peda kiya hai? To yaqeen
 agar aap un se puche ke asmaan aur zameen ko kis ne paida kiya hai? to yaqinan wo yahi jawaab denge, ke Allah ne, aap un se kahiye ke accha ye to bataao, jinhe tum Allah ke siva pukaarte ho, agar Allah ta’ala mujhe nuqsaan pahonchaana chaahe to, kya ye us ke nuqsaan ko hata sakte hai? ya Allah ta’ala mujh par meherbaani ka iraada kare, to kya ye us ki meherbaani ko rok sakte hai? aap kehde ke Allah mujhe kaafi hai, tawakkal karne waale osi par tawakkal karte hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور اگر آپ ان سے پوچھیں کہ کس نے پیدا کیا ہے آسمانوں اور زمین کو؟ تو ضرور کہیں گے اللہ نے آپ فرمائیے پھر ذرا یہ تو بتاؤ کہ جن کو تم پوجتے ہو اللہ کے سوا اگر اللہ تعالیٰ مجھے کوئی تکلیف پہچانا چاہے تو کیا وہ روک سکتے ہیں اللہ تعالیٰ کی رحمت کو ۔ فرما دیجیے مجھے کافی ہے اللہ تعالیٰ فقط اسی پر بھروسہ کرتے ہیں بھروسہ کرنے والے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

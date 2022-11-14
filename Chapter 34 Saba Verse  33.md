@@ -3176,6 +3176,12 @@ Woh dabay huey log un baday banne walon se kahenge, ‘Nahin, balke shab-o-roz k
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور کہنے لگے وہ لوگ جو کمزور گنے گئے تھے بڑائی کرنے والوں کو کوئی نہیں پر فریب سے رات دن کے جب تم ہم کو حکم کیا کرتے کہ ہم نہ مانیں اللہ کو اور ٹھہرائیں اسکے ساتھ برابر کے ساجھی [۴۸] اور چھپے چھپے پچتانے لگے جب دیکھ لیا عذاب [۴۹] اور ہم نے ڈالے ہیں طوق گردنوں میں منکروں کے [۵۰] وہی بدلہ پاتے ہیں جو عمل کرتے تھے [۵۱]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور کمزور لوگ (جواب میں) بڑا بننے والوں سے کہیں گے کہ (اس طرح نہیں) بلکہ یہ (تمہارے) شب و روز کے مکر و فریب نے ہمیں قبولِ حق سے باز رکھا جبکہ تم ہمیں حکم دیتے تھے کہ ہم اللہ کے ساتھ کفر کریں اور اس کے ہمسر (شریک) ٹھہرائیں اور یہ لوگ جب عذابِ الٰہی کو دیکھیں گے تو ندامت و پشیمانی کو دل میں چھپائیں گے (دلوں میں پچھتائیں گے) اور ہم کافروں کی گردنوں میں طوق ڈالیں گے یہ لوگ (دنیا میں) جیسے عمل کرتے تھے (آج) ان کا ہی ان کو بدلہ دیا جائے گا۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Woh dabay huey log un baday banne walon se kahenge, ‘Nahin, balke shab-o-roz k
 (us ke jawaab me) ye kamzoor log un mutakabbiro se kahenge, (nahi nahi) balke din raath makr wa fareb se hamein Allah ke saath kufr karne aur us ke shareek muqarrar karne ka tumhara hukm dena, hamaari be imaani ka baayes hoa aur azaab ko dekhte hee sab ke sab dil mein pashema ho rahe honge aur kaafiro ki gardano mein hum tauq daal denge, unhe sirf un ke kiye karaaye amaal ka badhla diya jayega
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+کہیں گے وہ کمزور لوگ ان مغروروں سے (یوں نہیں) بلکہ تمہارے شب و روز کے مکر و فریب نے ہمیں ہدایت سے باز رکھا جب تم ہمیں حکم دیتے تھے کہ ہم اللہ کو ماننے سے انکار کر دیں اور (بتوں کو) اس کا ہمسر بنائیں اور دل ہی دل میں پچھتائیں گے جب دیکھیں گے عذاب کو اور ہم ڈال دینگے طوق ان لوگوں کی گردنوں میں جنہوں نے کفر کیا (خواہ وہ برے ہوں یا چھوٹے) کیا انہیں بدلہ دیا جائیگا بجز ا سکے جو وہ کیا کرتے تھے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

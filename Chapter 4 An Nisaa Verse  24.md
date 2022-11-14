@@ -3176,6 +3176,12 @@ Aur woh auratein bhi tumpar haram hain jo kisi dusre ke nikah mein hon (mohsenaa
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور خاوند والی عورتیں مگر جن کےمالک ہو جائیں تمہارے ہاتھ حکم ہوا اللہ کا تم پر [۴۵] اور حلال ہیں تم کو سب عورتیں ان کےسوا بشرطیکہ طلب کرو انکو اپنے مال کے بدلے قید میں لانے کو نہ مستی نکالنے کو [۴۶] پھر جس کو کام میں لائے تم ان عورتوں میں سے تو ان کو دو ان کے حق جو مقرر ہوئے [۴۷] اور گناہ نہیں تم کو اس بات میں کہ ٹھہرا لو تم دونوں آپس کی رضا سے مقرر کیے پیچھے بیشک اللہ ہے خبردار حکمت والا [۴۸]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور وہ عورتیں بھی تم پر حرام ہیں، جو شوہردار ہوں۔ مگر وہ ایسی عورتیں جو (شرعی جہاد میں) تمہاری ملکیت میں آئیں۔ یہ آئین ہے، اللہ کا جو تم پر لازم ہے۔ اور ان کے علاوہ جو عورتیں ہیں وہ تمہارے لئے حلال ہیں کہ اپنے مال (حق مہر) کے عوض ان سے شادی کرلو۔ بدکاری سے بچنے اور پاکدامنی کو قائم رکھنے کے لیے اور ان عورتوں میں سے جن سے تم متعہ کرو۔ تو ان کی مقررہ اجرتیں ادا کر دو۔ اور اگر زرِ مہر مقرر کرنے کے بعد تم آپس میں (کم و بیش پر) راضی ہو جاؤ تو اس میں کوئی حرج نہیں ہے۔ بے شک اللہ بہت جاننے والا اور بڑی رحمت والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur (haram ki gaeen) shoher wali aurten magar woh jo tumhari milkiyat mein aajay
 aur haraam ki gayi shuhar waali aurte magar wo jo tumhaari milkiyath mein aa jaaye,Allah ta’ala ne ye ehkaam tum par farz kar diye hai aur in aurto ke siva aur aurte tumhaare liye halaal ki gayi ke apne maal ke meher se tum un se nikaah karna chaaho, bure kaam se bachne ke liye na ke shehwath raani karne ke liye,is liye jin se tum faayeda uthaao unhe un ka muqarrar kiya hoa meher de do,aur meher muqarrar ho jaane ke baadh tum aapas ki raza-mandhi se jo taye karlo us mein tum par koyi gunaah nahi, beshak Allah ta’ala ilm waala hikmath waala hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور (حرام ہیں) خاوندوں والی عورتیں مگر (کافروں کی وہ عورتیں) جو تمہارے ملک میں آجائیں فرض کیا ہے اللہ نے (اِن احکام) کو تم پر اور حلال کردی گئیں ہیں تمہارے لیے ماسوا ان کے تاکہ تم طلب کرو (ان کو) اپنے مالوں کے زریعہ پاکدامن بنتے ہوئے نہ زناکار بنتے ہوئے پس جو تم نے لطف اٹھایا ہے ان سے تو دو ان کو ان کے مہر جو مقرر ہیں اور کوئی گناہ نہیں تم پر جس چیز پر تم آپس میں راضی ہو جاؤ مقرر کیے ہوئے مہر کے بعد بیشک اللہ تعالیٰ علیم و حکیم ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

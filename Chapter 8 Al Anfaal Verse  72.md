@@ -3176,6 +3176,12 @@ Jin logon ne iman qabool kiya aur hijrat ki aur Allah ki raah mein apni jaanein 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+جو لوگ ایمان لائے اور گھر چھوڑا اور لڑے اپنے مال اور جان سے اللہ کی راہ میں اور جن لوگوں نے جگہ دی اور مدد کی وہ ایک دوسرے کے رفیق ہیں اور جو ایمان لائے اور گھر نہیں چھوڑا تم کو ان کی رفاقت سے کچھ کام نہیں جب تک وہ گھر نہ چھوڑ آئیں اور اگر وہ تم سے مدد چاہیں دین میں تو تم کو لازم ہے انکی مدد کرنی مگر مقابلہ میں ان لوگوں کے کہ ان میں اور تم میں عہد ہو اور اللہ جو تم کرتے ہو اس کو دیکھتا ہے [۷۹]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 یقینا جو لوگ ایمان لائے اور ہجرت کی اور اللہ کی راہ میں اپنے مال و جان سے جہاد کیا اور جنہوں نے مہاجرین کو پناہ دی اور امداد کی یہ لوگ آپس میں ایک دوسرے کے حامی و مددگار ہیں۔ اور وہ لوگ جو ایمان تو لائے مگر ہجرت نہیں کی تو ان سے تمہارا ولایت کا کوئی تعلق نہیں ہے۔ یہاں تک کہ ہجرت کریں۔ اور اگر وہ کسی دینی معاملہ میں تم سے مدد چاہیں تو تم پر (ان کی) مدد کرنا فرض ہے۔ سوا اس صورت کے کہ یہ مدد اس قوم کے خلاف مانگیں جس سے تمہارا معاہدۂ امن ہو۔ اور تم جو کچھ کرتے ہو اللہ اسے دیکھنے والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Jo log eman laye aur hijrat ki aur apney maalon aur janon say Allah ki raah mein
 jo log iman laaye aur hijrath ki aur apne malo aur jano se Allah ki rah mein jihad kiya aur jin logo ne un ko panaah di aur madad ki, ye sub apas mein ek dosre ke rafiq hai aur jo iman to lae hai lekin hijrath nahi ki tumhare liye un ki kuch bhi rafaaqath20 nahi, jab tak ke wo hijrath na kare,haan agar wo tum se deen ke bare mein madad talab kare tuh tum par madad karna zarori hai, sivaaye un logo ke, ke tum mein aur un mein ehado paiman hai, tum jo kuch kar rahe ho Allah qoob dekhta hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+یقیناً جو لوگ ایمان لائے، ہجرت کی، اور جہاد کیا اپنے مالوں سے اور اپنی جانوں سے راہ خدا میں اور وہ جنھوں نے پناہ دی (مہاجرین کو ) اور (ان کی ) مدد کی ۔ یہی لوگ ایک دوسرے کے دوست ہیں اور جو لوگ ایمان تو لے آئے لیکن ہجرت نہیں کی۔ نہیں تمھارے لیے ان کی وراثت سے کوئی چیز یہاں تک کہ وہ ہجرت کریں۔ اور اگر وہ مدد طلب کریں تم سے دین کے معاملہ میں تو فرض ہے تم پر ان کی امدا د مگر ان قوم کے خلاف نہیں کہ تمھارے اور انکے درمیان (صلح کا ) معاہدہ ہوچکا ہے ۔ اور اللہ تعالیٰ جو کچھ تم کرتے ہو خوب دیکھ رہا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

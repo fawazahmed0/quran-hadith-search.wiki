@@ -3176,6 +3176,12 @@ Allah ne wada farmaya hai tum mein se un logon ke saath jo iman layein aur neik 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وعدہ کر لیا اللہ نے ان لوگوں سے جو تم میں ایمان لائے ہیں اور کئے ہیں انہوں نے نیک کام البتہ پیچھے حاکم کر دے گا انکو ملک میں جیسا حاکم کیا تھا ان سے اگلوں کو اور جما دے گا ان کے لئے دین ان کا جو پسند کر دیا انکے واسطے اور دے گا ان کو ان کے ڈر کے بدلے میں امن میری بندگی کریں گے شریک نہ کریں گے میرا کسی کو [۱۰۲] اور جو کوئی ناشکری کرے گا اسکے پیچھے سو وہی لوگ ہیں نافرمان [۱۰۳]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 جو لوگ تم میں سے ایمان لائے اور نیک عمل کئے اللہ نے ان سے وعدہ کیا ہے کہ وہ انہیں زمین میں اسی طرح جانشین بنائے گا جس طرح ان سے پہلے گزرے ہوئے لوگوں کو بنایا تھا۔ اور جس دین کو اللہ نے پسند کیا ہے وہ انہیں ضرور اس پر قدرت دے گا۔ اور ان کے خوف کو امن سے بدل دے گا۔ پس وہ میری عبادت کریں اور کسی کو میرا شریک نہ بنائیں۔ اور جو اس کے بعد کفر اختیار کرے وہی لوگ فاسق ہیں۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Tum mein say unn logon say jo eman laye hain aur nek aemaal kiye hain Allah Taal
 tum mein se un logo se jo imaan laaye hai, aur nek amaal kiye hai, Allah ta’ala waada farma chuka hai ke, unhe zaroor zameen mein qalifa banayega, jaise ke un logo ko qalifa banaya tha, jo un se pehle thein aur yaqinan un ke liye un ke us deen ko mazboti ke saath muh-kam kar ke jama dega, jise un ke liye wo pasand farma chuka hai aur un ke us khauf wa qatar ko wo aman wa amaan se badal dega, wo meri ibaadath karenge, mere saath kisi ko bhi shareek na teh rayenge, us ke baadh bhi jo log na shukri aur kufr kare, wo yaqinan faasiq hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وعدہ فرمایا ہے اللہ تعالیٰ نے ان لوگوں سے جو ایمان لائے تم میں سے اور نیک عمل کیے کہ وہ ضرور خلیفہ بنائے گا انھیں زمین میں جس طرح اس نے خلیفہ بنایا ان کو جو ان سے پہلے تھے اور مستحکم کر دے گا ان کے لیے ان کے دین کو جسے اس نے پسند فرمایا ہے ان کے لیے اور وہ ضرور بدل دیگا انھیں ان کی حالت خوف کو امن سے ۔ وہ میری عبادت کرتے ہیں ، کسی کو میرا شریک نہیں بناتے۔ اور جس نے نا شکری کی اس کے بعد تو و ہی لوگ نا فرمان ہیں
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

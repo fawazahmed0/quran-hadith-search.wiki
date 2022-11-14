@@ -3176,6 +3176,12 @@ Phir jab Talut laskar lekar chala, to usne kaha: “ek dariya par Allah ki taraf
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+پھر جب باہر نکلا طالوت فوجیں لے کر کہا بیشک اللہ تمہاری آزمائش کرتا ہے ایک نہر سے سو جس نے پانی پیا اس نہر کا تو وہ میرا نہیں اور جس نے اس کو نہ چکھا تو وہ بیشک میرا ہے مگر جو کوئی بھرےایک چلو اپنے ہاتھ سے پھر پی لیا سب نے اس کا پانی مگر تھوڑوں نے ان میں سے پھر جب پار ہوا طالوت اور ایمان والے ساتھ اس کے تو کہنےلگے طاقت نہیں ہم کو آج جالوت اور اس کے لشکروں سے لڑنے کی کہنے لگے وہ لوگ جن کو خیال تھا کہ ان کو اللہ سےملنا ہے بارہا تھوڑی جماعت غالب ہوئی ہے بڑی جماعت پر اللہ کے حکم سے اور اللہ صبر کرنے والوں کے ساتھ ہے [۴۰۹]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اب جو طالوت فوجیں لے کر چلے تو (اپنے ہمراہیوں سے) کہا کہ خدا ایک نہر کے ساتھ تمہاری آزمائش کرنے والا ہے (دیکھو) جو شخص اس سے پانی پی لے گا اس کا مجھ سے کوئی واسطہ نہ ہوگا اور جو اسے چکھے گا بھی نہیں اس کا مجھ سے تعلق ہوگا۔ مگر یہ کہ اپنے ہاتھ سے ایک چُلو بھر لے۔ (انجام کار وقت آنے پر) تھوڑے لوگوں کے سوا باقی سب نے اس (نہر) سے پانی پی لیا۔ پس جب وہ اور ان کے ساتھ ایمان لانے والے آگے بڑھے (نہر پار کی) تو (پانی پینے والے) کہنے لگے کہ آج ہم میں جالوت اور اس کی افواج سے لڑنے کی طاقت نہیں ہے (مگر) جن لوگوں کو خدا کو منہ دکھانے کا یقین تھا کہنے لگے خدا کے حکم سے کئی چھوٹی جماعتیں بڑی جماعتوں پر غالب آجاتی ہیں اور خدا صبر کرنے والوں کے ساتھ ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Jab (hazrat) taloot lashkaron ko ley ker niklay to kaha suno Allah Taalaa tumhen
 jab (hazrath) Talooth lashkaro ko le kar nikle to kaha suno Allah ta’ala tum ko ek neher se azmaane waala hai, jis ne us mein se paani pi liya wo mera nahi aur jo ose na chake wo mera hai, haan ye aur baath hai ke apne haath se ek chullo bhar le, lekin sivaaye chand ke baaqi sab ne wo paani pi liya, (hazrath)Talooth momineen sameth jab neher se guzar gaye to wo log kehne lage ke aaj to hum mein taaqath nahi ke jaaloth aur us ke lashkaro se lade, lekin Allah ta’ala ki mulaqaath par yaqeen rakhne waalo ne kaha, basa auqaat choti aur thodi si jamaate badi aur bahuth si jamaato par Allah ke hukm se ghalba pa leti hai, Allah ta’ala sabr waalo ke saath hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+پھر جب روانہ ہوا طالوت اپنی فوجوں کے ساتھ اس نے کہا کہ بےشک اللہ تعالیٰ آزمانے والا ہے تمھیں ایک نہر سے جس نے پانی پی لیا اس وہ نہیں میرے ساتھیوں سے اور جس نے نہ پیا وہ یقیناً میرے ساتھیوں میں سے ہے مگر جس نے بھر لیا ایک چلو اپنے ہاتھ سے پس سب نے پیا اس سے مگر چند آدمیوں نے ان سے (نہیں پیا) پھر جب عبور کیا اسے طالوت نے اور ان لوگوں نے جو ایمان لائے تھے، اس کے ساتھ کہنے لگے کچھ طاقت نہیں ہم میں آج جالوت اور اس کے لشکر کے مقابلہ کرنے کی (مگر) کہا ان لوگوں نے جو یقین رکھتے تھے وہ ضرور ملاقات کرنے والے ہیں اللہ سے کہ بارہا چھوٹی جماعتیں غالب آئی ہیں بڑی جماعتوں پر اللہ کے ازن سے اور اللہ تعالیٰ صبر کرنے والوں کے ساتھ ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

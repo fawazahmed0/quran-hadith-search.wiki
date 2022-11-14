@@ -3176,6 +3176,12 @@ Muhammad Allah ke Rasool hain, aur jo log unke saath hain woh kuffar par sakht a
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+محمد رسول اللہ کا اور جو لوگ اسکے ساتھ ہیں زورآور ہیں کافروں پر [۵۴] نرم دل ہیں آپس میں [۵۵] تو دیکھے ان کو رکوع میں اور سجدہ میں ڈھونڈتے ہیں اللہ کا فضل اور اسکی خوشی [۵۶] نشانی اُنکی اُنکے منہ پر ہے سجدہ کے اثر سے [۵۷] یہ شان ہے انکی تورات میں اور مثال انکی انجیل میں [۵۸] جیسے کھیتی نے نکالا اپنا پٹھا پھر اُسکی کمر مضبوط کی پھر موٹا ہوا پھر کھڑا ہو گیا اپنی نال پر [۵۹] خوش لگتا ہے کھیتی والوں کو [۶۰] تاکہ جلائے ان سے جی کافروں کا [۶۱] وعدہ کیا ہے اللہ نے ان سے جو یقین لائے ہیں اور کئے ہیں بھلے کام معافی کا اور بڑے ثواب کا [۶۲]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 محمد (ص) اللہ کے رسول ہیں اور جو لوگ ان کے ساتھ ہیں وہ کافروں پر سخت ہیں اور آپس میں مہربان ہیں تم انہیں دیکھو گے کہ وہ (کبھی) رکوع (اور کبھی) سجود کر رہے ہیں (اور) اللہ کے فضل و کرم اور اس کی خوشنودی کے طلبگار ہیں ان کی علامت ان کے چہروں پر سجدہ کے نشان سے نمایاں ہے ان کی توراۃ میں اور انجیل میں توصیف یوں ہے جیسے ایک کھیتی جس نے اپنی کونپل نکالی پھر اس کو تقویت دی اور وہ مضبوط و موٹی ہوئی پھر اپنے تنے پر کھڑی ہوگئی وہ کسانوں کو خوش کرتی ہے تاکہ ان کے ذریعہ سے کفار کے دل جلائے اللہ نے ان لوگوں سے جو ایمان لائے اور نیک عمل کئے، مغفرت اور بڑے اجرو ثواب کا وعدہ کر رکھا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Muhammad (PBUH) Allah kay rasool hain aur jo log unn kay sath hain kafiron per s
 Muhammad(sallallahu alaihi wasallam) Allah ke rasool hai aur jo log un ke saath hai kaafiro par saqth hai, aapas mein rahem dil hai, tu unhe dekhega ke ruku aur sajde kar rahe hai, Allah ta’ala ke fazl aur raza mandhi ki justaju mein hai, un ka nishaan un ke chehro par sajdo ke asar se hai, un ki yahi misaal tauraath mein hai aur un ki misaal injeel mein hai, misl us kheti ke jis ne apna ankhwa nikaala, phir ose mazbooth kiya aur wo mota ho gaya, phir apne ta ne par sidha khada ho gaya aur kisaano ko khush karne laga, ta ke un ki wajeh se kaafiro ko chidaaye, in imaan waalo aur nek amaal waalo se Allah ne baqshish ka aur bahuth bade sawaab ka waada kiya hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+(جان عالم) محمد اللہ کے رسول ہیں اور وہ (سعادتمند) جو آپ کے ساتھی ہیں کفار کے مقابلہ میں بہادر اور طاقتور ہیں ۔ آپس میں بڑے رحم دل ہیں تو دیکھتا ہے انہیں کبھی رکوع کرتے ہوئے کبھی سجدہ کرتے ہوئے طلب گار ہیں اللہ کے فضل اور اس کی رضا کے ان (کے ایمان و عبادت) کی علامت ان کے چہروں پر سجدہ کے اثر سے نمایاں ہے یہ ان کے اوصاف تورات میں (مذکور) ہیں ۔ نیز ان کی صفات انجیل میں بھی (مرقوم ) ہیں (یہ صحابہ) ایک کھیت کی مانند ہیں جس نے نکالا اپنا پٹھا پھر تقویت دی اس کو پھر وہ مضبوط ہو گیا پھر سیدھا کھڑا ہو گیا اپنے تنے پر (اس کا جوبن) خوش کر رہا ہے بونے والوں کو تاکہ (آتش) غیظ میں جلتے رہیں انہیں دیکھ کر کفار اللہ نے وعدہ فرمایا ہے جو ایمان لے آئے اور نیک اعمال کرتے رہے ان سے مغفرت کا اور اجر عظیم کا
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

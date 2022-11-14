@@ -3176,6 +3176,12 @@ Whai log to hain jinhon ne kufr kiya aur tumko masjid e haram se roka aur haadi(
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+یہ وہی لوگ ہیں جو منکر ہوئے اور روکا تم کو مسجد حرام سے اور نیاز کی قربانی کو بھی بند پڑی ہوئی اس بات سے کہ پہنچے اپنی جگہ تک [۴۴] اور اگر نہ ہوتے کتنے ایک مرد ایمان والے اور کتنی عورتیں ایمان والیاں جو تم کو معلوم نہیں یہ خطرہ کہ تم انکو پیس ڈالتے پھر تم پر انکی وجہ سے خرابی پڑ جاتی بیخبری سےکہ اللہ کو داخل کرنا ہے اپنی رحمت میں جسکو چاہے [۴۵] اگر وہ لوگ ایک طرف ہو جاتے تو آفت ڈالتے ہم منکروں پر عذاب دردناک کی [۴۶]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 یہ وہی لوگ ہیں جنہوں نے کفر کیا اور تمہیں مسجد الحرام سے روکا اور قربانی کے جانوروں کو بھی روکے رکھا کہ وہ اپنی قربانی کی جگہ نہ پہنچ سکے اور اگر (مکہ میں) ایسے مؤمن مرد اور مؤمن عورتیں نہ ہوتیں جن کو تم نہیں جانتے (اور یہ خوف نہ ہوتا کہ) تم انہیں لاعلمی میں روند ڈالوگے اور پھر ان کی وجہ سے تم پر الزام آتا (تو جنگ نہ روکی جاتی) مگر روکی اس لئے گئی تاکہ اللہ جسے چاہے اپنی رحمت میں داخل کرے اگر وہ (اہلِ ایمان) الگ ہو جاتے تو ہم ان (اہلِ مکہ) میں سے کافروں کو دردناک سزا دیتے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Yehi woh log hain jinhon ney kufur kiya aur tumko masjid-e-haram say roka aur qu
 yahi wo log hai jinhone kufr kiya aur tum ko masjide haraam se roka aur qurbaani ke liye mauqoof jaanwar ko us ki qurbaan gaah mein pahonchne se (roka) aur agar aise bahuth se musalmaan mard aur (bahuth si) musalmaan aurte na hoti, jin ki tum ko qabar na thi, yani un ke pas jaane ka ehtemaal na hota, jis par un ki wajeh se tum ko bhi be-qabri mein zarar pahonchta (to tumhe ladne ki ijaazath de di jaati, lekin aisa nahi kiya gaya) ta ke Allah ta’ala apni rahmath mein jis ko chaahe daakhil kare aur agar ye alag alag hote to un mein jo kaafir thein hum un ko dard naak saza dete
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+یہی وہ (بد نصیب ) ہیں جنہوں نے کفر کیا اور تمہیں بھی روک دیا مسجد حرام (میں داخل ہونے) سے اور قربانی کے جانوروں کو بھی کہ وہ بندھے رہیں اور اپنی جگہ تک نہ پہنچ سکیں اور اگر نہ ہوتے (مکہ میں) چند مسلمان مرد اور چند مسلمان عورتیں جن کو تم نہیں جانتے (اور یہ اندیشہ نہ ہوتا) کہ تم رونڈ ڈالو گے انہیں سو تمہیں پہنچے گی ان کی وجہ سے عار بےعلمی کے باعث (نیز ) تاکہ داخل کر دے اللہ اپنی رحمت میں جسے چاہے اگر یہ (کلمہ گو) الگ ہو جاتے تو (اس وقت) جنہوں نے کفر کیا ان میں سے تو ہم انہیں دردناک عذاب میں مبتلا کر دیتے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

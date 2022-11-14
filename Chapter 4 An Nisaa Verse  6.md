@@ -3176,6 +3176,12 @@ Aur yateemon ki aazmaish karte raho yaha tak ke woh nikah ke qabil umar ko pahun
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور سدھاتے رہو یتیموں کو جب تک پہنچیں نکاح کی عمر کو پھر اگر دیکھو ان میں ہوشیاری تو حوالہ کر دو ان کے مال ان کو [۱۱] اور کھا نہ جاؤ یتیموں کا مال ضرورت سے زیادہ اور حاجت سے پہلے کہ یہ بڑے نہ ہو جائیں [۱۲] اور جس کو حاجت نہ ہو تو مال یتیم سے بچتا رہے اور جو کوڑی محتاج ہو تو کھاوے موافق دستور کے [۱۳] پھر جب ان کو حوالہ کرو ان کے مال تو گواہ کر لو اس پر اور اللہ کافی ہے حساب لینے کو [۱۴]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور یتیموں کی جانچ پڑتال کرتے رہو۔ یہاں تک کہ جب وہ نکاح کی عمر تک پہنچ جائیں اور تم ان میں اہلیت و سمجھداری بھی پاؤ تو پھر ان کے مال ان کے حوالے کر دو۔ اور فضول خرچی سے کام لے کر اور اس جلد بازی میں کہ وہ کہیں بڑے نہ ہو جائیں ان کا مال مت کھاؤ۔ اور جو سرپرست مالدار ہو تو اسے تو بہرحال ان کے مال سے پرہیز ہی کرنا چاہیے۔ اور جو نادار ہو اسے معروف (مناسب) طریقہ سے کھانا چاہیے۔ پھر جب ان کے مال ان کے حوالے کرو۔ تو ان لوگوں کو گواہ بنا لو۔ اور یوں تو حساب کے لیے اللہ ہی کافی ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur yateemon ko unn kay baligh ho janey tak sidhartay aur aazmatay raho phir aga
 aur yaqtimo ko un ke baaligh ho jaane tak sudhaarte aur azmaate raho, phir agar un mein tum hoshyaari aur husn tadbeer3 paao, to unhe un ke maal saunp do aur un ke bade ho jaane ke darr se un ke maalo ko jaldi jaldi fuzool qarchiyo mein tabaah na kardo, maal-daaro ko chaahiye ke (un ke maal se) bachte rahe, haan miskeen muhtaaj ho to dastoor ke mutaabiq waajbi taur se khaale, phir jab unhe un ke maal saunpo to gawaah banaalo, dar-asl hisaab lene waala Allah ta’ala hee kaafi hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور آزماتے رہو یتیموں کو یہاں تک کہ وہ پہنچ جائیں نکاح (کی عمر) کو پس اگر محسوس کرو تم ان میں دانائی تو لوٹا دو انھیں ا کے مال اور نہ کھاؤ انھیں فضول خرچی سے اور جلدی جلدی اس خوف سے کہ وہ بڑے ہوجائیں گے اور جو سر پر ست غنی ہو تو اسے چاہیے کہ (یتیموں کے مال سے) پرہیز کرے اور جو سرپرست فقیر ہو تو وہ کھالے مناسب مقدار سے پھر جب لوٹاؤ تم ان کی طرف ان کے مال تو گواہ بنالو ان پر اور کافی ہے اللہ تعالیٰ حساب لینے والا۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

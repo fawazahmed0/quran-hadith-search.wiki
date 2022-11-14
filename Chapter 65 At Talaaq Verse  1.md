@@ -3176,6 +3176,12 @@ Aey Nabi, jab tumlog auraton ko talaq do to unhein unki iddat (waiting-period) k
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے نبی جب تم طلاق دو عورتوں کو تو انکو طلاق دو اُنکی عدت پر [۱] اور گنتے رہو عدت کو [۲] اور ڈرو اللہ سے جو رب ہے تمہارا مت نکالو اُنکو اُنکے گھروں سے [۳] اور وہ بھی نہ نکلیں مگر جو کریں صریح بے حیائی [۴] اور یہ حدیں ہیں باندھی ہوئی اللہ کی اور جو کوئی بڑھے اللہ کی حدوں سے تو اُس نے برا کیا اپنا [۵] اُسکو خبر نہیں [۶] شاید اللہ پیدا کر دے اُس طلاق کے بعد نئی صورت [۷]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے نبی(ص)! جب تم لوگ (اپنی) عورتوں کو طلاق دینے لگو تو انہیں عدت کے حساب سے طلاق دو اور پھر عدت کا شمار کرو اور اللہ (کی نافرمانی) سے ڈرو جو تمہارا پروردگار ہے۔ انہیں ان کے گھروں سے نہ نکالو اور نہ ہی وہ خود نکلیں مگر یہ کہ وہ کسی کھلی ہوئی بےحیائی کا ارتکاب کریں اور یہ اللہ کی (مقرر کی ہوئی) حدیں ہیں اور جو اللہ کے حدود سے تجاوز کرے گا تو وہ خود اپنے اوپر ظلم کرے گا تم نہیں جانتے شاید اللہ اس کے بعد کوئی نئی بات پیدا کر دے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aey nabi! (apni ummat say kaho kay) jab tum apni biwiyon ko tallaq dena chahao t
 aye Nabi!(sallallahu alaihi wasallam) (apni ummath se kaho ke) jab tum apni biwiyo ko talaaq dena chaaho to un ki iddath (ke dino ke aghaaz) mein unhe talaaq do aur iddath ka hisaab rakho aur Allah se jo tumhaara parvardigaar hai darte raho, na tum unhe un ke gharo se nikaalo aur na wo (khud) nikle, haan ye aur baath hai ke wo khuli buraayi kar baithe, ye Allah ki muqarrar karda hadein hai, jo shaqs Allah ki hado se aage bad jaaye, us ne yaqinan apne upar zulm kiya, tum nahi jaante shaayad us ke baadh Allah ta’ala koyi nayi baath payda karde
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے نبی (مکرم!) (مسلمانوں سے فرماؤ) جب تم (اپنی) عورتوں کو طلاق دینے کا ارادہ کرو تو انہیں طلاق دو ان کی عدت کو ملحوظ رکھتے ہوئے اور شمار کرو عدت کو اور ڈرتے رہا کرو اللہ سے جو تمہارا پروردگار ہے نہ نکالوں انہیں ان کے گھروں سے اور نہ وہ خود نکلیں بجز اس کے کہ وہ ارتکاب کریں کسی کھلی بےحیائی کا اور یہ اللہ کی (مقرر کردہ) حدیں ہیں اور جو تجاوز کرتا ہے اللہ کی حدوں سے تو بےشک اس نے اپنی جان پر ظلم کیا ۔ تجھے کیا خبر کہ اللہ تعالیٰ اس کے بعد کوئی اور صورت پیدا کردے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

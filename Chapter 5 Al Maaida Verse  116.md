@@ -3176,6 +3176,12 @@ Garz jab ( yeh ehsanaat yaad dilakar) Allah farmayega ke “aey Isa ibn-e-Mariya
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور جب کہے گا اللہ اے عیسٰی مریم کے بیٹے تو نے کہا لوگوں کو کہ ٹھہرا لو مجھ کو اور میری ماں کو دو معبود سوا اللہ کے [۲۷۱] کہا تو پاک ہے مجھ کو لائق نہیں کہ کہوں ایسی بات جس کا مجھ کو حق نہیں اگر میں نے یہ کہا ہوگا تو تجھ کو ضرور معلوم ہو گا تو جانتا ہے جو میرے جی میں ہے اور میں نہیں جانتا جو تیرے جی میں ہے بیشک تو ہی ہے جاننے والا چھپی باتوں کا [۲۷۲]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وہ وقت یاد کرو جب اللہ تعالیٰ فرمائے گا اے عیسیٰ بن مریم کیا تم نے لوگوں سے کہا تھا کہ اللہ کو چھوڑ کر مجھے اور میری ماں کو خدا بنا لو۔ عیسیٰ کہیں گے پاک ہے تیری ذات بھلا میں وہ بات کس طرح کہہ سکتا ہوں جس کا مجھے کوئی حق نہیں ہے اگر میں نے کوئی ایسی بات کہی ہوتی تو تجھے ضرور اس کا علم ہوتا۔ کیونکہ تو وہ سب کچھ جانتا ہے جو میرے دل میں ہے مگر میں تیرے اسرارِ نہانی کو نہیں جانتا۔ بلاشبہ تو غیب کی تمام باتوں کا بڑا جاننے والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aur woh waqt bhi qabil-e-ziker hai jab kay Allah Taalaa farmaye ga kay aey essa 
 aur wo waqt bhi qaabil zikr hai jab ke Allah ta’ala farmaayega aye Isa bin Maryam kya tum ne in logo se keh diya tha ke mujh ko aur meri maa ko bhi alaawa Allah ke maboodh qaraar de lo! Isa arz karenge ke main to tujh ko munazzah23 samajhta hoon, mujh ko kisi tarah zeba na tha ke main aisi baath kehta jis ke kehne ka mujh ko koyi haq nahi, agar main ne kaha hoga to tujh ko us ka ilm hoga, tu to mere dil ke andar ki baath bhi jaanta hai aur main tere nafs mein jo kuch hai us ko nahi jaanta, tamaam ghaibo ka jaanne waala tu hee hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور جب پوچھے گا اللہ تعالیٰ اے عیسیٰ بن مریم ! کیا تو نے کہا تھا لوگوں سے کہ بنالو مجھے اور میری ماں کو دو خد اللہ کے سوا۔ وہ عرض کریں گے پاک ہے تو ہر شریک سے کیا مجال تھی میری کہ میں کہوں ایسی بات جس کا نہیں ہے مجھے کوئی حق۔ اگر میں نے کہی ہوتی ایسی بات تو تو ضرور جانتا اس کو۔ تو جانتا ہے جو میری جی میں ہے اور میں نہیں جانتا جو تیرے علم میں ہے بےشک تو ہی خوب جاننے والا ہے تمام غیبوں کا۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

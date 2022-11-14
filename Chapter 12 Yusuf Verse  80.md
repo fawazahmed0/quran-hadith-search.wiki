@@ -3176,6 +3176,12 @@ Jab woh Yusuf se mayous ho gaye to ek goshey mein jaa kar aapas mein mashwara ka
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+پھر جب ناامید ہوئے اس سے اکیلے ہو بیٹھے مشورہ کرنے کو بولا ان میں کا بڑا کیا تم کو معلوم نہیں کہ تمہارے باپ نے لیا ہے تم سے عہد اللہ کا اور پہلے جو قصور کر چکے ہو یوسف کے حق (قصہ) میں سو میں تو ہرگز نہ سرکوں گا اس ملک سے جب تک کہ حکم دے مجھ کو باپ میرا یا قضیہ چکا دے اللہ میری طرف اور وہ ہے سب سے بہتر چکانے والا [۱۱۴]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 پھر جب وہ لوگ اس (یوسف) سے مایوس ہوگئے تو علیٰحدہ جاکر باہم سرگوشی (مشورہ) کرنے لگے جو ان میں (سب سے) بڑا تھا اس نے کہا کیا تم نہیں جانتے کہ تمہارے باپ (بنیامین کے بارے میں) خدا کے نام پر تم سے عہد و پیمان لے چکے ہیں اور اس سے پہلے یوسف(ع) کے بارے میں جو تقصیر تم کر چکے ہو (وہ بھی تم جانتے ہو) اس لئے میں تو اس سر زمین کو نہیں چھوڑوں گا جب تک میرا باپ مجھے اجازت نہ دے یا پھر اللہ میرے لئے کوئی فیصلہ نہ کرے اور وہ بہترین فیصلہ کرنے والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Jab yeh iss say mayus hogaye to tanahee mein beth ker mashwara kerney lagay. Inn
 jab ye us se mayoos ho gaye to tanhaai mein bait kar mashwera karne lage, un mein jo sub se bada tha us na kaha tumhe maloom nahi ke tumhare waalid ne tum se Allah ki qasam le kar poqta qaul qaraar liya hai aur us se pehle yousuf ke baare mein tum kotaahi kar chuke ho, pus main to is sar zameen se na talonga jab tak ke waalid sahab khud mujhe ijaazat na de ya Allah ta’ala mere is maamle ka faisla karde, wahi behetreen faisla karne wala hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+تم لوٹ جاو اپنے باپ کی طرف پھر (انھیں یہ) عرض کرو اے ہمارے محترم باپ ! بلاشبہ آپ کے بیٹے نے چوری کی (اس لیے وہ گرفتار کرلیا گیا) اور ہم نے (آپ سے ) وہی کچھ بیان کیا جس کا ہمیں علم تھا اور ہم نہیں تھے غیب کی نگہبانی کرنے والے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

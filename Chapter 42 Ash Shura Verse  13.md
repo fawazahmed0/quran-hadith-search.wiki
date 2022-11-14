@@ -3176,6 +3176,12 @@ Usne tumhare liye deen ka wahi tareeqa muqarrar kiya hai jiska hukum usne Nooh k
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+راہ ڈالدی تمہارے لئے دین میں وہی جس کا حکم کیا تھا نوح کو اور جس کا حکم بھیجا ہم نے تیری طرف اور جس کا حکم کیا ہم نے ابراہیم کو اورموسٰی کو اور عیسٰی کو [۱۷] یہ کہ قائم رکھو دین کو اور اختلاف نہ ڈالو اس میں [۱۸] بھاری ہے شرک کرنے والوں کو وہ چیز جسکی طرف تو انکو بلاتا ہے اللہ چن لیتا ہے اپنی طرف سے جسکو چاہے اور راہ دیتا ہے اپنی طرف اس کو جو رجوع لائے [۱۹]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اس نے تمہارے لئے وہی دین مقرر کیا ہے جس کا اس نے نوح(ع) کو حکم دیا تھا اور جو ہم نے بذریعۂ وحی آپ(ص) کی طرف بھیجا ہے اور جس کا ہم نے ابراہیم(ع)، موسیٰ(ع) اور عیسیٰ(ع) کو حکم دیا تھا یعنی اس دین کو قائم رکھنا اور اس میں تفرقہ نہ ڈالنا۔ مشرکین پر وہ بات بہت شاق ہے جس کی طرف آپ(ص) انہیں دعوت دیتے ہیں اللہ جسے چاہتا ہے اپنی بارگاہ کیلئے منتخب کر لیتا ہے اور جو اس کی طرف رجوع کرتا ہے وہ اسے اپنی طرف (پہنچنے کا) راستہ دکھاتا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Allah Taalaa ney tumharay liye wohi deen muqarrar ker diya hai jiss kay qaeem ke
 Allah ta’ala ne tumhaare liye wahi deen muqarrar kar diya hai, jis ke qaayam karne ka us ne Nuh (alaihissalaam) ko hukm diya tha aur jo (ba zariye wahi) hum ne teri taraf bhej di hai aur jis ka taakidi hukm hum ne Ibraheem(alaihissalaam) aur Mosa(alaihissalaam) aur Isa(alaihissalaam) ko diya tha, ke is deen ko qaayam rakhna aur us mein phot na daalna, jis cheez ki taraf aap unhe bula rahe hai, wo to (un) mushrikeen par gira guzarti hai, Allah ta’ala jise chaahta hai, apna barguzida banaata hai aur jo bhi us ki taraf rujo kare, wo us ki sahih rehnumaayi karta hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اس نے مقرر فرمایا ہے تمہارے لیے وہ دین جس کا اس نے حکم دیا تھا نوح کو اور جسے ہم نے بذریعہ وحی بھیجا ہے آپ کی طرف اور جس کا ہم نے حکم دیا تھا ابراہیم ، موسیٰ اور عیسیٰ (علیہم السلام) کو کہ اسی دین کو قائم رکھنا اور تفرقہ نہ ڈالنا اس میں ۔ بہت گراں گزرتی ہے مشرکین پر وہ بات جس کی طرف آپ انہیں بلاتے ہیں اللہ تعالیٰ چن لیتا ہے اپنی طرف جس کو چاہتا ہے اور ہدایت دیتا ہے اپنی طرف جو (اس کی طرف) رجوع کرتا ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

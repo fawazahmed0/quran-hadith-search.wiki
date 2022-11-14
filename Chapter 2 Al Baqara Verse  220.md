@@ -3176,6 +3176,12 @@ Puchte hain : yateemon ke saath kya maamla kiya jaye? Kaho: jis tarz e amal mein
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+دنیا و آخرت کی باتوں میں [۳۵۳] اور تجھ سے پوچھتے ہیں یتیموں کا حکم [۳۵۴] کہدے سنوارنا ان کے کام کا بہتر ہے اور اگر ان کا خرچ ملا لو تو وہ تمہارے بھائی ہیں اور اللہ جانتا ہے خرابی کرنے والے اور سنوارنے والے کو [۳۵۵] اور اگر اللہ چاہتا تو تم پر مشقت ڈالتا [۳۵۶] بیشک اللہ زبردست ہے تدبیر والا [۳۵۷]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور لوگ آپ سے یتیموں کے متعلق پوچھتے ہیں۔ تو کہہ دیجیے کہ ان کی ہر طرح اصلاح (احوال کرنا) بہتر ہے۔ اور اگر تم ان سے مل جل کر رہو (تو اس میں کوئی مضائقہ نہیں آخر) وہ تمہارے بھائی ہی تو ہیں۔ اور اللہ بہتر جانتا ہے کہ مفسد (خرابی کرنے والا) اور اصلاح کرنے والا کون ہے اور اگر خدا چاہتا تو تمہیں مشکل و مشقت میں ڈال دیتا یقینا خدا زبردست ہے اور بڑی حکمت والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Duniya aur aakhirat kay umoor ko. Aur tujh say yateemon kay baray mein bhi sawal
 dunya aur aaqirath ke umoor ko, aur tujh se yatimo ke baare mein bhi sawaal karte hai, aap keh dijiye ke un ki khair qwahi behtar hai, tum agar un ka maal apne maal mein mila bhi lo, to wo tumhaare bhai hai, badh niyyath aur nek niyyath har ek ko Allah qoob jaanta hai aur agar Allah chaahta to tumhe mashaqqath50 mein daal deta, yaqinan Allah ta’ala ghalba waala aur hikmath wala hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+دنیا اور آخرت کے کاموں میں ۔ اور پوچھتے ہیں آپ سے یتیموں کے بارے میں فرمائیے (ان سے الگ تھلک رہنے سے) انکی بھلائی کرنا بہتر ہے، اور اگر (کاروبار میں) تم انہیں ساتھ ملالو تو وہ تمہارے بھائی ہیں۔ اور اللہ خوب جانتا ہے بگاڑنے والے کو سنوارنے والے سے اور اگر چاہتا اللہ تو مشکل میں ڈال دیتا تمہیں بےشک اللہ تعالیٰ بڑی قوت والا حکمت والا ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

@@ -3176,6 +3176,12 @@ Tum kabhi yeh na paogey ke jo log Allah aur aakhirat par iman rakhne waley hain 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+تو نہ پائے گا کسی قوم کو جو یقین رکھتے ہوں اللہ پر اور پچھلے دن پر کہ دوستی کریں ایسوں سے جو مخالف ہوئے اللہ کے اور اُسکے رسول کے خواہ وہ اپنے باپ ہوں یا اپنے بیٹے یا اپنے بھائی یا اپنے گھرانے کے اُنکے دلوں میں اللہ نے لکھ دیا ہے ایمان [۳۸] اور اُنکی مدد کی ہے اپنے غیب کے فیض سے [۳۹] اور داخل کرے گا اُنکو باغوں میں جنکے نیچے بہتی ہیں نہریں ہمیشہ رہیں گے اُن میں اللہ اُن سے راضی اور وہ اُس سے راضی [۴۰] وہ لوگ ہیں گروہ اللہ کا سنتا ہے جو گروہ ہے اللہ کا وہی مراد کو پہنچے [۴۱]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 تم کوئی ایسی قوم نہیں پاؤگے جو اللہ اور آخرت کے دن پر ایمان رکھتی ہو (اور پھر) وہ دوستی رکھے ان لوگوں سے جو خدا و رسول(ص) کے مخالف ہیں اگرچہ وہ (مخالف) ان کے باپ یا ان کے بیٹے یا ان کے بھائی ہی ہوں یا ان کے قبیلے والے یہ وہ لوگ ہیں کہ اللہ نے ان کے دلوں میں ایمان ثبت کر دیا ہے اور اپنی ایک خاص روح سے ان کی تائید کی ہے اور انہیں ایسے باغہائے بہشت میں داخل کرے گا جن کے نیچے نہریں جاری ہیں جن میں وہ ہمیشہ رہیں گے اللہ ان سے راضی ہے اور وہ اس سے راضی ہیں یہ لوگ اللہ کا گروہ ہیں آگاہ رہو کہ اللہ کا گروہ ہی فلاح پانے والا (اور کامیاب ہونے والا) ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Allah Taalaa per aur qayamat kay din per eman rakhney walon ko aap Allah aur uss
 Allah ta’ala par aur qayaamath ke din par imaan rakhne waalo ko aap Allah aur us ke rasool ki muqaalifath karne waalo se muhabbath rakhte hoye hargiz na payenge, go wo un ke baap ya un ke bete ya un ke bhai ya un ke kumbe (qabile) ke (azeez) hee kyo na ho, yahi log hai jin ke dilo mein Allah ta’ala ne imaan ko likh diya hai, aur jin ki tayeed apni ruh se ki hai aur jinhe un jannato mein daakhil karega jin ke niche nehre beh rahi hai, jahaan ye hamesha rahenge, Allah un se raazi hai aur ye Allah se khush hai, ye khudaayi lashkar hai, agaah raho, beshak Allah ke gruh waale hee kamyaab log hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+تو ایسی قوم نہیں پائے گا جو ایمان رکھتی ہو اللہ اور قیامت پر (پھر) وہ محبت کرے ان سے جو مخالفت کرتے ہیں اللہ اور اس کے رسول کی خواہ وہ (مخالفین) ان کے باپ ہوں یا ان کے فرزند ہوں یا ان کے بھائی ہوں یا ان کے کنبہ والے ہوں یہ وہ لوگ ہیں نقش کردیا ہے اللہ نے ان کے دلوں میں ایمان اور تقویت بخشی ہے انہیں اپنے فیض خاص سے اور داخل کرے گا انہیں باغوں میں رواں ہیں جن کے نیچے نہریں وہ ہمیشہ رہیں گے ان میں اللہ تعالیٰ راضی ہوگیا ان سے ار وہ اس سے راضی ہوگئے ۔ یہ (بلند اقبال) اللہ کا گروہ ہیں۔ سن لو! اللہ تعالیٰ کا گروہ ہی دونوں جہانوں میں کامیاب وکامران ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

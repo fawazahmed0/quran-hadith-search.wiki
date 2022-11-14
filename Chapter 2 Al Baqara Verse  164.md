@@ -3176,6 +3176,12 @@ Voistynu, u stvorenni nebes i zemli; u rozriznenni dnya ta nochi; u korabli, shc
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+بیشک آسمان اور زمین کے پیدا کرنے میں اور رات اور دن کے بدلتے رہنے میں اور کشتیوں میں جو کہ لے کر چلتی ہیں دریا میں لوگوں کے کام کی چیزیں اور پانی میں جس کو کہ اتارا اللہ نے آسمان سے پھر جلایا اس سے زمین کو اس کے مر گئے پیچھے اور پھیلائے اس میں سب قسم کے جانور اور ہواؤں کے بدلنے میں اور بادل میں جو کہ تابعدار ہے اس کے حکم کا درمیان آسمان و زمین کے بیشک ان سب چیزوں میں نشانیاں ہیں عقلمندوں کے لئے [۲۳۰]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 بے شک آسمانوں اور زمینوں کی پیدائش میں اور رات دن کی آمد و رفت (الٹ پھیر) میں اور ان کشتیوں میں جو لوگوں کو نفع پہنچانے والی چیزیں لے کر سمندر میں چلتی ہیں اور (بارش کے) اس پانی میں جسے خدا نے آسمان (بلندی) سے برسایا اور پھر اس کے ذریعہ زمین کو اس کے بے جان (بے کار) ہو جانے کے بعد جاندار بنا دیا (سرسبز و شاداب بنا دیا) اور اس میں ہر قسم کے چلنے پھرنے والے (جانور) پھیلا دیئے۔ اور ہواؤں کی گردش (ہیر پھیر) میں اور ان بادلوں میں جو آسمان و زمین کے درمیان مسخر کرکے (تابع فرمان بنا کے) رکھے گئے ہیں۔ (ان سب باتوں میں) خدا کے وجود اور اس کی قدرت کی بڑی نشانیاں ہیں ان لوگوں کے لئے جو عقل و خرد سے کام لیتے ہیں۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aasmanon aur zamin ki pedaeesh raat din ka hair pher kashtiyon ka logon ko nafa 
 asmaano aur zameen ki paidayish, raath din ka her pher, kashtiyo ka logo ko nafa dene waali chizo ko liye hoye samandar mein chalna, asmaan se paani utaar kar, murda zamin ko zinda kar dena, is mein har qism ke jaanwaro ko phaila dena, hawaao ke ruq badalna, aur baadal jo asmaan aur zameen ke darmiyaan musaqqar hai, in mein aqal mandu ke liye khudrath ilaahi ki nishaniya hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+بےشک ف آسمانوں اور زمین کے پیدا کرنے میں اور رات اور دن کی گردش میں اور جہازوں میں جو چلتے ہیں سمندر میں وہ چیزیں اٹھائے جو نفع پہنچاتی ہیں لوگوں کو اور جو اتارا اللہ تعالیٰ نے بادلوں سے پانی پھر زندہ کیا اس کے ساتھ زمین کو اس کے مردہ ہونے کے بعد اور پھیلا دئیے اس میں ہر قسم کے جانور اور ہواؤں کے بدلتے رہنے میں اور بادل میں جو حکم کا پابند ہو کر آسمان اور زمین کے درمیان (لٹکتا رہتا ) ہے (ان سب میں) نشانیان ہیں ان لوگوں کے لئے جو عقل رکھتے ہیں
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

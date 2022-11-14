@@ -3176,6 +3176,12 @@ Aey logon jo iman laye ho, Allah ke madadgaar bano , jis tarah Isa ibn-e-Maryam 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو تم ہو جاؤ مددگار اللہ کے [۱۵] جیسے کہا عیسٰی مریم کے بیٹے نے اپنے یاروں کو کون ہے کہ مدد کرے میری اللہ کی راہ میں بولے یار ہم ہیں مددگار اللہ کے [۱۶] پھر ایمان لایا ایک فرقہ بنی اسرائیل سے اور منکر ہوا ایک فرقہ پھر قوت دی ہم نے اُنکو جو ایمان لائے تھے اُنکے دشمنوں پر پھر ہو رہے غالب [۱۷]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے ایمان والو! اللہ کے (دین کے) انصار و مددگار بنو جیسا کہ عیسٰی(ع) بن مریم(ع) نے حواریوں سے کہا تھا کہ اللہ کی طرف بلانے میں کون میرا مددگار ہے؟ حواریوں نے (جواب میں) کہا ہم اللہ کے (دین کے) مددگار ہیں تو بنی اسرائیل میں سے ایک گروہ ایمان لایا اور ایک گروہ نے کفر اختیار کیا تو جو ایمان لائے تھے ہم نے ان کے دشمن کے مقابلہ میں ان کی تائید کی پس وہ غالب ہو گئے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aey eman walo! Tum Allah key madadgar bann jao. Jiss tarah hazrat marium kay bet
 aye imaan waalo! tum Allah ta’ala ke madadgaar ban jaao, jis tarah hazrath Maryam ke bete hazrath Isa(alaihissalaam) ne hawariyo se farmaya ke kaun hai jo Allah ki raah mein mera madadgaar bane? hawariyo ne kaha hum Allah ki raah mein madad gaar hai, pas bani israel mein se ek jamaath to imaan laayi aur ek jamaath ne kufr kiya, to hum ne momino ki un ke dushmano ke muqaable mein madad ki, pas wo ghaalib aa gaye
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو! اللہ کے (دین کے) مدد گار بن جاؤ جس طرح کہا تھا عیسیٰ بن مریم نے اپنے حواریوں سے کون ہے میرا مددگار اللہ کی طرف بلانے میں؟ حواریوں نے جواب دیا ہم اللہ کے (دین کے) مددگار ہیں پس ایمان لے آیا ایک گروہ بنی اسرائیل سے اور کفر کیا دوسرے گروہ نے۔ پھر ہم نے مدد کی جو ایمان لائے دشمنوں کے مقابلہ میں بالآخر وہی غالب رہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

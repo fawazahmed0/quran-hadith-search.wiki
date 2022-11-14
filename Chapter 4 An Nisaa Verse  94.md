@@ -3176,6 +3176,12 @@ Aey logon jo iman laye ho, jab tum Allah ki raah mein jihad ke liye niklo to dos
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے ایمان والو جب سفر کرو اللہ کی راہ میں تو تحقیق کر لیا کرو اور مت کہو اس شخص کو جو تم سے سلام علیک کرے کہ تو مسلمان نہیں تم چاہتے ہو اسباب دنیا کی زندگی کا سو اللہ کے ہاں بہت غنیمتیں ہیں [۱۴۹] تم بھی تو ایسے ہی تھے اس سے پہلے پھر اللہ نے تم پر فضل کیا سو اب تحقیق کر لو [۱۵۰] بیشک اللہ تمہارے کاموں سے خبردار ہے [۱۵۱]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اے ایمان والو! جب خدا کی راہ میں (جہاد کے لیے) نکلو تو پہلے خوب تحقیق کر لیا کرو۔ اور جو تمہیں سلام کرے تم اسے نہ کہو کہ تو مسلمان نہیں ہے۔ تم دنیاوی زندگی کا سازوسامان حاصل کرنا چاہتے ہو تو اللہ کے پاس بڑی غنیمتیں ہیں۔ اس سے پہلے تم خود ایسے (کافر) ہی تھے۔ پھر اللہ نے تم پر احسان کیا (کہ تم مسلمان ہوگئے) پس خوب تحقیق کر لیا کرو۔ یقینا اللہ اس سے باخبر ہے۔ جو کچھ تم کرتے ہو۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Aey eman walo! Jab tum Allah ki raah mein jaa rahey ho to tehqeeq ker liya kero 
 aye imaan waalo! jab tum Allah ki raah mein ja rahe ho tu tehqeeq kar liya karo aur jo tum se salaam-alaik kare tum ose ye na kehdo ke to imaan wala nahi, tum dunyaawi zindagi ke azbab ki talaash mein ho, to Allah ta’ala ke paas bahuth si ghanimate hai, pehle tum bhi to aise hee thein, phir Allah ta’ala ne tum par ehsaan kiya, lehaaza tum zaroor tehqeeq wa tafteesh kar liya karo, be-shak Allah ta’ala tumhaare amaal se ba-qabar hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اے اہل ایمان جب تم سفر پر نکلو اللہ کی راہ میں (جہاد کے لیے) تو خوب تحقیق کرلو اور نہ کہو اسے جو بھیجتا ہے تم پر سلام کہ تم مومن نہیں ہو تم تلاش کرتے ہو سامن دنیوی زندگی کا پس اللہ کے پاس بہت غنیمتیں ہیں (وہ تمھیں غنی کردے گا) ایسے ہی (کافر) تم بھی تھے اس سے پہلے پھر احسان فرمایا اللہ نے تم پر تو خوب تحقیق کرلیا کرو یقیناً اللہ تعالیٰ اس سے جو کچھ کرتے ہو خبردار ہے۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

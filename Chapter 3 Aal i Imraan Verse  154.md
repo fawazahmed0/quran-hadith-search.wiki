@@ -3176,6 +3176,12 @@ Is gham ke baad phir Allah ne tum mein se kuch logon par aisi itminaan ki si hal
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+پھر تم پر اتارا تنگی کے بعد امن کو جو اونگھ تھی کہ ڈھانک لیا اس اونگھ نے بعضوں کو تم میں سے [۲۳۱] اور بعضوں کو فکر پڑ رہا تھا اپنی جان کا [۲۳۲] خیال کرتےتھے اللہ پر جھوٹے خیال جاہلوں جیسے [۲۳۳] کہتے تھے کچھ بھی کام ہے ہمارے ہاتھ میں [۲۳۴] تو کہہ سب کام ہے اللہ کے ہاتھ [۲۳۵] وہ اپنے جی میں چھپاتے ہیں جو تجھ سے ظاہر نہیں کرتے کہتے ہیں اگر کچھ کام ہوتا ہمارے ہاتھ تو ہم مارےنہ جاتے اس جگہ [۲۳۶] تو کہہ اگر تم ہوتے اپنے گھروں میں البتہ باہر نکلتےجن پر لکھ دیا تھا مارا جانا اپنے پڑاؤ پر [۲۳۷] اور اللہ کو آزمانا تھا جو کچھ تمہارےجی میں ہے اور صاف کرنا تھا اس کا جو تمہارے دل میں ہے اور اللہ جانتا ہے دلوں کے بھید [۲۳۸]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 پھر اس (خدا) نے رنج و غم کے بعد نیند کی صورت میں تم پر سکون و اطمینان اتارا۔ جو تم میں سے ایک گروہ پر طاری ہوگئی۔ اور ایک گروہ ایسا تھا کہ جسے صرف اپنی جانوں کی فکر تھی وہ اللہ کے ساتھ ناحق زمانۂ جاہلیت والے گمان کر رہا تھا وہ کہہ رہا تھا۔ کہ آیا اس معاملہ میں ہمیں بھی کچھ اختیار ہے؟ کہہ دیجیے۔ ہر امر کا اختیار صرف اللہ کو ہے۔ یہ لوگ اپنے دلوں میں ایسی باتیں چھپائے ہوئے ہیں۔ جن کا آپ سے اظہار نہیں کرتے کہتے ہیں کہ اگر ہمارے ہاتھ میں بھی کچھ اختیار ہوتا تو ہم یہاں مارے نہ جاتے۔ کہہ دیجیے! اگر تم لوگ اپنے گھروں میں بھی ہوتے تو بھی جن کے لئے قتل ہونا لکھا جا چکا تھا وہ ضرور اپنے مقتل کی طرف نکل کر جاتے (یہ سب کچھ اس لئے ہوا) کہ خدا اسے آزمائے جو کچھ تمہارے سینوں کے اندر ہے اور نکھار کے سامنے لائے اس (کھوٹ) کو جو تمہارے دلوں میں ہے اور اللہ سینوں کے اندر کی باتوں کا خوب جاننے والا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Phir uss ney iss ghum kay baad tum per aman nazil farmaya aur tum mein say aik j
 phir us ne us gham ke baadh tum par aman naazil farmaaya aur tum mein se ek jamaath ko aman ki neend aane lagi, haan kuch wo log bhi thein ke unhe apni jaano ki padi hoyi thi, wo Allah ta’ala ke saath na-haq jahaalath bhari badh-gumaaniya kar rahe thein aur kehte thein kya hamein bhi kisi cheez ka iqtiyaar hai? aap keh dijiye ke kaam kul ka kul Allah ke iqtiyar mein hai, ye log apne dilo ke bhed aap ko nahi bataate, kehte hai ke agar hamein kuch bhi iqtiyaar hota to yahaa qatal na kiye jaate, aap keh dijiye ke go tum apne gharo mein hote, phir bhi jin ki qismath mein qatal hona tha wo to maqtal30 ki taraf chal khade hote, Allah ta’ala ko tumhaare sino ke andar ki cheez ka azamaana aur jo kuch tumhaare dilo mein hai us ko paak karna tha aur Allah ta’ala sino ke bedh se agaah hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+پھر اتاری اللہ نے تم پر غم و اندوہ کے بعد راحت (یعنی) غنودگی جو چھارہی تھی ایک گروہ پر تم میں سے اور ایک جماعت ایسی تھی جسے فکر پڑا ہوا تھا (صرف) اپنی جانوں کا بدگمانی کررہے تھے اللہ کے ساتھ بلا وجہ عہد جایلیت کی بد گمانی کہتے کیا ہمارا بھی اس کام میں کچھ دخل ہے آپ فرمائیے ! اختیار تو سارا اللہ کا ہے چھپائے ہوئے ہیں اپنے دلوں میں جو ظاہر نہیں کرتے آپ پر کہتے ہیں (اپنے دلوں میں) اگر ہوتا ہمارا کام اس کام میں کچھ دخل تو نہ مارے جاتے ہم یہاں (اِس بےدردی سے) آپ فرمائیے کہ اگر تم (بیٹھے) ہوتے اپنے گھروں میں تو ضرور نکل آتے (وہاں سے) و ہ لوگ لکھا جاچکا تھا جن کا قتل ہونا اپنی قتل گاہوں کی طرف (یہ سارے مصائب اس لیے تھے) تاکہ آزمالے اللہ تعالیٰ جو کچھ تمہارے سینوں میں (چھپا) تھا اور صاف کردے جو (میل کچیل) تمہارے دلوں میں تھا اور اللہ تعالیٰ خوب جاننے والا ہے سینوں کے رازوں کا ۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

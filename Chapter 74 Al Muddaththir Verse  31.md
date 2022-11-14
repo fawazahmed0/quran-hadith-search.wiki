@@ -3176,6 +3176,12 @@ Humne dozakh ke yeh karkoon farishtey banaye hain,aur unki tadaad ko kafiron ke 
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور ہم نے جو رکھے ہیں دوزخ پر داروغہ وہ فرشتے ہی ہیں [۲۱] اور اُنکی جو گنتی رکھی ہے سو جانچنے کو منکروں کے [۲۲] تاکہ یقین کر لیں وہ لوگ جنکو ملی ہے کتاب اور بڑھے ایمانداروں کا ایمان اور دھوکا نہ کھائیں جنکو ملی ہے کتاب اور مسلمان [۲۳] اور تاکہ کہیں وہ لوگ کہ جنکے دل میں روگ ہے اور منکر [۲۴] کیا غرض تھی اللہ کو اس مثل سے [۲۵] یوں بچلاتا ہے اللہ جسکو چاہے اور راہ دیتا ہے جسکو چاہے [۲۶] اور کوئی نہیں جانتا تیرے رب کے لشکر مگر خود ہی [۲۷] اور وہ تو سمجھانا ہے لوگوں کے واسطے [۲۸]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور ہم نے دوزخ کے داروغے صرف فرشتے بنائے ہیں اور ہم نے ان کی تعداد کو کافروں کیلئے آزمائش کا ذریعہ بنایا ہے تاکہ اہلِ کتاب یقین کریں اور اہلِ ایمان کے ایمان میں اضافہ ہو جائے اور اہلِ کتاب اور اہلِ ایمان شک و شبہ نہ کریں اور جن کے دلوں میں بیماری ہے اور کافر لوگ کہیں گے کہ اس بیان سے اللہ کی کیا مراد ہے؟ اسی طرح اللہ جسے چاہتا ہے گمراہی میں چھوڑ دیتا ہے اور یہ (دوزخ کا) بیان نہیں ہے مگر انسانوں کے لئے نصیحت۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Hum ney dozakh kay daroghy say farishtay rakhein hein aur hum ney unki tadad sir
 hum ne dozakh ke daaroghe sirf farishte rakhe hai aur hum ne un ki tedaadh sirf kaafiro ki azmaayesh ke liye muqarrar ki hai, ta ke ahle kitaab yaqeen karle aur ahle imaan ke imaan mein izaafa ho jaaye aur ahle kitaab aur ahle imaan shak na kare aur jin ke dilo mein bimaari hai, wo aur kaafir kahe ke is bayaan se Allah ta’ala ki kya muraad hai? isi tarah Allah ta’ala jise chaahta hai gumraah karta hai aur jise chaahta hai hidaayath deta hai, tere rab ke lashkaro ko us ke siva koyi nahi jaanta, ye tawakkal bani aadam ke liye saraasar pandh wa nasihath hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+کی تعداد کو مگر آزمائش ان لوگوں کے لیے جنہوں نے کفر کیا تاکہ یقین کرلیں اھل کتاب اور بڑھ جائے اہل ایمان کا ایمان اور نہ شک میں مبتلا ہوں اھل کتاب اور مومن اور تاکہ کہنے لگیں جن کے دلوں میں روگ ہے اور کفار کیا ارادہ کیا ہے اللہ نے اس بیان سے یونہی اللہ تعالی (ایک ہی بات سے) گمراہ کردیاتا ہے جس کو چاہتا ہے اور ہدایت بخشتا ہے جس کو چاہتا ہے اور کوئی نہیں جانتا آپ کے رب کے لشکروں کو بغیر اس کے اور نہیں ہے یہ بیان مگر نصیحت لوگوں کے لیے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

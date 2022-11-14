@@ -3176,6 +3176,12 @@ Magar aaj wahi tum ho ke apne bhai bandhon ko qatal karte ho, apni biradri ke ku
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+پھر تم وہ لوگ ہو کہ ایسے ہی خون کرتے ہو آپس میں اور نکال دیتے ہو اپنے ایک فرقہ کو ان کے وطن سے چڑھائی کرتے ہو ان پر گناہ اور ظلم سے [۱۲۷] اور اگر وہی آویں تمہارے پاس کسی کے قیدی ہو کر تو ان کا بدلا دیکر چھڑاتے ہو حالانکہ حرام ہے تم پر انکا نکال دینا بھی تو کیا مانتے ہو بعض کتاب کو اور نہیں مانتے بعض کو [۱۲۸] سو کوئی سزا نہیں اس کی جو تم میں یہ کام کرتا ہے مگر رسوائی دنیا کی زندگی میں اور قیامت کے دن پہنچائے جاویں سخت سےسخت عذاب میں اور اللہ بے خبر نہیں تمہارے کاموں سے [۱۲۹]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 پھر تم ہی وہ ہو۔ جو اپنوں کو قتل کرتے ہو۔ اور اپنے بھائی بندوں کے کچھ لوگوں کو ان کے وطن سے نکال بھی دیتے ہو اور ان کے خلاف گناہ اور ظلم و زیادتی کے ساتھ سازش کرتے ہو اور جتھے بندی کرتے ہو (ان کے مخالفین کی مدد کرتے ہو) اور (پھر لطف یہ ہے کہ) اگر وہی لوگ دشمنوں کے ہاتھوں قید ہو کر تمہارے پاس آجائیں۔ تو تم ہی فدیہ دے کر انہیں چھڑا لیتے ہو۔ حالانکہ ان کا وطن سے نکالنا تم پر حرام تھا۔ کیا تم کتاب (توراۃ) کے ایک حصہ (فدیہ دینے) پر ایمان لاتے ہو۔ اور دوسرے حصہ (جلا وطن کرنے کی حرمت) کا انکار کرتے ہو؟ تم میں سے جو ایسا کرے اس کی سزا اس کے سوا اور کیا ہے کہ دنیا کی زندگی میں ذلیل و خوار ہو اور قیامت کے دن سخت ترین عذاب کی طرف لوٹا دیئے جائیں اور تم جو کچھ بھی کرتے ہو اللہ اس سے غافل (بے خبر) نہیں ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Lekin phir bhi tum ney aapas mein qatal kiya aur aapas kay aik firqay ko jila wa
 lekin phir bhi tum ne aapas mein qatal kiya aur aapas ke ek firqe ko jila watan bhi kiya aur gunaah aur zyaadati ke kaamo mein un ke qilaaf dosre ki taraf daari ki, haan jab wo khaidi ho kar tumhaare paas aaye to tum ne un ke fidye diye, lekin un ka nikaalna jo tum par haraam tha (us ka kuch qayaal na kiya) kya baaz ehkaam par imaan rakhte ho aur baaz ke saath kufr karte ho? tum mein se jo bhi aisa kare us ki saza us ke siva kya ho, ke dunya mein ruswaayi aur qayaamath ke din saqth azaab ki maar, aur Allah ta’ala tumhaare amaal se be-qabar nahi
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+پھر تم وہی ہونا (جنہوں نے یہ وعدے کئے ) کہ اب قتل کر رہے ہو اپنوں کو اور نکال باہر کرتے ہو اپنے گروہ کو ان کے وطن سے (نیز) مدد دیتے ہو ان کے خلاف (دشمنوں کو) گناہ اور ظلم سے اور اگر آئیں تمہارے پاس قیدی بن کر (تو بڑے پاکباز بن کر) ان کو فدیہ ادا کرتے ہو حالانکہ حرام کیا گیا تھا تم پر ان کا گھروں سے نکالنا تو کیا تم ایمان لاتے ہو کتاب کے کچھ حصہ پر اور انکار کرتے ہو کچھ حصہ کا ف (تم خود ہی کہو) کیا سزا ہے ایسے نابکار کی تم میں سے سوائے اس کے کہ رسوا رہے دنیا کی زندگی میں اور قیامت کے دن تو انہیں پھینک دیا جائے گا سخت ترین عذاب میں اور اللہ بےخبر نہیں ان (کرتوتوں ) سے جو تم کرتے ہو
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

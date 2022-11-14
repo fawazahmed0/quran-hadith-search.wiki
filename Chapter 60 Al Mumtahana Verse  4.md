@@ -3176,6 +3176,12 @@ Tum logon ke liye Ibrahim aur uske saathiyon mein ek accha namuna hai ke unhon n
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+تم کو چال چلنی چاہئیے اچھی ابراہیم کی اور جو اُسکے ساتھ تھے جب انہوں نے کہا اپنی قوم کو ہم الگ ہیں تم سے اور اُن سے کہ جنکو تم پوجتے ہو اللہ کے سوائے [۱۰] ہم منکر ہوئے تم سے [۱۱] اور کھل پڑی ہم میں اور تم میں دشمنی اور بیر ہمیشہ کو یہاں تک کہ تم یقین لاؤ اللہ اکیلے پر [۱۲] مگر ایک کہنا ابراہیم کا اپنے باپ کو کہ میں مانگوں گا معافی تیرے لئے اور مالک نہیں میں تیرے نفع کا اللہ کے ہاتھ سے کسی چیز کا [۱۳] اے رب ہمارے ہم نے تجھ پر بھروسہ کیا اور تیری طرف رجوع ہوئے اور تیری طرف ہے سب کو پھر آنا [۱۴]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 یقیناً تم لوگوں کیلئے (جنابِ) ابراہیم(ع) اوران کے ساتھیوں میں ایک عمدہ نمونہ ہے جبکہ انہوں نے اپنی قوم سے کہا کہ ہم تم سے بیزار ہیں اور ان سے بھی جن کی تم اللہ کے سوا پرستش کرتے ہو ہم تمہارے (اور تمہارے دین کے) منکر ہیں اور ہمارے اور تمہارے درمیان ہمیشہ کیلئے عداوت اور بغض پیدا ہوگیا یہاں تک کہ تم اللہ واحد (لا شریک لہٗ) پر ایمان لاؤ۔ ہاں البتہ ابراہیم (ع) نے اپنے (منہ بولے) باپ (اور اصل چچا) سے صرف یہ کہا تھا کہ میں تمہارے لئے مغفرت طلب کروں گا مگر میں اللہ کے سامنے تمہارے لئے کسی نفع کا مالک و مختار نہیں ہوں اے ہمارے پروردگار! ہم نے تجھ پر بھروسہ کیا ہے اور تیری ہی طرف رجوع کیا ہے اور تیری ہی طرف لَوٹنا ہے۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Tum logon ke liye Ibrahim aur uske saathiyon mein ek accha namuna hai ke unhon n
 (musalmaano) tumhaare liye hazrath Ibraheem(alaihissalaam) mein aur un ke saathiyo mein behetreen namona hai, jab ke un sab ne apni khaum se barmala keh diya ke hum tum se aur jin jin ki tum Allah ke siva ibaadath karte ho, un sab se bilkul bezaar hai, hum tumhaare (aqaayedh ke) munkir hai, jab tak tum Allah ki wahdaaniyath par imaan na laao, hum mein tum mein hamesha ke liye baghz wa adaawath zaaher ho gayi, lekin Ibraheem(alaihissalaam) ki itni baath to apne baap se hoyi thi, ke main tumhaare liye isteghfaar zaroor karonga, aur tumhaare liye mujhe Allah ke saamne kisi cheez ka eqtiyaar kuch bhi nahi, aye hamaare parvardigaar, tujh hee par hum ne bharosa kiya hai aur teri hee taraf rujo karte hai aur teri hee taraf lautna hai
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+بے شک تمہارے لیے خوب صورت نمونہ ہے ابراہیم اور ان کے ساتھیوں (کی زندگی) میں جب انہوں نے (برملا) کہہ دیا اپنی قوم سے کہ ہم بیزار ہیں تم سے اور ان معبودوں سے جن کی تم پوجا کرتے ہو اللہ کے سوا۔ ہم تمہارا انکار کرتے ہیں اور ہمارے اور تمہارے درمیان ہمیشہ کے لیے عداوت اور بغض پیدا ہوگیا ہے۔ یہاں تک کہ تم ایمان لاؤ ایک اللہ پر گھر ابراہیم کا اپنے باپ سے یہ کہنا اس سے مستثنی ہے کہ میں ضرور مغفرت طلب کروں گا تمہارے لیے اور میں مالک نہیں ہوں تمہارے لیے اللہ کے سامنے کسی نفع کا (پھر کہا) اے ہمارے رب! ہم نے تجھی پر بھروسہ کیا اور تیری طرف ہی رجوع کیا اور تیری طرف ہی ہمیں پلٹ کر آنا ہے
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>

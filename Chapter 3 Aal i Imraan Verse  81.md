@@ -3176,6 +3176,12 @@ Yaad karo , Allah ne paigambaron se ahad liya tha ke, “aaj humne tumhein kitab
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور جب لیا اللہ نے عہد نبیوں سے کہ جو کچھ میں نے تم کو دیا کتب اور علم پھر آوے تمہارے پاس کوئی رسول کہ سچا بتاوے تمہارے پاس والی کتاب کو تو اس رسول پر ایمان لاؤ گے اور اس کی مدد کرو گے فرمایا کہ کیا تم نے اقرار کیا اور اس شرط پر میرا عہد قبول کیا بولے ہم نے اقرار کیا [۱۲۴] فرمایا تو اب گواہ رہو اور میں بھی تمہارے ساتھ گواہ ہوں [۱۲۵]
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Mahmood Ul Hassan</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اور (یاد کرو) جب خدا نے تمام پیغمبروں سے یہ عہد و اقرار لیا تھا کہ میں نے جو تمہیں کتاب و حکمت عطا کی ہے۔ اس کے بعد جب تمہارے پاس ایک عظیم رسول آئے جو تمہارے پاس کی چیزوں (کتابوں) کی تصدیق کرنے والا ہو تو تم اس پر ضرور ایمان لانا اور ضرور اس کی مدد کرنا ارشاد ہوا۔ کیا تم اقرار کرتے ہو؟ اور اس پر میرے عہد و پیمان کو قبول کرتے ہو اور یہ ذمہ داری اٹھاتے ہو؟ انہوں نے کہا ہاں ہم نے اقرار کیا۔ ارشاد ہوا۔ تم سب گواہ رہنا اور میں بھی تمہارے ساتھ گواہوں میں سے ہوں۔
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Hussain Najafi</td></tr></tbody></table></div>
@@ -3197,6 +3203,12 @@ Jab Allah Taalaa ney nabiyon say ehad liya kay jo kuch mein tumhen kitab-o-hikma
 jab Allah ta’ala ne nabiyo se ahadh liya ke jo kuch main tumhe kitaab wa hikmath do, phir tumhaare paas wo rasool aaye, jo tumhaare paas ki cheez ko sach bataaye, to tumhaare liye us par imaan laana aur us ki madad karna zarori hai, farmaaya ke tum us ke eqraari15 ho aur us par mera zimma le rahe ho? sab ne kaha ke hamein iqraar hai, farmaaya to ab gawaah raho aur khud main bhi tumhaare saath gawaaho mein ho
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Junagarhi, Muhammad Kazim</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اور یاد کرو جب لیا اللہ تعالیٰ نے انبیاء سے پختہ وعدہ کہ قسم ہے تمھیں اس کی جو دوں میں تم کو کتاب اور حکمت سے پھر تشریف لائے تمہارے پاس وہ رسول جو تصدیق کرنے والا ہو ان (کتابوں) کی جو تمہارے پاس ہیں تم ضرور ضرور ایمان لانا اس پر اور ضرور ضرور مدد کرنا اس کی (اس کے بعد) فرمایا کیا تم نے اقرار کرلیا اور اٹھا لیا تم نے اس پر میرا بھاری ذمہ؟ سب نے عرض کی ہم نے اقرار کیا (اللہ) نے فرمایا تو گواہ رہنا اور میں (بھی) تمہارے ساتھ گواہوں میں سے ہوں۔
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Muhammad Karam Shah Al Azhari</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ur" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
