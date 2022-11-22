@@ -478,7 +478,7 @@ Kadhālika 'Arsalnāka Fī 'Ummatin Qad Khalat Min Qablihā 'Umamun Litatluwa 'A
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-كذٰلك أرۡسلۡنٰك فيٓ أمةٖ قدۡ خلتۡ من قبۡلهآ أممٞ لتتۡلوا عليۡهم ٱلذيٓ أوۡحيۡنآ إليۡك وهمۡ يكۡفرون بٱلرحۡمٰنۚ قلۡ هو ربي لآ إلٰه إلا هو عليۡه توكلۡت وإليۡه متاب
+كذلك ارسلنك في امة قد خلت من قبلها امم لتتلوا عليهم الذي اوحينا اليك وهم يكفرون بالرحمن قل هو ربي لا اله الا هو عليه توكلت واليه متاب
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

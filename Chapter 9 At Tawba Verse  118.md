@@ -478,7 +478,7 @@ Wa 'Alá Ath-Thalāthati Al-Ladhīna Khullifū Ĥattá 'Idhā Đāqat 'Alayhimu 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وعلى ٱلثلٰثة ٱلذين خلفوا حتىٰٓ إذا ضاقتۡ عليۡهم ٱلۡأرۡض بما رحبتۡ وضاقتۡ عليۡهمۡ أنفسهمۡ وظنوٓا أن لا ملۡجأ من ٱلله إلآ إليۡه ثم تاب عليۡهمۡ ليتوبوٓاۚ إن ٱلله هو ٱلتواب ٱلرحيم (بما رحبت: مع رحبها وسعتها)
+وعلى الثلثة الذين خلفوا حتى اذا ضاقت عليهم الارض بما رحبت وضاقت عليهم انفسهم وظنوا ان لا ملجا من الله الا اليه ثم تاب عليهم ليتوبوا ان الله هو التواب الرحيم (بما رحبت: مع رحبها وسعتها)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

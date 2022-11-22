@@ -478,7 +478,7 @@ Wa A'lamū 'Anna Fīkum Rasūla Allāhi Law Yuţī'ukum Fī Kathīrin Mina Al-'A
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وٱعۡلموٓا أن فيكمۡ رسول ٱللهۚ لوۡ يطيعكمۡ في كثيرٖ من ٱلۡأمۡر لعنتمۡ ولٰكن ٱلله حبب إليۡكم ٱلۡإيمٰن وزينه في قلوبكمۡ وكره إليۡكم ٱلۡكفۡر وٱلۡفسوق وٱلۡعصۡيانۚ أولـٰٓئك هم ٱلرـٰشدون (لعنتم: لأدى إلى مشقتكم، وعنتكم)
+واعلموا ان فيكم رسول الله لو يطيعكم في كثير من الامر لعنتم ولكن الله حبب اليكم الايمن وزينه في قلوبكم وكره اليكم الكفر والفسوق والعصيان اوليك هم الرشدون (لعنتم: لادى الى مشقتكم، وعنتكم)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

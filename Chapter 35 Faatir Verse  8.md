@@ -478,7 +478,7 @@ Afaman Zuyyina Lahu Sū'u 'Amalihi Fara'āhu Ĥasanāan Fa'inna Allāha Yuđillu
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-أفمن زين له سوٓء عمله فرءاه حسناۖ فإن ٱلله يضل من يشآء ويهۡدي من يشآءۖ فلا تذۡهبۡ نفۡسك عليۡهمۡ حسرٰتۚ إن ٱلله عليمۢ بما يصۡنعون (فلا تذهب نفسك: فلا تهلكها, حسرات: حزنا على كفر هؤلاء الضالين)
+افمن زين له سوء عمله فرءاه حسنا فان الله يضل من يشاء ويهدي من يشاء فلا تذهب نفسك عليهم حسرت ان الله عليم بما يصنعون (فلا تذهب نفسك: فلا تهلكها, حسرات: حزنا على كفر هولاء الضالين)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

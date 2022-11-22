@@ -478,7 +478,7 @@ Idh Ja'ala Al-Ladhīna Kafarū Fī Qulūbihimu Al-Ĥamīyata Ĥamīyata Al-Jāhi
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-إذۡ جعل ٱلذين كفروا في قلوبهم ٱلۡحمية حمية ٱلۡجٰهلية فأنزل ٱلله سكينته علىٰ رسوله وعلى ٱلۡمؤۡمنين وألۡزمهمۡ كلمة ٱلتقۡوىٰ وكانوٓا أحق بها وأهۡلهاۚ وكان ٱلله بكل شيۡء عليما (الحمية: الأنفة, سكينته: الاطمئنان والوقار, كلمة التقوى: هي: لا إله إلا الله)
+اذ جعل الذين كفروا في قلوبهم الحمية حمية الجهلية فانزل الله سكينته على رسوله وعلى المومنين والزمهم كلمة التقوى وكانوا احق بها واهلها وكان الله بكل شيء عليما (الحمية: الانفة, سكينته: الاطمينان والوقار, كلمة التقوى: هي: لا اله الا الله)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

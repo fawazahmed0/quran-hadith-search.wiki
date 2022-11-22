@@ -478,7 +478,7 @@ Wa Ya'budūna Min Dūni Allāhi Mā Lā Yađurruhum Wa Lā Yanfa'uhum Wa Yaqūl�
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-ويعۡبدون من دون ٱلله ما لا يضرهمۡ ولا ينفعهمۡ ويقولون هـٰٓؤلآء شفعـٰٓؤنا عند ٱللهۚ قلۡ أتنبـٔون ٱلله بما لا يعۡلم في ٱلسمٰوٰت ولا في ٱلۡأرۡضۚ سبۡحٰنه وتعٰلىٰ عما يشۡركون
+ويعبدون من دون الله ما لا يضرهم ولا ينفعهم ويقولون هولاء شفعونا عند الله قل اتنبون الله بما لا يعلم في السموت ولا في الارض سبحنه وتعلى عما يشركون
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

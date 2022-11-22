@@ -478,7 +478,7 @@ Inna Allāha Ashtará Mina Al-Mu'uminīna 'Anfusahum Wa 'Amwālahum Bi'anna Lahu
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-۞إن ٱلله ٱشۡترىٰ من ٱلۡمؤۡمنين أنفسهمۡ وأمۡوٰلهم بأن لهم ٱلۡجنةۚ يقٰتلون في سبيل ٱلله فيقۡتلون ويقۡتلونۖ وعۡدا عليۡه حقا في ٱلتوۡرىٰة وٱلۡإنجيل وٱلۡقرۡءانۚ ومنۡ أوۡفىٰ بعهۡده من ٱللهۚ فٱسۡتبۡشروا ببيۡعكم ٱلذي بايعۡتم بهۚ وذٰلك هو ٱلۡفوۡز ٱلۡعظيم (ومن أوفى: لا أحد أوفى, فاستبشروا: أظهروا السرور)
+۞ان الله اشترى من المومنين انفسهم وامولهم بان لهم الجنة يقتلون في سبيل الله فيقتلون ويقتلون وعدا عليه حقا في التورىة والانجيل والقرءان ومن اوفى بعهده من الله فاستبشروا ببيعكم الذي بايعتم به وذلك هو الفوز العظيم (ومن اوفى: لا احد اوفى, فاستبشروا: اظهروا السرور)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

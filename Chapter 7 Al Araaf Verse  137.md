@@ -478,7 +478,7 @@ Wa 'Awrathnā Al-Qawma Al-Ladhīna Kānū Yustađ'afūna Mashāriqa Al-'Arđi Wa
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وأوۡرثۡنا ٱلۡقوۡم ٱلذين كانوا يسۡتضۡعفون مشٰرق ٱلۡأرۡض ومغٰربها ٱلتي بٰركۡنا فيهاۖ وتمتۡ كلمت ربك ٱلۡحسۡنىٰ علىٰ بنيٓ إسۡرـٰٓءيل بما صبرواۖ ودمرۡنا ما كان يصۡنع فرۡعوۡن وقوۡمه وما كانوا يعۡرشون (مشارق الأرض ومغاربها: بلاد الشام, يعرشون: يرفعون من البناء)
+واورثنا القوم الذين كانوا يستضعفون مشرق الارض ومغربها التي بركنا فيها وتمت كلمت ربك الحسنى على بني اسرءيل بما صبروا ودمرنا ما كان يصنع فرعون وقومه وما كانوا يعرشون (مشارق الارض ومغاربها: بلاد الشام, يعرشون: يرفعون من البناء)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

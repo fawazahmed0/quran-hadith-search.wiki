@@ -478,7 +478,7 @@ Wa Huwa Al-Ladhī Yursilu Ar-Riyāĥa Bushrāan Bayna Yaday Raĥmatihi Ĥattá '
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وهو ٱلذي يرۡسل ٱلريٰح بشۡرۢا بيۡن يديۡ رحۡمتهۖ حتىٰٓ إذآ أقلتۡ سحابا ثقالا سقۡنٰه لبلدٖ ميتٖ فأنزلۡنا به ٱلۡمآء فأخۡرجۡنا به من كل ٱلثمرٰتۚ كذٰلك نخۡرج ٱلۡموۡتىٰ لعلكمۡ تذكرون (بشرا: مبشرات بالغيث, أقلت: حملت, ثقالا: محملة بالماء, لبلد ميت: لبلد مجدب)
+وهو الذي يرسل الريح بشرا بين يدي رحمته حتى اذا اقلت سحابا ثقالا سقنه لبلد ميت فانزلنا به الماء فاخرجنا به من كل الثمرت كذلك نخرج الموتى لعلكم تذكرون (بشرا: مبشرات بالغيث, اقلت: حملت, ثقالا: محملة بالماء, لبلد ميت: لبلد مجدب)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

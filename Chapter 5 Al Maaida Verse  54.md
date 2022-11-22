@@ -478,7 +478,7 @@ Yā 'Ayyuhā Al-Ladhīna 'Āmanū Man Yartadda Minkum 'An Dīnihi Fasawfa Ya'tī
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-يـٰٓأيها ٱلذين ءامنوا من يرۡتد منكمۡ عن دينه فسوۡف يأۡتي ٱلله بقوۡمٖ يحبهمۡ ويحبونهٓ أذلة على ٱلۡمؤۡمنين أعزة على ٱلۡكٰفرين يجٰهدون في سبيل ٱلله ولا يخافون لوۡمة لآئمٖۚ ذٰلك فضۡل ٱلله يؤۡتيه من يشآءۚ وٱلله وٰسع عليم (أذلة: رحماء, أعزة: أشداء, لومة لائم: اعتراض معترض)
+يايها الذين ءامنوا من يرتد منكم عن دينه فسوف ياتي الله بقوم يحبهم ويحبونه اذلة على المومنين اعزة على الكفرين يجهدون في سبيل الله ولا يخافون لومة لايم ذلك فضل الله يوتيه من يشاء والله وسع عليم (اذلة: رحماء, اعزة: اشداء, لومة لايم: اعتراض معترض)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

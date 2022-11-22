@@ -478,7 +478,7 @@ Wa 'Idhā Tutlá 'Alayhim 'Āyātunā Bayyinātin Qāla Al-Ladhīna Lā Yarjūna
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وإذا تتۡلىٰ عليۡهمۡ ءاياتنا بينٰتٖ قال ٱلذين لا يرۡجون لقآءنا ٱئۡت بقرۡءان غيۡر هٰذآ أوۡ بدلۡهۚ قلۡ ما يكون ليٓ أنۡ أبدله من تلۡقآيٕ نفۡسيٓۖ إنۡ أتبع إلا ما يوحىٰٓ إليۖ إنيٓ أخاف إنۡ عصيۡت ربي عذاب يوۡم عظيمٖ (تلقاء نفسي: من قبل نفسي)
+واذا تتلى عليهم ءاياتنا بينت قال الذين لا يرجون لقاءنا ايت بقرءان غير هذا او بدله قل ما يكون لي ان ابدله من تلقاي نفسي ان اتبع الا ما يوحى الي اني اخاف ان عصيت ربي عذاب يوم عظيم (تلقاء نفسي: من قبل نفسي)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

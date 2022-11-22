@@ -478,7 +478,7 @@ Wa Laqad Ji'tumūnā Furādá Kamā Khalaqnākum 'Awwala Marratin Wa Taraktum M�
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-ولقدۡ جئۡتمونا فرٰدىٰ كما خلقۡنٰكمۡ أول مرةٖ وتركۡتم ما خولۡنٰكمۡ ورآء ظهوركمۡۖ وما نرىٰ معكمۡ شفعآءكم ٱلذين زعمۡتمۡ أنهمۡ فيكمۡ شركـٰٓؤاۚ لقد تقطع بيۡنكمۡ وضل عنكم ما كنتمۡ تزۡعمون (خولناكم: ملكناكم من متاع الدنيا, تقطع بينكم: زال تواصلكم)
+ولقد جيتمونا فردى كما خلقنكم اول مرة وتركتم ما خولنكم وراء ظهوركم وما نرى معكم شفعاءكم الذين زعمتم انهم فيكم شركوا لقد تقطع بينكم وضل عنكم ما كنتم تزعمون (خولناكم: ملكناكم من متاع الدنيا, تقطع بينكم: زال تواصلكم)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

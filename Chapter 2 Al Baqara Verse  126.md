@@ -478,7 +478,7 @@ Wa 'Idh Qāla 'Ibrāhīmu Rabbi Aj'al Hādhā Baladāan 'Āmināan Wa Arzuq 'Ahl
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وإذۡ قال إبۡرٰهـۧم رب ٱجۡعلۡ هٰذا بلدا ءامنا وٱرۡزقۡ أهۡله من ٱلثمرٰت منۡ ءامن منۡهم بٱلله وٱلۡيوۡم ٱلۡأٓخرۚ قال ومن كفر فأمتعه قليلا ثم أضۡطرهٓ إلىٰ عذاب ٱلنارۖ وبئۡس ٱلۡمصير (أضطره: ألجئه, المصير: المرجع، والمقام)
+واذ قال ابرهم رب اجعل هذا بلدا ءامنا وارزق اهله من الثمرت من ءامن منهم بالله واليوم الاخر قال ومن كفر فامتعه قليلا ثم اضطره الى عذاب النار وبيس المصير (اضطره: الجيه, المصير: المرجع، والمقام)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

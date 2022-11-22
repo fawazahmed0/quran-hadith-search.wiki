@@ -478,7 +478,7 @@ Wāqtulūhum Ĥaythu Thaqiftumūhum Wa 'Akhrijūhum Min Ĥaythu 'Akhrajūkum Wa 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وٱقۡتلوهمۡ حيۡث ثقفۡتموهمۡ وأخۡرجوهم منۡ حيۡث أخۡرجوكمۡۚ وٱلۡفتۡنة أشد من ٱلۡقتۡلۚ ولا تقٰتلوهمۡ عند ٱلۡمسۡجد ٱلۡحرام حتىٰ يقٰتلوكمۡ فيهۖ فإن قٰتلوكمۡ فٱقۡتلوهمۡۗ كذٰلك جزآء ٱلۡكٰفرين (ثقفتموهم: وجدتموهم, والفتنة: أذى للمسلمين، أو شرك بالله)
+واقتلوهم حيث ثقفتموهم واخرجوهم من حيث اخرجوكم والفتنة اشد من القتل ولا تقتلوهم عند المسجد الحرام حتى يقتلوكم فيه فان قتلوكم فاقتلوهم كذلك جزاء الكفرين (ثقفتموهم: وجدتموهم, والفتنة: اذى للمسلمين، او شرك بالله)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

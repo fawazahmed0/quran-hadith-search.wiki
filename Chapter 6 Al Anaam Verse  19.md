@@ -478,7 +478,7 @@ Qul 'Ayyu Shay'in 'Akbaru Shahādatan Quli Allāhu Shahīdun Baynī Wa Baynakum 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-قلۡ أي شيۡء أكۡبر شهٰدةۖ قل ٱللهۖ شهيدۢ بيۡني وبيۡنكمۡۚ وأوحي إلي هٰذا ٱلۡقرۡءان لأنذركم به ومنۢ بلغۚ أئنكمۡ لتشۡهدون أن مع ٱلله ءالهة أخۡرىٰۚ قل لآ أشۡهدۚ قلۡ إنما هو إلٰهٞ وٰحدٞ وإنني بريٓءٞ مما تشۡركون
+قل اي شيء اكبر شهدة قل الله شهيد بيني وبينكم واوحي الي هذا القرءان لانذركم به ومن بلغ اينكم لتشهدون ان مع الله ءالهة اخرى قل لا اشهد قل انما هو اله وحد وانني بريء مما تشركون
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

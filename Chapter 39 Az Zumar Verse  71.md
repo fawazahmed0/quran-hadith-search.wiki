@@ -478,7 +478,7 @@ Wa Sīqa Al-Ladhīna Kafarū 'Ilá Jahannama Zumarāan Ĥattá 'Idhā Jā'ūhā 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وسيق ٱلذين كفروٓا إلىٰ جهنم زمراۖ حتىٰٓ إذا جآءوها فتحتۡ أبۡوٰبها وقال لهمۡ خزنتهآ ألمۡ يأۡتكمۡ رسلٞ منكمۡ يتۡلون عليۡكمۡ ءايٰت ربكمۡ وينذرونكمۡ لقآء يوۡمكمۡ هٰذاۚ قالوا بلىٰ ولٰكنۡ حقتۡ كلمة ٱلۡعذاب على ٱلۡكٰفرين (زمرا: جماعات, خزنتها: الملائكة الموكلون بالنار, حقت: وجبت)
+وسيق الذين كفروا الى جهنم زمرا حتى اذا جاءوها فتحت ابوبها وقال لهم خزنتها الم ياتكم رسل منكم يتلون عليكم ءايت ربكم وينذرونكم لقاء يومكم هذا قالوا بلى ولكن حقت كلمة العذاب على الكفرين (زمرا: جماعات, خزنتها: الملايكة الموكلون بالنار, حقت: وجبت)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

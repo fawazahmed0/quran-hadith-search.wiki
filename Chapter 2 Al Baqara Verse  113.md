@@ -478,7 +478,7 @@ Wa Qālati Al-Yahūdu Laysati An-Naşārá 'Alá Shay'in Wa Qālati An-Naşārá
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وقالت ٱلۡيهود ليۡست ٱلنصٰرىٰ علىٰ شيۡءٖ وقالت ٱلنصٰرىٰ ليۡست ٱلۡيهود علىٰ شيۡءٖ وهمۡ يتۡلون ٱلۡكتٰبۗ كذٰلك قال ٱلذين لا يعۡلمون مثۡل قوۡلهمۡۚ فٱلله يحۡكم بيۡنهمۡ يوۡم ٱلۡقيٰمة فيما كانوا فيه يخۡتلفون
+وقالت اليهود ليست النصرى على شيء وقالت النصرى ليست اليهود على شيء وهم يتلون الكتب كذلك قال الذين لا يعلمون مثل قولهم فالله يحكم بينهم يوم القيمة فيما كانوا فيه يختلفون
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

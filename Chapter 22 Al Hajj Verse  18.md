@@ -478,7 +478,7 @@ Alam Tará 'Anna Allāha Yasjudu Lahu Man Fī As-Samāwāti Wa Man Fī Al-'Arđi
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-ألمۡ تر أن ٱلله يسۡجدۤ لهۤ من في ٱلسمٰوٰت ومن في ٱلۡأرۡض وٱلشمۡس وٱلۡقمر وٱلنجوم وٱلۡجبال وٱلشجر وٱلدوآب وكثيرٞ من ٱلناسۖ وكثير حق عليۡه ٱلۡعذابۗ ومن يهن ٱلله فما له من مكۡرمۚ إن ٱلله يفۡعل ما يشآء۩
+الم تر ان الله يسجد له من في السموت ومن في الارض والشمس والقمر والنجوم والجبال والشجر والدواب وكثير من الناس وكثير حق عليه العذاب ومن يهن الله فما له من مكرم ان الله يفعل ما يشاء۩
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

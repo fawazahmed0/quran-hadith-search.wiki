@@ -478,7 +478,7 @@ Fī Ad-Dunyā Wa Al-'Ākhirati Wa Yas'alūnaka 'Ani Al-Yatāmá Qul 'Işlāĥun 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-في ٱلدنۡيا وٱلۡأٓخرةۗ ويسۡـٔلونك عن ٱلۡيتٰمىٰۖ قلۡ إصۡلاحٞ لهمۡ خيۡرٞۖ وإن تخالطوهمۡ فإخۡوٰنكمۡۚ وٱلله يعۡلم ٱلۡمفۡسد من ٱلۡمصۡلحۚ ولوۡ شآء ٱلله لأعۡنتكمۡۚ إن ٱلله عزيز حكيمٞ (لأعنتكم: لضيق عليكم)
+في الدنيا والاخرة ويسلونك عن اليتمى قل اصلاح لهم خير وان تخالطوهم فاخونكم والله يعلم المفسد من المصلح ولو شاء الله لاعنتكم ان الله عزيز حكيم (لاعنتكم: لضيق عليكم)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

@@ -478,7 +478,7 @@ Wa 'Idh 'Akhadha Rabbuka Min Banī 'Ādama Min Žuhūrihim Dhurrīyatahum Wa 'As
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وإذۡ أخذ ربك منۢ بنيٓ ءادم من ظهورهمۡ ذريتهمۡ وأشۡهدهمۡ علىٰٓ أنفسهمۡ ألسۡت بربكمۡۖ قالوا بلىٰ شهدۡنآۚ أن تقولوا يوۡم ٱلۡقيٰمة إنا كنا عنۡ هٰذا غٰفلين (وأشهدهم على أنفسهم: قررهم بما أودع في فطرهم من توحيده, أن تقولوا: لئلا تقولوا)
+واذ اخذ ربك من بني ءادم من ظهورهم ذريتهم واشهدهم على انفسهم الست بربكم قالوا بلى شهدنا ان تقولوا يوم القيمة انا كنا عن هذا غفلين (واشهدهم على انفسهم: قررهم بما اودع في فطرهم من توحيده, ان تقولوا: ليلا تقولوا)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

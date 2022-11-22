@@ -478,7 +478,7 @@ Qad Nará Taqalluba Wajhika Fī As-Samā'i Falanuwalliyannaka Qiblatan Tarđāh�
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-قدۡ نرىٰ تقلب وجۡهك في ٱلسمآءۖ فلنولينك قبۡلة ترۡضىٰهاۚ فول وجۡهك شطۡر ٱلۡمسۡجد ٱلۡحرامۚ وحيۡث ما كنتمۡ فولوا وجوهكمۡ شطۡرهۗ وإن ٱلذين أوتوا ٱلۡكتٰب ليعۡلمون أنه ٱلۡحق من ربهمۡۗ وما ٱلله بغٰفل عما يعۡملون
+قد نرى تقلب وجهك في السماء فلنولينك قبلة ترضىها فول وجهك شطر المسجد الحرام وحيث ما كنتم فولوا وجوهكم شطره وان الذين اوتوا الكتب ليعلمون انه الحق من ربهم وما الله بغفل عما يعملون
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

@@ -478,7 +478,7 @@ Wa 'Ini Amra'atun Khāfat Min Ba'lihā Nushūzāan 'Aw 'I'rāđāan Falā Junā�
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وإن ٱمۡرأة خافتۡ منۢ بعۡلها نشوزا أوۡ إعۡراضا فلا جناح عليۡهمآ أن يصۡلحا بيۡنهما صلۡحاۚ وٱلصلۡح خيۡرٞۗ وأحۡضرت ٱلۡأنفس ٱلشحۚ وإن تحۡسنوا وتتقوا فإن ٱلله كان بما تعۡملون خبيرا (نشوزا: ترفعا وانصرافا عنها, وأحضرت الأنفس الشح: جبلت على الشح والبخل)
+وان امراة خافت من بعلها نشوزا او اعراضا فلا جناح عليهما ان يصلحا بينهما صلحا والصلح خير واحضرت الانفس الشح وان تحسنوا وتتقوا فان الله كان بما تعملون خبيرا (نشوزا: ترفعا وانصرافا عنها, واحضرت الانفس الشح: جبلت على الشح والبخل)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

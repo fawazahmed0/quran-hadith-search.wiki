@@ -478,7 +478,7 @@ Wa 'In Khiftum 'Allā Tuqsiţū Fī Al-Yatāmá Fānkiĥū Mā Ţāba Lakum Mina
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وإنۡ خفۡتمۡ ألا تقۡسطوا في ٱلۡيتٰمىٰ فٱنكحوا ما طاب لكم من ٱلنسآء مثۡنىٰ وثلٰث وربٰعۖ فإنۡ خفۡتمۡ ألا تعۡدلوا فوٰحدة أوۡ ما ملكتۡ أيۡمٰنكمۡۚ ذٰلك أدۡنىٰٓ ألا تعولوا (تقسطوا: تعدلوا, أدنى ألا تعولوا: أقرب إلى عدم الجور)
+وان خفتم الا تقسطوا في اليتمى فانكحوا ما طاب لكم من النساء مثنى وثلث وربع فان خفتم الا تعدلوا فوحدة او ما ملكت ايمنكم ذلك ادنى الا تعولوا (تقسطوا: تعدلوا, ادنى الا تعولوا: اقرب الى عدم الجور)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

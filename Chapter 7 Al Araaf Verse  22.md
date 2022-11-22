@@ -478,7 +478,7 @@ Fadallāhumā Bighurūrin Falammā Dhāqā Ash-Shajarata Badat Lahumā Saw'ātuh
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-فدلىٰهما بغرورٖۚ فلما ذاقا ٱلشجرة بدتۡ لهما سوۡءٰتهما وطفقا يخۡصفان عليۡهما من ورق ٱلۡجنةۖ ونادىٰهما ربهمآ ألمۡ أنۡهكما عن تلۡكما ٱلشجرة وأقل لكمآ إن ٱلشيۡطٰن لكما عدوٞ مبينٞ (فدلاهما: فجرأهما، وغرهما, وطفقا: شرعا، وأخذا, يخصفان: يلزقان)
+فدلىهما بغرور فلما ذاقا الشجرة بدت لهما سوءتهما وطفقا يخصفان عليهما من ورق الجنة ونادىهما ربهما الم انهكما عن تلكما الشجرة واقل لكما ان الشيطن لكما عدو مبين (فدلاهما: فجراهما، وغرهما, وطفقا: شرعا، واخذا, يخصفان: يلزقان)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

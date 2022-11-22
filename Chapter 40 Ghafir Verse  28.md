@@ -478,7 +478,7 @@ Wa Qāla Rajulun Mu'uminun Min 'Āli Fir'awna Yaktumu 'Īmānahu 'Ataqtulūna Ra
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وقال رجلٞ مؤۡمنٞ منۡ ءال فرۡعوۡن يكۡتم إيمٰنهٓ أتقۡتلون رجلا أن يقول ربي ٱلله وقدۡ جآءكم بٱلۡبينٰت من ربكمۡۖ وإن يك كٰذبا فعليۡه كذبهۖ وإن يك صادقا يصبۡكم بعۡض ٱلذي يعدكمۡۖ إن ٱلله لا يهۡدي منۡ هو مسۡرفٞ كذابٞ (مسرف: متجاوز للحد بترك الحق، واتباع الباطل)
+وقال رجل مومن من ءال فرعون يكتم ايمنه اتقتلون رجلا ان يقول ربي الله وقد جاءكم بالبينت من ربكم وان يك كذبا فعليه كذبه وان يك صادقا يصبكم بعض الذي يعدكم ان الله لا يهدي من هو مسرف كذاب (مسرف: متجاوز للحد بترك الحق، واتباع الباطل)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

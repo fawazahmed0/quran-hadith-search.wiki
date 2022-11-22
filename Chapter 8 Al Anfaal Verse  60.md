@@ -478,7 +478,7 @@ Wa 'A'iddū Lahum Mā Astaţa'tum Min Qūwatin Wa Min Ribāţi Al-Khayli Turhib�
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وأعدوا لهم ما ٱسۡتطعۡتم من قوةٖ ومن رباط ٱلۡخيۡل ترۡهبون به عدو ٱلله وعدوكمۡ وءاخرين من دونهمۡ لا تعۡلمونهم ٱلله يعۡلمهمۡۚ وما تنفقوا من شيۡءٖ في سبيل ٱلله يوف إليۡكمۡ وأنتمۡ لا تظۡلمون
+واعدوا لهم ما استطعتم من قوة ومن رباط الخيل ترهبون به عدو الله وعدوكم وءاخرين من دونهم لا تعلمونهم الله يعلمهم وما تنفقوا من شيء في سبيل الله يوف اليكم وانتم لا تظلمون
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

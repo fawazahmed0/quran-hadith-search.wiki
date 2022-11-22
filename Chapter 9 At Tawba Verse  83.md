@@ -478,7 +478,7 @@ Fa'in Raja'aka Allāhu 'Ilá Ţā'ifatin Minhum Fāsta'dhanūka Lilkhurūji Faqu
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-فإن رجعك ٱلله إلىٰ طآئفةٖ منۡهمۡ فٱسۡتـٔۡذنوك للۡخروج فقل لن تخۡرجوا معي أبدا ولن تقٰتلوا معي عدواۖ إنكمۡ رضيتم بٱلۡقعود أول مرةٖ فٱقۡعدوا مع ٱلۡخٰلفين (الخالفين: المتخلفين عن الجهاد)
+فان رجعك الله الى طايفة منهم فاستذنوك للخروج فقل لن تخرجوا معي ابدا ولن تقتلوا معي عدوا انكم رضيتم بالقعود اول مرة فاقعدوا مع الخلفين (الخالفين: المتخلفين عن الجهاد)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

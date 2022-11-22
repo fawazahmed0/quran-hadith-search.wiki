@@ -478,7 +478,7 @@ Ilayhi Yuraddu 'Ilmu As-Sā'ati Wa Mā Takhruju Min Thamarātin Min 'Akmāmihā 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-۞إليۡه يرد علۡم ٱلساعةۚ وما تخۡرج من ثمرٰتٖ منۡ أكۡمامها وما تحۡمل منۡ أنثىٰ ولا تضع إلا بعلۡمهۚ ويوۡم يناديهمۡ أيۡن شركآءي قالوٓا ءاذنـٰك مامنا من شهيدٖ (أكمامها: أوعيتها, آذناك: أعلمناك)
+۞اليه يرد علم الساعة وما تخرج من ثمرت من اكمامها وما تحمل من انثى ولا تضع الا بعلمه ويوم يناديهم اين شركاءي قالوا ءاذنك مامنا من شهيد (اكمامها: اوعيتها, اذناك: اعلمناك)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

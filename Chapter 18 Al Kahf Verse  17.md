@@ -478,7 +478,7 @@ Wa Tará Ash-Shamsa 'Idhā Ţala'at Tazāwaru 'An Kahfihim Dhāta Al-Yamīni Wa 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-۞وترى ٱلشمۡس إذا طلعت تزٰور عن كهۡفهمۡ ذات ٱلۡيمين وإذا غربت تقۡرضهمۡ ذات ٱلشمال وهمۡ في فجۡوةٖ منۡهۚ ذٰلك منۡ ءايٰت ٱللهۗ من يهۡد ٱلله فهو ٱلۡمهۡتدۖ ومن يضۡللۡ فلن تجد له وليا مرۡشدا (تزاور: تميل, تقرضهم: تتركهم، وتتجاوز عنهم, فجوة: متسع)
+۞وترى الشمس اذا طلعت تزور عن كهفهم ذات اليمين واذا غربت تقرضهم ذات الشمال وهم في فجوة منه ذلك من ءايت الله من يهد الله فهو المهتد ومن يضلل فلن تجد له وليا مرشدا (تزاور: تميل, تقرضهم: تتركهم، وتتجاوز عنهم, فجوة: متسع)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

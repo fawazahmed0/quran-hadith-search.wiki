@@ -478,7 +478,7 @@ Wa 'Idhā Jā'at/hum 'Āyatun Qālū Lan Nu'umina Ĥattá Nu'utá Mithla Mā 'Ū
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وإذا جآءتۡهمۡ ءايةٞ قالوا لن نؤۡمن حتىٰ نؤۡتىٰ مثۡل مآ أوتي رسل ٱللهۘ ٱلله أعۡلم حيۡث يجۡعل رسالتهۗ سيصيب ٱلذين أجۡرموا صغار عند ٱلله وعذابٞ شديدۢ بما كانوا يمۡكرون (صغار: ذل، وهوان)
+واذا جاءتهم ءاية قالوا لن نومن حتى نوتى مثل ما اوتي رسل الله الله اعلم حيث يجعل رسالته سيصيب الذين اجرموا صغار عند الله وعذاب شديد بما كانوا يمكرون (صغار: ذل، وهوان)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

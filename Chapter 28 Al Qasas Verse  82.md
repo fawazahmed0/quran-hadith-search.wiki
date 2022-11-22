@@ -478,7 +478,7 @@ Wa 'Aşbaĥa Al-Ladhīna Tamannaw Makānahu Bil-'Amsi Yaqūlūna Wayka'anna All�
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وأصۡبح ٱلذين تمنوۡا مكانه بٱلۡأمۡس يقولون ويۡكأن ٱلله يبۡسط ٱلرزۡق لمن يشآء منۡ عباده ويقۡدرۖ لوۡلآ أن من ٱلله عليۡنا لخسف بناۖ ويۡكأنه لا يفۡلح ٱلۡكٰفرون (ويكأن: كلمة توجع، وتأسف، وتعجب, ويقدر: يضيق, ويكأنه: ألم تعلم أنه؟)
+واصبح الذين تمنوا مكانه بالامس يقولون ويكان الله يبسط الرزق لمن يشاء من عباده ويقدر لولا ان من الله علينا لخسف بنا ويكانه لا يفلح الكفرون (ويكان: كلمة توجع، وتاسف، وتعجب, ويقدر: يضيق, ويكانه: الم تعلم انه؟)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

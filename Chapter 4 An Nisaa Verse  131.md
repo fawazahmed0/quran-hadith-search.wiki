@@ -478,7 +478,7 @@ Wa Lillahi Mā Fī As-Samāwāti Wa Mā Fī Al-'Arđi Wa Laqad Waşşaynā Al-La
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-ولله ما في ٱلسمٰوٰت وما في ٱلۡأرۡضۗ ولقدۡ وصيۡنا ٱلذين أوتوا ٱلۡكتٰب من قبۡلكمۡ وإياكمۡ أن ٱتقوا ٱللهۚ وإن تكۡفروا فإن لله ما في ٱلسمٰوٰت وما في ٱلۡأرۡضۚ وكان ٱلله غنيا حميدا
+ولله ما في السموت وما في الارض ولقد وصينا الذين اوتوا الكتب من قبلكم واياكم ان اتقوا الله وان تكفروا فان لله ما في السموت وما في الارض وكان الله غنيا حميدا
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

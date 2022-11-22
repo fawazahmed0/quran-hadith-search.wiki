@@ -478,7 +478,7 @@ Wa 'Idhā Tutlá 'Alayhim 'Āyātunā Bayyinātin Qālū Mā Hādhā 'Illā Raju
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وإذا تتۡلىٰ عليۡهمۡ ءايٰتنا بينٰتٖ قالوا ما هٰذآ إلا رجلٞ يريد أن يصدكمۡ عما كان يعۡبد ءابآؤكمۡ وقالوا ما هٰذآ إلآ إفۡكٞ مفۡترىۚ وقال ٱلذين كفروا للۡحق لما جآءهمۡ إنۡ هٰذآ إلا سحۡرٞ مبينٞ (إفك مفترى: كذب مختلق)
+واذا تتلى عليهم ءايتنا بينت قالوا ما هذا الا رجل يريد ان يصدكم عما كان يعبد ءاباوكم وقالوا ما هذا الا افك مفترى وقال الذين كفروا للحق لما جاءهم ان هذا الا سحر مبين (افك مفترى: كذب مختلق)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

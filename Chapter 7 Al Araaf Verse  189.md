@@ -478,7 +478,7 @@ Huwa Al-Ladhī Khalaqakum Min Nafsin Wāĥidatin Wa Ja'ala Minhā Zawjahā Liyas
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-۞هو ٱلذي خلقكم من نفۡسٖ وٰحدةٖ وجعل منۡها زوۡجها ليسۡكن إليۡهاۖ فلما تغشىٰها حملتۡ حمۡلا خفيفا فمرتۡ بهۖ فلمآ أثۡقلت دعوا ٱلله ربهما لئنۡ ءاتيۡتنا صٰلحا لنكونن من ٱلشـٰكرين (ليسكن: ليانس، ويطمئن, تغشاها: جامعها, فمرت به: قامت به، وقعدت؛ لخفة الحمل, أثقلت: صارت ثقيلة لأجل الحمل)
+۞هو الذي خلقكم من نفس وحدة وجعل منها زوجها ليسكن اليها فلما تغشىها حملت حملا خفيفا فمرت به فلما اثقلت دعوا الله ربهما لين ءاتيتنا صلحا لنكونن من الشكرين (ليسكن: ليانس، ويطمين, تغشاها: جامعها, فمرت به: قامت به، وقعدت؛ لخفة الحمل, اثقلت: صارت ثقيلة لاجل الحمل)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

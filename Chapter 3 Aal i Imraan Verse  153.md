@@ -478,7 +478,7 @@ Idh Tuş'idūna Wa Lā Talwūna 'Alá 'Aĥadin Wa Ar-Rasūlu Yad'ūkum Fī 'Ukhr
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-۞إذۡ تصۡعدون ولا تلۡون علىٰٓ أحدٖ وٱلرسول يدۡعوكمۡ فيٓ أخۡرىٰكمۡ فأثٰبكمۡ غمۢا بغمٖ لكيۡلا تحۡزنوا علىٰ ما فاتكمۡ ولا مآ أصٰبكمۡۗ وٱلله خبيرۢ بما تعۡملون (تصعدون: تصعدون في الجبل هاربين, ولا تلوون: لا تلتفتون, فأثابكم: جازاكم)
+۞اذ تصعدون ولا تلون على احد والرسول يدعوكم في اخرىكم فاثبكم غما بغم لكيلا تحزنوا على ما فاتكم ولا ما اصبكم والله خبير بما تعملون (تصعدون: تصعدون في الجبل هاربين, ولا تلوون: لا تلتفتون, فاثابكم: جازاكم)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

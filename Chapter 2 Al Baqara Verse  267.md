@@ -478,7 +478,7 @@ Yā 'Ayyuhā Al-Ladhīna 'Āmanū 'Anfiqū Min Ţayyibāti Mā Kasabtum Wa Mimm�
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-يـٰٓأيها ٱلذين ءامنوٓا أنفقوا من طيبٰت ما كسبۡتمۡ وممآ أخۡرجۡنا لكم من ٱلۡأرۡضۖ ولا تيمموا ٱلۡخبيث منۡه تنفقون ولسۡتم بـٔاخذيه إلآ أن تغۡمضوا فيهۚ وٱعۡلموٓا أن ٱلله غني حميد (تيمموا: تقصدوا, الخبيث: الرديء, تغمضوا: تتغاضوا عما فيه من رداءة ونقص)
+يايها الذين ءامنوا انفقوا من طيبت ما كسبتم ومما اخرجنا لكم من الارض ولا تيمموا الخبيث منه تنفقون ولستم باخذيه الا ان تغمضوا فيه واعلموا ان الله غني حميد (تيمموا: تقصدوا, الخبيث: الرديء, تغمضوا: تتغاضوا عما فيه من رداءة ونقص)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

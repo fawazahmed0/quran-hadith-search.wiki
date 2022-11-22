@@ -478,7 +478,7 @@ Alā Lillāhi Ad-Dīnu Al-Khālişu Wa Al-Ladhīna Attakhadhū Min Dūnihi 'Awli
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-ألا لله ٱلدين ٱلۡخالصۚ وٱلذين ٱتخذوا من دونهٓ أوۡليآء ما نعۡبدهمۡ إلا ليقربونآ إلى ٱلله زلۡفىٰٓ إن ٱلله يحۡكم بيۡنهمۡ في ما همۡ فيه يخۡتلفونۗ إن ٱلله لا يهۡدي منۡ هو كٰذبٞ كفارٞ (الدين الخالص: الطاعة التامة السالمة من الشرك, زلفى: تقربا)
+الا لله الدين الخالص والذين اتخذوا من دونه اولياء ما نعبدهم الا ليقربونا الى الله زلفى ان الله يحكم بينهم في ما هم فيه يختلفون ان الله لا يهدي من هو كذب كفار (الدين الخالص: الطاعة التامة السالمة من الشرك, زلفى: تقربا)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

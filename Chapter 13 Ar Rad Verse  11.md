@@ -478,7 +478,7 @@ Lahu Mu'aqqibātun Min Bayni Yadayhi Wa Min Khalfihi Yaĥfažūnahu Min 'Amri Al
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-له معقبٰتٞ منۢ بيۡن يديۡه ومنۡ خلۡفه يحۡفظونه منۡ أمۡر ٱللهۗ إن ٱلله لا يغير ما بقوۡم حتىٰ يغيروا ما بأنفسهمۡۗ وإذآ أراد ٱلله بقوۡمٖ سوٓءا فلا مرد لهۚ وما لهم من دونه من وال (معقبات: ملائكة يتعاقبون على الإنسان لحفظه، وإحصاء عمله, من وال: ولي يتولى أمورهم، ويدفع البلاء عنهم)
+له معقبت من بين يديه ومن خلفه يحفظونه من امر الله ان الله لا يغير ما بقوم حتى يغيروا ما بانفسهم واذا اراد الله بقوم سوءا فلا مرد له وما لهم من دونه من وال (معقبات: ملايكة يتعاقبون على الانسان لحفظه، واحصاء عمله, من وال: ولي يتولى امورهم، ويدفع البلاء عنهم)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

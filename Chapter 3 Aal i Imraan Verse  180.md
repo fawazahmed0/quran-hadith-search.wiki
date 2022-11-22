@@ -478,7 +478,7 @@ Wa Lā Yaĥsabanna Al-Ladhīna Yabkhalūna Bimā 'Ātāhumu Allāhu Min Fađlihi
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-ولا يحۡسبن ٱلذين يبۡخلون بمآ ءاتىٰهم ٱلله من فضۡله هو خيۡرا لهمۖ بلۡ هو شرٞ لهمۡۖ سيطوقون ما بخلوا به يوۡم ٱلۡقيٰمةۗ ولله ميرٰث ٱلسمٰوٰت وٱلۡأرۡضۗ وٱلله بما تعۡملون خبيرٞ
+ولا يحسبن الذين يبخلون بما ءاتىهم الله من فضله هو خيرا لهم بل هو شر لهم سيطوقون ما بخلوا به يوم القيمة ولله ميرث السموت والارض والله بما تعملون خبير
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

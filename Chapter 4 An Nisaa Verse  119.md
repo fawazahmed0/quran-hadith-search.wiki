@@ -478,7 +478,7 @@ Wa La'uđillannahum Wa La'umanniyannahum Wa La'āmurannahum Falayubattikunna 'Ā
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-ولأضلنهمۡ ولأمنينهمۡ ولأٓمرنهمۡ فليبتكن ءاذان ٱلۡأنۡعٰم ولأٓمرنهمۡ فليغيرن خلۡق ٱللهۚ ومن يتخذ ٱلشيۡطٰن وليا من دون ٱلله فقدۡ خسر خسۡرانا مبينا (فليبتكن: فليقطعن وليشققن)
+ولاضلنهم ولامنينهم ولامرنهم فليبتكن ءاذان الانعم ولامرنهم فليغيرن خلق الله ومن يتخذ الشيطن وليا من دون الله فقد خسر خسرانا مبينا (فليبتكن: فليقطعن وليشققن)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

@@ -478,7 +478,7 @@ Awa'ajibtum 'An Jā'akum Dhikrun Min Rabbikum 'Alá Rajulin Minkum Liyundhirakum
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-أوعجبۡتمۡ أن جآءكمۡ ذكۡرٞ من ربكمۡ علىٰ رجلٖ منكمۡ لينذركمۡۚ وٱذۡكروٓا إذۡ جعلكمۡ خلفآء منۢ بعۡد قوۡم نوحٖ وزادكمۡ في ٱلۡخلۡق بصۜۡطةۖ فٱذۡكروٓا ءالآء ٱلله لعلكمۡ تفۡلحون (بسطة: قوة، وضخامة, آلاء الله: نعم الله)
+اوعجبتم ان جاءكم ذكر من ربكم على رجل منكم لينذركم واذكروا اذ جعلكم خلفاء من بعد قوم نوح وزادكم في الخلق بصطة فاذكروا ءالاء الله لعلكم تفلحون (بسطة: قوة، وضخامة, الاء الله: نعم الله)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

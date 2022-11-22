@@ -478,7 +478,7 @@ Fāstajāba Lahum Rabbuhum 'Annī Lā 'Uđī'u 'Amala 'Āmilin Minkum Min Dhakar
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-فٱسۡتجاب لهمۡ ربهمۡ أني لآ أضيع عمل عٰملٖ منكم من ذكر أوۡ أنثىٰۖ بعۡضكم منۢ بعۡضٖۖ فٱلذين هاجروا وأخۡرجوا من ديٰرهمۡ وأوذوا في سبيلي وقٰتلوا وقتلوا لأكفرن عنۡهمۡ سيـٔاتهمۡ ولأدۡخلنهمۡ جنـٰتٖ تجۡري من تحۡتها ٱلۡأنۡهٰر ثوابا منۡ عند ٱللهۚ وٱلله عنده حسۡن ٱلثواب
+فاستجاب لهم ربهم اني لا اضيع عمل عمل منكم من ذكر او انثى بعضكم من بعض فالذين هاجروا واخرجوا من ديرهم واوذوا في سبيلي وقتلوا وقتلوا لاكفرن عنهم سياتهم ولادخلنهم جنت تجري من تحتها الانهر ثوابا من عند الله والله عنده حسن الثواب
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

@@ -478,7 +478,7 @@ Wa Man Yahdi Allāhu Fahuwa Al-Muhtadi Wa Man Yuđlil Falan Tajida Lahum 'Awliy�
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-ومن يهۡد ٱلله فهو ٱلۡمهۡتدۖ ومن يضۡللۡ فلن تجد لهمۡ أوۡليآء من دونهۖ ونحۡشرهمۡ يوۡم ٱلۡقيٰمة علىٰ وجوههمۡ عمۡيا وبكۡما وصماۖ مأۡوىٰهمۡ جهنمۖ كلما خبتۡ زدۡنٰهمۡ سعيرا (وبكما: لا ينطقون, خبت: سكن لهيبها)
+ومن يهد الله فهو المهتد ومن يضلل فلن تجد لهم اولياء من دونه ونحشرهم يوم القيمة على وجوههم عميا وبكما وصما ماوىهم جهنم كلما خبت زدنهم سعيرا (وبكما: لا ينطقون, خبت: سكن لهيبها)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

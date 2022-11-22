@@ -478,7 +478,7 @@ Wa 'Idhā Ţallaqtumu An-Nisā' Fabalaghna 'Ajalahunna Falā Ta'đulūhunna 'An 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وإذا طلقۡتم ٱلنسآء فبلغۡن أجلهن فلا تعۡضلوهن أن ينكحۡن أزۡوٰجهن إذا ترٰضوۡا بيۡنهم بٱلۡمعۡروفۗ ذٰلك يوعظ به من كان منكمۡ يؤۡمن بٱلله وٱلۡيوۡم ٱلۡأٓخرۗ ذٰلكمۡ أزۡكىٰ لكمۡ وأطۡهرۚ وٱلله يعۡلم وأنتمۡ لا تعۡلمون (تعضلوهن: تمنعوهن)
+واذا طلقتم النساء فبلغن اجلهن فلا تعضلوهن ان ينكحن ازوجهن اذا ترضوا بينهم بالمعروف ذلك يوعظ به من كان منكم يومن بالله واليوم الاخر ذلكم ازكى لكم واطهر والله يعلم وانتم لا تعلمون (تعضلوهن: تمنعوهن)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

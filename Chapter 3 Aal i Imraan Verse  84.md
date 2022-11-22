@@ -478,7 +478,7 @@ Qul 'Āmannā Billāhi Wa Mā 'Unzila 'Alaynā Wa Mā 'Unzila 'Alá 'Ibrāhīma 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-قلۡ ءامنا بٱلله ومآ أنزل عليۡنا ومآ أنزل علىٰٓ إبۡرٰهيم وإسۡمٰعيل وإسۡحٰق ويعۡقوب وٱلۡأسۡباط ومآ أوتي موسىٰ وعيسىٰ وٱلنبيون من ربهمۡ لا نفرق بيۡن أحدٖ منۡهمۡ ونحۡن له مسۡلمون (والأسباط: الأنبياء الذين كانوا في قبائل بني إسرائيل الاثنتي عشرة)
+قل ءامنا بالله وما انزل علينا وما انزل على ابرهيم واسمعيل واسحق ويعقوب والاسباط وما اوتي موسى وعيسى والنبيون من ربهم لا نفرق بين احد منهم ونحن له مسلمون (والاسباط: الانبياء الذين كانوا في قبايل بني اسراييل الاثنتي عشرة)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

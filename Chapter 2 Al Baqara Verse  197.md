@@ -478,7 +478,7 @@ Al-Ĥajju 'Ash/hurun Ma'lūmātun Faman Farađa Fīhinna Al-Ĥajja Falā Rafatha
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-ٱلۡحج أشۡهرٞ معۡلومٰتٞۚ فمن فرض فيهن ٱلۡحج فلا رفث ولا فسوق ولا جدال في ٱلۡحجۗ وما تفۡعلوا منۡ خيۡرٖ يعۡلمۡه ٱللهۗ وتزودوا فإن خيۡر ٱلزاد ٱلتقۡوىٰۖ وٱتقون يـٰٓأولي ٱلۡألۡبٰب (أشهر معلومات: هي: شوال، وذو القعدة، وعشر من ذي الحجة, رفث: الجماع ومقدماته القولية والفعلية)
+الحج اشهر معلومت فمن فرض فيهن الحج فلا رفث ولا فسوق ولا جدال في الحج وما تفعلوا من خير يعلمه الله وتزودوا فان خير الزاد التقوى واتقون ياولي الالبب (اشهر معلومات: هي: شوال، وذو القعدة، وعشر من ذي الحجة, رفث: الجماع ومقدماته القولية والفعلية)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

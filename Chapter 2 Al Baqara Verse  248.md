@@ -478,7 +478,7 @@ Wa Qāla Lahum Nabīyuhum 'Inna 'Āyata Mulkihi 'An Ya'tiyakumu At-Tābūtu Fīh
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وقال لهمۡ نبيهمۡ إن ءاية ملۡكهٓ أن يأۡتيكم ٱلتابوت فيه سكينةٞ من ربكمۡ وبقيةٞ مما ترك ءال موسىٰ وءال هٰرون تحۡمله ٱلۡملـٰٓئكةۚ إن في ذٰلك لأٓية لكمۡ إن كنتم مؤۡمنين (التابوت: الصندوق الذي فيه التوراة)
+وقال لهم نبيهم ان ءاية ملكه ان ياتيكم التابوت فيه سكينة من ربكم وبقية مما ترك ءال موسى وءال هرون تحمله المليكة ان في ذلك لاية لكم ان كنتم مومنين (التابوت: الصندوق الذي فيه التوراة)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

@@ -478,7 +478,7 @@ Wa Aktub Lanā Fī Hadhihi Ad-Dunyā Ĥasanatan Wa Fī Al-'Ākhirati 'Innā Hudn
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-۞وٱكۡتبۡ لنا في هٰذه ٱلدنۡيا حسنة وفي ٱلۡأٓخرة إنا هدۡنآ إليۡكۚ قال عذابيٓ أصيب به منۡ أشآءۖ ورحۡمتي وسعتۡ كل شيۡءٖۚ فسأكۡتبها للذين يتقون ويؤۡتون ٱلزكوٰة وٱلذين هم بـٔايٰتنا يؤۡمنون (هدنا: رجعنا تائبين إليك)
+۞واكتب لنا في هذه الدنيا حسنة وفي الاخرة انا هدنا اليك قال عذابي اصيب به من اشاء ورحمتي وسعت كل شيء فساكتبها للذين يتقون ويوتون الزكوة والذين هم بايتنا يومنون (هدنا: رجعنا تايبين اليك)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

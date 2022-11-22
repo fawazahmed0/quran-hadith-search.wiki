@@ -478,7 +478,7 @@ Yā 'Ayyuhā Al-Ladhīna 'Āmanū Kutiba 'Alaykumu Al-Qişāşu Fī Al-Qatlá Al
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-يـٰٓأيها ٱلذين ءامنوا كتب عليۡكم ٱلۡقصاص في ٱلۡقتۡلىۖ ٱلۡحر بٱلۡحر وٱلۡعبۡد بٱلۡعبۡد وٱلۡأنثىٰ بٱلۡأنثىٰۚ فمنۡ عفي له منۡ أخيه شيۡءٞ فٱتباعۢ بٱلۡمعۡروف وأدآء إليۡه بإحۡسٰنٖۗ ذٰلك تخۡفيفٞ من ربكمۡ ورحۡمةٞۗ فمن ٱعۡتدىٰ بعۡد ذٰلك فله عذاب أليمٞ
+يايها الذين ءامنوا كتب عليكم القصاص في القتلى الحر بالحر والعبد بالعبد والانثى بالانثى فمن عفي له من اخيه شيء فاتباع بالمعروف واداء اليه باحسن ذلك تخفيف من ربكم ورحمة فمن اعتدى بعد ذلك فله عذاب اليم
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

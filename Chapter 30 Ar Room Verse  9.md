@@ -478,7 +478,7 @@ Awalam Yasīrū Fī Al-'Arđi Fayanžurū Kayfa Kāna 'Āqibatu Al-Ladhīna Min 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-أولمۡ يسيروا في ٱلۡأرۡض فينظروا كيۡف كان عٰقبة ٱلذين من قبۡلهمۡۚ كانوٓا أشد منۡهمۡ قوة وأثاروا ٱلۡأرۡض وعمروهآ أكۡثر مما عمروها وجآءتۡهمۡ رسلهم بٱلۡبينٰتۖ فما كان ٱلله ليظۡلمهمۡ ولٰكن كانوٓا أنفسهمۡ يظۡلمون (وأثاروا: حرثوا وزرعوا)
+اولم يسيروا في الارض فينظروا كيف كان عقبة الذين من قبلهم كانوا اشد منهم قوة واثاروا الارض وعمروها اكثر مما عمروها وجاءتهم رسلهم بالبينت فما كان الله ليظلمهم ولكن كانوا انفسهم يظلمون (واثاروا: حرثوا وزرعوا)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

@@ -478,7 +478,7 @@ Yā 'Ayyuhā Al-Ladhīna 'Ūtū Al-Kitāba 'Āminū Bimā Nazzalnā Muşaddiqāa
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-يـٰٓأيها ٱلذين أوتوا ٱلۡكتٰب ءامنوا بما نزلۡنا مصدقا لما معكم من قبۡل أن نطۡمس وجوها فنردها علىٰٓ أدۡبارهآ أوۡ نلۡعنهمۡ كما لعنآ أصۡحٰب ٱلسبۡتۚ وكان أمۡر ٱلله مفۡعولا (نطمس: نمحو, فنردها: نحولها)
+يايها الذين اوتوا الكتب ءامنوا بما نزلنا مصدقا لما معكم من قبل ان نطمس وجوها فنردها على ادبارها او نلعنهم كما لعنا اصحب السبت وكان امر الله مفعولا (نطمس: نمحو, فنردها: نحولها)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

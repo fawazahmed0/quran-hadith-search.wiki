@@ -478,7 +478,7 @@ Wa 'Idh 'Akhadhnā Mīthāqakum Wa Rafa'nā Fawqakumu Aţ-Ţūra Khudhū Mā 'Ā
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وإذۡ أخذۡنا ميثٰقكمۡ ورفعۡنا فوۡقكم ٱلطور خذوا مآ ءاتيۡنٰكم بقوةٖ وٱسۡمعواۖ قالوا سمعۡنا وعصيۡنا وأشۡربوا في قلوبهم ٱلۡعجۡل بكفۡرهمۡۚ قلۡ بئۡسما يأۡمركم بهٓ إيمٰنكمۡ إن كنتم مؤۡمنين (وأشربوا في قلوبهم العجل: امتزج بقلوبهم حب عبادة العجل)
+واذ اخذنا ميثقكم ورفعنا فوقكم الطور خذوا ما ءاتينكم بقوة واسمعوا قالوا سمعنا وعصينا واشربوا في قلوبهم العجل بكفرهم قل بيسما يامركم به ايمنكم ان كنتم مومنين (واشربوا في قلوبهم العجل: امتزج بقلوبهم حب عبادة العجل)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

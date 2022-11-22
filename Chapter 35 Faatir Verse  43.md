@@ -478,7 +478,7 @@ Astikbārāan Fī Al-'Arđi Wa Makra As-Sayyi'i Wa Lā Yaĥīqu Al-Makru As-Sayy
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-ٱسۡتكۡبارا في ٱلۡأرۡض ومكۡر ٱلسييٕۚ ولا يحيق ٱلۡمكۡر ٱلسيئ إلا بأهۡلهۚ فهلۡ ينظرون إلا سنت ٱلۡأولينۚ فلن تجد لسنت ٱلله تبۡديلاۖ ولن تجد لسنت ٱلله تحۡويلا (يحيق: يحيط، وينزل, ينظرون: ينتظرون, سنت الأولين: العذاب الذي نزل بأمثالهم)
+استكبارا في الارض ومكر السيي ولا يحيق المكر السيي الا باهله فهل ينظرون الا سنت الاولين فلن تجد لسنت الله تبديلا ولن تجد لسنت الله تحويلا (يحيق: يحيط، وينزل, ينظرون: ينتظرون, سنت الاولين: العذاب الذي نزل بامثالهم)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

@@ -478,7 +478,7 @@ Qul Lilmukhallafīna Mina Al-'A'rābi Satud'awna 'Ilá Qawmin 'Ūlī Ba'sin Shad
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-قل للۡمخلفين من ٱلۡأعۡراب ستدۡعوۡن إلىٰ قوۡم أولي بأۡسٖ شديدٖ تقٰتلونهمۡ أوۡ يسۡلمونۖ فإن تطيعوا يؤۡتكم ٱلله أجۡرا حسناۖ وإن تتولوۡا كما توليۡتم من قبۡل يعذبۡكمۡ عذابا أليما (أولي باس: أصحاب شدة وقوة في الحرب)
+قل للمخلفين من الاعراب ستدعون الى قوم اولي باس شديد تقتلونهم او يسلمون فان تطيعوا يوتكم الله اجرا حسنا وان تتولوا كما توليتم من قبل يعذبكم عذابا اليما (اولي باس: اصحاب شدة وقوة في الحرب)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

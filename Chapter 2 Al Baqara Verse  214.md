@@ -478,7 +478,7 @@ Am Ĥasibtum 'An Tadkhulū Al-Jannata Wa Lammā Ya'tikum Mathalu Al-Ladhīna Kha
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-أمۡ حسبۡتمۡ أن تدۡخلوا ٱلۡجنة ولما يأۡتكم مثل ٱلذين خلوۡا من قبۡلكمۖ مستۡهم ٱلۡبأۡسآء وٱلضرآء وزلۡزلوا حتىٰ يقول ٱلرسول وٱلذين ءامنوا معه متىٰ نصۡر ٱللهۗ ألآ إن نصۡر ٱلله قريبٞ (الباساء: الفقر, والضراء: المرض)
+ام حسبتم ان تدخلوا الجنة ولما ياتكم مثل الذين خلوا من قبلكم مستهم الباساء والضراء وزلزلوا حتى يقول الرسول والذين ءامنوا معه متى نصر الله الا ان نصر الله قريب (الباساء: الفقر, والضراء: المرض)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

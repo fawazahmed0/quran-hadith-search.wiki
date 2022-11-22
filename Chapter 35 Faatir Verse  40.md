@@ -478,7 +478,7 @@ Qul 'Ara'aytum Shurakā'akumu Al-Ladhīna Tad'ūna Min Dūni Allāhi 'Arūnī M�
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-قلۡ أرءيۡتمۡ شركآءكم ٱلذين تدۡعون من دون ٱلله أروني ماذا خلقوا من ٱلۡأرۡض أمۡ لهمۡ شرۡكٞ في ٱلسمٰوٰت أمۡ ءاتيۡنٰهمۡ كتٰبا فهمۡ علىٰ بينتٖ منۡهۚ بلۡ إن يعد ٱلظـٰلمون بعۡضهم بعۡضا إلا غرورا (أرأيتم: أخبروني, بينة منه: حجة منه, غرورا: خداعا وباطلا)
+قل ارءيتم شركاءكم الذين تدعون من دون الله اروني ماذا خلقوا من الارض ام لهم شرك في السموت ام ءاتينهم كتبا فهم على بينت منه بل ان يعد الظلمون بعضهم بعضا الا غرورا (ارايتم: اخبروني, بينة منه: حجة منه, غرورا: خداعا وباطلا)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

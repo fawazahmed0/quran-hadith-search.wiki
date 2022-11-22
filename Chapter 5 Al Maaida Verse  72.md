@@ -478,7 +478,7 @@ Laqad Kafara Al-Ladhīna Qālū 'Inna Allāha Huwa Al-Masīĥu Abnu Maryama Wa Q
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-لقدۡ كفر ٱلذين قالوٓا إن ٱلله هو ٱلۡمسيح ٱبۡن مرۡيمۖ وقال ٱلۡمسيح يٰبنيٓ إسۡرـٰٓءيل ٱعۡبدوا ٱلله ربي وربكمۡۖ إنه من يشۡركۡ بٱلله فقدۡ حرم ٱلله عليۡه ٱلۡجنة ومأۡوىٰه ٱلنارۖ وما للظـٰلمين منۡ أنصارٖ
+لقد كفر الذين قالوا ان الله هو المسيح ابن مريم وقال المسيح يبني اسرءيل اعبدوا الله ربي وربكم انه من يشرك بالله فقد حرم الله عليه الجنة وماوىه النار وما للظلمين من انصار
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

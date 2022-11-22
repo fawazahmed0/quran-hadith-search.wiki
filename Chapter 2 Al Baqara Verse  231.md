@@ -478,7 +478,7 @@ Wa 'Idhā Ţallaqtumu An-Nisā' Fabalaghna 'Ajalahunna Fa'amsikūhunna Bima'rūf
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وإذا طلقۡتم ٱلنسآء فبلغۡن أجلهن فأمۡسكوهن بمعۡروف أوۡ سرحوهن بمعۡروفٖۚ ولا تمۡسكوهن ضرارا لتعۡتدواۚ ومن يفۡعلۡ ذٰلك فقدۡ ظلم نفۡسهۚ ولا تتخذوٓا ءايٰت ٱلله هزواۚ وٱذۡكروا نعۡمت ٱلله عليۡكمۡ ومآ أنزل عليۡكم من ٱلۡكتٰب وٱلۡحكۡمة يعظكم بهۚ وٱتقوا ٱلله وٱعۡلموٓا أن ٱلله بكل شيۡء عليمٞ (ضرارا: مضارة)
+واذا طلقتم النساء فبلغن اجلهن فامسكوهن بمعروف او سرحوهن بمعروف ولا تمسكوهن ضرارا لتعتدوا ومن يفعل ذلك فقد ظلم نفسه ولا تتخذوا ءايت الله هزوا واذكروا نعمت الله عليكم وما انزل عليكم من الكتب والحكمة يعظكم به واتقوا الله واعلموا ان الله بكل شيء عليم (ضرارا: مضارة)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

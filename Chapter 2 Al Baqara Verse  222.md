@@ -478,7 +478,7 @@ Wa Yas'alūnaka 'Ani Al-Maĥīđi Qul Huwa 'Adháan Fā'tazilū An-Nisā' Fī Al
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-ويسۡـٔلونك عن ٱلۡمحيضۖ قلۡ هو أذى فٱعۡتزلوا ٱلنسآء في ٱلۡمحيض ولا تقۡربوهن حتىٰ يطۡهرۡنۖ فإذا تطهرۡن فأۡتوهن منۡ حيۡث أمركم ٱللهۚ إن ٱلله يحب ٱلتوـٰبين ويحب ٱلۡمتطهرين
+ويسلونك عن المحيض قل هو اذى فاعتزلوا النساء في المحيض ولا تقربوهن حتى يطهرن فاذا تطهرن فاتوهن من حيث امركم الله ان الله يحب التوبين ويحب المتطهرين
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

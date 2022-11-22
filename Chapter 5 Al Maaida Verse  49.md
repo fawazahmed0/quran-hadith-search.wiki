@@ -478,7 +478,7 @@ Wa 'Ani Aĥkum Baynahum Bimā 'Anzala Allāhu Wa Lā Tattabi' 'Ahwā'ahum Wa Aĥ
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وأن ٱحۡكم بيۡنهم بمآ أنزل ٱلله ولا تتبعۡ أهۡوآءهمۡ وٱحۡذرۡهمۡ أن يفۡتنوك عنۢ بعۡض مآ أنزل ٱلله إليۡكۖ فإن تولوۡا فٱعۡلمۡ أنما يريد ٱلله أن يصيبهم ببعۡض ذنوبهمۡۗ وإن كثيرا من ٱلناس لفٰسقون
+وان احكم بينهم بما انزل الله ولا تتبع اهواءهم واحذرهم ان يفتنوك عن بعض ما انزل الله اليك فان تولوا فاعلم انما يريد الله ان يصيبهم ببعض ذنوبهم وان كثيرا من الناس لفسقون
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

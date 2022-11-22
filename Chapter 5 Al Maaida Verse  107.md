@@ -478,7 +478,7 @@ Fa'in 'Uthira 'Alá 'Annahumā Astaĥaqqā 'Ithmāan Fa'ākharāni Yaqūmāni Ma
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-فإنۡ عثر علىٰٓ أنهما ٱسۡتحقآ إثۡما فـٔاخران يقومان مقامهما من ٱلذين ٱسۡتحق عليۡهم ٱلۡأوۡليٰن فيقۡسمان بٱلله لشهٰدتنآ أحق من شهٰدتهما وما ٱعۡتديۡنآ إنآ إذا لمن ٱلظـٰلمين (إثما: خيانة, الأوليان: الأقربان للميت)
+فان عثر على انهما استحقا اثما فاخران يقومان مقامهما من الذين استحق عليهم الاولين فيقسمان بالله لشهدتنا احق من شهدتهما وما اعتدينا انا اذا لمن الظلمين (اثما: خيانة, الاوليان: الاقربان للميت)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

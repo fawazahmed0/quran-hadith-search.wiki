@@ -478,7 +478,7 @@ Law Kāna 'Arađāan Qarībāan Wa Safarāan Qāşidāan Lāttaba'ūka Wa Lakin 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-لوۡ كان عرضا قريبا وسفرا قاصدا لٱتبعوك ولٰكنۢ بعدتۡ عليۡهم ٱلشقةۚ وسيحۡلفون بٱلله لو ٱسۡتطعۡنا لخرجۡنا معكمۡ يهۡلكون أنفسهمۡ وٱلله يعۡلم إنهمۡ لكٰذبون (عرضا قريبا: متاعا من الدنيا، سهل الماخذ, وسفرا قاصدا: متوسطا بين القريب والبعيد, الشقة: المسافة التي تقطع بمشقة)
+لو كان عرضا قريبا وسفرا قاصدا لاتبعوك ولكن بعدت عليهم الشقة وسيحلفون بالله لو استطعنا لخرجنا معكم يهلكون انفسهم والله يعلم انهم لكذبون (عرضا قريبا: متاعا من الدنيا، سهل الماخذ, وسفرا قاصدا: متوسطا بين القريب والبعيد, الشقة: المسافة التي تقطع بمشقة)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

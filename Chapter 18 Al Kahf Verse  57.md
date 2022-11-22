@@ -478,7 +478,7 @@ Wa Man 'Ažlamu Mimman Dhukkira Bi'āyāti Rabbihi Fa'a'rađa 'Anhā Wa Nasiya M
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-ومنۡ أظۡلم ممن ذكر بـٔايٰت ربه فأعۡرض عنۡها ونسي ما قدمتۡ يداهۚ إنا جعلۡنا علىٰ قلوبهمۡ أكنة أن يفۡقهوه وفيٓ ءاذانهمۡ وقۡراۖ وإن تدۡعهمۡ إلى ٱلۡهدىٰ فلن يهۡتدوٓا إذا أبدا (أكنة: أغطية, وقرا: صمما وثقلا في السمع)
+ومن اظلم ممن ذكر بايت ربه فاعرض عنها ونسي ما قدمت يداه انا جعلنا على قلوبهم اكنة ان يفقهوه وفي ءاذانهم وقرا وان تدعهم الى الهدى فلن يهتدوا اذا ابدا (اكنة: اغطية, وقرا: صمما وثقلا في السمع)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

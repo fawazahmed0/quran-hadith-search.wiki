@@ -478,7 +478,7 @@ Inna Rabbakumu Allāhu Al-Ladhī Khalaqa As-Samāwāti Wa Al-'Arđa Fī Sittati 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-إن ربكم ٱلله ٱلذي خلق ٱلسمٰوٰت وٱلۡأرۡض في ستة أيامٖ ثم ٱسۡتوىٰ على ٱلۡعرۡشۖ يدبر ٱلۡأمۡرۖ ما من شفيع إلا منۢ بعۡد إذۡنهۚ ذٰلكم ٱلله ربكمۡ فٱعۡبدوهۚ أفلا تذكرون (استوى على العرش: علا على العرش علوا يليق بجلاله وعظمته)
+ان ربكم الله الذي خلق السموت والارض في ستة ايام ثم استوى على العرش يدبر الامر ما من شفيع الا من بعد اذنه ذلكم الله ربكم فاعبدوه افلا تذكرون (استوى على العرش: علا على العرش علوا يليق بجلاله وعظمته)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

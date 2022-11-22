@@ -478,7 +478,7 @@ Fa'in Ĥājjūka Faqul 'Aslamtu Wajhiya Lillāhi Wa Mani Attaba'ani Wa Qul Lilla
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-فإنۡ حآجوك فقلۡ أسۡلمۡت وجۡهي لله ومن ٱتبعنۗ وقل للذين أوتوا ٱلۡكتٰب وٱلۡأميـۧن ءأسۡلمۡتمۡۚ فإنۡ أسۡلموا فقد ٱهۡتدواۖ وإن تولوۡا فإنما عليۡك ٱلۡبلٰغۗ وٱلله بصيرۢ بٱلۡعباد
+فان حاجوك فقل اسلمت وجهي لله ومن اتبعن وقل للذين اوتوا الكتب والامين ءاسلمتم فان اسلموا فقد اهتدوا وان تولوا فانما عليك البلغ والله بصير بالعباد
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

@@ -478,7 +478,7 @@ Wa Lawlā Fađlu Allāhi 'Alayka Wa Raĥmatuhu Lahammat Ţā'ifatun Minhum 'An Y
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-ولوۡلا فضۡل ٱلله عليۡك ورحۡمته لهمت طآئفةٞ منۡهمۡ أن يضلوك وما يضلون إلآ أنفسهمۡۖ وما يضرونك من شيۡءٖۚ وأنزل ٱلله عليۡك ٱلۡكتٰب وٱلۡحكۡمة وعلمك ما لمۡ تكن تعۡلمۚ وكان فضۡل ٱلله عليۡك عظيما
+ولولا فضل الله عليك ورحمته لهمت طايفة منهم ان يضلوك وما يضلون الا انفسهم وما يضرونك من شيء وانزل الله عليك الكتب والحكمة وعلمك ما لم تكن تعلم وكان فضل الله عليك عظيما
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

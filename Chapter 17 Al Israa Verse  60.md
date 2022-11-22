@@ -478,7 +478,7 @@ Wa 'Idh Qulnā Laka 'Inna Rabbaka 'Aĥāţa Bin-Nāsi Wa Mā Ja'alnā Ar-Ru'uyā
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وإذۡ قلۡنا لك إن ربك أحاط بٱلناسۚ وما جعلۡنا ٱلرءۡيا ٱلتيٓ أريۡنٰك إلا فتۡنة للناس وٱلشجرة ٱلۡملۡعونة في ٱلۡقرۡءانۚ ونخوفهمۡ فما يزيدهمۡ إلا طغۡيٰنا كبيرا (الرؤيا: ما رأيته ليلة الإسراء والمعراج بعينك من العجائب, والشجرة الملعونة: شجرة الزقوم)
+واذ قلنا لك ان ربك احاط بالناس وما جعلنا الرءيا التي ارينك الا فتنة للناس والشجرة الملعونة في القرءان ونخوفهم فما يزيدهم الا طغينا كبيرا (الرويا: ما رايته ليلة الاسراء والمعراج بعينك من العجايب, والشجرة الملعونة: شجرة الزقوم)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

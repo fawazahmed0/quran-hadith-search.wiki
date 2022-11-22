@@ -478,7 +478,7 @@ Mā Ta'budūna Min Dūnihi 'Illā 'Asmā'an Sammaytumūhā 'Antum Wa 'Ābā'uuku
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-ما تعۡبدون من دونهٓ إلآ أسۡمآء سميۡتموهآ أنتمۡ وءابآؤكم مآ أنزل ٱلله بها من سلۡطٰنۚ إن ٱلۡحكۡم إلا لله أمر ألا تعۡبدوٓا إلآ إياهۚ ذٰلك ٱلدين ٱلۡقيم ولٰكن أكۡثر ٱلناس لا يعۡلمون (سلطان: حجة، وبرهان)
+ما تعبدون من دونه الا اسماء سميتموها انتم وءاباوكم ما انزل الله بها من سلطن ان الحكم الا لله امر الا تعبدوا الا اياه ذلك الدين القيم ولكن اكثر الناس لا يعلمون (سلطان: حجة، وبرهان)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

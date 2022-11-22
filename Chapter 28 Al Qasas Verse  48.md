@@ -478,7 +478,7 @@ Falammā Jā'ahumu Al-Ĥaqqu Min 'Indinā Qālū Lawlā 'Ūtiya Mithla Mā 'Ūti
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-فلما جآءهم ٱلۡحق منۡ عندنا قالوا لوۡلآ أوتي مثۡل مآ أوتي موسىٰٓۚ أولمۡ يكۡفروا بمآ أوتي موسىٰ من قبۡلۖ قالوا سحۡران تظٰهرا وقالوٓا إنا بكلٖ كٰفرون (سحران تظاهرا: تعاونا، يقصدون التوراة والقرآن)
+فلما جاءهم الحق من عندنا قالوا لولا اوتي مثل ما اوتي موسى اولم يكفروا بما اوتي موسى من قبل قالوا سحران تظهرا وقالوا انا بكل كفرون (سحران تظاهرا: تعاونا، يقصدون التوراة والقران)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

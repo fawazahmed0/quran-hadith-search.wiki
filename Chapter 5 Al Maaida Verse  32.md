@@ -478,7 +478,7 @@ Min 'Ajli Dhālika Katabnā 'Alá Banī 'Isrā'īla 'Annahu Man Qatala Nafsāan 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-منۡ أجۡل ذٰلك كتبۡنا علىٰ بنيٓ إسۡرـٰٓءيل أنه من قتل نفۡسۢا بغيۡر نفۡس أوۡ فسادٖ في ٱلۡأرۡض فكأنما قتل ٱلناس جميعا ومنۡ أحۡياها فكأنمآ أحۡيا ٱلناس جميعاۚ ولقدۡ جآءتۡهمۡ رسلنا بٱلۡبينٰت ثم إن كثيرا منۡهم بعۡد ذٰلك في ٱلۡأرۡض لمسۡرفون
+من اجل ذلك كتبنا على بني اسرءيل انه من قتل نفسا بغير نفس او فساد في الارض فكانما قتل الناس جميعا ومن احياها فكانما احيا الناس جميعا ولقد جاءتهم رسلنا بالبينت ثم ان كثيرا منهم بعد ذلك في الارض لمسرفون
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

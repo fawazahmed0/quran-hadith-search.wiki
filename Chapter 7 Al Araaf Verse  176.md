@@ -478,7 +478,7 @@ Wa Law Shi'nā Larafa'nāhu Bihā Wa Lakinnahu 'Akhlada 'Ilá Al-'Arđi Wa Attab
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-ولوۡ شئۡنا لرفعۡنٰه بها ولٰكنهٓ أخۡلد إلى ٱلۡأرۡض وٱتبع هوىٰهۚ فمثله كمثل ٱلۡكلۡب إن تحۡملۡ عليۡه يلۡهثۡ أوۡ تتۡركۡه يلۡهثۚ ذـٰلك مثل ٱلۡقوۡم ٱلذين كذبوا بـٔايٰتناۚ فٱقۡصص ٱلۡقصص لعلهمۡ يتفكرون (أخلد إلى الأرض: ركن إلى الدنيا، ورضي بها, تحمل عليه: تطرده, يلهث: يخرج لسانه لاهثا)
+ولو شينا لرفعنه بها ولكنه اخلد الى الارض واتبع هوىه فمثله كمثل الكلب ان تحمل عليه يلهث او تتركه يلهث ذلك مثل القوم الذين كذبوا بايتنا فاقصص القصص لعلهم يتفكرون (اخلد الى الارض: ركن الى الدنيا، ورضي بها, تحمل عليه: تطرده, يلهث: يخرج لسانه لاهثا)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

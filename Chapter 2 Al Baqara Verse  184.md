@@ -478,7 +478,7 @@ Ayyāmāan Ma'dūdātin Faman Kāna Minkum Marīđāan 'Aw 'Alá Safarin Fa'idda
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-أياما معۡدودٰتٖۚ فمن كان منكم مريضا أوۡ علىٰ سفرٖ فعدةٞ منۡ أيام أخرۚ وعلى ٱلذين يطيقونه فدۡيةٞ طعام مسۡكينٖۖ فمن تطوع خيۡرا فهو خيۡرٞ لهۚ وأن تصوموا خيۡرٞ لكمۡ إن كنتمۡ تعۡلمون (تطوع خيرا: زاد في الفدية بدل الصيام)
+اياما معدودت فمن كان منكم مريضا او على سفر فعدة من ايام اخر وعلى الذين يطيقونه فدية طعام مسكين فمن تطوع خيرا فهو خير له وان تصوموا خير لكم ان كنتم تعلمون (تطوع خيرا: زاد في الفدية بدل الصيام)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

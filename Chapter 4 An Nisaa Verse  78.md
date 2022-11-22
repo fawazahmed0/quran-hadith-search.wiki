@@ -478,7 +478,7 @@ Aynamā Takūnū Yudrikkumu Al-Mawtu Wa Law Kuntum Fī Burūjin Mushayyadatin Wa
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-أيۡنما تكونوا يدۡرككم ٱلۡموۡت ولوۡ كنتمۡ في بروجٖ مشيدةٖۗ وإن تصبۡهمۡ حسنةٞ يقولوا هٰذه منۡ عند ٱللهۖ وإن تصبۡهمۡ سيئةٞ يقولوا هٰذه منۡ عندكۚ قلۡ كلٞ منۡ عند ٱللهۖ فمال هـٰٓؤلآء ٱلۡقوۡم لا يكادون يفۡقهون حديثا (بروج مشيدة: حصون منيعة)
+اينما تكونوا يدرككم الموت ولو كنتم في بروج مشيدة وان تصبهم حسنة يقولوا هذه من عند الله وان تصبهم سيية يقولوا هذه من عندك قل كل من عند الله فمال هولاء القوم لا يكادون يفقهون حديثا (بروج مشيدة: حصون منيعة)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

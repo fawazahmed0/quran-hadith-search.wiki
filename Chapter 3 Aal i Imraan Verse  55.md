@@ -478,7 +478,7 @@ Idh Qāla Allāhu Yā 'Īsá 'Innī Mutawaffīka Wa Rāfi'uka 'Ilayya Wa Muţahh
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-إذۡ قال ٱلله يٰعيسىٰٓ إني متوفيك ورافعك إلي ومطهرك من ٱلذين كفروا وجاعل ٱلذين ٱتبعوك فوۡق ٱلذين كفروٓا إلىٰ يوۡم ٱلۡقيٰمةۖ ثم إلي مرۡجعكمۡ فأحۡكم بيۡنكمۡ فيما كنتمۡ فيه تخۡتلفون (متوفيك: قابضك من الأرض)
+اذ قال الله يعيسى اني متوفيك ورافعك الي ومطهرك من الذين كفروا وجاعل الذين اتبعوك فوق الذين كفروا الى يوم القيمة ثم الي مرجعكم فاحكم بينكم فيما كنتم فيه تختلفون (متوفيك: قابضك من الارض)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

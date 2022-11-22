@@ -478,7 +478,7 @@ Al-Ladhīna Yaĥmilūna Al-'Arsha Wa Man Ĥawlahu Yusabbiĥūna Biĥamdi Rabbihi
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-ٱلذين يحۡملون ٱلۡعرۡش ومنۡ حوۡله يسبحون بحمۡد ربهمۡ ويؤۡمنون به ويسۡتغۡفرون للذين ءامنواۖ ربنا وسعۡت كل شيۡءٖ رحۡمة وعلۡما فٱغۡفرۡ للذين تابوا وٱتبعوا سبيلك وقهمۡ عذاب ٱلۡجحيم (سبيلك: طريقك؛ وهو الإسلام, وقهم: جنبهم)
+الذين يحملون العرش ومن حوله يسبحون بحمد ربهم ويومنون به ويستغفرون للذين ءامنوا ربنا وسعت كل شيء رحمة وعلما فاغفر للذين تابوا واتبعوا سبيلك وقهم عذاب الجحيم (سبيلك: طريقك؛ وهو الاسلام, وقهم: جنبهم)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

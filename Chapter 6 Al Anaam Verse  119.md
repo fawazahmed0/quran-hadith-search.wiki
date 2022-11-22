@@ -478,7 +478,7 @@ Wa Mā Lakum 'Allā Ta'kulū Mimmā Dhukira Asmu Allāhi 'Alayhi Wa Qad Faşşal
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وما لكمۡ ألا تأۡكلوا مما ذكر ٱسۡم ٱلله عليۡه وقدۡ فصل لكم ما حرم عليۡكمۡ إلا ما ٱضۡطررۡتمۡ إليۡهۗ وإن كثيرا ليضلون بأهۡوآئهم بغيۡر علۡمۚ إن ربك هو أعۡلم بٱلۡمعۡتدين
+وما لكم الا تاكلوا مما ذكر اسم الله عليه وقد فصل لكم ما حرم عليكم الا ما اضطررتم اليه وان كثيرا ليضلون باهوايهم بغير علم ان ربك هو اعلم بالمعتدين
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

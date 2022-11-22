@@ -478,7 +478,7 @@ Lā Yastawī Al-Qā'idūna Mina Al-Mu'uminīna Ghayru 'Ūlī Ađ-Đarari Wa Al-M
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-لا يسۡتوي ٱلۡقٰعدون من ٱلۡمؤۡمنين غيۡر أولي ٱلضرر وٱلۡمجٰهدون في سبيل ٱلله بأمۡوٰلهمۡ وأنفسهمۡۚ فضل ٱلله ٱلۡمجٰهدين بأمۡوٰلهمۡ وأنفسهمۡ على ٱلۡقٰعدين درجةۚ وكلا وعد ٱلله ٱلۡحسۡنىٰۚ وفضل ٱلله ٱلۡمجٰهدين على ٱلۡقٰعدين أجۡرا عظيما
+لا يستوي القعدون من المومنين غير اولي الضرر والمجهدون في سبيل الله بامولهم وانفسهم فضل الله المجهدين بامولهم وانفسهم على القعدين درجة وكلا وعد الله الحسنى وفضل الله المجهدين على القعدين اجرا عظيما
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

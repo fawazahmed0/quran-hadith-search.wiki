@@ -478,7 +478,7 @@ In Tastaftiĥū Faqad Jā'akumu Al-Fatĥu Wa 'In Tantahū Fahuwa Khayrun Lakum W
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-إن تسۡتفۡتحوا فقدۡ جآءكم ٱلۡفتۡحۖ وإن تنتهوا فهو خيۡرٞ لكمۡۖ وإن تعودوا نعدۡ ولن تغۡني عنكمۡ فئتكمۡ شيۡـٔا ولوۡ كثرتۡ وأن ٱلله مع ٱلۡمؤۡمنين (تستفتحوا: تطلبوا - أيها الكفار - من الله أن يوقع باسه بالظالمين, فئتكم: جماعتكم)
+ان تستفتحوا فقد جاءكم الفتح وان تنتهوا فهو خير لكم وان تعودوا نعد ولن تغني عنكم فيتكم شيا ولو كثرت وان الله مع المومنين (تستفتحوا: تطلبوا - ايها الكفار - من الله ان يوقع باسه بالظالمين, فيتكم: جماعتكم)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

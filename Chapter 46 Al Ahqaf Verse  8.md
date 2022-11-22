@@ -478,7 +478,7 @@ Am Yaqūlūna Aftarāhu Qul 'Ini Aftaraytuhu Falā Tamlikūna Lī Mina Allāhi S
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-أمۡ يقولون ٱفۡترىٰهۖ قلۡ إن ٱفۡتريۡته فلا تمۡلكون لي من ٱلله شيۡـٔاۖ هو أعۡلم بما تفيضون فيهۚ كفىٰ به شهيدۢا بيۡني وبيۡنكمۡۖ وهو ٱلۡغفور ٱلرحيم (افتراه: اختلقه, تفيضون فيه: تقولون في القرآن)
+ام يقولون افترىه قل ان افتريته فلا تملكون لي من الله شيا هو اعلم بما تفيضون فيه كفى به شهيدا بيني وبينكم وهو الغفور الرحيم (افتراه: اختلقه, تفيضون فيه: تقولون في القران)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

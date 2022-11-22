@@ -478,7 +478,7 @@ Fa'idhā Balaghna 'Ajalahunna Fa'amsikūhunna Bima'rūfin 'Aw Fāriqūhunna Bima
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-فإذا بلغۡن أجلهن فأمۡسكوهن بمعۡروف أوۡ فارقوهن بمعۡروفٖ وأشۡهدوا ذويۡ عدۡلٖ منكمۡ وأقيموا ٱلشهٰدة للهۚ ذٰلكمۡ يوعظ به من كان يؤۡمن بٱلله وٱلۡيوۡم ٱلۡأٓخرۚ ومن يتق ٱلله يجۡعل له مخۡرجا (بلغن أجلهن: قاربن أن ينتهين من عدتهن, ذوي عدل: صاحبي عدالة, وأقيموا: أدوا, مخرجا: فرجا من كل ضيق)
+فاذا بلغن اجلهن فامسكوهن بمعروف او فارقوهن بمعروف واشهدوا ذوي عدل منكم واقيموا الشهدة لله ذلكم يوعظ به من كان يومن بالله واليوم الاخر ومن يتق الله يجعل له مخرجا (بلغن اجلهن: قاربن ان ينتهين من عدتهن, ذوي عدل: صاحبي عدالة, واقيموا: ادوا, مخرجا: فرجا من كل ضيق)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

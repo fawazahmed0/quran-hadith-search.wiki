@@ -478,7 +478,7 @@ Wa Lā 'Aqūlu Lakum 'Indī Khazā'inu Allāhi Wa Lā 'A'lamu Al-Ghayba Wa Lā '
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-ولآ أقول لكمۡ عندي خزآئن ٱلله ولآ أعۡلم ٱلۡغيۡب ولآ أقول إني ملكٞ ولآ أقول للذين تزۡدريٓ أعۡينكمۡ لن يؤۡتيهم ٱلله خيۡراۖ ٱلله أعۡلم بما فيٓ أنفسهمۡ إنيٓ إذا لمن ٱلظـٰلمين (تزدري: تحتقر)
+ولا اقول لكم عندي خزاين الله ولا اعلم الغيب ولا اقول اني ملك ولا اقول للذين تزدري اعينكم لن يوتيهم الله خيرا الله اعلم بما في انفسهم اني اذا لمن الظلمين (تزدري: تحتقر)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

@@ -478,7 +478,7 @@ Yā 'Ayyuhā An-Nāsu Attaqū Rabbakum Wa Akhshaw Yawmāan Lā Yajzī Walidun 'A
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-يـٰٓأيها ٱلناس ٱتقوا ربكمۡ وٱخۡشوۡا يوۡما لا يجۡزي والد عن ولده ولا موۡلود هو جاز عن والده شيۡـٔاۚ إن وعۡد ٱلله حقٞۖ فلا تغرنكم ٱلۡحيوٰة ٱلدنۡيا ولا يغرنكم بٱلله ٱلۡغرور (لا يجزي والد: لا يغني فيه والد, فلا تغرنكم: فلا تخدعنكم، وتلهينكم, الغرور: ما يغر ويخدع من شيطان وغيره)
+يايها الناس اتقوا ربكم واخشوا يوما لا يجزي والد عن ولده ولا مولود هو جاز عن والده شيا ان وعد الله حق فلا تغرنكم الحيوة الدنيا ولا يغرنكم بالله الغرور (لا يجزي والد: لا يغني فيه والد, فلا تغرنكم: فلا تخدعنكم، وتلهينكم, الغرور: ما يغر ويخدع من شيطان وغيره)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

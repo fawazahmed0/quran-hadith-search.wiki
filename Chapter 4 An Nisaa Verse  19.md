@@ -478,7 +478,7 @@ Yā 'Ayyuhā Al-Ladhīna 'Āmanū Lā Yaĥillu Lakum 'An Tarithū An-Nisā' Karh
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-يـٰٓأيها ٱلذين ءامنوا لا يحل لكمۡ أن ترثوا ٱلنسآء كرۡهاۖ ولا تعۡضلوهن لتذۡهبوا ببعۡض مآ ءاتيۡتموهن إلآ أن يأۡتين بفٰحشةٖ مبينةٖۚ وعاشروهن بٱلۡمعۡروفۚ فإن كرهۡتموهن فعسىٰٓ أن تكۡرهوا شيۡـٔا ويجۡعل ٱلله فيه خيۡرا كثيرا (ولا تعضلوهن: لا تمسكوهن مضارين لهن)
+يايها الذين ءامنوا لا يحل لكم ان ترثوا النساء كرها ولا تعضلوهن لتذهبوا ببعض ما ءاتيتموهن الا ان ياتين بفحشة مبينة وعاشروهن بالمعروف فان كرهتموهن فعسى ان تكرهوا شيا ويجعل الله فيه خيرا كثيرا (ولا تعضلوهن: لا تمسكوهن مضارين لهن)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

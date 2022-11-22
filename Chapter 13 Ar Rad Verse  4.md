@@ -478,7 +478,7 @@ Wa Fī Al-'Arđi Qiţa'un Mutajāwirātun Wa Jannātun Min 'A'nābin Wa Zar'un W
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وفي ٱلۡأرۡض قطعٞ متجٰورٰتٞ وجنـٰتٞ منۡ أعۡنٰبٖ وزرۡعٞ ونخيلٞ صنۡوانٞ وغيۡر صنۡوانٖ يسۡقىٰ بمآءٖ وٰحدٖ ونفضل بعۡضها علىٰ بعۡضٖ في ٱلۡأكلۚ إن في ذٰلك لأٓيٰتٖ لقوۡمٖ يعۡقلون (قطع: بقاع مختلفة, متجاورات: يجاور بعضها بعضا، منها: طيبة، ومنها: سبخة ملحة, ونخيل صنوان: مجتمعة في منبت واحد)
+وفي الارض قطع متجورت وجنت من اعنب وزرع ونخيل صنوان وغير صنوان يسقى بماء وحد ونفضل بعضها على بعض في الاكل ان في ذلك لايت لقوم يعقلون (قطع: بقاع مختلفة, متجاورات: يجاور بعضها بعضا، منها: طيبة، ومنها: سبخة ملحة, ونخيل صنوان: مجتمعة في منبت واحد)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

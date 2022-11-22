@@ -478,7 +478,7 @@ Qad Kāna Lakum 'Āyatun Fī Fi'atayni At-Taqatā Fi'atun Tuqātilu Fī Sabīli 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-قدۡ كان لكمۡ ءايةٞ في فئتيۡن ٱلۡتقتاۖ فئةٞ تقٰتل في سبيل ٱلله وأخۡرىٰ كافرةٞ يروۡنهم مثۡليۡهمۡ رأۡي ٱلۡعيۡنۚ وٱلله يؤيد بنصۡره من يشآءۚ إن في ذٰلك لعبۡرة لأولي ٱلۡأبۡصٰر
+قد كان لكم ءاية في فيتين التقتا فية تقتل في سبيل الله واخرى كافرة يرونهم مثليهم راي العين والله يويد بنصره من يشاء ان في ذلك لعبرة لاولي الابصر
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

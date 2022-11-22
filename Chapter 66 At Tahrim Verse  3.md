@@ -478,7 +478,7 @@ Wa 'Idh 'Asarra An-Nabīyu 'Ilá Ba'đi 'Azwājihi Ĥadīthāan Falammā Nabba'a
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وإذۡ أسر ٱلنبي إلىٰ بعۡض أزۡوٰجه حديثا فلما نبأتۡ به وأظۡهره ٱلله عليۡه عرف بعۡضه وأعۡرض عنۢ بعۡضٖۖ فلما نبأها به قالتۡ منۡ أنۢبأك هٰذاۖ قال نبأني ٱلۡعليم ٱلۡخبير (بعض أزواجه: هي: حفصة بنت عمر رضي الله عنهما, وأظهره: أطلعه, عرف بعضه: أعلم حفصة رضي الله عنها بعض ما أخبرت به)
+واذ اسر النبي الى بعض ازوجه حديثا فلما نبات به واظهره الله عليه عرف بعضه واعرض عن بعض فلما نباها به قالت من انباك هذا قال نباني العليم الخبير (بعض ازواجه: هي: حفصة بنت عمر رضي الله عنهما, واظهره: اطلعه, عرف بعضه: اعلم حفصة رضي الله عنها بعض ما اخبرت به)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

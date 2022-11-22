@@ -478,7 +478,7 @@ Latajidanna 'Ashadda An-Nāsi 'Adāwatan Lilladhīna 'Āmanū Al-Yahūda Wa Al-L
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-۞لتجدن أشد ٱلناس عدٰوة للذين ءامنوا ٱلۡيهود وٱلذين أشۡركواۖ ولتجدن أقۡربهم مودة للذين ءامنوا ٱلذين قالوٓا إنا نصٰرىٰۚ ذٰلك بأن منۡهمۡ قسيسين ورهۡبانا وأنهمۡ لا يسۡتكۡبرون (قسيسين: علماء النصارى, ورهبانا: عباد النصارى)
+۞لتجدن اشد الناس عدوة للذين ءامنوا اليهود والذين اشركوا ولتجدن اقربهم مودة للذين ءامنوا الذين قالوا انا نصرى ذلك بان منهم قسيسين ورهبانا وانهم لا يستكبرون (قسيسين: علماء النصارى, ورهبانا: عباد النصارى)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

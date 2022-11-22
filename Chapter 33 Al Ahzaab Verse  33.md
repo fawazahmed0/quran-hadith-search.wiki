@@ -478,7 +478,7 @@ Wa Qarna Fī Buyūtikunna Wa Lā Tabarrajna Tabarruja Al-Jāhilīyati Al-'Ūlá 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وقرۡن في بيوتكن ولا تبرجۡن تبرج ٱلۡجٰهلية ٱلۡأولىٰۖ وأقمۡن ٱلصلوٰة وءاتين ٱلزكوٰة وأطعۡن ٱلله ورسولهٓۚ إنما يريد ٱلله ليذۡهب عنكم ٱلرجۡس أهۡل ٱلۡبيۡت ويطهركمۡ تطۡهيرا (وقرن: الزمن, ولا تبرجن: لا تظهرن محاسنكن, الجاهلية الأولى: التي قبل الإسلام, الرجس: الأذى، والسوء، والإثم)
+وقرن في بيوتكن ولا تبرجن تبرج الجهلية الاولى واقمن الصلوة وءاتين الزكوة واطعن الله ورسوله انما يريد الله ليذهب عنكم الرجس اهل البيت ويطهركم تطهيرا (وقرن: الزمن, ولا تبرجن: لا تظهرن محاسنكن, الجاهلية الاولى: التي قبل الاسلام, الرجس: الاذى، والسوء، والاثم)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

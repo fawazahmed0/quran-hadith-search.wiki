@@ -478,7 +478,7 @@ Qul Yā 'Ayyuhā An-Nāsu 'Innī Rasūlu Allāhi 'Ilaykum Jamī'āan Al-Ladhī L
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-قلۡ يـٰٓأيها ٱلناس إني رسول ٱلله إليۡكمۡ جميعا ٱلذي له ملۡك ٱلسمٰوٰت وٱلۡأرۡضۖ لآ إلٰه إلا هو يحۡي ويميتۖ فـٔامنوا بٱلله ورسوله ٱلنبي ٱلۡأمي ٱلذي يؤۡمن بٱلله وكلمٰته وٱتبعوه لعلكمۡ تهۡتدون
+قل يايها الناس اني رسول الله اليكم جميعا الذي له ملك السموت والارض لا اله الا هو يحي ويميت فامنوا بالله ورسوله النبي الامي الذي يومن بالله وكلمته واتبعوه لعلكم تهتدون
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

@@ -478,7 +478,7 @@ Wa 'Idh Qulnā Lilmalā'ikati Asjudū Li'dama Fasajadū 'Illā 'Iblīsa Kāna Mi
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وإذۡ قلۡنا للۡملـٰٓئكة ٱسۡجدوا لأٓدم فسجدوٓا إلآ إبۡليس كان من ٱلۡجن ففسق عنۡ أمۡر ربهٓۗ أفتتخذونه وذريتهٓ أوۡليآء من دوني وهمۡ لكمۡ عدوۢۚ بئۡس للظـٰلمين بدلا (ففسق: فخرج, أولياء: أعوانا تطيعونهم)
+واذ قلنا للمليكة اسجدوا لادم فسجدوا الا ابليس كان من الجن ففسق عن امر ربه افتتخذونه وذريته اولياء من دوني وهم لكم عدو بيس للظلمين بدلا (ففسق: فخرج, اولياء: اعوانا تطيعونهم)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

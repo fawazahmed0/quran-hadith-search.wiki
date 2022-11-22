@@ -478,7 +478,7 @@ Fa'in 'A'rađū Famā 'Arsalnāka 'Alayhim Ĥafīžāan 'In 'Alayka 'Illā Al-Ba
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-فإنۡ أعۡرضوا فمآ أرۡسلۡنٰك عليۡهمۡ حفيظاۖ إنۡ عليۡك إلا ٱلۡبلٰغۗ وإنآ إذآ أذقۡنا ٱلۡإنسٰن منا رحۡمة فرح بهاۖ وإن تصبۡهمۡ سيئةۢ بما قدمتۡ أيۡديهمۡ فإن ٱلۡإنسٰن كفورٞ (حفيظا: حافظا لأعمالهم, كفور: جحود؛ يعدد المصائب، وينسى النعم)
+فان اعرضوا فما ارسلنك عليهم حفيظا ان عليك الا البلغ وانا اذا اذقنا الانسن منا رحمة فرح بها وان تصبهم سيية بما قدمت ايديهم فان الانسن كفور (حفيظا: حافظا لاعمالهم, كفور: جحود؛ يعدد المصايب، وينسى النعم)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

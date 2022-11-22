@@ -478,7 +478,7 @@ Sayaqūlu Laka Al-Mukhallafūna Mina Al-'A'rābi Shaghalatnā 'Amwālunā Wa 'Ah
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-سيقول لك ٱلۡمخلفون من ٱلۡأعۡراب شغلتۡنآ أمۡوٰلنا وأهۡلونا فٱسۡتغۡفرۡ لناۚ يقولون بألۡسنتهم ما ليۡس في قلوبهمۡۚ قلۡ فمن يمۡلك لكم من ٱلله شيۡـٔا إنۡ أراد بكمۡ ضرا أوۡ أراد بكمۡ نفۡعۢاۚ بلۡ كان ٱلله بما تعۡملون خبيرۢا (المخلفون: الذين تخلفوا عن الخروج معك إلى مكة, الأعراب: البدو)
+سيقول لك المخلفون من الاعراب شغلتنا امولنا واهلونا فاستغفر لنا يقولون بالسنتهم ما ليس في قلوبهم قل فمن يملك لكم من الله شيا ان اراد بكم ضرا او اراد بكم نفعا بل كان الله بما تعملون خبيرا (المخلفون: الذين تخلفوا عن الخروج معك الى مكة, الاعراب: البدو)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

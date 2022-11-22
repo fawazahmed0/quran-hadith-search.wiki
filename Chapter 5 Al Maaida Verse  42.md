@@ -478,7 +478,7 @@ Sammā'ūna Lilkadhibi 'Akkālūna Lilssuĥti Fa'in Jā'ūka Fāĥkum Baynahum '
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-سمـٰعون للۡكذب أكـٰلون للسحۡتۚ فإن جآءوك فٱحۡكم بيۡنهمۡ أوۡ أعۡرضۡ عنۡهمۡۖ وإن تعۡرضۡ عنۡهمۡ فلن يضروك شيۡـٔاۖ وإنۡ حكمۡت فٱحۡكم بيۡنهم بٱلۡقسۡطۚ إن ٱلله يحب ٱلۡمقۡسطين (للسحت: للحرام, المقسطين: العادلين)
+سمعون للكذب اكلون للسحت فان جاءوك فاحكم بينهم او اعرض عنهم وان تعرض عنهم فلن يضروك شيا وان حكمت فاحكم بينهم بالقسط ان الله يحب المقسطين (للسحت: للحرام, المقسطين: العادلين)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

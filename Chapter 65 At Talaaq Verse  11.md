@@ -478,7 +478,7 @@ Rasūlāan Yatlū 'Alaykum 'Āyāti Allāhi Mubayyinātin Liyukhrija Al-Ladhīna
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-رسولا يتۡلوا عليۡكمۡ ءايٰت ٱلله مبينٰتٖ ليخۡرج ٱلذين ءامنوا وعملوا ٱلصـٰلحٰت من ٱلظلمٰت إلى ٱلنورۚ ومن يؤۡمنۢ بٱلله ويعۡملۡ صٰلحا يدۡخلۡه جنـٰتٖ تجۡري من تحۡتها ٱلۡأنۡهٰر خٰلدين فيهآ أبداۖ قدۡ أحۡسن ٱلله له رزۡقا
+رسولا يتلوا عليكم ءايت الله مبينت ليخرج الذين ءامنوا وعملوا الصلحت من الظلمت الى النور ومن يومن بالله ويعمل صلحا يدخله جنت تجري من تحتها الانهر خلدين فيها ابدا قد احسن الله له رزقا
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

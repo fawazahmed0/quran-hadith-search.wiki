@@ -478,7 +478,7 @@ Wa Qāla Al-Ladhīna Kafarū Lā Ta'tīnā As-Sā'atu Qul Balá Wa Rabbī Lata't
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وقال ٱلذين كفروا لا تأۡتينا ٱلساعةۖ قلۡ بلىٰ وربي لتأۡتينكمۡ عٰلم ٱلۡغيۡبۖ لا يعۡزب عنۡه مثۡقال ذرةٖ في ٱلسمٰوٰت ولا في ٱلۡأرۡض ولآ أصۡغر من ذٰلك ولآ أكۡبر إلا في كتٰبٖ مبينٖ (لا يعزب: لا يغيب, مثقال ذرة: وزن نملة صغيرة)
+وقال الذين كفروا لا تاتينا الساعة قل بلى وربي لتاتينكم علم الغيب لا يعزب عنه مثقال ذرة في السموت ولا في الارض ولا اصغر من ذلك ولا اكبر الا في كتب مبين (لا يعزب: لا يغيب, مثقال ذرة: وزن نملة صغيرة)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

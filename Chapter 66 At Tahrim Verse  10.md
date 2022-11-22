@@ -478,7 +478,7 @@ daraba l-lahu mathalan lilladhina kafaru im'ra-ata nuhin wa-im'ra-ata lutin kana
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-ضرب ٱلله مثلا للذين كفروا ٱمۡرأت نوحٖ وٱمۡرأت لوطٖۖ كانتا تحۡت عبۡديۡن منۡ عبادنا صٰلحيۡن فخانتاهما فلمۡ يغۡنيا عنۡهما من ٱلله شيۡـٔا وقيل ٱدۡخلا ٱلنار مع ٱلدـٰخلين (فخانتاهما: بالكفر، والمخالفة في الدين, فلم يغنيا: فلم يدفعا ويمنعا عنهما)
+ضرب الله مثلا للذين كفروا امرات نوح وامرات لوط كانتا تحت عبدين من عبادنا صلحين فخانتاهما فلم يغنيا عنهما من الله شيا وقيل ادخلا النار مع الدخلين (فخانتاهما: بالكفر، والمخالفة في الدين, فلم يغنيا: فلم يدفعا ويمنعا عنهما)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

@@ -478,7 +478,7 @@ Wa Dakhala Al-Madīnata 'Alá Ĥīni Ghaflatin Min 'Ahlihā Fawajada Fīhā Raju
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-ودخل ٱلۡمدينة علىٰ حين غفۡلةٖ منۡ أهۡلها فوجد فيها رجليۡن يقۡتتلان هٰذا من شيعته وهٰذا منۡ عدوهۖ فٱسۡتغٰثه ٱلذي من شيعته على ٱلذي منۡ عدوه فوكزه موسىٰ فقضىٰ عليۡهۖ قال هٰذا منۡ عمل ٱلشيۡطٰنۖ إنه عدوٞ مضلٞ مبينٞ (من شيعته: من قوم موسى - عليه السلام -، وهم بنو إسرائيل, فوكزه: ضربه بجمع كفه)
+ودخل المدينة على حين غفلة من اهلها فوجد فيها رجلين يقتتلان هذا من شيعته وهذا من عدوه فاستغثه الذي من شيعته على الذي من عدوه فوكزه موسى فقضى عليه قال هذا من عمل الشيطن انه عدو مضل مبين (من شيعته: من قوم موسى - عليه السلام -، وهم بنو اسراييل, فوكزه: ضربه بجمع كفه)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

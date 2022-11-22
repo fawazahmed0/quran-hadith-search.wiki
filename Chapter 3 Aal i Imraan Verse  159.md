@@ -478,7 +478,7 @@ Fabimā Raĥmatin Mina Allāhi Linta Lahum Wa Law Kunta Fažžāan Ghalīža Al-
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-فبما رحۡمةٖ من ٱلله لنت لهمۡۖ ولوۡ كنت فظا غليظ ٱلۡقلۡب لٱنفضوا منۡ حوۡلكۖ فٱعۡف عنۡهمۡ وٱسۡتغۡفرۡ لهمۡ وشاورۡهمۡ في ٱلۡأمۡرۖ فإذا عزمۡت فتوكلۡ على ٱللهۚ إن ٱلله يحب ٱلۡمتوكلين (فظا: سيئ الخلق)
+فبما رحمة من الله لنت لهم ولو كنت فظا غليظ القلب لانفضوا من حولك فاعف عنهم واستغفر لهم وشاورهم في الامر فاذا عزمت فتوكل على الله ان الله يحب المتوكلين (فظا: سيي الخلق)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

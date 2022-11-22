@@ -478,7 +478,7 @@ Wa Qāla Al-Ladhīna 'Ashrakū Law Shā'a Allāhu Mā 'Abadnā Min Dūnihi Min S
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وقال ٱلذين أشۡركوا لوۡ شآء ٱلله ما عبدۡنا من دونه من شيۡءٖ نحۡن ولآ ءابآؤنا ولا حرمۡنا من دونه من شيۡءٖۚ كذٰلك فعل ٱلذين من قبۡلهمۡۚ فهلۡ على ٱلرسل إلا ٱلۡبلٰغ ٱلۡمبين
+وقال الذين اشركوا لو شاء الله ما عبدنا من دونه من شيء نحن ولا ءاباونا ولا حرمنا من دونه من شيء كذلك فعل الذين من قبلهم فهل على الرسل الا البلغ المبين
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

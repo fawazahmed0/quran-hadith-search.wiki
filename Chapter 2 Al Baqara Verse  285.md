@@ -478,7 +478,7 @@ Amana Ar-Rasulu Bima 'Unzila 'Ilayhi Min Rabbihi Wa Al-Mu'uminuna Kullun 'Amana 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-ءامن ٱلرسول بمآ أنزل إليۡه من ربه وٱلۡمؤۡمنونۚ كل ءامن بٱلله وملـٰٓئكته وكتبه ورسله لا نفرق بيۡن أحدٖ من رسلهۚ وقالوا سمعۡنا وأطعۡناۖ غفۡرانك ربنا وإليۡك ٱلۡمصير
+ءامن الرسول بما انزل اليه من ربه والمومنون كل ءامن بالله ومليكته وكتبه ورسله لا نفرق بين احد من رسله وقالوا سمعنا واطعنا غفرانك ربنا واليك المصير
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

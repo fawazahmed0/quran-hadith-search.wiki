@@ -478,7 +478,7 @@ Wa 'Idh 'Akhadhnā Mīthāqa Banī 'Isrā'īla Lā Ta'budūna 'Illā Allāha Wa 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وإذۡ أخذۡنا ميثٰق بنيٓ إسۡرـٰٓءيل لا تعۡبدون إلا ٱلله وبٱلۡوٰلديۡن إحۡسانا وذي ٱلۡقرۡبىٰ وٱلۡيتٰمىٰ وٱلۡمسٰكين وقولوا للناس حسۡنا وأقيموا ٱلصلوٰة وءاتوا ٱلزكوٰة ثم توليۡتمۡ إلا قليلا منكمۡ وأنتم معۡرضون (ميثاق: العهد المؤكد, حسنا: كلاما طيبا)
+واذ اخذنا ميثق بني اسرءيل لا تعبدون الا الله وبالولدين احسانا وذي القربى واليتمى والمسكين وقولوا للناس حسنا واقيموا الصلوة وءاتوا الزكوة ثم توليتم الا قليلا منكم وانتم معرضون (ميثاق: العهد الموكد, حسنا: كلاما طيبا)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

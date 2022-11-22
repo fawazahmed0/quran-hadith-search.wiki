@@ -478,7 +478,7 @@ Dhālika Al-Ladhī Yubashiru Allāhu 'Ibādahu Al-Ladhīna 'Āmanū Wa 'Amilū A
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-ذٰلك ٱلذي يبشر ٱلله عباده ٱلذين ءامنوا وعملوا ٱلصـٰلحٰتۗ قل لآ أسۡـٔلكمۡ عليۡه أجۡرا إلا ٱلۡمودة في ٱلۡقرۡبىٰۗ ومن يقۡترفۡ حسنة نزدۡ له فيها حسۡناۚ إن ٱلله غفورٞ شكور (إلا المودة في القربى: لا تؤذوني في تبليغ الدعوة؛ لما بيني وبينكم من القرابة, يقترف حسنة: يكتسب طاعة)
+ذلك الذي يبشر الله عباده الذين ءامنوا وعملوا الصلحت قل لا اسلكم عليه اجرا الا المودة في القربى ومن يقترف حسنة نزد له فيها حسنا ان الله غفور شكور (الا المودة في القربى: لا توذوني في تبليغ الدعوة؛ لما بيني وبينكم من القرابة, يقترف حسنة: يكتسب طاعة)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

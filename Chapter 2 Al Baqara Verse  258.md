@@ -478,7 +478,7 @@ Alam Tara 'Ilá Al-Ladhī Ĥājja 'Ibrāhīma Fī Rabbihi 'An 'Ātāhu Allāhu A
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-ألمۡ تر إلى ٱلذي حآج إبۡرٰهـۧم في ربهٓ أنۡ ءاتىٰه ٱلله ٱلۡملۡك إذۡ قال إبۡرٰهـۧم ربي ٱلذي يحۡي ويميت قال أنا أحۡي وأميتۖ قال إبۡرٰهـۧم فإن ٱلله يأۡتي بٱلشمۡس من ٱلۡمشۡرق فأۡت بها من ٱلۡمغۡرب فبهت ٱلذي كفرۗ وٱلله لا يهۡدي ٱلۡقوۡم ٱلظـٰلمين (فبهت: تحير، وانقطعت حجته)
+الم تر الى الذي حاج ابرهم في ربه ان ءاتىه الله الملك اذ قال ابرهم ربي الذي يحي ويميت قال انا احي واميت قال ابرهم فان الله ياتي بالشمس من المشرق فات بها من المغرب فبهت الذي كفر والله لا يهدي القوم الظلمين (فبهت: تحير، وانقطعت حجته)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

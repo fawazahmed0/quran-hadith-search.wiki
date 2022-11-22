@@ -478,7 +478,7 @@ Qīla Lahā Adkhulī Aş-Şarĥa Falammā Ra'at/hu Ĥasibat/hu Lujjatan Wa Kasha
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-قيل لها ٱدۡخلي ٱلصرۡحۖ فلما رأتۡه حسبتۡه لجة وكشفتۡ عن ساقيۡهاۚ قال إنه صرۡحٞ ممردٞ من قواريرۗ قالتۡ رب إني ظلمۡت نفۡسي وأسۡلمۡت مع سليۡمٰن لله رب ٱلۡعٰلمين (الصرح: القصر، وكان صحنه من زجاج تحته ماء, حسبته لجة: ظنته ماء غزيرا, ممرد: مملس مسوى, من قوارير: من زجاج صاف)
+قيل لها ادخلي الصرح فلما راته حسبته لجة وكشفت عن ساقيها قال انه صرح ممرد من قوارير قالت رب اني ظلمت نفسي واسلمت مع سليمن لله رب العلمين (الصرح: القصر، وكان صحنه من زجاج تحته ماء, حسبته لجة: ظنته ماء غزيرا, ممرد: مملس مسوى, من قوارير: من زجاج صاف)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

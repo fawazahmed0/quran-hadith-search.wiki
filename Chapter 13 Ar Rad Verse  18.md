@@ -478,7 +478,7 @@ Lilladhīna Astajābū Lirabbihimu Al-Ĥusná Wa Al-Ladhīna Lam Yastajībū Lah
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-للذين ٱسۡتجابوا لربهم ٱلۡحسۡنىٰۚ وٱلذين لمۡ يسۡتجيبوا له لوۡ أن لهم ما في ٱلۡأرۡض جميعا ومثۡله معه لٱفۡتدوۡا بهٓۚ أولـٰٓئك لهمۡ سوٓء ٱلۡحساب ومأۡوىٰهمۡ جهنمۖ وبئۡس ٱلۡمهاد (الحسنى: الجنة, المهاد: الفراش، والمستقر)
+للذين استجابوا لربهم الحسنى والذين لم يستجيبوا له لو ان لهم ما في الارض جميعا ومثله معه لافتدوا به اوليك لهم سوء الحساب وماوىهم جهنم وبيس المهاد (الحسنى: الجنة, المهاد: الفراش، والمستقر)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

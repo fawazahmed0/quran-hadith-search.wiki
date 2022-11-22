@@ -478,7 +478,7 @@ Wa Mā 'Arsalnā Min Qablika 'Illā Rijālāan Nūĥī 'Ilayhim Min 'Ahli Al-Qur
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-ومآ أرۡسلۡنا من قبۡلك إلا رجالا نوحيٓ إليۡهم منۡ أهۡل ٱلۡقرىٰٓۗ أفلمۡ يسيروا في ٱلۡأرۡض فينظروا كيۡف كان عٰقبة ٱلذين من قبۡلهمۡۗ ولدار ٱلۡأٓخرة خيۡرٞ للذين ٱتقوۡاۚ أفلا تعۡقلون
+وما ارسلنا من قبلك الا رجالا نوحي اليهم من اهل القرى افلم يسيروا في الارض فينظروا كيف كان عقبة الذين من قبلهم ولدار الاخرة خير للذين اتقوا افلا تعقلون
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

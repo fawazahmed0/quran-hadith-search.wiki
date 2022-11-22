@@ -478,7 +478,7 @@ Wa Aşbir Nafsaka Ma'a Al-Ladhīna Yad'ūna Rabbahum Bil-Ghadāati Wa Al-'Ashīy
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وٱصۡبرۡ نفۡسك مع ٱلذين يدۡعون ربهم بٱلۡغدوٰة وٱلۡعشي يريدون وجۡههۖ ولا تعۡد عيۡناك عنۡهمۡ تريد زينة ٱلۡحيوٰة ٱلدنۡياۖ ولا تطعۡ منۡ أغۡفلۡنا قلۡبه عن ذكۡرنا وٱتبع هوىٰه وكان أمۡره فرطا (بالغداة والعشي: في الصباح والمساء, ولا تعد عيناك: لا تصرف نظرك, فرطا: هلاكا، وضياعا)
+واصبر نفسك مع الذين يدعون ربهم بالغدوة والعشي يريدون وجهه ولا تعد عيناك عنهم تريد زينة الحيوة الدنيا ولا تطع من اغفلنا قلبه عن ذكرنا واتبع هوىه وكان امره فرطا (بالغداة والعشي: في الصباح والمساء, ولا تعد عيناك: لا تصرف نظرك, فرطا: هلاكا، وضياعا)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

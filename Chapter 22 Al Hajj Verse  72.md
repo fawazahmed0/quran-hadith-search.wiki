@@ -478,7 +478,7 @@ Wa 'Idhā Tutlá 'Alayhim 'Āyātunā Bayyinātin Ta'rifu Fī Wujūhi Al-Ladhīn
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وإذا تتۡلىٰ عليۡهمۡ ءايٰتنا بينٰتٖ تعۡرف في وجوه ٱلذين كفروا ٱلۡمنكرۖ يكادون يسۡطون بٱلذين يتۡلون عليۡهمۡ ءايٰتناۗ قلۡ أفأنبئكم بشرٖ من ذٰلكمۚ ٱلنار وعدها ٱلله ٱلذين كفرواۖ وبئۡس ٱلۡمصير (المنكر: الكراهة ظاهرة على وجوههم, يسطون: يبطشون, المصير: المكان الذي يصيرون إليه)
+واذا تتلى عليهم ءايتنا بينت تعرف في وجوه الذين كفروا المنكر يكادون يسطون بالذين يتلون عليهم ءايتنا قل افانبيكم بشر من ذلكم النار وعدها الله الذين كفروا وبيس المصير (المنكر: الكراهة ظاهرة على وجوههم, يسطون: يبطشون, المصير: المكان الذي يصيرون اليه)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

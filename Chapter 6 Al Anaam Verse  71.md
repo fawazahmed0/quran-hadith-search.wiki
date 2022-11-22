@@ -478,7 +478,7 @@ Qul 'Anad'ū Min Dūni Allāhi Mā Lā Yanfa'unā Wa Lā Yađurrunā Wa Nuraddu 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-قلۡ أندۡعوا من دون ٱلله ما لا ينفعنا ولا يضرنا ونرد علىٰٓ أعۡقابنا بعۡد إذۡ هدىٰنا ٱلله كٱلذي ٱسۡتهۡوتۡه ٱلشيٰطين في ٱلۡأرۡض حيۡران لهٓ أصۡحٰبٞ يدۡعونهٓ إلى ٱلۡهدى ٱئۡتناۗ قلۡ إن هدى ٱلله هو ٱلۡهدىٰۖ وأمرۡنا لنسۡلم لرب ٱلۡعٰلمين (استهوته: هوت به؛ فأضلته)
+قل اندعوا من دون الله ما لا ينفعنا ولا يضرنا ونرد على اعقابنا بعد اذ هدىنا الله كالذي استهوته الشيطين في الارض حيران له اصحب يدعونه الى الهدى ايتنا قل ان هدى الله هو الهدى وامرنا لنسلم لرب العلمين (استهوته: هوت به؛ فاضلته)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

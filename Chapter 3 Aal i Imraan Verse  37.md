@@ -478,7 +478,7 @@ Fataqabbalahā Rabbuhā Biqabūlin Ĥasanin Wa 'Anbatahā Nabātāan Ĥasanāan 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-فتقبلها ربها بقبول حسنٖ وأنۢبتها نباتا حسنا وكفلها زكرياۖ كلما دخل عليۡها زكريا ٱلۡمحۡراب وجد عندها رزۡقاۖ قال يٰمرۡيم أنىٰ لك هٰذاۖ قالتۡ هو منۡ عند ٱللهۖ إن ٱلله يرۡزق من يشآء بغيۡر حساب (المحراب: مكان العبادة)
+فتقبلها ربها بقبول حسن وانبتها نباتا حسنا وكفلها زكريا كلما دخل عليها زكريا المحراب وجد عندها رزقا قال يمريم انى لك هذا قالت هو من عند الله ان الله يرزق من يشاء بغير حساب (المحراب: مكان العبادة)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

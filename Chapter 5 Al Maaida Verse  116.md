@@ -478,7 +478,7 @@ Wa 'Idh Qāla Allāhu Yā 'Īsá Abna Maryama 'A'anta Qulta Lilnnāsi Attakhidh�
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وإذۡ قال ٱلله يٰعيسى ٱبۡن مرۡيم ءأنت قلۡت للناس ٱتخذوني وأمي إلٰهيۡن من دون ٱللهۖ قال سبۡحٰنك ما يكون ليٓ أنۡ أقول ما ليۡس لي بحقۚ إن كنت قلۡته فقدۡ علمۡتهۚ تعۡلم ما في نفۡسي ولآ أعۡلم ما في نفۡسكۚ إنك أنت علـٰم ٱلۡغيوب
+واذ قال الله يعيسى ابن مريم ءانت قلت للناس اتخذوني وامي الهين من دون الله قال سبحنك ما يكون لي ان اقول ما ليس لي بحق ان كنت قلته فقد علمته تعلم ما في نفسي ولا اعلم ما في نفسك انك انت علم الغيوب
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

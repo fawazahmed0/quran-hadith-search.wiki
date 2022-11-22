@@ -478,7 +478,7 @@ Wa 'Inna Min 'Ahli Al-Kitābi Laman Yu'uminu Billāhi Wa Mā 'Unzila 'Ilaykum Wa
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وإن منۡ أهۡل ٱلۡكتٰب لمن يؤۡمن بٱلله ومآ أنزل إليۡكمۡ ومآ أنزل إليۡهمۡ خٰشعين لله لا يشۡترون بـٔايٰت ٱلله ثمنا قليلاۚ أولـٰٓئك لهمۡ أجۡرهمۡ عند ربهمۡۗ إن ٱلله سريع ٱلۡحساب
+وان من اهل الكتب لمن يومن بالله وما انزل اليكم وما انزل اليهم خشعين لله لا يشترون بايت الله ثمنا قليلا اوليك لهم اجرهم عند ربهم ان الله سريع الحساب
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

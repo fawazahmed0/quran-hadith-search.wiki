@@ -478,7 +478,7 @@ Fatará Al-Ladhīna Fī Qulūbihim Marađun Yusāri'ūna Fīhim Yaqūlūna Nakhs
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-فترى ٱلذين في قلوبهم مرضٞ يسٰرعون فيهمۡ يقولون نخۡشىٰٓ أن تصيبنا دآئرةٞۚ فعسى ٱلله أن يأۡتي بٱلۡفتۡح أوۡ أمۡرٖ منۡ عنده فيصۡبحوا علىٰ مآ أسروا فيٓ أنفسهمۡ نٰدمين (يسارعون فيهم: يبادرون في مودة اليهود ونحوهم, دائرة: نائبة ومصيبة تدور علينا)
+فترى الذين في قلوبهم مرض يسرعون فيهم يقولون نخشى ان تصيبنا دايرة فعسى الله ان ياتي بالفتح او امر من عنده فيصبحوا على ما اسروا في انفسهم ندمين (يسارعون فيهم: يبادرون في مودة اليهود ونحوهم, دايرة: نايبة ومصيبة تدور علينا)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

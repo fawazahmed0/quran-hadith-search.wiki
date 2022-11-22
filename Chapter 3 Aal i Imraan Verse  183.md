@@ -478,7 +478,7 @@ Al-Ladhīna Qālū 'Inna Allāha 'Ahida 'Ilaynā 'Allā Nu'umina Lirasūlin Ĥat
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-ٱلذين قالوٓا إن ٱلله عهد إليۡنآ ألا نؤۡمن لرسول حتىٰ يأۡتينا بقرۡبانٖ تأۡكله ٱلنارۗ قلۡ قدۡ جآءكمۡ رسلٞ من قبۡلي بٱلۡبينٰت وبٱلذي قلۡتمۡ فلم قتلۡتموهمۡ إن كنتمۡ صٰدقين (بقربان: بصدقة يتقرب بها إلى الله)
+الذين قالوا ان الله عهد الينا الا نومن لرسول حتى ياتينا بقربان تاكله النار قل قد جاءكم رسل من قبلي بالبينت وبالذي قلتم فلم قتلتموهم ان كنتم صدقين (بقربان: بصدقة يتقرب بها الى الله)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

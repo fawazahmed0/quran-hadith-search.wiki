@@ -478,7 +478,7 @@ Wa 'Idh Qāla Mūsá Liqawmihi Yā Qawmi 'Innakum Žalamtum 'Anfusakum Biāttikh
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وإذۡ قال موسىٰ لقوۡمه يٰقوۡم إنكمۡ ظلمۡتمۡ أنفسكم بٱتخاذكم ٱلۡعجۡل فتوبوٓا إلىٰ بارئكمۡ فٱقۡتلوٓا أنفسكمۡ ذٰلكمۡ خيۡرٞ لكمۡ عند بارئكمۡ فتاب عليۡكمۡۚ إنه هو ٱلتواب ٱلرحيم (بارئكم: خالقكم)
+واذ قال موسى لقومه يقوم انكم ظلمتم انفسكم باتخاذكم العجل فتوبوا الى باريكم فاقتلوا انفسكم ذلكم خير لكم عند باريكم فتاب عليكم انه هو التواب الرحيم (باريكم: خالقكم)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

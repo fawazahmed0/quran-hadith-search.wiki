@@ -478,7 +478,7 @@ Yā 'Ayyuhā Al-Ladhīna 'Āmanū Lā Tattabi'ū Khuţuwāti Ash-Shayţāni Wa M
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-۞يـٰٓأيها ٱلذين ءامنوا لا تتبعوا خطوٰت ٱلشيۡطٰنۚ ومن يتبعۡ خطوٰت ٱلشيۡطٰن فإنه يأۡمر بٱلۡفحۡشآء وٱلۡمنكرۚ ولوۡلا فضۡل ٱلله عليۡكمۡ ورحۡمته ما زكىٰ منكم منۡ أحد أبدا ولٰكن ٱلله يزكي من يشآءۗ وٱلله سميع عليمٞ (خطوات الشيطان: طرقه، ومذاهبه, ما زكا: ما تطهر من الذنوب)
+۞يايها الذين ءامنوا لا تتبعوا خطوت الشيطن ومن يتبع خطوت الشيطن فانه يامر بالفحشاء والمنكر ولولا فضل الله عليكم ورحمته ما زكى منكم من احد ابدا ولكن الله يزكي من يشاء والله سميع عليم (خطوات الشيطان: طرقه، ومذاهبه, ما زكا: ما تطهر من الذنوب)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

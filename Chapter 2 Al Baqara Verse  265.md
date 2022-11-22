@@ -478,7 +478,7 @@ Wa Mathalu Al-Ladhīna Yunfiqūna 'Amwālahumu Abtighā'a Marđāati Allāhi Wa 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-ومثل ٱلذين ينفقون أمۡوٰلهم ٱبۡتغآء مرۡضات ٱلله وتثۡبيتا منۡ أنفسهمۡ كمثل جنةۭ بربۡوة أصابها وابلٞ فـٔاتتۡ أكلها ضعۡفيۡن فإن لمۡ يصبۡها وابلٞ فطلٞۗ وٱلله بما تعۡملون بصير (جنة: بستان, بربوة: مرتفع من الأرض, أكلها: ثمرها الذي يؤكل, فطل: مطر خفيف)
+ومثل الذين ينفقون امولهم ابتغاء مرضات الله وتثبيتا من انفسهم كمثل جنة بربوة اصابها وابل فاتت اكلها ضعفين فان لم يصبها وابل فطل والله بما تعملون بصير (جنة: بستان, بربوة: مرتفع من الارض, اكلها: ثمرها الذي يوكل, فطل: مطر خفيف)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

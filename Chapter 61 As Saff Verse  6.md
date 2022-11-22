@@ -478,7 +478,7 @@ Wa 'Idh Qāla 'Īsá Abnu Maryama Yā Banī 'Isrā'īla 'Innī Rasūlu Allāhi '
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وإذۡ قال عيسى ٱبۡن مرۡيم يٰبنيٓ إسۡرـٰٓءيل إني رسول ٱلله إليۡكم مصدقا لما بيۡن يدي من ٱلتوۡرىٰة ومبشرۢا برسولٖ يأۡتي منۢ بعۡدي ٱسۡمهٓ أحۡمدۖ فلما جآءهم بٱلۡبينٰت قالوا هٰذا سحۡرٞ مبينٞ (لما بين يدي: لما جاء قبلي, بالبينات: بالآيات الواضحات)
+واذ قال عيسى ابن مريم يبني اسرءيل اني رسول الله اليكم مصدقا لما بين يدي من التورىة ومبشرا برسول ياتي من بعدي اسمه احمد فلما جاءهم بالبينت قالوا هذا سحر مبين (لما بين يدي: لما جاء قبلي, بالبينات: بالايات الواضحات)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

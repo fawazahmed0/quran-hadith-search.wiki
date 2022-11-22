@@ -478,7 +478,7 @@ Wa Katabnā 'Alayhim Fīhā 'Anna An-Nafsa Bin-Nafsi Wa Al-'Ayna Bil-'Ayni Wa Al
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وكتبۡنا عليۡهمۡ فيهآ أن ٱلنفۡس بٱلنفۡس وٱلۡعيۡن بٱلۡعيۡن وٱلۡأنف بٱلۡأنف وٱلۡأذن بٱلۡأذن وٱلسن بٱلسن وٱلۡجروح قصاصٞۚ فمن تصدق به فهو كفارةٞ لهۚ ومن لمۡ يحۡكم بمآ أنزل ٱلله فأولـٰٓئك هم ٱلظـٰلمون
+وكتبنا عليهم فيها ان النفس بالنفس والعين بالعين والانف بالانف والاذن بالاذن والسن بالسن والجروح قصاص فمن تصدق به فهو كفارة له ومن لم يحكم بما انزل الله فاوليك هم الظلمون
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

@@ -478,7 +478,7 @@ Wa Qāla Al-Ladhī Ashtarāhu Min Mişra Li'imra'atihi 'Akrimī Mathwāhu 'Asá 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وقال ٱلذي ٱشۡترىٰه من مصۡر لٱمۡرأتهٓ أكۡرمي مثۡوىٰه عسىٰٓ أن ينفعنآ أوۡ نتخذه ولداۚ وكذٰلك مكنا ليوسف في ٱلۡأرۡض ولنعلمه من تأۡويل ٱلۡأحاديثۚ وٱلله غالب علىٰٓ أمۡره ولٰكن أكۡثر ٱلناس لا يعۡلمون (مثواه: مقامه)
+وقال الذي اشترىه من مصر لامراته اكرمي مثوىه عسى ان ينفعنا او نتخذه ولدا وكذلك مكنا ليوسف في الارض ولنعلمه من تاويل الاحاديث والله غالب على امره ولكن اكثر الناس لا يعلمون (مثواه: مقامه)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

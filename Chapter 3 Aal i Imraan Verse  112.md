@@ -478,7 +478,7 @@ duribat ʿalayhimu l-dhilatu ayna ma thuqifu illa bihablin mina l-lahi wahablin 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-ضربتۡ عليۡهم ٱلذلة أيۡن ما ثقفوٓا إلا بحبۡلٖ من ٱلله وحبۡلٖ من ٱلناس وبآءو بغضبٖ من ٱلله وضربتۡ عليۡهم ٱلۡمسۡكنةۚ ذٰلك بأنهمۡ كانوا يكۡفرون بـٔايٰت ٱلله ويقۡتلون ٱلۡأنۢبيآء بغيۡر حقٖۚ ذٰلك بما عصوا وكانوا يعۡتدون (ثقفوا: وجدوا, بحبل: بعهد, المسكنة: فقر النفس، وشحها)
+ضربت عليهم الذلة اين ما ثقفوا الا بحبل من الله وحبل من الناس وباءو بغضب من الله وضربت عليهم المسكنة ذلك بانهم كانوا يكفرون بايت الله ويقتلون الانبياء بغير حق ذلك بما عصوا وكانوا يعتدون (ثقفوا: وجدوا, بحبل: بعهد, المسكنة: فقر النفس، وشحها)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

@@ -478,7 +478,7 @@ Ilayhi Marji'ukum Jamī'āan Wa'da Allāhi Ĥaqqāan 'Innahu Yabda'u Al-Khalqa T
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-إليۡه مرۡجعكمۡ جميعاۖ وعۡد ٱلله حقاۚ إنه يبۡدؤا ٱلۡخلۡق ثم يعيده ليجۡزي ٱلذين ءامنوا وعملوا ٱلصـٰلحٰت بٱلۡقسۡطۚ وٱلذين كفروا لهمۡ شرابٞ منۡ حميمٖ وعذاب أليمۢ بما كانوا يكۡفرون (بالقسط: بالعدل, حميم: ماء بالغ غاية الحرارة)
+اليه مرجعكم جميعا وعد الله حقا انه يبدوا الخلق ثم يعيده ليجزي الذين ءامنوا وعملوا الصلحت بالقسط والذين كفروا لهم شراب من حميم وعذاب اليم بما كانوا يكفرون (بالقسط: بالعدل, حميم: ماء بالغ غاية الحرارة)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

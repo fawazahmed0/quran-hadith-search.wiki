@@ -478,7 +478,7 @@ Laysa 'Alá Al-Ladhīna 'Āmanū Wa 'Amilū Aş-Şāliĥāti Junāĥun Fīmā Ţ
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-ليۡس على ٱلذين ءامنوا وعملوا ٱلصـٰلحٰت جناحٞ فيما طعموٓا إذا ما ٱتقوا وءامنوا وعملوا ٱلصـٰلحٰت ثم ٱتقوا وءامنوا ثم ٱتقوا وأحۡسنواۚ وٱلله يحب ٱلۡمحۡسنين (جناح: حرج، وإثم)
+ليس على الذين ءامنوا وعملوا الصلحت جناح فيما طعموا اذا ما اتقوا وءامنوا وعملوا الصلحت ثم اتقوا وءامنوا ثم اتقوا واحسنوا والله يحب المحسنين (جناح: حرج، واثم)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

@@ -478,7 +478,7 @@ Inna Al-Ladhīna Tawaffāhumu Al-Malā'ikatu Žālimī 'Anfusihim Qālū Fīma K
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-إن ٱلذين توفىٰهم ٱلۡملـٰٓئكة ظالميٓ أنفسهمۡ قالوا فيم كنتمۡۖ قالوا كنا مسۡتضۡعفين في ٱلۡأرۡضۚ قالوٓا ألمۡ تكنۡ أرۡض ٱلله وٰسعة فتهاجروا فيهاۚ فأولـٰٓئك مأۡوىٰهمۡ جهنمۖ وسآءتۡ مصيرا
+ان الذين توفىهم المليكة ظالمي انفسهم قالوا فيم كنتم قالوا كنا مستضعفين في الارض قالوا الم تكن ارض الله وسعة فتهاجروا فيها فاوليك ماوىهم جهنم وساءت مصيرا
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

@@ -478,7 +478,7 @@ Alam Tará 'Anna Allāha Ya'lamu Mā Fī As-Samāwāti Wa Mā Fī Al-'Arđi Mā 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-ألمۡ تر أن ٱلله يعۡلم ما في ٱلسمٰوٰت وما في ٱلۡأرۡضۖ ما يكون من نجۡوىٰ ثلٰثة إلا هو رابعهمۡ ولا خمۡسة إلا هو سادسهمۡ ولآ أدۡنىٰ من ذٰلك ولآ أكۡثر إلا هو معهمۡ أيۡن ما كانواۖ ثم ينبئهم بما عملوا يوۡم ٱلۡقيٰمةۚ إن ٱلله بكل شيۡء عليم (نجوى ثلاثة: تناجي ثلاثة بحديث سر)
+الم تر ان الله يعلم ما في السموت وما في الارض ما يكون من نجوى ثلثة الا هو رابعهم ولا خمسة الا هو سادسهم ولا ادنى من ذلك ولا اكثر الا هو معهم اين ما كانوا ثم ينبيهم بما عملوا يوم القيمة ان الله بكل شيء عليم (نجوى ثلاثة: تناجي ثلاثة بحديث سر)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

@@ -478,7 +478,7 @@ Wa Mina An-Nāsi Man Yattakhidhu Min Dūni Allāhi 'Andādāan Yuĥibbūnahum Ka
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-ومن ٱلناس من يتخذ من دون ٱلله أندادا يحبونهمۡ كحب ٱللهۖ وٱلذين ءامنوٓا أشد حبا للهۗ ولوۡ يرى ٱلذين ظلموٓا إذۡ يروۡن ٱلۡعذاب أن ٱلۡقوة لله جميعا وأن ٱلله شديد ٱلۡعذاب
+ومن الناس من يتخذ من دون الله اندادا يحبونهم كحب الله والذين ءامنوا اشد حبا لله ولو يرى الذين ظلموا اذ يرون العذاب ان القوة لله جميعا وان الله شديد العذاب
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

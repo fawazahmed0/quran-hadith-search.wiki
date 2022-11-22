@@ -478,7 +478,7 @@ Fakullāan 'Akhadhnā Bidhanbihi Faminhum Man 'Arsalnā 'Alayhi Ĥāşibāan Wa 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-فكلا أخذۡنا بذنۢبهۖ فمنۡهم منۡ أرۡسلۡنا عليۡه حاصبا ومنۡهم منۡ أخذتۡه ٱلصيۡحة ومنۡهم منۡ خسفۡنا به ٱلۡأرۡض ومنۡهم منۡ أغۡرقۡناۚ وما كان ٱلله ليظۡلمهمۡ ولٰكن كانوٓا أنفسهمۡ يظۡلمون (أخذنا بذنبه: أخذنا المذكورين بعذابنا بسبب ذنوبهم, حاصبا: حجارة من طين منضود, الصيحة: صوت من السماء مهلك)
+فكلا اخذنا بذنبه فمنهم من ارسلنا عليه حاصبا ومنهم من اخذته الصيحة ومنهم من خسفنا به الارض ومنهم من اغرقنا وما كان الله ليظلمهم ولكن كانوا انفسهم يظلمون (اخذنا بذنبه: اخذنا المذكورين بعذابنا بسبب ذنوبهم, حاصبا: حجارة من طين منضود, الصيحة: صوت من السماء مهلك)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

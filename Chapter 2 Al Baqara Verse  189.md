@@ -478,7 +478,7 @@ Yas'alūnaka 'Ani Al-'Ahillati Qul Hiya Mawāqītu Lilnnāsi Wa Al-Ĥajji Wa Lay
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-۞يسۡـٔلونك عن ٱلۡأهلةۖ قلۡ هي موٰقيت للناس وٱلۡحجۗ وليۡس ٱلۡبر بأن تأۡتوا ٱلۡبيوت من ظهورها ولٰكن ٱلۡبر من ٱتقىٰۗ وأۡتوا ٱلۡبيوت منۡ أبۡوٰبهاۚ وٱتقوا ٱلله لعلكمۡ تفۡلحون (الأهلة: جمع هلال؛ وهو القمر في بداية ظهوره)
+۞يسلونك عن الاهلة قل هي موقيت للناس والحج وليس البر بان تاتوا البيوت من ظهورها ولكن البر من اتقى واتوا البيوت من ابوبها واتقوا الله لعلكم تفلحون (الاهلة: جمع هلال؛ وهو القمر في بداية ظهوره)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

@@ -478,7 +478,7 @@ Wa Minhum Man Yastami'u 'Ilayka Wa Ja'alnā 'Alá Qulūbihim 'Akinnatan 'An Yafq
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-ومنۡهم من يسۡتمع إليۡكۖ وجعلۡنا علىٰ قلوبهمۡ أكنة أن يفۡقهوه وفيٓ ءاذانهمۡ وقۡراۚ وإن يروۡا كل ءايةٖ لا يؤۡمنوا بهاۖ حتىٰٓ إذا جآءوك يجٰدلونك يقول ٱلذين كفروٓا إنۡ هٰذآ إلآ أسٰطير ٱلۡأولين (أكنة: أغطية, وقرا: ثقلا وصمما, أساطير الأولين: حكاياتهم التي لا حقيقة لها)
+ومنهم من يستمع اليك وجعلنا على قلوبهم اكنة ان يفقهوه وفي ءاذانهم وقرا وان يروا كل ءاية لا يومنوا بها حتى اذا جاءوك يجدلونك يقول الذين كفروا ان هذا الا اسطير الاولين (اكنة: اغطية, وقرا: ثقلا وصمما, اساطير الاولين: حكاياتهم التي لا حقيقة لها)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

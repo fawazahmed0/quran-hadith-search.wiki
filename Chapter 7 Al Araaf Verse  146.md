@@ -478,7 +478,7 @@ Sa'aşrifu 'An 'Āyātiya Al-Ladhīna Yatakabbarūna Fī Al-'Arđi Bighayri Al-�
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-سأصۡرف عنۡ ءايٰتي ٱلذين يتكبرون في ٱلۡأرۡض بغيۡر ٱلۡحق وإن يروۡا كل ءايةٖ لا يؤۡمنوا بها وإن يروۡا سبيل ٱلرشۡد لا يتخذوه سبيلا وإن يروۡا سبيل ٱلۡغي يتخذوه سبيلاۚ ذٰلك بأنهمۡ كذبوا بـٔايٰتنا وكانوا عنۡها غٰفلين
+ساصرف عن ءايتي الذين يتكبرون في الارض بغير الحق وان يروا كل ءاية لا يومنوا بها وان يروا سبيل الرشد لا يتخذوه سبيلا وان يروا سبيل الغي يتخذوه سبيلا ذلك بانهم كذبوا بايتنا وكانوا عنها غفلين
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

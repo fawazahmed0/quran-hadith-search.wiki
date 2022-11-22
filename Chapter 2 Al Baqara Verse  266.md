@@ -478,7 +478,7 @@ Ayawaddu 'Aĥadukum 'An Takūna Lahu Jannatun Min Nakhīlin Wa 'A'nābin Tajrī 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-أيود أحدكمۡ أن تكون له جنةٞ من نخيلٖ وأعۡنابٖ تجۡري من تحۡتها ٱلۡأنۡهٰر له فيها من كل ٱلثمرٰت وأصابه ٱلۡكبر وله ذريةٞ ضعفآء فأصابهآ إعۡصارٞ فيه نارٞ فٱحۡترقتۡۗ كذٰلك يبين ٱلله لكم ٱلۡأٓيٰت لعلكمۡ تتفكرون (إعصار: ريح شديدة)
+ايود احدكم ان تكون له جنة من نخيل واعناب تجري من تحتها الانهر له فيها من كل الثمرت واصابه الكبر وله ذرية ضعفاء فاصابها اعصار فيه نار فاحترقت كذلك يبين الله لكم الايت لعلكم تتفكرون (اعصار: ريح شديدة)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

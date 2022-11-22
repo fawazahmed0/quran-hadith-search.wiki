@@ -478,7 +478,7 @@ Wa 'Ilá Madyana 'Akhāhum Shu'aybāan Qāla Yā Qawmi A'budū Allāha Mā Lakum
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وإلىٰ مدۡين أخاهمۡ شعيۡباۚ قال يٰقوۡم ٱعۡبدوا ٱلله ما لكم منۡ إلٰه غيۡرهۖ قدۡ جآءتۡكم بينةٞ من ربكمۡۖ فأوۡفوا ٱلۡكيۡل وٱلۡميزان ولا تبۡخسوا ٱلناس أشۡيآءهمۡ ولا تفۡسدوا في ٱلۡأرۡض بعۡد إصۡلٰحهاۚ ذٰلكمۡ خيۡرٞ لكمۡ إن كنتم مؤۡمنين (ولا تبخسوا: لا تنقصوا)
+والى مدين اخاهم شعيبا قال يقوم اعبدوا الله ما لكم من اله غيره قد جاءتكم بينة من ربكم فاوفوا الكيل والميزان ولا تبخسوا الناس اشياءهم ولا تفسدوا في الارض بعد اصلحها ذلكم خير لكم ان كنتم مومنين (ولا تبخسوا: لا تنقصوا)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

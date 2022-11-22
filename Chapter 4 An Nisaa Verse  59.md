@@ -478,7 +478,7 @@ Yā 'Ayyuhā Al-Ladhīna 'Āmanū 'Aţī'ū Allāha Wa 'Aţī'ū Ar-Rasūla Wa '
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-يـٰٓأيها ٱلذين ءامنوٓا أطيعوا ٱلله وأطيعوا ٱلرسول وأولي ٱلۡأمۡر منكمۡۖ فإن تنٰزعۡتمۡ في شيۡءٖ فردوه إلى ٱلله وٱلرسول إن كنتمۡ تؤۡمنون بٱلله وٱلۡيوۡم ٱلۡأٓخرۚ ذٰلك خيۡرٞ وأحۡسن تأۡويلا (تاويلا: عاقبة، ومآلا)
+يايها الذين ءامنوا اطيعوا الله واطيعوا الرسول واولي الامر منكم فان تنزعتم في شيء فردوه الى الله والرسول ان كنتم تومنون بالله واليوم الاخر ذلك خير واحسن تاويلا (تاويلا: عاقبة، ومالا)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

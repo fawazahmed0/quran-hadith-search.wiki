@@ -478,7 +478,7 @@ Yā 'Ayyuhā An-Nāsu Đuriba Mathalun Fāstami'ū Lahu 'Inna Al-Ladhīna Tad'ū
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-يـٰٓأيها ٱلناس ضرب مثلٞ فٱسۡتمعوا لهٓۚ إن ٱلذين تدۡعون من دون ٱلله لن يخۡلقوا ذبابا ولو ٱجۡتمعوا لهۖ وإن يسۡلبۡهم ٱلذباب شيۡـٔا لا يسۡتنقذوه منۡهۚ ضعف ٱلطالب وٱلۡمطۡلوب (الطالب: المعبود من دون الله الذي أخذ منه شيء, والمطلوب: الذباب)
+يايها الناس ضرب مثل فاستمعوا له ان الذين تدعون من دون الله لن يخلقوا ذبابا ولو اجتمعوا له وان يسلبهم الذباب شيا لا يستنقذوه منه ضعف الطالب والمطلوب (الطالب: المعبود من دون الله الذي اخذ منه شيء, والمطلوب: الذباب)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

@@ -478,7 +478,7 @@ Qul Yā 'Ahla Al-Kitābi Lastum 'Alá Shay'in Ĥattá Tuqīmū At-Tawrāata Wa A
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-قلۡ يـٰٓأهۡل ٱلۡكتٰب لسۡتمۡ علىٰ شيۡء حتىٰ تقيموا ٱلتوۡرىٰة وٱلۡإنجيل ومآ أنزل إليۡكم من ربكمۡۗ وليزيدن كثيرا منۡهم مآ أنزل إليۡك من ربك طغۡيٰنا وكفۡراۖ فلا تأۡس على ٱلۡقوۡم ٱلۡكٰفرين (تقيموا: تعملوا)
+قل ياهل الكتب لستم على شيء حتى تقيموا التورىة والانجيل وما انزل اليكم من ربكم وليزيدن كثيرا منهم ما انزل اليك من ربك طغينا وكفرا فلا تاس على القوم الكفرين (تقيموا: تعملوا)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

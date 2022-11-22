@@ -478,7 +478,7 @@ Wa Quli Al-Ĥaqqu Min Rabbikum Faman Shā'a Falyu'umin Wa Man Shā'a Falyakfur '
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وقل ٱلۡحق من ربكمۡۖ فمن شآء فلۡيؤۡمن ومن شآء فلۡيكۡفرۡۚ إنآ أعۡتدۡنا للظـٰلمين نارا أحاط بهمۡ سرادقهاۚ وإن يسۡتغيثوا يغاثوا بمآءٖ كٱلۡمهۡل يشۡوي ٱلۡوجوهۚ بئۡس ٱلشراب وسآءتۡ مرۡتفقا (سرادقها: سورها, كالمهل: كالزيت العكر, وساءت مرتفقا: قبحت منزلا ومقاما)
+وقل الحق من ربكم فمن شاء فليومن ومن شاء فليكفر انا اعتدنا للظلمين نارا احاط بهم سرادقها وان يستغيثوا يغاثوا بماء كالمهل يشوي الوجوه بيس الشراب وساءت مرتفقا (سرادقها: سورها, كالمهل: كالزيت العكر, وساءت مرتفقا: قبحت منزلا ومقاما)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

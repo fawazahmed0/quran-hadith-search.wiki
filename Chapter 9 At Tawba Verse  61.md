@@ -478,7 +478,7 @@ Wa Minhumu Al-Ladhīna Yu'udhūna An-Nabīya Wa Yaqūlūna Huwa 'Udhunun Qul 'Ud
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-ومنۡهم ٱلذين يؤۡذون ٱلنبي ويقولون هو أذنٞۚ قلۡ أذن خيۡرٖ لكمۡ يؤۡمن بٱلله ويؤۡمن للۡمؤۡمنين ورحۡمةٞ للذين ءامنوا منكمۡۚ وٱلذين يؤۡذون رسول ٱلله لهمۡ عذاب أليمٞ (أذن: يستمع لكل ما يقال له، فيصدقه, ويؤمن للمؤمنين: يصدق المؤمنين فيما يخبرونه)
+ومنهم الذين يوذون النبي ويقولون هو اذن قل اذن خير لكم يومن بالله ويومن للمومنين ورحمة للذين ءامنوا منكم والذين يوذون رسول الله لهم عذاب اليم (اذن: يستمع لكل ما يقال له، فيصدقه, ويومن للمومنين: يصدق المومنين فيما يخبرونه)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

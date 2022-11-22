@@ -478,7 +478,7 @@ Aw Taqūlū Law 'Annā 'Unzila 'Alaynā Al-Kitābu Lakunnā 'Ahdá Minhum Faqad 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-أوۡ تقولوا لوۡ أنآ أنزل عليۡنا ٱلۡكتٰب لكنآ أهۡدىٰ منۡهمۡۚ فقدۡ جآءكم بينةٞ من ربكمۡ وهدى ورحۡمةٞۚ فمنۡ أظۡلم ممن كذب بـٔايٰت ٱلله وصدف عنۡهاۗ سنجۡزي ٱلذين يصۡدفون عنۡ ءايٰتنا سوٓء ٱلۡعذاب بما كانوا يصۡدفون (وصدف: أعرض)
+او تقولوا لو انا انزل علينا الكتب لكنا اهدى منهم فقد جاءكم بينة من ربكم وهدى ورحمة فمن اظلم ممن كذب بايت الله وصدف عنها سنجزي الذين يصدفون عن ءايتنا سوء العذاب بما كانوا يصدفون (وصدف: اعرض)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

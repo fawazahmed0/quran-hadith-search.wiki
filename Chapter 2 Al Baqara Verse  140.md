@@ -478,7 +478,7 @@ Am Taqūlūna 'Inna 'Ibrāhīma Wa 'Ismā'īla Wa 'Isĥāqa Wa Ya'qūba Wa Al-'A
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-أمۡ تقولون إن إبۡرٰهـۧم وإسۡمٰعيل وإسۡحٰق ويعۡقوب وٱلۡأسۡباط كانوا هودا أوۡ نصٰرىٰۗ قلۡ ءأنتمۡ أعۡلم أم ٱللهۗ ومنۡ أظۡلم ممن كتم شهٰدة عنده من ٱللهۗ وما ٱلله بغٰفل عما تعۡملون
+ام تقولون ان ابرهم واسمعيل واسحق ويعقوب والاسباط كانوا هودا او نصرى قل ءانتم اعلم ام الله ومن اظلم ممن كتم شهدة عنده من الله وما الله بغفل عما تعملون
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

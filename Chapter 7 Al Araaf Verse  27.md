@@ -478,7 +478,7 @@ Yā Banī 'Ādama Lā Yaftinannakumu Ash-Shayţānu Kamā 'Akhraja 'Abawaykum Mi
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-يٰبنيٓ ءادم لا يفۡتننكم ٱلشيۡطٰن كمآ أخۡرج أبويۡكم من ٱلۡجنة ينزع عنۡهما لباسهما ليريهما سوۡءٰتهمآۚ إنه يرىٰكمۡ هو وقبيله منۡ حيۡث لا تروۡنهمۡۗ إنا جعلۡنا ٱلشيٰطين أوۡليآء للذين لا يؤۡمنون (يفتننكم: يضلنكم، ويخدعنكم)
+يبني ءادم لا يفتننكم الشيطن كما اخرج ابويكم من الجنة ينزع عنهما لباسهما ليريهما سوءتهما انه يرىكم هو وقبيله من حيث لا ترونهم انا جعلنا الشيطين اولياء للذين لا يومنون (يفتننكم: يضلنكم، ويخدعنكم)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

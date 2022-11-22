@@ -478,7 +478,7 @@ Wa Laqad Ba'athnā Fī Kulli 'Ummatin Rasūlāan 'Ani Au'budū Allāha Wa Ajtani
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-ولقدۡ بعثۡنا في كل أمةٖ رسولا أن ٱعۡبدوا ٱلله وٱجۡتنبوا ٱلطـٰغوتۖ فمنۡهم منۡ هدى ٱلله ومنۡهم منۡ حقتۡ عليۡه ٱلضلٰلةۚ فسيروا في ٱلۡأرۡض فٱنظروا كيۡف كان عٰقبة ٱلۡمكذبين (الطاغوت: ما يعبد من دون الله)
+ولقد بعثنا في كل امة رسولا ان اعبدوا الله واجتنبوا الطغوت فمنهم من هدى الله ومنهم من حقت عليه الضللة فسيروا في الارض فانظروا كيف كان عقبة المكذبين (الطاغوت: ما يعبد من دون الله)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

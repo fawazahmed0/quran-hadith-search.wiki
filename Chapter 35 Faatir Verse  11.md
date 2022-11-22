@@ -478,7 +478,7 @@ Wa Allāhu Khalaqakum Min Turābin Thumma Min Nuţfatin Thumma Ja'alakum 'Azwāj
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وٱلله خلقكم من ترابٖ ثم من نطۡفةٖ ثم جعلكمۡ أزۡوٰجاۚ وما تحۡمل منۡ أنثىٰ ولا تضع إلا بعلۡمهۚ وما يعمر من معمرٖ ولا ينقص منۡ عمرهٓ إلا في كتٰبۚ إن ذٰلك على ٱلله يسيرٞ (أزواجا: ذكورا وإناثا, معمر: طويل العمر, في كتاب: هو: اللوح المحفوظ)
+والله خلقكم من تراب ثم من نطفة ثم جعلكم ازوجا وما تحمل من انثى ولا تضع الا بعلمه وما يعمر من معمر ولا ينقص من عمره الا في كتب ان ذلك على الله يسير (ازواجا: ذكورا واناثا, معمر: طويل العمر, في كتاب: هو: اللوح المحفوظ)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

@@ -478,7 +478,7 @@ Kāna An-Nāsu 'Ummatan Wāĥidatan Faba'atha Allāhu An-Nabīyīna Mubashirīna
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-كان ٱلناس أمة وٰحدة فبعث ٱلله ٱلنبيـۧن مبشرين ومنذرين وأنزل معهم ٱلۡكتٰب بٱلۡحق ليحۡكم بيۡن ٱلناس فيما ٱخۡتلفوا فيهۚ وما ٱخۡتلف فيه إلا ٱلذين أوتوه منۢ بعۡد ما جآءتۡهم ٱلۡبينٰت بغۡيۢا بيۡنهمۡۖ فهدى ٱلله ٱلذين ءامنوا لما ٱخۡتلفوا فيه من ٱلۡحق بإذۡنهۗ وٱلله يهۡدي من يشآء إلىٰ صرٰطٖ مسۡتقيم
+كان الناس امة وحدة فبعث الله النبين مبشرين ومنذرين وانزل معهم الكتب بالحق ليحكم بين الناس فيما اختلفوا فيه وما اختلف فيه الا الذين اوتوه من بعد ما جاءتهم البينت بغيا بينهم فهدى الله الذين ءامنوا لما اختلفوا فيه من الحق باذنه والله يهدي من يشاء الى صرط مستقيم
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

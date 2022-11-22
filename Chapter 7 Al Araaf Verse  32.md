@@ -478,7 +478,7 @@ Qul Man Ĥarrama Zīnata Allāhi Allatī 'Akhraja Li'ibādihi Wa Aţ-Ţayyibāti
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-قلۡ منۡ حرم زينة ٱلله ٱلتيٓ أخۡرج لعباده وٱلطيبٰت من ٱلرزۡقۚ قلۡ هي للذين ءامنوا في ٱلۡحيوٰة ٱلدنۡيا خالصة يوۡم ٱلۡقيٰمةۗ كذٰلك نفصل ٱلۡأٓيٰت لقوۡمٖ يعۡلمون
+قل من حرم زينة الله التي اخرج لعباده والطيبت من الرزق قل هي للذين ءامنوا في الحيوة الدنيا خالصة يوم القيمة كذلك نفصل الايت لقوم يعلمون
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

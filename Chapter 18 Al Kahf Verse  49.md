@@ -478,7 +478,7 @@ Wa Wuđi'a Al-Kitābu Fatará Al-Mujrimīna Mushfiqīna Mimmā Fīhi Wa Yaqūlū
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-ووضع ٱلۡكتٰب فترى ٱلۡمجۡرمين مشۡفقين مما فيه ويقولون يٰويۡلتنا مال هٰذا ٱلۡكتٰب لا يغادر صغيرة ولا كبيرة إلآ أحۡصىٰهاۚ ووجدوا ما عملوا حاضراۗ ولا يظۡلم ربك أحدا (ووضع الكتاب: كتاب أعمال كل واحد في يمينه، أو شماله, لا يغادر: لا يترك, حاضرا: مثبتا)
+ووضع الكتب فترى المجرمين مشفقين مما فيه ويقولون يويلتنا مال هذا الكتب لا يغادر صغيرة ولا كبيرة الا احصىها ووجدوا ما عملوا حاضرا ولا يظلم ربك احدا (ووضع الكتاب: كتاب اعمال كل واحد في يمينه، او شماله, لا يغادر: لا يترك, حاضرا: مثبتا)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

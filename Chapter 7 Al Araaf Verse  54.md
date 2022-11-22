@@ -478,7 +478,7 @@ Inna Rabbakumu Allāhu Al-Ladhī Khalaqa As-Samāwāti Wa Al-'Arđa Fī Sittati 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-إن ربكم ٱلله ٱلذي خلق ٱلسمٰوٰت وٱلۡأرۡض في ستة أيامٖ ثم ٱسۡتوىٰ على ٱلۡعرۡشۖ يغۡشي ٱليۡل ٱلنهار يطۡلبه حثيثا وٱلشمۡس وٱلۡقمر وٱلنجوم مسخرٰتۭ بأمۡرهٓۗ ألا له ٱلۡخلۡق وٱلۡأمۡرۗ تبارك ٱلله رب ٱلۡعٰلمين (استوى: علا، وارتفع, يغشي: يغطي، ويدخل, حثيثا: سريعا، دائما, تبارك: تعالى، وتعاظم، وتنزه)
+ان ربكم الله الذي خلق السموت والارض في ستة ايام ثم استوى على العرش يغشي اليل النهار يطلبه حثيثا والشمس والقمر والنجوم مسخرت بامره الا له الخلق والامر تبارك الله رب العلمين (استوى: علا، وارتفع, يغشي: يغطي، ويدخل, حثيثا: سريعا، دايما, تبارك: تعالى، وتعاظم، وتنزه)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

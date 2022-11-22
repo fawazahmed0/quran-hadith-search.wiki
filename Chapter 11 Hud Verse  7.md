@@ -478,7 +478,7 @@ Wa Huwa Al-Ladhī Khalaqa As-Samāwāti Wa Al-'Arđa Fī Sittati 'Ayyāmin Wa K�
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وهو ٱلذي خلق ٱلسمٰوٰت وٱلۡأرۡض في ستة أيامٖ وكان عرۡشه على ٱلۡمآء ليبۡلوكمۡ أيكمۡ أحۡسن عملاۗ ولئن قلۡت إنكم مبۡعوثون منۢ بعۡد ٱلۡموۡت ليقولن ٱلذين كفروٓا إنۡ هٰذآ إلا سحۡرٞ مبينٞ (ليبلوكم: ليختبركم)
+وهو الذي خلق السموت والارض في ستة ايام وكان عرشه على الماء ليبلوكم ايكم احسن عملا ولين قلت انكم مبعوثون من بعد الموت ليقولن الذين كفروا ان هذا الا سحر مبين (ليبلوكم: ليختبركم)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

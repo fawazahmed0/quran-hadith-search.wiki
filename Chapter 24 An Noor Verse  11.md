@@ -478,7 +478,7 @@ Inna Al-Ladhīna Jā'ū Bil-'Ifki 'Uşbatun Minkum Lā Taĥsabūhu Sharrāan Lak
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-إن ٱلذين جآءو بٱلۡإفۡك عصۡبةٞ منكمۡۚ لا تحۡسبوه شرا لكمۖ بلۡ هو خيۡرٞ لكمۡۚ لكل ٱمۡريٕٖ منۡهم ما ٱكۡتسب من ٱلۡإثۡمۚ وٱلذي تولىٰ كبۡره منۡهمۡ له عذاب عظيمٞ (بالإفك: أشنع الكذب، وهو رمي أم المؤمنين عائشة رضي الله عنها بالزنى, عصبة منكم: جماعة منكم, تولى كبره: تحمل معظمه)
+ان الذين جاءو بالافك عصبة منكم لا تحسبوه شرا لكم بل هو خير لكم لكل امري منهم ما اكتسب من الاثم والذي تولى كبره منهم له عذاب عظيم (بالافك: اشنع الكذب، وهو رمي ام المومنين عايشة رضي الله عنها بالزنى, عصبة منكم: جماعة منكم, تولى كبره: تحمل معظمه)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

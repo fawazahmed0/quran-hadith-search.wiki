@@ -478,7 +478,7 @@ Wa Min 'Ahli Al-Kitābi Man 'In Ta'manhu Biqinţārin Yu'uaddihi 'Ilayka Wa Minh
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-۞ومنۡ أهۡل ٱلۡكتٰب منۡ إن تأۡمنۡه بقنطارٖ يؤدهٓ إليۡك ومنۡهم منۡ إن تأۡمنۡه بدينارٖ لا يؤدهٓ إليۡك إلا ما دمۡت عليۡه قآئماۗ ذٰلك بأنهمۡ قالوا ليۡس عليۡنا في ٱلۡأميـۧن سبيلٞ ويقولون على ٱلله ٱلۡكذب وهمۡ يعۡلمون (بقنطار: المال الكثير, الأميين: العرب؛ لأنهم أمة أمية)
+۞ومن اهل الكتب من ان تامنه بقنطار يوده اليك ومنهم من ان تامنه بدينار لا يوده اليك الا ما دمت عليه قايما ذلك بانهم قالوا ليس علينا في الامين سبيل ويقولون على الله الكذب وهم يعلمون (بقنطار: المال الكثير, الاميين: العرب؛ لانهم امة امية)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

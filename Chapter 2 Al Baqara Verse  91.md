@@ -478,7 +478,7 @@ Wa 'Idhā Qīla Lahum 'Āminū Bimā 'Anzala Allāhu Qālū Nu'uminu Bimā 'Unzi
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وإذا قيل لهمۡ ءامنوا بمآ أنزل ٱلله قالوا نؤۡمن بمآ أنزل عليۡنا ويكۡفرون بما ورآءه وهو ٱلۡحق مصدقا لما معهمۡۗ قلۡ فلم تقۡتلون أنۢبيآء ٱلله من قبۡل إن كنتم مؤۡمنين
+واذا قيل لهم ءامنوا بما انزل الله قالوا نومن بما انزل علينا ويكفرون بما وراءه وهو الحق مصدقا لما معهم قل فلم تقتلون انبياء الله من قبل ان كنتم مومنين
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

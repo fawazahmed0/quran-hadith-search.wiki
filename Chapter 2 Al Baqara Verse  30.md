@@ -478,7 +478,7 @@ Wa 'Idh Qāla Rabbuka Lilmalā'ikati 'Innī Jā'ilun Fī Al-'Arđi Khalīfatan Q
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وإذۡ قال ربك للۡملـٰٓئكة إني جاعلٞ في ٱلۡأرۡض خليفةۖ قالوٓا أتجۡعل فيها من يفۡسد فيها ويسۡفك ٱلدمآء ونحۡن نسبح بحمۡدك ونقدس لكۖ قال إنيٓ أعۡلم ما لا تعۡلمون (خليفة: أقواما يخلف بعضهم بعضا, ويسفك: يريق, ونقدس لك: نمجدك، ونطهر ذكرك عما لا يليق)
+واذ قال ربك للمليكة اني جاعل في الارض خليفة قالوا اتجعل فيها من يفسد فيها ويسفك الدماء ونحن نسبح بحمدك ونقدس لك قال اني اعلم ما لا تعلمون (خليفة: اقواما يخلف بعضهم بعضا, ويسفك: يريق, ونقدس لك: نمجدك، ونطهر ذكرك عما لا يليق)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

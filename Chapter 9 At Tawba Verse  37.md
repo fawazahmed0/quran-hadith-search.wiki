@@ -478,7 +478,7 @@ Innamā An-Nasī'u Ziyādatun Fī Al-Kufri Yuđallu Bihi Al-Ladhīna Kafarū Yu�
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-إنما ٱلنسيٓء زيادةٞ في ٱلۡكفۡرۖ يضل به ٱلذين كفروا يحلونه عاما ويحرمونه عاما ليواطـٔوا عدة ما حرم ٱلله فيحلوا ما حرم ٱللهۚ زين لهمۡ سوٓء أعۡمٰلهمۡۗ وٱلله لا يهۡدي ٱلۡقوۡم ٱلۡكٰفرين (النسيء: التاخير لحرمة شهر إلى شهر آخر, ليواطئوا: ليوافقوا, عدة: عدد)
+انما النسيء زيادة في الكفر يضل به الذين كفروا يحلونه عاما ويحرمونه عاما ليواطوا عدة ما حرم الله فيحلوا ما حرم الله زين لهم سوء اعملهم والله لا يهدي القوم الكفرين (النسيء: التاخير لحرمة شهر الى شهر اخر, ليواطيوا: ليوافقوا, عدة: عدد)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

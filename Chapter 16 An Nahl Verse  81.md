@@ -478,7 +478,7 @@ Wa Allāhu Ja'ala Lakum Mimmā Khalaqa Žilālāan Wa Ja'ala Lakum Mina Al-Jibā
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وٱلله جعل لكم مما خلق ظلٰلا وجعل لكم من ٱلۡجبال أكۡنٰنا وجعل لكمۡ سرٰبيل تقيكم ٱلۡحر وسرٰبيل تقيكم بأۡسكمۡۚ كذٰلك يتم نعۡمته عليۡكمۡ لعلكمۡ تسۡلمون (ظلالا: أشياء تستظلون بها؛ كالأشجار, أكنانا: مواضع تستكنون بها مثل الكهوف, سرابيل: ثيابا, باسكم: حربكم)
+والله جعل لكم مما خلق ظللا وجعل لكم من الجبال اكننا وجعل لكم سربيل تقيكم الحر وسربيل تقيكم باسكم كذلك يتم نعمته عليكم لعلكم تسلمون (ظلالا: اشياء تستظلون بها؛ كالاشجار, اكنانا: مواضع تستكنون بها مثل الكهوف, سرابيل: ثيابا, باسكم: حربكم)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

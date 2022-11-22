@@ -478,7 +478,7 @@ Alam Tara 'Ilá Al-Ladhīna Yaz'umūna 'Annahum 'Āmanū Bimā 'Unzila 'Ilayka W
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-ألمۡ تر إلى ٱلذين يزۡعمون أنهمۡ ءامنوا بمآ أنزل إليۡك ومآ أنزل من قبۡلك يريدون أن يتحاكموٓا إلى ٱلطـٰغوت وقدۡ أمروٓا أن يكۡفروا بهۖ ويريد ٱلشيۡطٰن أن يضلهمۡ ضلٰلۢا بعيدا (الطاغوت: الباطل الذي لم يشرعه الله)
+الم تر الى الذين يزعمون انهم ءامنوا بما انزل اليك وما انزل من قبلك يريدون ان يتحاكموا الى الطغوت وقد امروا ان يكفروا به ويريد الشيطن ان يضلهم ضللا بعيدا (الطاغوت: الباطل الذي لم يشرعه الله)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

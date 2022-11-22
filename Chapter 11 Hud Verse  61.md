@@ -478,7 +478,7 @@ Wa 'Ilá Thamūda 'Akhāhum Şāliĥāan Qāla Yā Qawmi A'budū Allāha Mā Lak
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-۞وإلىٰ ثمود أخاهمۡ صٰلحاۚ قال يٰقوۡم ٱعۡبدوا ٱلله ما لكم منۡ إلٰه غيۡرهۖ هو أنشأكم من ٱلۡأرۡض وٱسۡتعۡمركمۡ فيها فٱسۡتغۡفروه ثم توبوٓا إليۡهۚ إن ربي قريبٞ مجيبٞ (أنشأكم: ابتدأ خلقكم, واستعمركم فيها: جعلكم عمارا لها)
+۞والى ثمود اخاهم صلحا قال يقوم اعبدوا الله ما لكم من اله غيره هو انشاكم من الارض واستعمركم فيها فاستغفروه ثم توبوا اليه ان ربي قريب مجيب (انشاكم: ابتدا خلقكم, واستعمركم فيها: جعلكم عمارا لها)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

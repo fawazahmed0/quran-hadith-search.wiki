@@ -478,7 +478,7 @@ Qul 'Aţī'ū Allāha Wa 'Aţī'ū Ar-Rasūla Fa'in Tawallaw Fa'innamā 'Alayhi 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-قلۡ أطيعوا ٱلله وأطيعوا ٱلرسولۖ فإن تولوۡا فإنما عليۡه ما حمل وعليۡكم ما حملۡتمۡۖ وإن تطيعوه تهۡتدواۚ وما على ٱلرسول إلا ٱلۡبلٰغ ٱلۡمبين (عليه ما حمل: على الرسول فعل ما أمر به من تبليغ الرسالة, وعليكم ما حملتم: عليكم فعل ما كلفتم به من الامتثال)
+قل اطيعوا الله واطيعوا الرسول فان تولوا فانما عليه ما حمل وعليكم ما حملتم وان تطيعوه تهتدوا وما على الرسول الا البلغ المبين (عليه ما حمل: على الرسول فعل ما امر به من تبليغ الرسالة, وعليكم ما حملتم: عليكم فعل ما كلفتم به من الامتثال)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

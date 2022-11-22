@@ -478,7 +478,7 @@ Wa La'in 'Atayta Al-Ladhīna 'Ūtū Al-Kitāba Bikulli 'Āyatin Mā Tabi'ū Qibl
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-ولئنۡ أتيۡت ٱلذين أوتوا ٱلۡكتٰب بكل ءايةٖ ما تبعوا قبۡلتكۚ ومآ أنت بتابعٖ قبۡلتهمۡۚ وما بعۡضهم بتابعٖ قبۡلة بعۡضٖۚ ولئن ٱتبعۡت أهۡوآءهم منۢ بعۡد ما جآءك من ٱلۡعلۡم إنك إذا لمن ٱلظـٰلمين
+ولين اتيت الذين اوتوا الكتب بكل ءاية ما تبعوا قبلتك وما انت بتابع قبلتهم وما بعضهم بتابع قبلة بعض ولين اتبعت اهواءهم من بعد ما جاءك من العلم انك اذا لمن الظلمين
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

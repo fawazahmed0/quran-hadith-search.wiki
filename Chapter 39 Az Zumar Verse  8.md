@@ -478,7 +478,7 @@ Wa 'Idhā Massa Al-'Insāna Đurrun Da'ā Rabbahu Munībāan 'Ilayhi Thumma 'Idh
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-۞وإذا مس ٱلۡإنسٰن ضرٞ دعا ربه منيبا إليۡه ثم إذا خوله نعۡمة منۡه نسي ما كان يدۡعوٓا إليۡه من قبۡل وجعل لله أندادا ليضل عن سبيلهۚ قلۡ تمتعۡ بكفۡرك قليلا إنك منۡ أصۡحٰب ٱلنار (منيبا إليه: راجعا إليه، مستغيثا به, خوله: أعطاه ومنحه, أندادا: شركاء، وأمثالا)
+۞واذا مس الانسن ضر دعا ربه منيبا اليه ثم اذا خوله نعمة منه نسي ما كان يدعوا اليه من قبل وجعل لله اندادا ليضل عن سبيله قل تمتع بكفرك قليلا انك من اصحب النار (منيبا اليه: راجعا اليه، مستغيثا به, خوله: اعطاه ومنحه, اندادا: شركاء، وامثالا)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

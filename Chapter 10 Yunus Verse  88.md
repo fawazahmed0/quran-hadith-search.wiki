@@ -478,7 +478,7 @@ Wa Qāla Mūsá Rabbanā 'Innaka 'Ātayta Fir'awna Wa Mala'ahu Zīnatan Wa 'Amw�
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وقال موسىٰ ربنآ إنك ءاتيۡت فرۡعوۡن وملأه زينة وأمۡوٰلا في ٱلۡحيوٰة ٱلدنۡيا ربنا ليضلوا عن سبيلكۖ ربنا ٱطۡمسۡ علىٰٓ أمۡوٰلهمۡ وٱشۡددۡ علىٰ قلوبهمۡ فلا يؤۡمنوا حتىٰ يروا ٱلۡعذاب ٱلۡأليم (اطمس على أموالهم: أتلفها, واشدد على قلوبهم: اختم عليها حتى لا تؤمن)
+وقال موسى ربنا انك ءاتيت فرعون وملاه زينة وامولا في الحيوة الدنيا ربنا ليضلوا عن سبيلك ربنا اطمس على امولهم واشدد على قلوبهم فلا يومنوا حتى يروا العذاب الاليم (اطمس على اموالهم: اتلفها, واشدد على قلوبهم: اختم عليها حتى لا تومن)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

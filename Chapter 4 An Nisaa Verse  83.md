@@ -478,7 +478,7 @@ Wa 'Idhā Jā'ahum 'Amrun Mina Al-'Amni 'Awi Al-Khawfi 'Adhā'ū Bihi Wa Law Rad
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وإذا جآءهمۡ أمۡرٞ من ٱلۡأمۡن أو ٱلۡخوۡف أذاعوا بهۖ ولوۡ ردوه إلى ٱلرسول وإلىٰٓ أولي ٱلۡأمۡر منۡهمۡ لعلمه ٱلذين يسۡتنۢبطونه منۡهمۡۗ ولوۡلا فضۡل ٱلله عليۡكمۡ ورحۡمته لٱتبعۡتم ٱلشيۡطٰن إلا قليلا (أذاعوا به: أفشوه)
+واذا جاءهم امر من الامن او الخوف اذاعوا به ولو ردوه الى الرسول والى اولي الامر منهم لعلمه الذين يستنبطونه منهم ولولا فضل الله عليكم ورحمته لاتبعتم الشيطن الا قليلا (اذاعوا به: افشوه)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

@@ -478,7 +478,7 @@ Wa 'Ilá Thamūda 'Akhāhum Şāliĥāan Qāla Yā Qawmi A'budū Allāha Mā Lak
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وإلىٰ ثمود أخاهمۡ صٰلحاۚ قال يٰقوۡم ٱعۡبدوا ٱلله ما لكم منۡ إلٰه غيۡرهۖ قدۡ جآءتۡكم بينةٞ من ربكمۡۖ هٰذه ناقة ٱلله لكمۡ ءايةۖ فذروها تأۡكلۡ فيٓ أرۡض ٱللهۖ ولا تمسوها بسوٓءٖ فيأۡخذكمۡ عذاب أليمٞ
+والى ثمود اخاهم صلحا قال يقوم اعبدوا الله ما لكم من اله غيره قد جاءتكم بينة من ربكم هذه ناقة الله لكم ءاية فذروها تاكل في ارض الله ولا تمسوها بسوء فياخذكم عذاب اليم
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

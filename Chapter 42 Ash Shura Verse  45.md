@@ -478,7 +478,7 @@ Wa Tarāhum Yu'rađūna 'Alayhā Khāshi'īna Mina Adh-Dhulli Yanžurūna Min Ţ
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وترىٰهمۡ يعۡرضون عليۡها خٰشعين من ٱلذل ينظرون من طرۡف خفيٖۗ وقال ٱلذين ءامنوٓا إن ٱلۡخٰسرين ٱلذين خسروٓا أنفسهمۡ وأهۡليهمۡ يوۡم ٱلۡقيٰمةۗ ألآ إن ٱلظـٰلمين في عذابٖ مقيمٖ (خاشعين: خاضعين متضائلين, ينظرون من طرف خفي: يسارقون النظر، ولا ينظرون بملء أعينهم)
+وترىهم يعرضون عليها خشعين من الذل ينظرون من طرف خفي وقال الذين ءامنوا ان الخسرين الذين خسروا انفسهم واهليهم يوم القيمة الا ان الظلمين في عذاب مقيم (خاشعين: خاضعين متضايلين, ينظرون من طرف خفي: يسارقون النظر، ولا ينظرون بملء اعينهم)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

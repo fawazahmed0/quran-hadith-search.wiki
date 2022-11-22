@@ -478,7 +478,7 @@ Wa Jā'ahu Qawmuhu Yuhra'ūna 'Ilayhi Wa Min Qablu Kānū Ya'malūna As-Sayyi'ā
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وجآءه قوۡمه يهۡرعون إليۡه ومن قبۡل كانوا يعۡملون ٱلسيـٔاتۚ قال يٰقوۡم هـٰٓؤلآء بناتي هن أطۡهر لكمۡۖ فٱتقوا ٱلله ولا تخۡزون في ضيۡفيٓۖ أليۡس منكمۡ رجلٞ رشيدٞ (يهرعون: يسرعون, ولا تخزون: لا تفضحوني, رشيد: يامر بالمعروف، وينهى عن المنكر)
+وجاءه قومه يهرعون اليه ومن قبل كانوا يعملون السيات قال يقوم هولاء بناتي هن اطهر لكم فاتقوا الله ولا تخزون في ضيفي اليس منكم رجل رشيد (يهرعون: يسرعون, ولا تخزون: لا تفضحوني, رشيد: يامر بالمعروف، وينهى عن المنكر)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

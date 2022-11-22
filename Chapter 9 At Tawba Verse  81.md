@@ -478,7 +478,7 @@ Fariĥa Al-Mukhallafūna Bimaq'adihim Khilāfa Rasūli Allāhi Wa Karihū 'An Yu
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-فرح ٱلۡمخلفون بمقۡعدهمۡ خلٰف رسول ٱلله وكرهوٓا أن يجٰهدوا بأمۡوٰلهمۡ وأنفسهمۡ في سبيل ٱلله وقالوا لا تنفروا في ٱلۡحرۗ قلۡ نار جهنم أشد حراۚ لوۡ كانوا يفۡقهون (بمقعدهم: بقعودهم, خلاف: مخالفين)
+فرح المخلفون بمقعدهم خلف رسول الله وكرهوا ان يجهدوا بامولهم وانفسهم في سبيل الله وقالوا لا تنفروا في الحر قل نار جهنم اشد حرا لو كانوا يفقهون (بمقعدهم: بقعودهم, خلاف: مخالفين)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

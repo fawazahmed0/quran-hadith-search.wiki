@@ -478,7 +478,7 @@ Allāhu Al-Ladhī Rafa'a As-Samāwāti Bighayri 'Amadin Tarawnahā Thumma Astaw�
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-ٱلله ٱلذي رفع ٱلسمٰوٰت بغيۡر عمدٖ تروۡنهاۖ ثم ٱسۡتوىٰ على ٱلۡعرۡشۖ وسخر ٱلشمۡس وٱلۡقمرۖ كلٞ يجۡري لأجلٖ مسمىۚ يدبر ٱلۡأمۡر يفصل ٱلۡأٓيٰت لعلكم بلقآء ربكمۡ توقنون (استوى على العرش: علا وارتفع واستقر، كما يليق به)
+الله الذي رفع السموت بغير عمد ترونها ثم استوى على العرش وسخر الشمس والقمر كل يجري لاجل مسمى يدبر الامر يفصل الايت لعلكم بلقاء ربكم توقنون (استوى على العرش: علا وارتفع واستقر، كما يليق به)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

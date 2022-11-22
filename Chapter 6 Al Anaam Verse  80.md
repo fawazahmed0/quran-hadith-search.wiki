@@ -478,7 +478,7 @@ Wa Ĥājjahu Qawmuhu Qāla 'Atuĥājjūnī Fī Allāhi Wa Qad Hadāni Wa Lā 'Ak
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وحآجه قوۡمهۚ قال أتحـٰٓجوٓني في ٱلله وقدۡ هدىٰنۚ ولآ أخاف ما تشۡركون بهٓ إلآ أن يشآء ربي شيۡـٔاۚ وسع ربي كل شيۡء علۡماۚ أفلا تتذكرون
+وحاجه قومه قال اتحجوني في الله وقد هدىن ولا اخاف ما تشركون به الا ان يشاء ربي شيا وسع ربي كل شيء علما افلا تتذكرون
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

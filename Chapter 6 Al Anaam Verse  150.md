@@ -478,7 +478,7 @@ Qul Halumma Shuhadā'akumu Al-Ladhīna Yash/hadūna 'Anna Allāha Ĥarrama Hādh
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-قلۡ هلم شهدآءكم ٱلذين يشۡهدون أن ٱلله حرم هٰذاۖ فإن شهدوا فلا تشۡهدۡ معهمۡۚ ولا تتبعۡ أهۡوآء ٱلذين كذبوا بـٔايٰتنا وٱلذين لا يؤۡمنون بٱلۡأٓخرة وهم بربهمۡ يعۡدلون (هلم: هاتوا, شهداءكم: شهودكم, يعدلون: يسوون به غيره ويشركون)
+قل هلم شهداءكم الذين يشهدون ان الله حرم هذا فان شهدوا فلا تشهد معهم ولا تتبع اهواء الذين كذبوا بايتنا والذين لا يومنون بالاخرة وهم بربهم يعدلون (هلم: هاتوا, شهداءكم: شهودكم, يعدلون: يسوون به غيره ويشركون)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

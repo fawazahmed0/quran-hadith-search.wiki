@@ -478,7 +478,7 @@ Wa 'Idh Ja'alnā Al-Bayta Mathābatan Lilnnāsi Wa 'Amnāan Wa Attakhidhū Min M
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وإذۡ جعلۡنا ٱلۡبيۡت مثابة للناس وأمۡنا وٱتخذوا من مقام إبۡرٰهـۧم مصلىۖ وعهدۡنآ إلىٰٓ إبۡرٰهـۧم وإسۡمٰعيل أن طهرا بيۡتي للطآئفين وٱلۡعٰكفين وٱلركع ٱلسجود (مثابة: مرجعا ياتونه، ثم يرجعون إلى أهليهم)
+واذ جعلنا البيت مثابة للناس وامنا واتخذوا من مقام ابرهم مصلى وعهدنا الى ابرهم واسمعيل ان طهرا بيتي للطايفين والعكفين والركع السجود (مثابة: مرجعا ياتونه، ثم يرجعون الى اهليهم)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

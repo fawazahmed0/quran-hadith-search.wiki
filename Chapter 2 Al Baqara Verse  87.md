@@ -478,7 +478,7 @@ Wa Laqad 'Ātaynā Mūsá Al-Kitāba Wa Qaffaynā Min Ba'dihi Bir-Rusuli Wa 'Āt
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-ولقدۡ ءاتيۡنا موسى ٱلۡكتٰب وقفيۡنا منۢ بعۡده بٱلرسلۖ وءاتيۡنا عيسى ٱبۡن مرۡيم ٱلۡبينٰت وأيدۡنٰه بروح ٱلۡقدسۗ أفكلما جآءكمۡ رسولۢ بما لا تهۡوىٰٓ أنفسكم ٱسۡتكۡبرۡتمۡ ففريقا كذبۡتمۡ وفريقا تقۡتلون (وقفينا: أتبعنا, وأيدناه: قويناه)
+ولقد ءاتينا موسى الكتب وقفينا من بعده بالرسل وءاتينا عيسى ابن مريم البينت وايدنه بروح القدس افكلما جاءكم رسول بما لا تهوى انفسكم استكبرتم ففريقا كذبتم وفريقا تقتلون (وقفينا: اتبعنا, وايدناه: قويناه)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

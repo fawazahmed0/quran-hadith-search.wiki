@@ -478,7 +478,7 @@ Ula'ika Al-Ladhina 'An'ama Allahu 'Alayhim Mina An-Nabiyina Min Dhurriyati 'Adam
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-أولـٰٓئك ٱلذين أنۡعم ٱلله عليۡهم من ٱلنبيـۧن من ذرية ءادم وممنۡ حملۡنا مع نوحٖ ومن ذرية إبۡرٰهيم وإسۡرـٰٓءيل وممنۡ هديۡنا وٱجۡتبيۡنآۚ إذا تتۡلىٰ عليۡهمۡ ءايٰت ٱلرحۡمٰن خرواۤ سجداۤ وبكيا۩ (وإسرائيل: يعقوب - عليه السلام -, واجتبينا: اصطفينا)
+اوليك الذين انعم الله عليهم من النبين من ذرية ءادم وممن حملنا مع نوح ومن ذرية ابرهيم واسرءيل وممن هدينا واجتبينا اذا تتلى عليهم ءايت الرحمن خروا سجدا وبكيا۩ (واسراييل: يعقوب - عليه السلام -, واجتبينا: اصطفينا)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

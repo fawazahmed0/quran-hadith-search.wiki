@@ -478,7 +478,7 @@ Qālū Yā Lūţu 'Innā Rusulu Rabbika Lan Yaşilū 'Ilayka Fa'asri Bi'ahlika B
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-قالوا يٰلوط إنا رسل ربك لن يصلوٓا إليۡكۖ فأسۡر بأهۡلك بقطۡعٖ من ٱليۡل ولا يلۡتفتۡ منكمۡ أحد إلا ٱمۡرأتكۖ إنه مصيبها مآ أصابهمۡۚ إن موۡعدهم ٱلصبۡحۚ أليۡس ٱلصبۡح بقريبٖ (فأسر: فاخرج, بقطع من الليل: ببقية من الليل)
+قالوا يلوط انا رسل ربك لن يصلوا اليك فاسر باهلك بقطع من اليل ولا يلتفت منكم احد الا امراتك انه مصيبها ما اصابهم ان موعدهم الصبح اليس الصبح بقريب (فاسر: فاخرج, بقطع من الليل: ببقية من الليل)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

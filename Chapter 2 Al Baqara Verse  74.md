@@ -478,7 +478,7 @@ Thumma Qasat Qulūbukum Min Ba'di Dhālika Fahiya Kālĥijārati 'Aw 'Ashaddu Qa
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-ثم قستۡ قلوبكم منۢ بعۡد ذٰلك فهي كٱلۡحجارة أوۡ أشد قسۡوةۚ وإن من ٱلۡحجارة لما يتفجر منۡه ٱلۡأنۡهٰرۚ وإن منۡها لما يشقق فيخۡرج منۡه ٱلۡمآءۚ وإن منۡها لما يهۡبط منۡ خشۡية ٱللهۗ وما ٱلله بغٰفل عما تعۡملون
+ثم قست قلوبكم من بعد ذلك فهي كالحجارة او اشد قسوة وان من الحجارة لما يتفجر منه الانهر وان منها لما يشقق فيخرج منه الماء وان منها لما يهبط من خشية الله وما الله بغفل عما تعملون
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

@@ -478,7 +478,7 @@ Wa'ada Allāhu Al-Ladhīna 'Āmanū Minkum Wa 'Amilū Aş-Şāliĥāti Layastakh
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وعد ٱلله ٱلذين ءامنوا منكمۡ وعملوا ٱلصـٰلحٰت ليسۡتخۡلفنهمۡ في ٱلۡأرۡض كما ٱسۡتخۡلف ٱلذين من قبۡلهمۡ وليمكنن لهمۡ دينهم ٱلذي ٱرۡتضىٰ لهمۡ وليبدلنهم منۢ بعۡد خوۡفهمۡ أمۡناۚ يعۡبدونني لا يشۡركون بي شيۡـٔاۚ ومن كفر بعۡد ذٰلك فأولـٰٓئك هم ٱلۡفٰسقون
+وعد الله الذين ءامنوا منكم وعملوا الصلحت ليستخلفنهم في الارض كما استخلف الذين من قبلهم وليمكنن لهم دينهم الذي ارتضى لهم وليبدلنهم من بعد خوفهم امنا يعبدونني لا يشركون بي شيا ومن كفر بعد ذلك فاوليك هم الفسقون
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

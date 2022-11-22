@@ -478,7 +478,7 @@ Wa Qad Nazzala 'Alaykum Fī Al-Kitābi 'An 'Idhā Sami'tum 'Āyāti Allāhi Yukf
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وقدۡ نزل عليۡكمۡ في ٱلۡكتٰب أنۡ إذا سمعۡتمۡ ءايٰت ٱلله يكۡفر بها ويسۡتهۡزأ بها فلا تقۡعدوا معهمۡ حتىٰ يخوضوا في حديث غيۡرهٓ إنكمۡ إذا مثۡلهمۡۗ إن ٱلله جامع ٱلۡمنٰفقين وٱلۡكٰفرين في جهنم جميعا
+وقد نزل عليكم في الكتب ان اذا سمعتم ءايت الله يكفر بها ويستهزا بها فلا تقعدوا معهم حتى يخوضوا في حديث غيره انكم اذا مثلهم ان الله جامع المنفقين والكفرين في جهنم جميعا
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

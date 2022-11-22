@@ -478,7 +478,7 @@ Wa Dakhala Ma'ahu As-Sijna Fatayāni Qāla 'Aĥaduhumā 'Innī 'Arānī 'A'şiru
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-ودخل معه ٱلسجۡن فتيانۖ قال أحدهمآ إنيٓ أرىٰنيٓ أعۡصر خمۡراۖ وقال ٱلۡأٓخر إنيٓ أرىٰنيٓ أحۡمل فوۡق رأۡسي خبۡزا تأۡكل ٱلطيۡر منۡهۖ نبئۡنا بتأۡويلهٓۖ إنا نرىٰك من ٱلۡمحۡسنين (أعصر خمرا: أعصر عنبا؛ ليصير خمرا, بتاويله: بتفسيره)
+ودخل معه السجن فتيان قال احدهما اني ارىني اعصر خمرا وقال الاخر اني ارىني احمل فوق راسي خبزا تاكل الطير منه نبينا بتاويله انا نرىك من المحسنين (اعصر خمرا: اعصر عنبا؛ ليصير خمرا, بتاويله: بتفسيره)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

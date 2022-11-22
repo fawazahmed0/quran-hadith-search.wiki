@@ -478,7 +478,7 @@ Wa Lā Ya'tali 'Ūlū Al-Fađli Minkum Wa As-Sa'ati 'An Yu'utū 'Ūlī Al-Qurbá
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-ولا يأۡتل أولوا ٱلۡفضۡل منكمۡ وٱلسعة أن يؤۡتوٓا أولي ٱلۡقرۡبىٰ وٱلۡمسٰكين وٱلۡمهٰجرين في سبيل ٱللهۖ ولۡيعۡفوا ولۡيصۡفحوٓاۗ ألا تحبون أن يغۡفر ٱلله لكمۡۚ وٱلله غفورٞ رحيم (ولا ياتل: لا يحلف, أولوا الفضل: أهل الفضل في الدين، والمال)
+ولا ياتل اولوا الفضل منكم والسعة ان يوتوا اولي القربى والمسكين والمهجرين في سبيل الله وليعفوا وليصفحوا الا تحبون ان يغفر الله لكم والله غفور رحيم (ولا ياتل: لا يحلف, اولوا الفضل: اهل الفضل في الدين، والمال)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

@@ -478,7 +478,7 @@ Wa Al-Ladhīna 'Ātaynāhumu Al-Kitāba Yafraĥūna Bimā 'Unzila 'Ilayka Wa Min
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وٱلذين ءاتيۡنٰهم ٱلۡكتٰب يفۡرحون بمآ أنزل إليۡكۖ ومن ٱلۡأحۡزاب من ينكر بعۡضهۚ قلۡ إنمآ أمرۡت أنۡ أعۡبد ٱلله ولآ أشۡرك بهٓۚ إليۡه أدۡعوا وإليۡه مـٔاب (الأحزاب: المتحزبين، المتجمعين على الكفر)
+والذين ءاتينهم الكتب يفرحون بما انزل اليك ومن الاحزاب من ينكر بعضه قل انما امرت ان اعبد الله ولا اشرك به اليه ادعوا واليه ماب (الاحزاب: المتحزبين، المتجمعين على الكفر)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

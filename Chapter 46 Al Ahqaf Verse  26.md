@@ -478,7 +478,7 @@ Wa Laqad Makkannāhum Fīmā 'In Makkannākum Fīhi Wa Ja'alnā Lahum Sam'āan W
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-ولقدۡ مكنـٰهمۡ فيمآ إن مكنـٰكمۡ فيه وجعلۡنا لهمۡ سمۡعا وأبۡصٰرا وأفۡـٔدة فمآ أغۡنىٰ عنۡهمۡ سمۡعهمۡ ولآ أبۡصٰرهمۡ ولآ أفۡـٔدتهم من شيۡء إذۡ كانوا يجۡحدون بـٔايٰت ٱلله وحاق بهم ما كانوا به يسۡتهۡزءون (مكناهم: أقدرناهم، وبسطنا لهم, فيما إن مكناكم فيه: في الذي لم نمكنكم فيه, وحاق: نزل)
+ولقد مكنهم فيما ان مكنكم فيه وجعلنا لهم سمعا وابصرا وافدة فما اغنى عنهم سمعهم ولا ابصرهم ولا افدتهم من شيء اذ كانوا يجحدون بايت الله وحاق بهم ما كانوا به يستهزءون (مكناهم: اقدرناهم، وبسطنا لهم, فيما ان مكناكم فيه: في الذي لم نمكنكم فيه, وحاق: نزل)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

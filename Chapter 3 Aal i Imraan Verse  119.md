@@ -478,7 +478,7 @@ Hā'antum 'Ūlā'i Tuĥibbūnahum Wa Lā Yuĥibbūnakum Wa Tu'uminūna Bil-Kitā
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-هـٰٓأنتمۡ أولآء تحبونهمۡ ولا يحبونكمۡ وتؤۡمنون بٱلۡكتٰب كله وإذا لقوكمۡ قالوٓا ءامنا وإذا خلوۡا عضوا عليۡكم ٱلۡأنامل من ٱلۡغيۡظۚ قلۡ موتوا بغيۡظكمۡۗ إن ٱلله عليمۢ بذات ٱلصدور (أولاء: هؤلاء)
+هانتم اولاء تحبونهم ولا يحبونكم وتومنون بالكتب كله واذا لقوكم قالوا ءامنا واذا خلوا عضوا عليكم الانامل من الغيظ قل موتوا بغيظكم ان الله عليم بذات الصدور (اولاء: هولاء)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

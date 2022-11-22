@@ -478,7 +478,7 @@ Wa Al-Ladhīna Attakhadhū Masjidāan Đirārāan Wa Kufrāan Wa Tafrīqāan Bay
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وٱلذين ٱتخذوا مسۡجدا ضرارا وكفۡرا وتفۡريقۢا بيۡن ٱلۡمؤۡمنين وإرۡصادا لمنۡ حارب ٱلله ورسوله من قبۡلۚ وليحۡلفن إنۡ أردۡنآ إلا ٱلۡحسۡنىٰۖ وٱلله يشۡهد إنهمۡ لكٰذبون (ضرارا: مضارة للمؤمنين, وإرصادا: انتظارا)
+والذين اتخذوا مسجدا ضرارا وكفرا وتفريقا بين المومنين وارصادا لمن حارب الله ورسوله من قبل وليحلفن ان اردنا الا الحسنى والله يشهد انهم لكذبون (ضرارا: مضارة للمومنين, وارصادا: انتظارا)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

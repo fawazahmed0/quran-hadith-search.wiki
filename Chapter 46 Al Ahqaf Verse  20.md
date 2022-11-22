@@ -478,7 +478,7 @@ Wa Yawma Yu'rađu Al-Ladhīna Kafarū 'Alá An-Nāri 'Adh/habtum Ţayyibātikum 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-ويوۡم يعۡرض ٱلذين كفروا على ٱلنار أذۡهبۡتمۡ طيبٰتكمۡ في حياتكم ٱلدنۡيا وٱسۡتمۡتعۡتم بها فٱلۡيوۡم تجۡزوۡن عذاب ٱلۡهون بما كنتمۡ تسۡتكۡبرون في ٱلۡأرۡض بغيۡر ٱلۡحق وبما كنتمۡ تفۡسقون (عذاب الهون: عذاب الخزي والهوان)
+ويوم يعرض الذين كفروا على النار اذهبتم طيبتكم في حياتكم الدنيا واستمتعتم بها فاليوم تجزون عذاب الهون بما كنتم تستكبرون في الارض بغير الحق وبما كنتم تفسقون (عذاب الهون: عذاب الخزي والهوان)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

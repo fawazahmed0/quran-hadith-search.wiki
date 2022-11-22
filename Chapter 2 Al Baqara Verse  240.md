@@ -478,7 +478,7 @@ Wa Al-Ladhīna Yutawaffawna Minkum Wa Yadharūna 'Azwājāan Waşīyatan Li'zwā
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وٱلذين يتوفوۡن منكمۡ ويذرون أزۡوٰجا وصية لأزۡوٰجهم متٰعا إلى ٱلۡحوۡل غيۡر إخۡراجٖۚ فإنۡ خرجۡن فلا جناح عليۡكمۡ في ما فعلۡن فيٓ أنفسهن من معۡروفٖۗ وٱلله عزيز حكيمٞ
+والذين يتوفون منكم ويذرون ازوجا وصية لازوجهم متعا الى الحول غير اخراج فان خرجن فلا جناح عليكم في ما فعلن في انفسهن من معروف والله عزيز حكيم
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 

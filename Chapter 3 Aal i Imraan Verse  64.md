@@ -478,7 +478,7 @@ Qul Yā 'Ahla Al-Kitābi Ta'ālaw 'Ilá Kalimatin Sawā'in Baynanā Wa Baynakum 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-قلۡ يـٰٓأهۡل ٱلۡكتٰب تعالوۡا إلىٰ كلمةٖ سوآءۭ بيۡننا وبيۡنكمۡ ألا نعۡبد إلا ٱلله ولا نشۡرك به شيۡـٔا ولا يتخذ بعۡضنا بعۡضا أرۡبابا من دون ٱللهۚ فإن تولوۡا فقولوا ٱشۡهدوا بأنا مسۡلمون (كلمة سواء: كلمة عدل، وحق نلتزم بها)
+قل ياهل الكتب تعالوا الى كلمة سواء بيننا وبينكم الا نعبد الا الله ولا نشرك به شيا ولا يتخذ بعضنا بعضا اربابا من دون الله فان تولوا فقولوا اشهدوا بانا مسلمون (كلمة سواء: كلمة عدل، وحق نلتزم بها)
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Siraj Tafseer No Diacritics</td></tr></tbody></table></div>
 
