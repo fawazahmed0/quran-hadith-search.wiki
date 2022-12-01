@@ -466,6 +466,12 @@ Fāşbir Kamā Şabara 'Ūlū Al-'Azmi Mina Ar-Rusuli Wa Lā Tasta'jil Lahum Ka'
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+فاصبر كما صبر اولوا العزم من الرسل ولا تستعجل لهم كانهم يوم يرون ما يوعدون لم يلبثوا الا ساعة من نهار بلغ فهل يهلك الا القوم الفسقون
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 فَاصْبِرْ كَمَا صَبَرَ أُوْلُواْ اُ۬لْعَزْمِ مِنَ اَ۬لرُّسُلِ وَلَا تَسْتَعْجِلۖ لَّهُمْ كَأَنَّهُمْ يَوْمَ يَرَوْنَ مَا يُوعَدُونَ لَمْ يَلْبَثُوٓاْ إِلَّا سَاعَة ࣰ مِّن نَّه۪ارِۢ بَلَٰغ ࣱ ۖ فَهَلْ يُهْلَكُ إِلَّا اَ۬لْقَوْمُ اُ۬لْفَٰسِقُونَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

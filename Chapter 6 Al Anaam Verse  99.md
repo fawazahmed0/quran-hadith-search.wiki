@@ -466,6 +466,12 @@ Wa Huwa Al-Ladhī 'Anzala Mina As-Samā'i Mā'an Fa'akhrajnā Bihi Nabāta Kulli
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وهو الذي انزل من السماء ماء فاخرجنا به نبات كل شيء فاخرجنا منه خضر ا نخرج منه حب ا متراكب ا ومن النخل من طلعها قنوان دانية وجنت من اعناب والزيتون والرمان مشتبه ا وغير متشبه انظروا الى ثمره اذا اثمر وينعه ان في ذلكم لايت لقوم يومنون
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَهُوَ اَ۬لذِےٓ أَنزَلَ مِنَ اَ۬لسَّمَآءِ مَآء ࣰ فَأَخْرَجْنَا بِهِۦ نَبَاتَ كُلِّ شَےْء ࣲ فَأَخْرَجْنَا مِنْهُ خَضِرا ࣰ نُّخْرِجُ مِنْهُ حَبّا ࣰ مُّتَرَاكِبا ࣰ وَمِنَ اَ۬لنَّخْلِ مِن طَلْعِهَا قِنْوَان ࣱ دَانِيَة ࣱ وَجَنَّٰت ࣲ مِّنَ اَعْنَٰب ࣲ وَالزَّيْتُونَ وَالرُّمَّانَ مُشْتَبِها ࣰ وَغَيْرَ مُتَشَٰبِهٍۖ اُ۟نظُرُوٓاْ إِلَيٰ ثَمَرِهِۦٓ إِذَآ أَثْمَرَ وَيَنْعِهِۦٓۖ إِنَّ فِے ذَٰلِكُمْ لَأٓيَٰت ࣲ لِّقَوْم ࣲ يُومِنُونَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

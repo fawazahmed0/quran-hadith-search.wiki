@@ -466,6 +466,12 @@ Falammā Astay'asū Minhu Khalaşū Najīyāan Qāla Kabīruhum 'Alam Ta'lamū '
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+فلما استيسوا منه خلصوا نجي ا قال كبيرهم الم تعلموا ان اباكم قد اخذ عليكم موثق ا من الله ومن قبل ما فرطتم في يوسف فلن ابرح الارض حتى ياذن لي ابي او يحكم الله لي وهو خير الحكمين
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 فَلَمَّا اَ۪سْتَيْـَٔسُواْ مِنْهُ خَلَصُواْ نَجِيّا ࣰ ۖ قَالَ كَبِيرُهُمُۥٓ أَلَمْ تَعْلَمُوٓاْ أَنَّ أَبَاكُمْ قَدَ اَخَذَ عَلَيْكُم مَّوْثِقا ࣰ مِّنَ اَ۬للَّهِۖ وَمِن قَبْلُ مَا فَرَّطْتُّمْ فِے يُوسُفَۖ فَلَنَ اَبْرَحَ اَ۬لَارْضَ حَتَّيٰ يَاذَنَ لِيَ أَبِيَ أَوْ يَحْكُمَ اَ۬للَّهُ لِےۖ وَهُوَ خَيْرُ اُ۬لْحَٰكِمِينَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

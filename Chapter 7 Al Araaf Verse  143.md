@@ -466,6 +466,12 @@ Wa Lammā Jā'a Mūsá Limīqātinā Wa Kallamahu Rabbuhu Qāla Rabbi 'Arinī 'A
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ولما جاء موسى لميقتنا وكلمه ربه قال رب ارني انظر اليك قال لن ترىني ولكن انظر الى الجبل فان استقر مكانه فسوف ترىني فلما تجلى ربه للجبل جعله دك ا وخر موسى صعق ا فلما افاق قال سبحنك تبت اليك وانا اول المومنين
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَلَمَّا جَآءَ مُوس۪يٰ لِمِيقَٰتِنَا وَكَلَّمَهُۥ رَبُّهُۥ قَالَ رَبِّ أَرِنِےٓ أَنظُرِ اِلَيْكَۖ قَالَ لَن تَر۪يٰنِے وَلَٰكِنُ اُ۟نظُرِ اِلَي اَ۬لْجَبَلِ فَإِنِ اِ۪سْتَقَرَّ مَكَانَهُۥ فَسَوْفَ تَر۪يٰنِےۖ فَلَمَّا تَجَلّ۪يٰ رَبُّهُۥ لِلْجَبَلِ جَعَلَهُۥ دَكّا ࣰ وَخَرَّ مُوس۪يٰ صَعِقا ࣰ ۖ فَلَمَّآ أَفَاقَ قَالَ سُبْحَٰنَكَ تُبْتُ إِلَيْكَ وَأَنَآ أَوَّلُ اُ۬لْمُومِنِينَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

@@ -466,6 +466,12 @@ Yawma Yaqūlu Al-Munāfiqūna Wa Al-Munāfiqātu Lilladhīna 'Āmanū Anžurūn�
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+يوم يقول المنفقون والمنفقت للذين ءامنوا انظرونا نقتبس من نوركم قيل ارجعوا وراءكم فالتمسوا نور ا فضرب بينهم بسور له باب باطنه فيه الرحمة وظهره من قبله العذاب
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 يَوْمَ يَقُولُ اُ۬لْمُنَٰفِقُونَ وَالْمُنَٰفِقَٰتُ لِلذِينَ ءَامَنُواْ اُ۟نظُرُونَا نَقْتَبِسْ مِن نُّورِكُمْ قِيلَ اَ۪رْجِعُواْ وَرَآءَكُمْ فَالْتَمِسُواْ نُورا ࣰ ۖ فَضُرِبَ بَيْنَهُم بِسُور ࣲ لَّهُۥ بَابُۢ بَاطِنُهُۥ فِيهِ اِ۬لرَّحْمَةُ وَظَٰهِرُهُۥ مِن قِبَلِهِ اِ۬لْعَذَابُۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

@@ -466,6 +466,12 @@ Al-Ĥajju 'Ash/hurun Ma'lūmātun Faman Farađa Fīhinna Al-Ĥajja Falā Rafatha
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+الحج اشهر معلومت فمن فرض فيهن الحج فلا رفث ولا فسوق ولا جدال في الحج وما تفعلوا من خير يعلمه الله وتزودوا فان خير الزاد التقوى واتقون ياولي الالبب
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اِ۬لْحَجُّ أَشْهُر ࣱ مَّعْلُومَٰت ࣱ ۖ فَمَن فَرَضَ فِيهِنَّ اَ۬لْحَجَّ فَلَا رَفَثَ وَلَا فُسُوقَ وَلَا جِدَالَ فِے اِ۬لْحَجِّۖ وَمَا تَفْعَلُواْ مِنْ خَيْر ࣲ يَعْلَمْهُ اُ۬للَّهُۖ وَتَزَوَّدُواْۖ فَإِنَّ خَيْرَ اَ۬لزَّادِ اِ۬لتَّقْو۪يٰۖ وَاتَّقُونِ يَٰٓأُوْلِے اِ۬لَالْبَٰبِۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

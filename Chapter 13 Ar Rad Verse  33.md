@@ -466,6 +466,12 @@ Afaman Huwa Qā'imun 'Alá Kulli Nafsin Bimā Kasabat Wa Ja'alū Lillāhi Shurak
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+افمن هو قايم على كل نفس بما كسبت وجعلوا لله شركاء قل سموهم ام تنبونه بما لا يعلم في الارض ام بظهر من القول بل زين للذين كفروا مكرهم وصدوا عن السبيل ومن يضلل الله فما له من هاد
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 أَفَمَنْ هُوَ قَآئِمٌ عَلَيٰ كُلِّ نَفْسِۢ بِمَا كَسَبَتْۖ وَجَعَلُواْ لِلهِ شُرَكَآءَ قُلْ سَمُّوهُمُۥٓۖ أَمْ تُنَبِّـُٔونَهُۥ بِمَا لَا يَعْلَمُ فِے اِ۬لَارْضِ أَم بِظَٰهِر ࣲ مِّنَ اَ۬لْقَوْلِۖ بَلْ زُيِّنَ لِلذِينَ كَفَرُواْ مَكْرُهُمْ وَصَدُّواْ عَنِ اِ۬لسَّبِيلِۖ وَمَنْ يُّضْلِلِ اِ۬للَّهُ فَمَا لَهُۥ مِنْ هَاد ࣲ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

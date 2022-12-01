@@ -466,6 +466,12 @@ Yā 'Ayyuhā An-Nāsu Đuriba Mathalun Fāstami'ū Lahu 'Inna Al-Ladhīna Tad'ū
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+يايها الناس ضرب مثل فاستمعوا له ان الذين تدعون من دون الله لن يخلقوا ذباب ا ولو اجتمعوا له وان يسلبهم الذباب شي ا لا يستنقذوه منه ضعف الطالب والمطلوب
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 يَٰٓأَيُّهَا اَ۬لنَّاسُ ضُرِبَ مَثَل ࣱ فَاسْتَمِعُواْ لَهُۥٓۖ إِنَّ اَ۬لذِينَ تَدْعُونَ مِن دُونِ اِ۬للَّهِ لَنْ يَّخْلُقُواْ ذُبَابا ࣰ وَلَوِ اِ۪جْتَمَعُواْ لَهُۥۖ وَإِنْ يَّسْلُبْهُمُ اُ۬لذُّبَابُ شَئْا ࣰ لَّا يَسْتَنقِذُوهُ مِنْهُۖ ضَعُفَ اَ۬لطَّالِبُ وَالْمَطْلُوبُۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

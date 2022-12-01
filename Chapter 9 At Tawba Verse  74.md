@@ -466,6 +466,12 @@ Yaĥlifūna Billāhi Mā Qālū Wa Laqad Qālū Kalimata Al-Kufri Wa Kafarū Ba'
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+يحلفون بالله ما قالوا ولقد قالوا كلمة الكفر وكفروا بعد اسلمهم وهموا بما لم ينالوا وما نقموا الا ان اغنىهم الله ورسوله من فضله فان يتوبوا يك خير ا لهم وان يتولوا يعذبهم الله عذابا اليم ا في الدنيا والاخرة وما لهم في الارض من ولي ولا نصير
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 يَحْلِفُونَ بِاللَّهِ مَا قَالُواْۖ وَلَقَدْ قَالُواْ كَلِمَةَ اَ۬لْكُفْرِ وَكَفَرُواْ بَعْدَ إِسْلَٰمِهِمْ وَهَمُّواْ بِمَا لَمْ يَنَالُواْۖ وَمَا نَقَمُوٓاْ إِلَّآ أَنَ اَغْن۪يٰهُمُ اُ۬للَّهُ وَرَسُولُهُۥ مِن فَضْلِهِۦۖ فَإِنْ يَّتُوبُواْ يَكُ خَيْرا ࣰ لَّهُمْۖ وَإِنْ يَّتَوَلَّوْاْ يُعَذِّبْهُمُ اُ۬للَّهُ عَذَاباً اَلِيما ࣰ فِے اِ۬لدُّنْي۪ا وَالَاخِرَةِۖ وَمَا لَهُمْ فِے اِ۬لَارْضِ مِنْ وَّلِيّ ࣲ وَلَا نَصِير ࣲ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

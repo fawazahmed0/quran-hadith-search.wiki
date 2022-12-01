@@ -466,6 +466,12 @@ Wa Mā Yastawī Al-Baĥrāni Hādhā 'Adhbun Furātun Sā'ighun Sharābuhu Wa Ha
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وما يستوي البحران هذا عذب فرات سايغ شرابه وهذا ملح اجاج ومن كل تاكلون لحم ا طري ا وتستخرجون حلية تلبسونها وترى الفلك فيه مواخر لتبتغوا من فضله ولعلكم تشكرون
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَمَا يَسْتَوِے اِ۬لْبَحْرَٰنِۖ هَٰذَا عَذْب ࣱ فُرَات ࣱ سَآئِغ ࣱ شَرَابُهُۥ وَهَٰذَا مِلْحٌ ا۟جَاج ࣱ ۖ وَمِن كُلّ ࣲ تَاكُلُونَ لَحْما ࣰ طَرِيّا ࣰ وَتَسْتَخْرِجُونَ حِلْيَة ࣰ تَلْبَسُونَهَاۖ وَتَرَي اَ۬لْفُلْكَ فِيهِ مَوَاخِرَ لِتَبْتَغُواْ مِن فَضْلِهِۦ وَلَعَلَّكُمْ تَشْكُرُونَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

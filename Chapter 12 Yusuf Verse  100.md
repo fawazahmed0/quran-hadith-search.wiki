@@ -466,6 +466,12 @@ Wa Rafa'a 'Abawayhi 'Alá Al-'Arshi Wa Kharrū Lahu Sujjadāan Wa Qāla Yā 'Aba
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ورفع ابويه على العرش وخروا له سجد ا وقال يابت هذا تاويل رءيي من قبل قد جعلها ربي حق ا وقد احسن بي اذ اخرجني من السجن وجاء بكم من البدو من بعد ان نزغ الشيطن بيني وبين اخوتي ان ربي لطيف لما يشاء انه هو العليم الحكيم
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَرَفَعَ أَبَوَيْهِ عَلَي اَ۬لْعَرْشِ وَخَرُّواْ لَهُۥ سُجَّدا ࣰ ۖ وَقَالَ يَٰٓأَبَتِ هَٰذَا تَاوِيلُ رُءْيٰ۪يَ مِن قَبْلُ قَدْ جَعَلَهَا رَبِّے حَقّا ࣰ ۖ وَقَدَ اَحْسَنَ بِيَ إِذَ اَخْرَجَنِے مِنَ اَ۬لسِّجْنِ وَجَآءَ بِكُم مِّنَ اَ۬لْبَدْوِ مِنۢ بَعْدِ أَن نَّزَغَ اَ۬لشَّيْطَٰنُ بَيْنِے وَبَيْنَ إِخْوَتِيَۖ إِنَّ رَبِّے لَطِيف ࣱ لِّمَا يَشَآءُۖ اِ۪نَّهُۥ هُوَ اَ۬لْعَلِيمُ اُ۬لْحَكِيمُۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

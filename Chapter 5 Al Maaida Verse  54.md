@@ -466,6 +466,12 @@ Yā 'Ayyuhā Al-Ladhīna 'Āmanū Man Yartadda Minkum 'An Dīnihi Fasawfa Ya'tī
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+يايها الذين ءامنوا من يرتد منكم عن دينه فسوف ياتي الله بقوم يحبهم ويحبونه اذلة على المومنين اعزة على الكفرين يجهدون في سبيل الله ولا يخافون لومة لايم ذلك فضل الله يوتيه من يشاء والله وسع عليم
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 يَٰٓأَيُّهَا اَ۬لذِينَ ءَامَنُواْ مَنْ يَّرْتَدِدْ مِنكُمْ عَن دِينِهِۦ فَسَوْفَ يَاتِے اِ۬للَّهُ بِقَوْم ࣲ يُحِبُّهُمْ وَيُحِبُّونَهُۥٓ أَذِلَّةٍ عَلَي اَ۬لْمُومِنِينَ أَعِزَّةٍ عَلَي اَ۬لْكٰ۪فِرِينَ يُجَٰهِدُونَ فِے سَبِيلِ اِ۬للَّهِ وَلَا يَخَافُونَ لَوْمَةَ لَٰٓئِم ࣲ ۖ ذَٰلِكَ فَضْلُ اُ۬للَّهِ يُوتِيهِ مَنْ يَّشَآءُۖ وَاللَّهُ وَٰسِعٌ عَلِيمٌۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

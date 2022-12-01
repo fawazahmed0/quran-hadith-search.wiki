@@ -466,6 +466,12 @@ Yas'aluka 'Ahlu Al-Kitābi 'An Tunazzila 'Alayhim Kitābāan Mina As-Samā'i Faq
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+يسلك اهل الكتب ان تنزل عليهم كتب ا من السماء فقد سالوا موسى اكبر من ذلك فقالوا ارنا الله جهرة فاخذتهم الصعقة بظلمهم ثم اتخذوا العجل من بعد ما جاءتهم البينت فعفونا عن ذلك وءاتينا موسى سلطن ا مبين ا
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 يَسْـَٔلُكَ أَهْلُ اُ۬لْكِتَٰبِ أَن تُنَزِّلَ عَلَيْهِمْ كِتَٰبا ࣰ مِّنَ اَ۬لسَّمَآءِۖ فَقَدْ سَأَلُواْ مُوس۪يٰٓ أَكْبَرَ مِن ذَٰلِكَ فَقَالُوٓاْ أَرِنَا اَ۬للَّهَ جَهْرَة ࣰ فَأَخَذَتْهُمُ اُ۬لصَّٰعِقَةُ بِظُلْمِهِمْۖ ثُمَّ اَ۪تَّخَذُواْ اُ۬لْعِجْلَ مِنۢ بَعْدِ مَا جَآءَتْهُمُ اُ۬لْبَيِّنَٰتُ فَعَفَوْنَا عَن ذَٰلِكَۖ وَءَاتَيْنَا مُوس۪يٰ سُلْطَٰنا ࣰ مُّبِينا ࣰ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

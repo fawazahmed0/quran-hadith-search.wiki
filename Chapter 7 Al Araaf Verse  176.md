@@ -466,6 +466,12 @@ Wa Law Shi'nā Larafa'nāhu Bihā Wa Lakinnahu 'Akhlada 'Ilá Al-'Arđi Wa Attab
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ولو شينا لرفعنه بها ولكنه اخلد الى الارض واتبع هوىه فمثله كمثل الكلب ان تحمل عليه يلهث او تتركه يلهث ذلك مثل القوم الذين كذبوا بايتنا فاقصص القصص لعلهم يتفكرون
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَلَوْ شِئْنَا لَرَفَعْنَٰهُ بِهَا وَلَٰكِنَّهُۥٓ أَخْلَدَ إِلَي اَ۬لَارْضِ وَاتَّبَعَ هَو۪يٰهُۖ فَمَثَلُهُۥ كَمَثَلِ اِ۬لْكَلْبِ إِن تَحْمِلْ عَلَيْهِ يَلْهَثَ اَوْ تَتْرُكْهُ يَلْهَثْۖ ذَٰلِكَ مَثَلُ اُ۬لْقَوْمِ اِ۬لذِينَ كَذَّبُواْ بِـَٔايَٰتِنَاۖ فَاقْصُصِ اِ۬لْقَصَصَ لَعَلَّهُمْ يَتَفَكَّرُونَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

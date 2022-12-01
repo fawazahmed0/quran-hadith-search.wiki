@@ -466,6 +466,12 @@ Lā Tajidu Qawmāan Yu'uminūna Billāhi Wa Al-Yawmi Al-'Ākhiri Yuwāddūna Man
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+لا تجد قوم ا يومنون بالله واليوم الاخر يوادون من حاد الله ورسوله ولو كانوا ءاباءهم او ابناءهم او اخونهم او عشيرتهم اوليك كتب في قلوبهم الايمن وايدهم بروح منه ويدخلهم جنت تجري من تحتها الانهر خلدين فيها رضي الله عنهم ورضوا عنه اوليك حزب الله الا ان حزب الله هم المفلحون
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 لَّا تَجِدُ قَوْما ࣰ يُومِنُونَ بِاللَّهِ وَالْيَوْمِ اِ۬لَاخِرِ يُوَآدُّونَ مَنْ حَآدَّ اَ۬للَّهَ وَرَسُولَهُۥ وَلَوْ كَانُوٓاْ ءَابَآءَهُمُۥٓ أَوَ اَبْنَآءَهُمُۥٓ أَوِ اِخْوَٰنَهُمُۥٓ أَوْ عَشِيرَتَهُمُۥٓۖ أُوْلَٰٓئِكَ كَتَبَ فِے قُلُوبِهِمُ اُ۬لِايمَٰنَ وَأَيَّدَهُم بِرُوح ࣲ مِّنْهُ وَيُدْخِلُهُمْ جَنَّٰت ࣲ تَجْرِے مِن تَحْتِهَا اَ۬لَانْهَٰرُ خَٰلِدِينَ فِيهَاۖ رَضِيَ اَ۬للَّهُ عَنْهُمْ وَرَضُواْ عَنْهُۖ أُوْلَٰٓئِكَ حِزْبُ اُ۬للَّهِۖ أَلَآ إِنَّ حِزْبَ اَ۬للَّهِ هُمُ اُ۬لْمُفْلِحُونَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

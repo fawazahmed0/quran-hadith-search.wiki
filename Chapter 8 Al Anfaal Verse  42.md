@@ -466,6 +466,12 @@ Idh 'Antum Bil-'Udwati Ad-Dunyā Wa Hum Bil-'Udwati Al-Quşwá Wa Ar-Rakbu 'Asfa
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اذ انتم بالعدوة الدنيا وهم بالعدوة القصوى والركب اسفل منكم ولو تواعدتم لاختلفتم في الميعد ولكن ليقضي الله امر ا كان مفعول ا ليهلك من هلك عن بينة ويحيى من حي عن بينة وان الله لسميع عليم
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اِذَ اَنتُم بِالْعُدْوَةِ اِ۬لدُّنْي۪ا وَهُم بِالْعُدْوَةِ اِ۬لْقُصْو۪يٰ وَالرَّكْبُ أَسْفَلَ مِنكُمْۖ وَلَوْ تَوَاعَدتُّمْ لَاخْتَلَفْتُمْ فِے اِ۬لْمِيعَٰدِۖ وَلَٰكِن لِّيَقْضِيَ اَ۬للَّهُ أَمْرا ࣰ كَانَ مَفْعُولا ࣰ لِّيَهْلِكَ مَنْ هَلَكَ عَنۢ بَيِّنَة ࣲ وَيَحْي۪يٰ مَنْ حَيِيَ عَنۢ بَيِّنَة ࣲ ۖ وَإِنَّ اَ۬للَّهَ لَسَمِيعٌ عَلِيمٌۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

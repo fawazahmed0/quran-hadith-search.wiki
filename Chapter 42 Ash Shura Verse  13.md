@@ -466,6 +466,12 @@ Shara'a Lakum Mina Ad-Dīni Mā Waşşá Bihi Nūĥāan Wa Al-Ladhī 'Awĥaynā 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+۞شرع لكم من الدين ما وصى به نوح ا والذي اوحينا اليك وما وصينا به ابرهيم وموسى وعيسى ان اقيموا الدين ولا تتفرقوا فيه كبر على المشركين ما تدعوهم اليه الله يجتبي اليه من يشاء ويهدي اليه من ينيب
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ۞شَرَعَ لَكُم مِّنَ اَ۬لدِّينِ مَا وَصّ۪يٰ بِهِۦ نُوحا ࣰ وَالذِےٓ أَوْحَيْنَآ إِلَيْكَ وَمَا وَصَّيْنَا بِهِۦٓ إِبْرَٰهِيمَ وَمُوس۪يٰ وَعِيس۪يٰٓ أَنَ اَقِيمُواْ اُ۬لدِّينَ وَلَا تَتَفَرَّقُواْ فِيهِۖ كَبُرَ عَلَي اَ۬لْمُشْرِكِينَ مَا تَدْعُوهُمُۥٓ إِلَيْهِۖ اِ۬للَّهُ يَجْتَبِےٓ إِلَيْهِ مَنْ يَّشَآءُ وَيَهْدِےٓ إِلَيْهِ مَنْ يُّنِيبُۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

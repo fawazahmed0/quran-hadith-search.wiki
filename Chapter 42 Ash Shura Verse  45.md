@@ -466,6 +466,12 @@ Wa Tarāhum Yu'rađūna 'Alayhā Khāshi'īna Mina Adh-Dhulli Yanžurūna Min Ţ
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وترىهم يعرضون عليها خشعين من الذل ينظرون من طرف خفي وقال الذين ءامنوا ان الخسرين الذين خسروا انفسهم واهليهم يوم القيمة الا ان الظلمين في عذاب مقيم
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَتَر۪يٰهُمْ يُعْرَضُونَ عَلَيْهَا خَٰشِعِينَۖ مِنَ اَ۬لذُّلِّ يَنظُرُونَ مِن طَرْفٍ خَفِيّ ࣲ ۖ وَقَالَ اَ۬لذِينَ ءَامَنُوٓاْ إِنَّ اَ۬لْخَٰسِرِينَ اَ۬لذِينَ خَسِرُوٓاْ أَنفُسَهُمْ وَأَهْلِيهِمْ يَوْمَ اَ۬لْقِيَٰمَةِۖ أَلَآ إِنَّ اَ۬لظَّٰلِمِينَ فِے عَذَاب ࣲ مُّقِيم ࣲ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

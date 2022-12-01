@@ -466,6 +466,12 @@ Wa Kadhalika 'A'tharnā 'Alayhim Liya'lamū 'Anna Wa'da Allāhi Ĥaqqun Wa 'Anna
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وكذلك اعثرنا عليهم ليعلموا ان وعد الله حق وان الساعة لا ريب فيها اذ يتنزعون بينهم امرهم فقالوا ابنوا عليهم بنين ا ربهم اعلم بهم قال الذين غلبوا على امرهم لنتخذن عليهم مسجد ا
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَكَذَٰلِكَ أَعْثَرْنَا عَلَيْهِمْ لِيَعْلَمُوٓاْ أَنَّ وَعْدَ اَ۬للَّهِ حَقّ ࣱ وَأَنَّ اَ۬لسَّاعَةَ لَا رَيْبَ فِيهَآۖ إِذْ يَتَنَٰزَعُونَ بَيْنَهُمُۥٓ أَمْرَهُمْ فَقَالُواْ اُ۪بْنُواْ عَلَيْهِم بُنْيَٰنا ࣰ ۖ رَّبُّهُمُۥٓ أَعْلَمُ بِهِمْۖ قَالَ اَ۬لذِينَ غَلَبُواْ عَلَيٰٓ أَمْرِهِمْ لَنَتَّخِذَنَّ عَلَيْهِم مَّسْجِدا ࣰ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

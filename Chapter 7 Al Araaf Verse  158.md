@@ -466,6 +466,12 @@ Qul Yā 'Ayyuhā An-Nāsu 'Innī Rasūlu Allāhi 'Ilaykum Jamī'āan Al-Ladhī L
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+قل يايها الناس اني رسول الله اليكم جميعا الذي له ملك السموت والارض لا اله الا هو يحي ويميت فامنوا بالله ورسوله النبي الامي الذي يومن بالله وكلمته واتبعوه لعلكم تهتدون
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 قُلْ يَٰٓأَيُّهَا اَ۬لنَّاسُ إِنِّے رَسُولُ اُ۬للَّهِ إِلَيْكُمْ جَمِيعاً اِ۬لذِے لَهُۥ مُلْكُ اُ۬لسَّمَٰوَٰتِ وَالَارْضِۖ لَآ إِلَٰهَ إِلَّا هُوَۖ يُحْيِۦ وَيُمِيتُۖ فَـَٔامِنُواْ بِاللَّهِ وَرَسُولِهِ اِ۬لنَّبِےٓءِ اِ۬لُامِّيِّ اِ۬لذِے يُومِنُ بِاللَّهِ وَكَلِمَٰتِهِۦۖ وَاتَّبِعُوهُ لَعَلَّكُمْ تَهْتَدُونَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

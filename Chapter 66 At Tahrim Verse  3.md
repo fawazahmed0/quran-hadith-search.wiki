@@ -466,6 +466,12 @@ Wa 'Idh 'Asarra An-Nabīyu 'Ilá Ba'đi 'Azwājihi Ĥadīthāan Falammā Nabba'a
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+واذ اسر النبي الى بعض ازوجه حديث ا فلما نبات به واظهره الله عليه عرف بعضه واعرض عن بعض فلما نباها به قالت من انباك هذا قال نباني العليم الخبير
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَإِذَ اَسَرَّ‏ اَ۬لنَّبِےٓءُ اِ۪لَيٰ بَعْضِ أَزْوَٰجِهِۦ حَدِيثا ࣰ ۖ فَلَمَّا نَبَّأَتْ بِهِۦ وَأَظْهَرَهُ اُ۬للَّهُ عَلَيْهِ عَرَّفَ بَعْضَهُۥ وَأَعْرَضَ عَنۢ بَعْض ࣲ ۖ فَلَمَّا نَبَّأَهَا بِهِۦ قَالَتْ مَنَ اَنۢبَأَكَ هَٰذَا قَالَ نَبَّأَنِيَ اَ۬لْعَلِيمُ اُ۬لْخَبِيرُۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

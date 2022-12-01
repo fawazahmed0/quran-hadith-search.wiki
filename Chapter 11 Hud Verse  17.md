@@ -466,6 +466,12 @@ Afaman Kāna 'Alá Bayyinatin Min Rabbihi Wa Yatlūhu Shāhidun Minhu Wa Min Qab
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+افمن كان على بينة من ربه ويتلوه شاهد منه ومن قبله كتب موسى امام ا ورحمة اوليك يومنون به ومن يكفر به من الاحزاب فالنار موعده فلا تك في مرية منه انه الحق من ربك ولكن اكثر الناس لا يومنون
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 أَفَمَن كَانَ عَلَيٰ بَيِّنَة ࣲ مِّن رَّبِّهِۦ وَيَتْلُوهُ شَاهِد ࣱ مِّنْهُۖ وَمِن قَبْلِهِۦ كِتَٰبُ مُوس۪يٰٓ إِمَاما ࣰ وَرَحْمَةًۖ ا۟وْلَٰٓئِكَ يُومِنُونَ بِهِۦۖ وَمَنْ يَّكْفُرْ بِهِۦ مِنَ اَ۬لَاحْزَابِ فَالنَّارُ مَوْعِدُهُۥۖ فَلَا تَكُ فِے مِرْيَة ࣲ مِّنْهُۖ إِنَّهُ اُ۬لْحَقُّ مِن رَّبِّكَۖ وَلَٰكِنَّ أَكْثَرَ اَ۬لنَّاسِ لَا يُومِنُونَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

@@ -466,6 +466,12 @@ Fariĥa Al-Mukhallafūna Bimaq'adihim Khilāfa Rasūli Allāhi Wa Karihū 'An Yu
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+فرح المخلفون بمقعدهم خلف رسول الله وكرهوا ان يجهدوا بامولهم وانفسهم في سبيل الله وقالوا لا تنفروا في الحر قل نار جهنم اشد حر ا لو كانوا يفقهون
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 فَرِحَ اَ۬لْمُخَلَّفُونَ بِمَقْعَدِهِمْ خِلَٰفَ رَسُولِ اِ۬للَّهِ وَكَرِهُوٓاْ أَنْ يُّجَٰهِدُواْ بِأَمْوَٰلِهِمْ وَأَنفُسِهِمْ فِے سَبِيلِ اِ۬للَّهِ وَقَالُواْ لَا تَنفِرُواْ فِے اِ۬لْحَرِّۖ قُلْ نَارُ جَهَنَّمَ أَشَدُّ حَرّا ࣰ لَّوْ كَانُواْ يَفْقَهُونَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

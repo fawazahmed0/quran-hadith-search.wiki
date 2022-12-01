@@ -466,6 +466,12 @@ Wa Qāla Lahum Nabīyuhum 'Inna Allāha Qad Ba'atha Lakum Ţālūta Malikāan Q�
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وقال لهم نبيهم ان الله قد بعث لكم طالوت ملك ا قالوا انى يكون له الملك علينا ونحن احق بالملك منه ولم يوت سعة من المال قال ان الله اصطفىه عليكم وزاده بسطة في العلم والجسم والله يوتي ملكه من يشاء والله وسع عليم
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَقَالَ لَهُمْ نَبِيٓـُٔهُمُۥٓ إِنَّ اَ۬للَّهَ قَدْ بَعَثَ لَكُمْ طَالُوتَ مَلِكا ࣰ ۖ قَالُوٓاْ أَنّ۪يٰ يَكُونُ لَهُ اُ۬لْمُلْكُ عَلَيْنَا وَنَحْنُ أَحَقُّ بِالْمُلْكِ مِنْهُ وَلَمْ يُوتَ سَعَة ࣰ مِّنَ اَ۬لْمَالِۖ قَالَ إِنَّ اَ۬للَّهَ اَ۪صْطَف۪يٰهُ عَلَيْكُمْ وَزَادَهُۥ بَسْطَة ࣰ فِے اِ۬لْعِلْمِ وَالْجِسْمِۖ وَاللَّهُ يُوتِے مُلْكَهُۥ مَنْ يَّشَآءُۖ وَاللَّهُ وَٰسِعٌ عَلِيم ࣱ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

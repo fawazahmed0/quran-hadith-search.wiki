@@ -466,6 +466,12 @@ Wa Kadhalika Ba'athnāhum Liyatasā'alū Baynahum Qāla Qā'ilun Minhum Kam Labi
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وكذلك بعثنهم ليتساءلوا بينهم قال قايل منهم كم لبثتم قالوا لبثنا يوما او بعض يوم قالوا ربكم اعلم بما لبثتم فابعثوا احدكم بورقكم هذه الى المدينة فلينظر ايها ازكى طعام ا فلياتكم برزق منه وليتلطف ولا يشعرن بكم احدا
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَكَذَٰلِكَ بَعَثْنَٰهُمْ لِيَتَسَآءَلُواْ بَيْنَهُمْۖ قَالَ قَآئِل ࣱ مِّنْهُمْ كَمْ لَبِثْتُمْۖ قَالُواْ لَبِثْنَا يَوْماً اَوْ بَعْضَ يَوْم ࣲ ۖ قَالُواْ رَبُّكُمُۥٓ أَعْلَمُ بِمَا لَبِثْتُمْ فَابْعَثُوٓاْ أَحَدَكُم بِوَرِقِكُمْ هَٰذِهِۦٓ إِلَي اَ۬لْمَدِينَةِ فَلْيَنظُرَ اَيُّهَآ أَزْك۪يٰ طَعَاما ࣰ فَلْيَاتِكُم بِرِزْق ࣲ مِّنْهُ وَلْيَتَلَطَّفْۖ وَلَا يُشْعِرَنَّ بِكُمُۥٓ أَحَداًۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

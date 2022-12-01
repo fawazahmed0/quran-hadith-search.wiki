@@ -466,6 +466,12 @@ Qul 'Ara'aytum Shurakā'akumu Al-Ladhīna Tad'ūna Min Dūni Allāhi 'Arūnī M�
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+قل ارءيتم شركاءكم الذين تدعون من دون الله اروني ماذا خلقوا من الارض ام لهم شرك في السموت ام ءاتينهم كتب ا فهم على بينت منه بل ان يعد الظلمون بعضهم بعضا الا غرورا
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 قُلَ اَرَٰٓيْتُمْ شُرَكَآءَكُمُ اُ۬لذِينَ تَدْعُونَ مِن دُونِ اِ۬للَّهِ أَرُونِے مَاذَا خَلَقُواْ مِنَ اَ۬لَارْضِ أَمْ لَهُمْ شِرْك ࣱ فِے اِ۬لسَّمَٰوَٰتِۖ أَمَ اٰتَيْنَٰهُمْ كِتَٰبا ࣰ فَهُمْ عَلَيٰ بَيِّنَٰت ࣲ مِّنْهُۖ بَلِ اِنْ يَّعِدُ اُ۬لظَّٰلِمُونَ بَعْضُهُم بَعْضاً اِلَّا غُرُوراًۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

@@ -466,6 +466,12 @@ Wa 'Idhā Jā'ahum 'Amrun Mina Al-'Amni 'Awi Al-Khawfi 'Adhā'ū Bihi Wa Law Rad
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+واذا جاءهم امر من الامن او الخوف اذاعوا به ولو ردوه الى الرسول والى اولي الامر منهم لعلمه الذين يستنبطونه منهم ولولا فضل الله عليكم ورحمته لاتبعتم الشيطن الا قليل ا
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَإِذَا جَآءَهُمُۥٓ أَمْر ࣱ مِّنَ اَ۬لَامْنِ أَوِ اِ۬لْخَوْفِ أَذَاعُواْ بِهِۦۖ وَلَوْ رَدُّوهُ إِلَي اَ۬لرَّسُولِ وَإِلَيٰٓ أُوْلِے اِ۬لَامْرِ مِنْهُمْ لَعَلِمَهُ اُ۬لذِينَ يَسْتَنۢبِطُونَهُۥ مِنْهُمْۖ وَلَوْلَا فَضْلُ اُ۬للَّهِ عَلَيْكُمْ وَرَحْمَتُهُۥ لَاتَّبَعْتُمُ اُ۬لشَّيْطَٰنَ إِلَّا قَلِيلا ࣰ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

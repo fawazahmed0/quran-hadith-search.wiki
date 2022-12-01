@@ -466,6 +466,12 @@ Wa Al-Ladhīna 'Ātaynāhumu Al-Kitāba Yafraĥūna Bimā 'Unzila 'Ilayka Wa Min
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+والذين ءاتينهم الكتب يفرحون بما انزل اليك ومن الاحزاب من ينكر بعضه قل انما امرت ان اعبد الله ولا اشرك به اليه ادعوا واليه ماب
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَالذِينَ ءَاتَيْنَٰهُمُ اُ۬لْكِتَٰبَ يَفْرَحُونَ بِمَآ أُنزِلَ إِلَيْكَۖ وَمِنَ اَ۬لَاحْزَابِ مَنْ يُّنكِرُ بَعْضَهُۥۖ قُلِ اِنَّمَآ أُمِرْتُ أَنَ اَعْبُدَ اَ۬للَّهَ وَلَآ أُشْرِكَ بِهِۦٓۖ إِلَيْهِ أَدْعُواْۖ وَإِلَيْهِ مَـَٔابِۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

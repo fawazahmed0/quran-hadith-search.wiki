@@ -466,6 +466,12 @@ Laqad Kafara Al-Ladhīna Qālū 'Inna Allāha Huwa Al-Masīĥu Abnu Maryama Qul 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+لقد كفر الذين قالوا ان الله هو المسيح ابن مريم قل فمن يملك من الله شيا ان اراد ان يهلك المسيح ابن مريم وامه ومن في الارض جميع ا ولله ملك السموت والارض وما بينهما يخلق ما يشاء والله على كل شيء قدير
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ۞لَّقَدْ كَفَرَ اَ۬لذِينَ قَالُوٓاْ إِنَّ اَ۬للَّهَ هُوَ اَ۬لْمَسِيحُ اُ۪بْنُ مَرْيَمَۖ قُلْ فَمَنْ يَّمْلِكُ مِنَ اَ۬للَّهِ شَئْاً اِنَ اَرَادَ أَنْ يُّهْلِكَ اَ۬لْمَسِيحَ اَ۪بْنَ مَرْيَمَ وَأُمَّهُۥ وَمَن فِے اِ۬لَارْضِ جَمِيعا ࣰ ۖ وَلِلهِ مُلْكُ اُ۬لسَّمَٰوَٰتِ وَالَارْضِ وَمَا بَيْنَهُمَاۖ يَخْلُقُ مَا يَشَآءُۖ وَاللَّهُ عَلَيٰ كُلِّ شَےْء ࣲ قَدِير ࣱ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

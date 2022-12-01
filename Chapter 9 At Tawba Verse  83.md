@@ -466,6 +466,12 @@ Fa'in Raja'aka Allāhu 'Ilá Ţā'ifatin Minhum Fāsta'dhanūka Lilkhurūji Faqu
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+فان رجعك الله الى طايفة منهم فاستذنوك للخروج فقل لن تخرجوا معي ابد ا ولن تقتلوا معي عدوا انكم رضيتم بالقعود اول مرة فاقعدوا مع الخلفين
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 فَإِن رَّجَعَكَ اَ۬للَّهُ إِلَيٰ طَآئِفَة ࣲ مِّنْهُمْ فَاسْتَٰذَنُوكَ لِلْخُرُوجِ فَقُل لَّن تَخْرُجُواْ مَعِيَ أَبَدا ࣰ وَلَن تُقَٰتِلُواْ مَعِے عَدُوّاًۖ اِنَّكُمْ رَضِيتُم بِالْقُعُودِ أَوَّلَ مَرَّة ࣲ ۖ فَاقْعُدُواْ مَعَ اَ۬لْخَٰلِفِينَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

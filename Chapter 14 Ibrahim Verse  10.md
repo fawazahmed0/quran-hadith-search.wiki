@@ -466,6 +466,12 @@ Qālat Rusuluhum 'Afī Allāhi Shakkun Fāţiri As-Samāwāti Wa Al-'Arđi Yad'�
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+۞قالت رسلهم افي الله شك فاطر السموت والارض يدعوكم ليغفر لكم من ذنوبكم ويوخركم الى اجل مسم ى قالوا ان انتم الا بشر مثلنا تريدون ان تصدونا عما كان يعبد ءاباونا فاتونا بسلطن مبين
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ۞قَالَتْ رُسُلُهُمُۥٓ أَفِے اِ۬للَّهِ شَكّ ࣱ فَاطِرِ اِ۬لسَّمَٰوَٰتِ وَالَارْضِ يَدْعُوكُمْ لِيَغْفِرَ لَكُم مِّن ذُنُوبِكُمْ وَيُوَ۬خِّرَكُمُۥٓ إِلَيٰٓ أَجَل ࣲ مُّسَمّي ࣰ ۖ قَالُوٓاْ إِنَ اَنتُمُۥٓ إِلَّا بَشَر ࣱ مِّثْلُنَا تُرِيدُونَ أَن تَصُدُّونَا عَمَّا كَانَ يَعْبُدُ ءَابَآؤُنَا فَاتُونَا بِسُلْطَٰن ࣲ مُّبِين ࣲ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

@@ -466,6 +466,12 @@ Ja'ala Allāhu Al-Ka'bata Al-Bayta Al-Ĥarāma Qiyāmāan Lilnnāsi Wa Ash-Shahr
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+۞جعل الله الكعبة البيت الحرام قيم ا للناس والشهر الحرام والهدي والقليد ذلك لتعلموا ان الله يعلم ما في السموت وما في الارض وان الله بكل شيء عليم
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ۞جَعَلَ اَ۬للَّهُ اُ۬لْكَعْبَةَ اَ۬لْبَيْتَ اَ۬لْحَرَامَ قِيَٰما ࣰ لِّلنَّاسِ وَالشَّهْرَ اَ۬لْحَرَامَ وَالْهَدْيَ وَالْقَلَٰٓئِدَۖ ذَٰلِكَ لِتَعْلَمُوٓاْ أَنَّ اَ۬للَّهَ يَعْلَمُ مَا فِے اِ۬لسَّمَٰوَٰتِ وَمَا فِے اِ۬لَارْضِ وَأَنَّ اَ۬للَّهَ بِكُلِّ شَےْءٍ عَلِيمٌۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

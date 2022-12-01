@@ -466,6 +466,12 @@ Wa Laqad Ba'athnā Fī Kulli 'Ummatin Rasūlāan 'Ani Au'budū Allāha Wa Ajtani
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ولقد بعثنا في كل امة رسولا ان اعبدوا الله واجتنبوا الطغوت فمنهم من هدى الله ومنهم من حقت عليه الضللة فسيروا في الارض فانظروا كيف كان عقبة المكذبين
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَلَقَدْ بَعَثْنَا فِے كُلِّ أُمَّة ࣲ رَّسُولاً اَنُ اُ۟عْبُدُواْ اُ۬للَّهَ وَاجْتَنِبُواْ اُ۬لطَّٰغُوتَۖ فَمِنْهُم مَّنْ هَدَي اَ۬للَّهُۖ وَمِنْهُم مَّنْ حَقَّتْ عَلَيْهِ اِ۬لضَّلَٰلَةُۖ فَسِيرُواْ فِے اِ۬لَارْضِ فَانظُرُواْ كَيْفَ كَانَ عَٰقِبَةُ اُ۬لْمُكَذِّبِينَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

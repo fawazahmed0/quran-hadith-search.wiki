@@ -466,6 +466,12 @@ In Takfurū Fa'inna Allāha Ghanīyun 'Ankum Wa Lā Yarđá Li'ibādihi Al-Kufra
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ان تكفروا فان الله غني عنكم ولا يرضى لعباده الكفر وان تشكروا يرضه لكم ولا تزر وازرة وزر اخرى ثم الى ربكم مرجعكم فينبيكم بما كنتم تعملون انه عليم بذات الصدور
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 إِن تَكْفُرُواْ فَإِنَّ اَ۬للَّهَ غَنِيٌّ عَنكُمْۖ وَلَا يَرْض۪يٰ لِعِبَادِهِ اِ۬لْكُفْرَۖ وَإِن تَشْكُرُواْ يَرْضَهُ لَكُمْۖ وَلَا تَزِرُ وَازِرَة ࣱ وِزْرَ أُخْر۪يٰۖ ثُمَّ إِلَيٰ رَبِّكُم مَّرْجِعُكُمْ فَيُنَبِّئُكُم بِمَا كُنتُمْ تَعْمَلُونَۖ إِنَّهُۥ عَلِيمُۢ بِذَاتِ اِ۬لصُّدُورِۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

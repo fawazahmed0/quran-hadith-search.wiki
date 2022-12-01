@@ -466,6 +466,12 @@ Wa 'Idhā Tutlá 'Alayhim 'Āyātunā Bayyinātin Ta'rifu Fī Wujūhi Al-Ladhīn
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+واذا تتلى عليهم ءايتنا بينت تعرف في وجوه الذين كفروا المنكر يكادون يسطون بالذين يتلون عليهم ءايتنا قل افانبيكم بشر من ذلكم النار وعدها الله الذين كفروا وبيس المصير
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ۞وَإِذَا تُتْل۪يٰ عَلَيْهِمُۥٓ ءَايَٰتُنَا بَيِّنَٰت ࣲ تَعْرِفُ فِے وُجُوهِ اِ۬لذِينَ كَفَرُواْ اُ۬لْمُنكَرَ يَكَادُونَ يَسْطُونَ بِالذِينَ يَتْلُونَ عَلَيْهِمُۥٓ ءَايَٰتِنَاۖ قُلَ اَفَأُنَبِّئُكُم بِشَرّ ࣲ مِّن ذَٰلِكُمُۖ اُ۬لنَّارُ وَعَدَهَا اَ۬للَّهُ اُ۬لذِينَ كَفَرُواْۖ وَبِيسَ اَ۬لْمَصِيرُۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

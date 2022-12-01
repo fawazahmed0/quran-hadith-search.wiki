@@ -466,6 +466,12 @@ Alam Ya'tikum Naba'u Al-Ladhīna Min Qablikum Qawmi Nūĥin Wa 'Ādin Wa Thamūd
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+الم ياتكم نبوا الذين من قبلكم قوم نوح وعاد وثمود والذين من بعدهم لا يعلمهم الا الله جاءتهم رسلهم بالبينت فردوا ايديهم في افوههم وقالوا انا كفرنا بما ارسلتم به وانا لفي شك مما تدعوننا اليه مريب
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اَلَمْ يَاتِكُمْ نَبَؤُاْ اُ۬لذِينَ مِن قَبْلِكُمْ قَوْمِ نُوح ࣲ وَعَاد ࣲ وَثَمُودَ وَالذِينَ مِنۢ بَعْدِهِمْۖ لَا يَعْلَمُهُمُۥٓ إِلَّا اَ۬للَّهُۖ جَآءَتْهُمْ رُسُلُهُم بِالْبَيِّنَٰتِ فَرَدُّوٓاْ أَيْدِيَهُمْ فِےٓ أَفْوَٰهِهِمْ وَقَالُوٓاْ إِنَّا كَفَرْنَا بِمَآ أُرْسِلْتُم بِهِۦ وَإِنَّا لَفِے شَكّ ࣲ مِّمَّا تَدْعُونَنَآ إِلَيْهِ مُرِيب ࣲ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

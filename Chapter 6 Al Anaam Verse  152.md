@@ -466,6 +466,12 @@ Wa Lā Taqrabū Māla Al-Yatīmi 'Illā Bi-Atī Hiya 'Aĥsanu Ĥattá Yablugha '
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ولا تقربوا مال اليتيم الا بالتي هي احسن حتى يبلغ اشده واوفوا الكيل والميزان بالقسط لا نكلف نفسا الا وسعها واذا قلتم فاعدلوا ولو كان ذا قربى وبعهد الله اوفوا ذلكم وصىكم به لعلكم تذكرون
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَلَا تَقْرَبُواْ مَالَ اَ۬لْيَتِيمِ إِلَّا بِالتِے هِيَ أَحْسَنُ حَتَّيٰ يَبْلُغَ أَشُدَّهُۥۖ وَأَوْفُواْ اُ۬لْكَيْلَ وَالْمِيزَانَ بِالْقِسْطِۖ لَا نُكَلِّفُ نَفْساً اِلَّا وُسْعَهَاۖ وَإِذَا قُلْتُمْ فَاعْدِلُواْ وَلَوْ كَانَ ذَا قُرْب۪يٰۖ وَبِعَهْدِ اِ۬للَّهِ أَوْفُواْۖ ذَٰلِكُمْ وَصّ۪يٰكُم بِهِۦ لَعَلَّكُمْ تَذَّكَّرُونَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

@@ -466,6 +466,12 @@ Rasūlāan Yatlū 'Alaykum 'Āyāti Allāhi Mubayyinātin Liyukhrija Al-Ladhīna
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+رسول ا يتلوا عليكم ءايت الله مبينت ليخرج الذين ءامنوا وعملوا الصلحت من الظلمت الى النور ومن يومن بالله ويعمل صلح ا يدخله جنت تجري من تحتها الانهر خلدين فيها ابد ا قد احسن الله له رزقا
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 رَّسُولا ࣰ يَتْلُواْ عَلَيْكُمُۥٓ ءَايَٰتِ اِ۬للَّهِ مُبَيَّنَٰت ࣲ لِّيُخْرِجَ اَ۬لذِينَ ءَامَنُواْ وَعَمِلُواْ اُ۬لصَّٰلِحَٰتِ مِنَ اَ۬لظُّلُمَٰتِ إِلَي اَ۬لنُّورِۖ وَمَنْ يُّومِنۢ بِاللَّهِ وَيَعْمَلْ صَٰلِحا ࣰ نُّدْخِلْهُ جَنَّٰت ࣲ تَجْرِے مِن تَحْتِهَا اَ۬لَانْهَٰرُ خَٰلِدِينَ فِيهَآ أَبَدا ࣰ قَدَ اَحْسَنَ اَ۬للَّهُ لَهُۥ رِزْقاًۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

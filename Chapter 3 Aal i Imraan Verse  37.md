@@ -466,6 +466,12 @@ Fataqabbalahā Rabbuhā Biqabūlin Ĥasanin Wa 'Anbatahā Nabātāan Ĥasanāan 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+فتقبلها ربها بقبول حسن وانبتها نباتا حسن ا وكفلها زكريا كلما دخل عليها زكريا المحراب وجد عندها رزق ا قال يمريم انى لك هذا قالت هو من عند الله ان الله يرزق من يشاء بغير حساب
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 فَتَقَبَّلَهَا رَبُّهَا بِقَبُولٍ حَسَن ࣲ وَأَنۢبَتَهَا نَبَاتاً حَسَنا ࣰ ۖ وَكَفَلَهَا زَكَرِيَّآءُۖ كُلَّمَا دَخَلَ عَلَيْهَا زَكَرِيَّآءُ اُ۬لْمِحْرَابَ وَجَدَ عِندَهَا رِزْقا ࣰ ۖ قَالَ يَٰمَرْيَمُ أَنّ۪يٰ لَكِ هَٰذَاۖ قَالَتْ هُوَ مِنْ عِندِ اِ۬للَّهِۖ إِنَّ اَ۬للَّهَ يَرْزُقُ مَنْ يَّشَآءُ بِغَيْرِ حِسَابٍۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

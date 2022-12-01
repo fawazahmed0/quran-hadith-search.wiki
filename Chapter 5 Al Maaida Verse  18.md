@@ -466,6 +466,12 @@ Wa Qālati Al-Yahūdu Wa An-Naşārá Naĥnu 'Abnā'u Allāhi Wa 'Aĥibbā'uuhu 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وقالت اليهود والنصرى نحن ابنوا الله واحبوه قل فلم يعذبكم بذنوبكم بل انتم بشر ممن خلق يغفر لمن يشاء ويعذب من يشاء ولله ملك السموت والارض وما بينهما واليه المصير
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَقَالَتِ اِ۬لْيَهُودُ وَالنَّصَٰر۪يٰ نَحْنُ أَبْنَٰٓؤُاْ اُ۬للَّهِ وَأَحِبَّٰٓؤُهُۥۖ قُلْ فَلِمَ يُعَذِّبُكُم بِذُنُوبِكُمۖ بَلَ اَنتُم بَشَر ࣱ مِّمَّنْ خَلَقَۖ يَغْفِرُ لِمَنْ يَّشَآءُ وَيُعَذِّبُ مَنْ يَّشَآءُۖ وَلِلهِ مُلْكُ اُ۬لسَّمَٰوَٰتِ وَالَارْضِ وَمَا بَيْنَهُمَاۖ وَإِلَيْهِ اِ۬لْمَصِيرُۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

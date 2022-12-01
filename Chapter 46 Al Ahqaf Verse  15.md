@@ -466,6 +466,12 @@ Wa Waşşaynā Al-'Insāna Biwālidayhi 'Iĥsānāan Ĥamalat/hu 'Ummuhu Kurhāa
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ووصينا الانسن بولديه احسنا حملته امه كره ا ووضعته كره ا وحمله وفصله ثلثون شهرا حتى اذا بلغ اشده وبلغ اربعين سنة قال رب اوزعني ان اشكر نعمتك التي انعمت علي وعلى ولدي وان اعمل صلح ا ترضىه واصلح لي في ذريتي اني تبت اليك واني من المسلمين
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ۞وَوَصَّيْنَا اَ۬لِانسَٰنَ بِوَٰلِدَيْهِ حُسْناًۖ حَمَلَتْهُ أُمُّهُۥ كَرْها ࣰ وَوَضَعَتْهُ كَرْها ࣰ ۖ وَحَمْلُهُۥ وَفِصَٰلُهُۥ ثَلَٰثُونَ شَهْراًۖ حَتَّيٰٓ إِذَا بَلَغَ أَشُدَّهُۥ وَبَلَغَ أَرْبَعِينَ سَنَة ࣰ قَالَ رَبِّ أَوْزِعْنِيَ أَنَ اَشْكُرَ نِعْمَتَكَ اَ۬لتِےٓ أَنْعَمْتَ عَلَيَّ وَعَلَيٰ وَٰلِدَيَّ وَأَنَ اَعْمَلَ صَٰلِحا ࣰ تَرْض۪يٰهُۖ وَأَصْلِحْ لِے فِے ذُرِّيَّتِےٓۖ إِنِّے تُبْتُ إِلَيْكَ وَإِنِّے مِنَ اَ۬لْمُسْلِمِينَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

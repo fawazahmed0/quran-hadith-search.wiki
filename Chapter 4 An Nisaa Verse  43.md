@@ -466,6 +466,12 @@ Yā 'Ayyuhā Al-Ladhīna 'Āmanū Lā Taqrabū Aş-Şalāata Wa 'Antum Sukārá 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+يايها الذين ءامنوا لا تقربوا الصلوة وانتم سكرى حتى تعلموا ما تقولون ولا جنبا الا عابري سبيل حتى تغتسلوا وان كنتم مرضى او على سفر او جاء احد منكم من الغايط او لمستم النساء فلم تجدوا ماء فتيمموا صعيد ا طيب ا فامسحوا بوجوهكم وايديكم ان الله كان عفوا غفورا
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 يَٰٓأَيُّهَا اَ۬لذِينَ ءَامَنُواْ لَا تَقْرَبُواْ اُ۬لصَّلَوٰةَ وَأَنتُمْ سُكَٰر۪يٰ حَتَّيٰ تَعْلَمُواْ مَا تَقُولُونَ وَلَا جُنُباً اِلَّا عَابِرِے سَبِيلٍ حَتَّيٰ تَغْتَسِلُواْۖ وَإِن كُنتُم مَّرْض۪يٰٓ أَوْ عَلَيٰ سَفَرٍ اَوْ جَآءَ احَد ࣱ مِّنكُم مِّنَ اَ۬لْغَآئِطِ أَوْ لَٰمَسْتُمُ اُ۬لنِّسَآءَ فَلَمْ تَجِدُواْ مَآء ࣰ فَتَيَمَّمُواْ صَعِيدا ࣰ طَيِّبا ࣰ فَامْسَحُواْ بِوُجُوهِكُمْ وَأَيْدِيكُمُۥٓۖ إِنَّ اَ۬للَّهَ كَانَ عَفُوّاً غَفُوراًۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

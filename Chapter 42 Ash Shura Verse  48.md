@@ -466,6 +466,12 @@ Fa'in 'A'rađū Famā 'Arsalnāka 'Alayhim Ĥafīžāan 'In 'Alayka 'Illā Al-Ba
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+فان اعرضوا فما ارسلنك عليهم حفيظا ان عليك الا البلغ وانا اذا اذقنا الانسن منا رحمة فرح بها وان تصبهم سيية بما قدمت ايديهم فان الانسن كفور
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 فَإِنَ اَعْرَضُواْ فَمَآ أَرْسَلْنَٰكَ عَلَيْهِمْ حَفِيظاًۖ اِنْ عَلَيْكَ إِلَّا اَ۬لْبَلَٰغُۖ وَإِنَّآ إِذَآ أَذَقْنَا اَ۬لِانسَٰنَ مِنَّا رَحْمَة ࣰ فَرِحَ بِهَاۖ وَإِن تُصِبْهُمْ سَيِّئَةُۢ بِمَا قَدَّمَتَ اَيْدِيهِمْ فَإِنَّ اَ۬لِانسَٰنَ كَفُور ࣱ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

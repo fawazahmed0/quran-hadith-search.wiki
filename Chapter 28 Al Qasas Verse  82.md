@@ -466,6 +466,12 @@ Wa 'Aşbaĥa Al-Ladhīna Tamannaw Makānahu Bil-'Amsi Yaqūlūna Wayka'anna All�
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+واصبح الذين تمنوا مكانه بالامس يقولون ويكان الله يبسط الرزق لمن يشاء من عباده ويقدر لولا ان من الله علينا لخسف بنا ويكانه لا يفلح الكفرون
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَأَصْبَحَ اَ۬لذِينَ تَمَنَّوْاْ مَكَانَهُۥ بِالَامْسِ يَقُولُونَ وَيْكَأَنَّ اَ۬للَّهَ يَبْسُطُ اُ۬لرِّزْقَ لِمَنْ يَّشَآءُ مِنْ عِبَادِهِۦ وَيَقْدِرُۖ لَوْلَآ أَن مَّنَّ اَ۬للَّهُ عَلَيْنَا لَخُسِفَ بِنَاۖ وَيْكَأَنَّهُۥ لَا يُفْلِحُ اُ۬لْكَٰفِرُونَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

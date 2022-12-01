@@ -466,6 +466,12 @@ Inna Al-Ladhīna Jā'ū Bil-'Ifki 'Uşbatun Minkum Lā Taĥsabūhu Sharrāan Lak
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ان الذين جاءو بالافك عصبة منكم لا تحسبوه شر ا لكم بل هو خير لكم لكل امري منهم ما اكتسب من الاثم والذي تولى كبره منهم له عذاب عظيم
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ۞اِنَّ اَ۬لذِينَ جَآءُو بِالِافْكِ عُصْبَة ࣱ مِّنكُمْ لَا تَحْسِبُوهُ شَرّا ࣰ لَّكُمۖ بَلْ هُوَ خَيْر ࣱ لَّكُمْۖ لِكُلِّ اِ۪مْرِےٕ ࣲ مِّنْهُم مَّا اَ۪كْتَسَبَ مِنَ اَ۬لِاثْمِۖ وَالذِے تَوَلّ۪يٰ كِبْرَهُۥ مِنْهُمْ لَهُۥ عَذَابٌ عَظِيم ࣱ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

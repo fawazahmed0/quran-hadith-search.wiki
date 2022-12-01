@@ -466,6 +466,12 @@ Wa Mina An-Nāsi Man Yattakhidhu Min Dūni Allāhi 'Andādāan Yuĥibbūnahum Ka
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ومن الناس من يتخذ من دون الله انداد ا يحبونهم كحب الله والذين ءامنوا اشد حب ا لله ولو يرى الذين ظلموا اذ يرون العذاب ان القوة لله جميع ا وان الله شديد العذاب
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَمِنَ اَ۬لنَّاسِ مَنْ يَّتَّخِذُ مِن دُونِ اِ۬للَّهِ أَندَادا ࣰ يُحِبُّونَهُمْ كَحُبِّ اِ۬للَّهِۖ وَالذِينَ ءَامَنُوٓاْ أَشَدُّ حُبّا ࣰ لِّلهِۖ وَلَوْ تَرَي اَ۬لذِينَ ظَلَمُوٓاْ إِذْ يَرَوْنَ اَ۬لْعَذَابَ أَنَّ اَ۬لْقُوَّةَ لِلهِ جَمِيعا ࣰ وَأَنَّ اَ۬للَّهَ شَدِيدُ اُ۬لْعَذَابِۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

@@ -466,6 +466,12 @@ Alam Tará 'Anna Allāha 'Anzala Mina As-Samā'i Mā'an Fasalakahu Yanābī'a F�
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+الم تر ان الله انزل من السماء ماء فسلكه ينبيع في الارض ثم يخرج به زرع ا مختلفا الونه ثم يهيج فترىه مصفر ا ثم يجعله حطما ان في ذلك لذكرى لاولي الالبب
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ۞أَلَمْ تَرَ أَنَّ اَ۬للَّهَ أَنزَلَ مِنَ اَ۬لسَّمَآءِ مَآء ࣰ فَسَلَكَهُۥ يَنَٰبِيعَ فِے اِ۬لَارْضِ ثُمَّ يُخْرِجُ بِهِۦ زَرْعا ࣰ مُّخْتَلِفاً اَلْوَٰنُهُۥ ثُمَّ يَهِيجُ فَتَر۪يٰهُ مُصْفَرّا ࣰ ثُمَّ يَجْعَلُهُۥ حُطَٰماًۖ اِنَّ فِے ذَٰلِكَ لَذِكْر۪يٰ لِأُوْلِے اِ۬لَالْبَٰبِۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

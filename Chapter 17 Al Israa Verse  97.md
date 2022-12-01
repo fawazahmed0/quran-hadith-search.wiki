@@ -466,6 +466,12 @@ Wa Man Yahdi Allāhu Fahuwa Al-Muhtadi Wa Man Yuđlil Falan Tajida Lahum 'Awliy�
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ومن يهد الله فهو المهتد ومن يضلل فلن تجد لهم اولياء من دونه ونحشرهم يوم القيمة على وجوههم عمي ا وبكم ا وصم ا ماوىهم جهنم كلما خبت زدنهم سعير ا
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَمَنْ يَّهْدِ اِ۬للَّهُ فَهُوَ اَ۬لْمُهْتَدِۦۖ وَمَنْ يُّضْلِلْ فَلَن تَجِدَ لَهُمُۥٓ أَوْلِيَآءَ مِن دُونِهِۦۖ وَنَحْشُرُهُمْ يَوْمَ اَ۬لْقِيَٰمَةِ عَلَيٰ وُجُوهِهِمْ عُمْيا ࣰ وَبُكْما ࣰ وَصُمّا ࣰ ۖ مَّأْو۪يٰهُمْ جَهَنَّمُۖ كُلَّمَا خَبَتْ زِدْنَٰهُمْ سَعِيرا ࣰ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

@@ -466,6 +466,12 @@ Wa 'Adhānun Mina Allāhi Wa Rasūlihi 'Ilá An-Nāsi Yawma Al-Ĥajji Al-'Akbari
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+واذن من الله ورسوله الى الناس يوم الحج الاكبر ان الله بريء من المشركين ورسوله فان تبتم فهو خير لكم وان توليتم فاعلموا انكم غير معجزي الله وبشر الذين كفروا بعذاب اليم
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَأَذَٰن ࣱ مِّنَ اَ۬للَّهِ وَرَسُولِهِۦٓ إِلَي اَ۬لنَّاسِ يَوْمَ اَ۬لْحَجِّ اِ۬لَاكْبَرِ أَنَّ اَ۬للَّهَ بَرِےٓء ࣱ مِّنَ اَ۬لْمُشْرِكِينَ وَرَسُولُهُۥۖ فَإِن تُبْتُمْ فَهُوَ خَيْر ࣱ لَّكُمْۖ وَإِن تَوَلَّيْتُمْ فَاعْلَمُوٓاْ أَنَّكُمْ غَيْرُ مُعْجِزِے اِ۬للَّهِۖ وَبَشِّرِ اِ۬لذِينَ كَفَرُواْ بِعَذَابٍ اَلِيمٍ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

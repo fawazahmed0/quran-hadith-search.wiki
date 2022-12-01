@@ -466,6 +466,12 @@ Wa Qāla Ash-Shayţānu Lammā Quđiya Al-'Amru 'Inna Allāha Wa'adakum Wa'da Al
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وقال الشيطن لما قضي الامر ان الله وعدكم وعد الحق ووعدتكم فاخلفتكم وما كان لي عليكم من سلطن الا ان دعوتكم فاستجبتم لي فلا تلوموني ولوموا انفسكم ما انا بمصرخكم وما انتم بمصرخي اني كفرت بما اشركتمون من قبل ان الظلمين لهم عذاب اليم
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَقَالَ اَ۬لشَّيْطَٰنُ لَمَّا قُضِيَ اَ۬لَامْرُ إِنَّ اَ۬للَّهَ وَعَدَكُمْ وَعْدَ اَ۬لْحَقِّ وَوَعَدتُّكُمْ فَأَخْلَفْتُكُمْ وَمَا كَانَ لِے عَلَيْكُم مِّن سُلْطَٰنٍ اِلَّآ أَن دَعَوْتُكُمْ فَاسْتَجَبْتُمْ لِے فَلَا تَلُومُونِے وَلُومُوٓاْ أَنفُسَكُم مَّآ أَنَا بِمُصْرِخِكُمْ وَمَآ أَنتُم بِمُصْرِخِيَّ إِنِّے كَفَرْتُ بِمَآ أَشْرَكْتُمُونِ مِن قَبْلُۖ إِنَّ اَ۬لظَّٰلِمِينَ لَهُمْ عَذَابٌ اَلِيم ࣱ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

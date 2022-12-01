@@ -466,6 +466,12 @@ Innā 'Anzalnā At-Tawrāata Fīhā Hudáan Wa Nūrun Yaĥkumu Bihā An-Nabīyū
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+انا انزلنا التورىة فيها هد ى ونور يحكم بها النبيون الذين اسلموا للذين هادوا والربنيون والاحبار بما استحفظوا من كتب الله وكانوا عليه شهداء فلا تخشوا الناس واخشون ولا تشتروا بايتي ثمن ا قليل ا ومن لم يحكم بما انزل الله فاوليك هم الكفرون
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 إِنَّآ أَنزَلْنَا اَ۬لتَّوْر۪يٰةَ فِيهَا هُدي ࣰ وَنُور ࣱ يَحْكُمُ بِهَا اَ۬لنَّبِيٓـُٔونَ اَ۬لذِينَ أَسْلَمُواْ لِلذِينَ هَادُواْ وَالرَّبَّٰنِيُّونَ وَالَاحْبَارُ بِمَا اَ۟سْتُحْفِظُواْ مِن كِتَٰبِ اِ۬للَّهِ وَكَانُواْ عَلَيْهِ شُهَدَآءَۖ فَلَا تَخْشَوُاْ اُ۬لنَّاسَ وَاخْشَوْنِۖ وَلَا تَشْتَرُواْ بِـَٔايَٰتِے ثَمَنا ࣰ قَلِيلا ࣰ ۖ وَمَن لَّمْ يَحْكُم بِمَآ أَنزَلَ اَ۬للَّهُ فَأُوْلَٰٓئِكَ هُمُ اُ۬لْكَٰفِرُونَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

@@ -466,6 +466,12 @@ Al-Ladhīna 'Ukhrijū Min Diyārihim Bighayri Ĥaqqin 'Illā 'An Yaqūlū Rabbun
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+الذين اخرجوا من ديرهم بغير حق الا ان يقولوا ربنا الله ولولا دفع الله الناس بعضهم ببعض لهدمت صومع وبيع وصلوت ومسجد يذكر فيها اسم الله كثير ا ولينصرن الله من ينصره ان الله لقوي عزيز
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اِ۬لذِينَ أُخْرِجُواْ مِن دِيٰ۪رِهِم بِغَيْرِ حَقٍّ اِلَّآ أَنْ يَّقُولُواْ رَبُّنَا اَ۬للَّهُۖ وَلَوْلَا دِفَٰعُ اُ۬للَّهِ اِ۬لنَّاسَ بَعْضَهُم بِبَعْض ࣲ لَّهُدِمَتْ صَوَٰمِعُ وَبِيَع ࣱ وَصَلَوَٰت ࣱ وَمَسَٰجِدُ يُذْكَرُ فِيهَا اَ۪سْمُ اُ۬للَّهِ كَثِيرا ࣰ ۖ وَلَيَنصُرَنَّ اَ۬للَّهُ مَنْ يَّنصُرُهُۥٓۖ إِنَّ اَ۬للَّهَ لَقَوِيٌّ عَزِيزٌۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

@@ -466,6 +466,12 @@ Alam Tará 'Anna Allāha Yasjudu Lahu Man Fī As-Samāwāti Wa Man Fī Al-'Arđi
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+الم تر ان الله يسجد له من في السموت ومن في الارض والشمس والقمر والنجوم والجبال والشجر والدواب وكثير من الناس وكثير حق عليه العذاب ومن يهن الله فما له من مكرم ان الله يفعل ما يشاء۩
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اَلَمْ تَرَ أَنَّ اَ۬للَّهَ يَسْجُدُ لَهُۥ مَن فِے اِ۬لسَّمَٰوَٰتِ وَمَن فِے اِ۬لَارْضِ وَالشَّمْسُ وَالْقَمَرُ وَالنُّجُومُ وَالْجِبَالُ وَالشَّجَرُ وَالدَّوَآبُّ وَكَثِير ࣱ مِّنَ اَ۬لنَّاسِۖ وَكَثِيرٌ حَقَّ عَلَيْهِ اِ۬لْعَذَابُۖ وَمَنْ يُّهِنِ اِ۬للَّهُ فَمَا لَهُۥ مِن مُّكْرِمٍۖ اِنَّ اَ۬للَّهَ يَفْعَلُ مَا يَشَآءُۖ۩
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

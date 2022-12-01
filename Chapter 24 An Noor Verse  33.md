@@ -466,6 +466,12 @@ Wa Līasta'fifi Al-Ladhīna Lā Yajidūna Nikāĥāan Ĥattá Yughniyahumu Allā
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وليستعفف الذين لا يجدون نكاحا حتى يغنيهم الله من فضله والذين يبتغون الكتب مما ملكت ايمنكم فكاتبوهم ان علمتم فيهم خير ا وءاتوهم من مال الله الذي ءاتىكم ولا تكرهوا فتيتكم على البغاء ان اردن تحصن ا لتبتغوا عرض الحيوة الدنيا ومن يكرههن فان الله من بعد اكرههن غفور رحيم
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَلْيَسْتَعْفِفِ اِ۬لذِينَ لَا يَجِدُونَ نِكَاحاً حَتَّيٰ يُغْنِيَهُمُ اُ۬للَّهُ مِن فَضْلِهِۦۖ وَالذِينَ يَبْتَغُونَ اَ۬لْكِتَٰبَ مِمَّا مَلَكَتَ اَيْمَٰنُكُمْ فَكَاتِبُوهُمُۥٓ إِنْ عَلِمْتُمْ فِيهِمْ خَيْرا ࣰ ۖ وَءَاتُوهُم مِّن مَّالِ اِ۬للَّهِ اِ۬لذِےٓ ءَات۪يٰكُمْۖ وَلَا تُكْرِهُواْ فَتَيَٰتِكُمْ عَلَي اَ۬لْبِغَآءِ انَ اَرَدْنَ تَحَصُّنا ࣰ لِّتَبْتَغُواْ عَرَضَ اَ۬لْحَيَوٰةِ اِ۬لدُّنْي۪اۖ وَمَنْ يُّكْرِههُّنَّ فَإِنَّ اَ۬للَّهَ مِنۢ بَعْدِ إِكْرَٰهِهِنَّ غَفُور ࣱ رَّحِيم ࣱ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

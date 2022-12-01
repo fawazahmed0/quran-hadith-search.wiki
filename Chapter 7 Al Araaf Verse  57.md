@@ -466,6 +466,12 @@ Wa Huwa Al-Ladhī Yursilu Ar-Riyāĥa Bushrāan Bayna Yaday Raĥmatihi Ĥattá '
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وهو الذي يرسل الريح بشرا بين يدي رحمته حتى اذا اقلت سحاب ا ثقال ا سقنه لبلد ميت فانزلنا به الماء فاخرجنا به من كل الثمرت كذلك نخرج الموتى لعلكم تذكرون
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ۞وَهُوَ اَ۬لذِے يُرْسِلُ اُ۬لرِّيَٰحَ نُشُراَۢ بَيْنَ يَدَےْ رَحْمَتِهِۦۖ حَتَّيٰٓ إِذَآ أَقَلَّتْ سَحَابا ࣰ ثِقَالا ࣰ سُقْنَٰهُ لِبَلَد ࣲ مَّيِّت ࣲ فَأَنزَلْنَا بِهِ اِ۬لْمَآءَ فَأَخْرَجْنَا بِهِۦ مِن كُلِّ اِ۬لثَّمَرَٰتِۖ كَذَٰلِكَ نُخْرِجُ اُ۬لْمَوْت۪يٰ لَعَلَّكُمْ تَذَّكَّرُونَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

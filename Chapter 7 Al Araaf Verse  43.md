@@ -466,6 +466,12 @@ Wa Naza'nā Mā Fī Şudūrihim Min Ghillin Tajrī Min Taĥtihimu Al-'Anhāru Wa
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ونزعنا ما في صدورهم من غل تجري من تحتهم الانهر وقالوا الحمد لله الذي هدىنا لهذا وما كنا لنهتدي لولا ان هدىنا الله لقد جاءت رسل ربنا بالحق ونودوا ان تلكم الجنة اورثتموها بما كنتم تعملون
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَنَزَعْنَا مَا فِے صُدُورِهِم مِّنْ غِلّ ࣲ تَجْرِے مِن تَحْتِهِمُ اُ۬لَانْهَٰرُۖ وَقَالُواْ اُ۬لْحَمْدُ لِلهِ اِ۬لذِے هَد۪يٰنَا لِهَٰذَا وَمَا كُنَّا لِنَهْتَدِيَ لَوْلَآ أَنْ هَد۪يٰنَا اَ۬للَّهُۖ لَقَدْ جَآءَتْ رُسُلُ رَبِّنَا بِالْحَقِّۖ وَنُودُوٓاْ أَن تِلْكُمُ اُ۬لْجَنَّةُ أُورِثْتُمُوهَا بِمَا كُنتُمْ تَعْمَلُونَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

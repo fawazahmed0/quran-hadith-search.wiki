@@ -466,6 +466,12 @@ Fakullāan 'Akhadhnā Bidhanbihi Faminhum Man 'Arsalnā 'Alayhi Ĥāşibāan Wa 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+فكلا اخذنا بذنبه فمنهم من ارسلنا عليه حاصب ا ومنهم من اخذته الصيحة ومنهم من خسفنا به الارض ومنهم من اغرقنا وما كان الله ليظلمهم ولكن كانوا انفسهم يظلمون
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 فَكُلّاً اَخَذْنَا بِذَنۢبِهِۦۖ فَمِنْهُم مَّنَ اَرْسَلْنَا عَلَيْهِ حَاصِبا ࣰ ۖ وَمِنْهُم مَّنَ اَخَذَتْهُ اُ۬لصَّيْحَةُۖ وَمِنْهُم مَّنْ خَسَفْنَا بِهِ اِ۬لَارْضَۖ وَمِنْهُم مَّنَ اَغْرَقْنَاۖ وَمَا كَانَ اَ۬للَّهُ لِيَظْلِمَهُمْۖ وَلَٰكِن كَانُوٓاْ أَنفُسَهُمْ يَظْلِمُونَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

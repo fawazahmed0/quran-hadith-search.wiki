@@ -466,6 +466,12 @@ Idh Ja'ala Al-Ladhīna Kafarū Fī Qulūbihimu Al-Ĥamīyata Ĥamīyata Al-Jāhi
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اذ جعل الذين كفروا في قلوبهم الحمية حمية الجهلية فانزل الله سكينته على رسوله وعلى المومنين والزمهم كلمة التقوى وكانوا احق بها واهلها وكان الله بكل شيء عليم ا
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ۞اِذْ جَعَلَ اَ۬لذِينَ كَفَرُواْ فِے قُلُوبِهِمُ اُ۬لْحَمِيَّةَ حَمِيَّةَ اَ۬لْجَٰهِلِيَّةِۖ فَأَنزَلَ اَ۬للَّهُ سَكِينَتَهُۥ عَلَيٰ رَسُولِهِۦ وَعَلَي اَ۬لْمُومِنِينَ وَأَلْزَمَهُمْ كَلِمَةَ اَ۬لتَّقْو۪يٰ وَكَانُوٓاْ أَحَقَّ بِهَا وَأَهْلَهَاۖ وَكَانَ اَ۬للَّهُ بِكُلِّ شَےْءٍ عَلِيما ࣰ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

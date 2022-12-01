@@ -466,6 +466,12 @@ Khalaqakum Min Nafsin Wāĥidatin Thumma Ja'ala Minhā Zawjahā Wa 'Anzala Lakum
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+خلقكم من نفس وحدة ثم جعل منها زوجها وانزل لكم من الانعم ثمنية ازوج يخلقكم في بطون امهتكم خلق ا من بعد خلق في ظلمت ثلث ذلكم الله ربكم له الملك لا اله الا هو فانى تصرفون
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 خَلَقَكُم مِّن نَّفْس ࣲ وَٰحِدَة ࣲ ثُمَّ جَعَلَ مِنْهَا زَوْجَهَاۖ وَأَنزَلَ لَكُم مِّنَ اَ۬لَانْعَٰمِ ثَمَٰنِيَةَ أَزْوَٰج ࣲ ۖ يَخْلُقُكُمْ فِے بُطُونِ أُمَّهَٰتِكُمْ خَلْقا ࣰ مِّنۢ بَعْدِ خَلْق ࣲ فِے ظُلُمَٰت ࣲ ثَلَٰث ࣲ ۖ ذَٰلِكُمُ اُ۬للَّهُ رَبُّكُمْ لَهُ اُ۬لْمُلْكُۖ لَآ إِلَٰهَ إِلَّا هُوَۖ فَأَنّ۪يٰ تُصْرَفُونَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

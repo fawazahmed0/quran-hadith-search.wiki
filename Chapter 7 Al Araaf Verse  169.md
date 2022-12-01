@@ -466,6 +466,12 @@ Fakhalafa Min Ba'dihim Khalfun Warithū Al-Kitāba Ya'khudhūna 'Arađa Hādhā 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+فخلف من بعدهم خلف ورثوا الكتب ياخذون عرض هذا الادنى ويقولون سيغفر لنا وان ياتهم عرض مثله ياخذوه الم يوخذ عليهم ميثق الكتب ان لا يقولوا على الله الا الحق ودرسوا ما فيه والدار الاخرة خير للذين يتقون افلا تعقلون
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 فَخَلَفَ مِنۢ بَعْدِهِمْ خَلْف ࣱ وَرِثُواْ اُ۬لْكِتَٰبَ يَاخُذُونَ عَرَضَ هَٰذَا اَ۬لَادْن۪يٰ وَيَقُولُونَ سَيُغْفَرُ لَنَا وَإِنْ يَّاتِهِمْ عَرَض ࣱ مِّثْلُهُۥ يَاخُذُوهُۖ أَلَمْ يُوخَذْ عَلَيْهِم مِّيثَٰقُ اُ۬لْكِتَٰبِ أَن لَّا يَقُولُواْ عَلَي اَ۬للَّهِ إِلَّا اَ۬لْحَقَّۖ وَدَرَسُواْ مَا فِيهِۖ وَالدَّارُ اُ۬لَاخِرَةُ خَيْر ࣱ لِّلذِينَ يَتَّقُونَۖ أَفَلَا تَعْقِلُونَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

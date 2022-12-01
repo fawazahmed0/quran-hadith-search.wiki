@@ -466,6 +466,12 @@ Wa Laqad 'Akhadha Allāhu Mīthāqa Banī 'Isrā'īla Wa Ba'athnā Minhumu Athna
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+۞ولقد اخذ الله ميثق بني اسرءيل وبعثنا منهم اثني عشر نقيب ا وقال الله اني معكم لين اقمتم الصلوة وءاتيتم الزكوة وءامنتم برسلي وعزرتموهم واقرضتم الله قرضا حسن ا لاكفرن عنكم سياتكم ولادخلنكم جنت تجري من تحتها الانهر فمن كفر بعد ذلك منكم فقد ضل سواء السبيل
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ۞وَلَقَدَ اَخَذَ اَ۬للَّهُ مِيثَٰقَ بَنِےٓ إِسْرَآءِيلَ وَبَعَثْنَا مِنْهُمُ اُ۪ثْنَےْ عَشَرَ نَقِيبا ࣰ ۖ وَقَالَ اَ۬للَّهُ إِنِّے مَعَكُمْۖ لَئِنَ اَقَمْتُمُ اُ۬لصَّلَوٰةَ وَءَاتَيْتُمُ اُ۬لزَّكَوٰةَ وَءَامَنتُم بِرُسُلِے وَعَزَّرْتُمُوهُمْ وَأَقْرَضْتُمُ اُ۬للَّهَ قَرْضاً حَسَنا ࣰ لَّأُكَفِّرَنَّ عَنكُمْ سَيِّـَٔاتِكُمْ وَلَأُدْخِلَنَّكُمْ جَنَّٰت ࣲ تَجْرِے مِن تَحْتِهَا اَ۬لَانْهَٰرُۖ فَمَن كَفَرَ بَعْدَ ذَٰلِكَ مِنكُمْ فَقَد ضَّلَّ سَوَآءَ اَ۬لسَّبِيلِۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

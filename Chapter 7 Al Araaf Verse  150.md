@@ -466,6 +466,12 @@ Wa Lammā Raja'a Mūsá 'Ilá Qawmihi Ghađbāna 'Asifāan Qāla Bi'samā Khalaf
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ولما رجع موسى الى قومه غضبن اسف ا قال بيسما خلفتموني من بعدي اعجلتم امر ربكم والقى الالواح واخذ براس اخيه يجره اليه قال ابن ام ان القوم استضعفوني وكادوا يقتلونني فلا تشمت بي الاعداء ولا تجعلني مع القوم الظلمين
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَلَمَّا رَجَعَ مُوس۪يٰٓ إِلَيٰ قَوْمِهِۦ غَضْبَٰنَ أَسِفا ࣰ قَالَ بِيسَمَا خَلَفْتُمُونِے مِنۢ بَعْدِيَۖ أَعَجِلْتُمُۥٓ أَمْرَ رَبِّكُمْۖ وَأَلْقَي اَ۬لَالْوَاحَ وَأَخَذَ بِرَأْسِ أَخِيهِ يَجُرُّهُۥٓ إِلَيْهِۖ قَالَ اَ۪بْنَ أُمَّ إِنَّ اَ۬لْقَوْمَ اَ۪سْتَضْعَفُونِے وَكَادُواْ يَقْتُلُونَنِے فَلَا تُشْمِتْ بِيَ اَ۬لَاعْدَآءَ وَلَا تَجْعَلْنِے مَعَ اَ۬لْقَوْمِ اِ۬لظَّٰلِمِينَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

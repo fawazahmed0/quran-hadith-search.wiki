@@ -466,6 +466,12 @@ Yā 'Ayyuhā An-Nabīyu 'Innā 'Aĥlalnā Laka 'Azwājaka Al-Lātī 'Ātayta 'Uj
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+يايها النبي انا احللنا لك ازوجك التي ءاتيت اجورهن وما ملكت يمينك مما افاء الله عليك وبنات عمك وبنات عمتك وبنات خالك وبنات خلتك التي هاجرن معك وامراة مومنة ان وهبت نفسها للنبي ان اراد النبي ان يستنكحها خالصة لك من دون المومنين قد علمنا ما فرضنا عليهم في ازوجهم وما ملكت ايمنهم لكيلا يكون عليك حرج وكان الله غفور ا رحيم ا
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 يَٰٓأَيُّهَا‏ اَ۬لنَّبِےٓءُ اِ۪نَّآ أَحْلَلْنَا لَكَ أَزْوَٰجَكَ اَ۬لتِےٓ ءَاتَيْتَ أُجُورَهُنَّ وَمَا مَلَكَتْ يَمِينُكَ مِمَّآ أَفَآءَ اَ۬للَّهُ عَلَيْكَ وَبَنَاتِ عَمِّكَ وَبَنَاتِ عَمَّٰتِكَ وَبَنَاتِ خَالِكَ وَبَنَاتِ خَٰلَٰتِكَ اَ۬لتِے هَاجَرْنَ مَعَكَ وَامْرَأَة ࣰ مُّومِنَةً اِنْ وَّهَبَتْ نَفْسَهَا لِلنَّبِےٓءِ انَ اَرَادَ‏ اَ۬لنَّبِےٓءُ اَ۬نْ يَّسْتَنكِحَهَاۖ خَالِصَة ࣰ لَّكَ مِن دُونِ اِ۬لْمُومِنِينَۖ قَدْ عَلِمْنَا مَا فَرَضْنَا عَلَيْهِمْ فِےٓ أَزْوَٰجِهِمْ وَمَا مَلَكَتَ اَيْمَٰنُهُمْ لِكَيْلَا يَكُونَ عَلَيْكَ حَرَج ࣱ ۖ وَكَانَ اَ۬للَّهُ غَفُورا ࣰ رَّحِيما ࣰ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

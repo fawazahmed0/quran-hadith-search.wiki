@@ -466,6 +466,12 @@ Lilladhīna Astajābū Lirabbihimu Al-Ĥusná Wa Al-Ladhīna Lam Yastajībū Lah
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+للذين استجابوا لربهم الحسنى والذين لم يستجيبوا له لو ان لهم ما في الارض جميع ا ومثله معه لافتدوا به اوليك لهم سوء الحساب وماوىهم جهنم وبيس المهاد
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 لِلذِينَ اَ۪سْتَجَابُواْ لِرَبِّهِمُ اُ۬لْحُسْن۪يٰۖ وَالذِينَ لَمْ يَسْتَجِيبُواْ لَهُۥ لَوَ اَنَّ لَهُم مَّا فِے اِ۬لَارْضِ جَمِيعا ࣰ وَمِثْلَهُۥ مَعَهُۥ لَافْتَدَوْاْ بِهِۦٓۖ أُوْلَٰٓئِكَ لَهُمْ سُوٓءُ اُ۬لْحِسَابِۖ وَمَأْو۪يٰهُمْ جَهَنَّمُۖ وَبِيسَ اَ۬لْمِهَادُۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

@@ -466,6 +466,12 @@ Ar-Rijālu Qawwāmūna 'Alá An-Nisā' Bimā Fađđala Allāhu Ba'đahum 'Alá B
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+الرجال قومون على النساء بما فضل الله بعضهم على بعض وبما انفقوا من امولهم فالصلحت قنتت حفظت للغيب بما حفظ الله والتي تخافون نشوزهن فعظوهن واهجروهن في المضاجع واضربوهن فان اطعنكم فلا تبغوا عليهن سبيلا ان الله كان علي ا كبير ا
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اِ۬لرِّجَالُ قَوَّٰمُونَ عَلَي اَ۬لنِّسَآءِ بِمَا فَضَّلَ اَ۬للَّهُ بَعْضَهُمْ عَلَيٰ بَعْض ࣲ وَبِمَآ أَنفَقُواْ مِنَ اَمْوَٰلِهِمْۖ فَالصَّٰلِحَٰتُ قَٰنِتَٰتٌ حَٰفِظَٰت ࣱ لِّلْغَيْبِ بِمَا حَفِظَ اَ۬للَّهُۖ وَالتِے تَخَافُونَ نُشُوزَهُنَّ فَعِظُوهُنَّ وَاهْجُرُوهُنَّ فِے اِ۬لْمَضَاجِعِ وَاضْرِبُوهُنَّۖ فَإِنَ اَطَعْنَكُمْ فَلَا تَبْغُواْ عَلَيْهِنَّ سَبِيلاًۖ اِنَّ اَ۬للَّهَ كَانَ عَلِيّا ࣰ كَبِيرا ࣰ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

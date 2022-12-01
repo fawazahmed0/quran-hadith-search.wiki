@@ -466,6 +466,12 @@ Allāhu Al-Ladhī Rafa'a As-Samāwāti Bighayri 'Amadin Tarawnahā Thumma Astaw�
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+الله الذي رفع السموت بغير عمد ترونها ثم استوى على العرش وسخر الشمس والقمر كل يجري لاجل مسم ى يدبر الامر يفصل الايت لعلكم بلقاء ربكم توقنون
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اَ۬للَّهُ اُ۬لذِے رَفَعَ اَ۬لسَّمَٰوَٰتِ بِغَيْرِ عَمَد ࣲ ۖ تَرَوْنَهَاۖ ثُمَّ اَ۪سْتَو۪يٰ عَلَي اَ۬لْعَرْشِۖ وَسَخَّرَ اَ۬لشَّمْسَ وَالْقَمَرَۖ كُلّ ࣱ يَجْرِے لِأَجَل ࣲ مُّسَمّي ࣰ ۖ يُدَبِّرُ اُ۬لَامْرَۖ يُفَصِّلُ اُ۬لَايَٰتِ لَعَلَّكُم بِلِقَآءِ رَبِّكُمْ تُوقِنُونَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

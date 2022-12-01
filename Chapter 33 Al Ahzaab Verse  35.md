@@ -466,6 +466,12 @@ Inna Al-Muslimīna Wa Al-Muslimāti Wa Al-Mu'uminīna Wa Al-Mu'umināti Wa Al-Q�
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ان المسلمين والمسلمت والمومنين والمومنت والقنتين والقنتت والصدقين والصدقت والصبرين والصبرت والخشعين والخشعت والمتصدقين والمتصدقت والصيمين والصيمت والحفظين فروجهم والحفظت والذكرين الله كثير ا والذكرت اعد الله لهم مغفرة واجرا عظيم ا
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اِنَّ اَ۬لْمُسْلِمِينَ وَالْمُسْلِمَٰتِ وَالْمُومِنِينَ وَالْمُومِنَٰتِ وَالْقَٰنِتِينَ وَالْقَٰنِتَٰتِ وَالصَّٰدِقِينَ وَالصَّٰدِقَٰتِ وَالصَّٰبِرِينَ وَالصَّٰبِرَٰتِ وَالْخَٰشِعِينَ وَالْخَٰشِعَٰتِ وَالْمُتَصَدِّقِينَ وَالْمُتَصَدِّقَٰتِ وَالصَّٰٓئِمِينَ وَالصَّٰٓئِمَٰتِ وَالْحَٰفِظِينَ فُرُوجَهُمْ وَالْحَٰفِظَٰتِ وَالذَّٰكِرِينَ اَ۬للَّهَ كَثِيرا ࣰ وَالذَّٰكِرَٰتِ أَعَدَّ اَ۬للَّهُ لَهُم مَّغْفِرَة ࣰ وَأَجْراً عَظِيما ࣰ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

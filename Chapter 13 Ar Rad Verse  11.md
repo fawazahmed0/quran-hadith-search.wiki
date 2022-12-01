@@ -466,6 +466,12 @@ Lahu Mu'aqqibātun Min Bayni Yadayhi Wa Min Khalfihi Yaĥfažūnahu Min 'Amri Al
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+له معقبت من بين يديه ومن خلفه يحفظونه من امر الله ان الله لا يغير ما بقوم حتى يغيروا ما بانفسهم واذا اراد الله بقوم سوء ا فلا مرد له وما لهم من دونه من وال
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 لَهُۥ مُعَقِّبَٰت ࣱ مِّنۢ بَيْنِ يَدَيْهِ وَمِنْ خَلْفِهِۦ يَحْفَظُونَهُۥ مِنَ اَمْرِ اِ۬للَّهِۖ إِنَّ اَ۬للَّهَ لَا يُغَيِّرُ مَا بِقَوْمٍ حَتَّيٰ يُغَيِّرُواْ مَا بِأَنفُسِهِمْۖ وَإِذَآ أَرَادَ اَ۬للَّهُ بِقَوْم ࣲ سُوٓءا ࣰ فَلَا مَرَدَّ لَهُۥۖ وَمَا لَهُم مِّن دُونِهِۦ مِنْ وَّالٍۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

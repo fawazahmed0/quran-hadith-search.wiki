@@ -466,6 +466,12 @@ Illā Tanşurūhu Faqad Naşarahu Allāhu 'Idh 'Akhrajahu Al-Ladhīna Kafarū Th
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+الا تنصروه فقد نصره الله اذ اخرجه الذين كفروا ثاني اثنين اذ هما في الغار اذ يقول لصحبه لا تحزن ان الله معنا فانزل الله سكينته عليه وايده بجنود لم تروها وجعل كلمة الذين كفروا السفلى وكلمة الله هي العليا والله عزيز حكيم
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ۞اِلَّا تَنصُرُوهُ فَقَدْ نَصَرَهُ اُ۬للَّهُ إِذَ اَخْرَجَهُ اُ۬لذِينَ كَفَرُواْ ثَانِيَ اَ۪ثْنَيْنِ إِذْ هُمَا فِے اِ۬لْغ۪ارِ إِذْ يَقُولُ لِصَٰحِبِهِۦ لَا تَحْزَنِ اِنَّ اَ۬للَّهَ مَعَنَاۖ فَأَنزَلَ اَ۬للَّهُ سَكِينَتَهُۥ عَلَيْهِۖ وَأَيَّدَهُۥ بِجُنُود ࣲ لَّمْ تَرَوْهَاۖ وَجَعَلَ كَلِمَةَ اَ۬لذِينَ كَفَرُواْ اُ۬لسُّفْل۪يٰۖ وَكَلِمَةُ اُ۬للَّهِ هِيَ اَ۬لْعُلْي۪اۖ وَاللَّهُ عَزِيزٌ حَكِيمٌۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

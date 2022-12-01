@@ -466,6 +466,12 @@ Wa Akhtāra Mūsá Qawmahu Sab'īna Rajulāan Limīqātinā Falammā 'Akhadhat/h
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+واختار موسى قومه سبعين رجل ا لميقتنا فلما اخذتهم الرجفة قال رب لو شيت اهلكتهم من قبل وايي اتهلكنا بما فعل السفهاء منا ان هي الا فتنتك تضل بها من تشاء وتهدي من تشاء انت ولينا فاغفر لنا وارحمنا وانت خير الغفرين
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَاخْتَارَ مُوس۪يٰ قَوْمَهُۥ سَبْعِينَ رَجُلا ࣰ لِّمِيقَٰتِنَاۖ فَلَمَّآ أَخَذَتْهُمُ اُ۬لرَّجْفَةُ قَالَ رَبِّ لَوْ شِئْتَ أَهْلَكْتَهُم مِّن قَبْلُ وَإِيَّٰيَۖ أَتُهْلِكُنَا بِمَا فَعَلَ اَ۬لسُّفَهَآءُ مِنَّآۖ إِنْ هِيَ إِلَّا فِتْنَتُكَ تُضِلُّ بِهَا مَن تَشَآءُ وَتَهْدِے مَن تَشَآءُۖ اَ۬نتَ وَلِيُّنَا فَاغْفِرْ لَنَا وَارْحَمْنَا وَأَنتَ خَيْرُ اُ۬لْغَٰفِرِينَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

@@ -466,6 +466,12 @@ Wa Lā Takūnū Kāllatī Naqađat Ghazlahā Min Ba'di Qūwatin 'Ankāthāan Tat
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ولا تكونوا كالتي نقضت غزلها من بعد قوة انكث ا تتخذون ايمنكم دخلا بينكم ان تكون امة هي اربى من امة انما يبلوكم الله به وليبينن لكم يوم القيمة ما كنتم فيه تختلفون
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَلَا تَكُونُواْ كَالتِے نَقَضَتْ غَزْلَهَا مِنۢ بَعْدِ قُوَّةٍ اَنكَٰثا ࣰ تَتَّخِذُونَ أَيْمَٰنَكُمْ دَخَلاَۢ بَيْنَكُمُۥٓ أَن تَكُونَ أُمَّةٌ هِيَ أَرْب۪يٰ مِنُ ا۟مَّةٍۖ اِنَّمَا يَبْلُوكُمُ اُ۬للَّهُ بِهِۦۖ وَلَيُبَيِّنَنَّ لَكُمْ يَوْمَ اَ۬لْقِيَٰمَةِ مَا كُنتُمْ فِيهِ تَخْتَلِفُونَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

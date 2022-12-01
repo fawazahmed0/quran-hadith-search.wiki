@@ -466,6 +466,12 @@ Wa As-Sābiqūna Al-'Awwalūna Mina Al-Muhājirīna Wa Al-'Anşāri Wa Al-Ladhī
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+والسبقون الاولون من المهجرين والانصار والذين اتبعوهم باحسن رضي الله عنهم ورضوا عنه واعد لهم جنت تجري تحتها الانهر خلدين فيها ابد ا ذلك الفوز العظيم
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَالسَّٰبِقُونَ اَ۬لَاوَّلُونَ مِنَ اَ۬لْمُهَٰجِرِينَ وَالَانص۪ارِ وَالذِينَ اَ۪تَّبَعُوهُم بِإِحْسَٰن ࣲ رَّضِيَ اَ۬للَّهُ عَنْهُمْ وَرَضُواْ عَنْهُۖ وَأَعَدَّ لَهُمْ جَنَّٰت ࣲ تَجْرِے تَحْتَهَا اَ۬لَانْهَٰرُ خَٰلِدِينَ فِيهَآ أَبَدا ࣰ ۖ ذَٰلِكَ اَ۬لْفَوْزُ اُ۬لْعَظِيمُۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

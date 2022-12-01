@@ -466,6 +466,12 @@ Qāla Laqad Žalamaka Bisu'uāli Na'jatika 'Ilá Ni'ājihi Wa 'Inna Kathīrāan 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+قال لقد ظلمك بسوال نعجتك الى نعاجه وان كثير ا من الخلطاء ليبغي بعضهم على بعض الا الذين ءامنوا وعملوا الصلحت وقليل ما هم وظن داود انما فتنه فاستغفر ربه وخر راكع ا واناب۩
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 قَالَ لَقَد ظَّلَمَكَ بِسُؤَالِ نَعْجَتِكَ إِلَيٰ نِعَاجِهِۦۖ وَإِنَّ كَثِيرا ࣰ مِّنَ اَ۬لْخُلَطَآءِ لَيَبْغِے بَعْضُهُمْ عَلَيٰ بَعْضٍ اِلَّا اَ۬لذِينَ ءَامَنُواْ وَعَمِلُواْ اُ۬لصَّٰلِحَٰتِۖ وَقَلِيل ࣱ مَّا هُمْۖ وَظَنَّ دَاوُۥدُ أَنَّمَا فَتَنَّٰهُ فَاسْتَغْفَرَ رَبَّهُۥ وَخَرَّ رَاكِعا ࣰ وَأَنَابَۖ۩
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

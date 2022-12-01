@@ -466,6 +466,12 @@ Qāla Adkhulū Fī 'Umamin Qad Khalat Min Qablikum Mina Al-Jinni Wa Al-'Insi Fī
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+قال ادخلوا في امم قد خلت من قبلكم من الجن والانس في النار كلما دخلت امة لعنت اختها حتى اذا اداركوا فيها جميع ا قالت اخرىهم لاولىهم ربنا هولاء اضلونا فاتهم عذاب ا ضعف ا من النار قال لكل ضعف ولكن لا تعلمون
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 قَالَ اَ۟دْخُلُواْ فِےٓ أُمَم ࣲ قَدْ خَلَتْ مِن قَبْلِكُم مِّنَ اَ۬لْجِنِّ وَالِانسِ فِے اِ۬لنّ۪ارِۖ كُلَّمَا دَخَلَتُ ا۟مَّة ࣱ لَّعَنَتُ ا۟خْتَهَاۖ حَتَّيٰٓ إِذَا اَ۪دَّارَكُواْ فِيهَا جَمِيعا ࣰ قَالَتُ ا۟خْر۪يٰهُمْ لِأُول۪يٰهُمْ رَبَّنَا هَٰٓؤُلَآءِ اَ۬ضَلُّونَا فَـَٔاتِهِمْ عَذَابا ࣰ ضِعْفا ࣰ مِّنَ اَ۬لنّ۪ارِۖ قَالَ لِكُلّ ࣲ ضِعْف ࣱ ۖ وَلَٰكِن لَّا تَعْلَمُونَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

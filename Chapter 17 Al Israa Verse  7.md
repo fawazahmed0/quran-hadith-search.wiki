@@ -466,6 +466,12 @@ In 'Aĥsantum 'Aĥsantum Li'nfusikum Wa 'In 'Asa'tum Falahā Fa'idhā Jā'a Wa'd
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ان احسنتم احسنتم لانفسكم وان اساتم فلها فاذا جاء وعد الاخرة ليسوا وجوهكم وليدخلوا المسجد كما دخلوه اول مرة وليتبروا ما علوا تتبيرا
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اِنَ اَحْسَنتُمُۥٓ أَحْسَنتُمْ لِأَنفُسِكُمْۖ وَإِنَ اَسَأْتُمْ فَلَهَاۖ فَإِذَا جَآءَ وَعْدُ اُ۬لَاخِرَةِ لِيَسُـُٔواْ وُجُوهَكُمْ وَلِيَدْخُلُواْ اُ۬لْمَسْجِدَ كَمَا دَخَلُوهُ أَوَّلَ مَرَّة ࣲ وَلِيُتَبِّرُواْ مَا عَلَوْاْ تَتْبِيراًۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

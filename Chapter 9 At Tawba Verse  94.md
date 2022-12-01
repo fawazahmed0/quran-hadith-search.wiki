@@ -466,6 +466,12 @@ Ya'tadhirūna 'Ilaykum 'Idhā Raja'tum 'Ilayhim Qul Lā Ta'tadhirū Lan Nu'umina
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+يعتذرون اليكم اذا رجعتم اليهم قل لا تعتذروا لن نومن لكم قد نبانا الله من اخباركم وسيرى الله عملكم ورسوله ثم تردون الى علم الغيب والشهدة فينبيكم بما كنتم تعملون
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 يَعْتَذِرُونَ إِلَيْكُمُۥٓ إِذَا رَجَعْتُمُۥٓ إِلَيْهِمْۖ قُل لَّا تَعْتَذِرُواْ لَن نُّومِنَ لَكُمْۖ قَدْ نَبَّأَنَا اَ۬للَّهُ مِنَ اَخْب۪ارِكُمْۖ وَسَيَرَي اَ۬للَّهُ عَمَلَكُمْ وَرَسُولُهُۖۥ ثُمَّ تُرَدُّونَ إِلَيٰ عَٰلِمِ اِ۬لْغَيْبِ وَالشَّهَٰدَةِ فَيُنَبِّئُكُم بِمَا كُنتُمْ تَعْمَلُونَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

@@ -466,6 +466,12 @@ Qul Lā 'Ajidu Fī Mā 'Ūĥiya 'Ilayya Muĥarramāan 'Alá Ţā'imin Yaţ'amuhu
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+قل لا اجد في ما اوحي الي محرما على طاعم يطعمه الا ان يكون ميتة او دم ا مسفوحا او لحم خنزير فانه رجس او فسقا اهل لغير الله به فمن اضطر غير باغ ولا عاد فان ربك غفور رحيم
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ۞قُل لَّآ أَجِدُ فِے مَآ أُوحِيَ إِلَيَّ مُحَرَّماً عَلَيٰ طَاعِم ࣲ يَطْعَمُهُۥٓ إِلَّآ أَنْ يَّكُونَ مَيْتَةً اَوْ دَما ࣰ مَّسْفُوحاً اَوْ لَحْمَ خِنزِير ࣲ فَإِنَّهُۥ رِجْسٌۖ اَوْ فِسْقاً ا۟هِلَّ لِغَيْرِ اِ۬للَّهِ بِهِۦۖ فَمَنُ اُ۟ضْطُرَّ غَيْرَ بَاغ ࣲ وَلَا عَاد ࣲ فَإِنَّ رَبَّكَ غَفُور ࣱ رَّحِيم ࣱ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

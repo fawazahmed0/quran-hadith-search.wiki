@@ -466,6 +466,12 @@ Wa Barazū Lillāhi Jamī'āan Faqāla Ađ-Đu'afā'u Lilladhīna Astakbarū 'In
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وبرزوا لله جميع ا فقال الضعفوا للذين استكبروا انا كنا لكم تبع ا فهل انتم مغنون عنا من عذاب الله من شيء قالوا لو هدىنا الله لهدينكم سواء علينا اجزعنا ام صبرنا ما لنا من محيص
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَبَرَزُواْ لِلهِ جَمِيعا ࣰ فَقَالَ اَ۬لضُّعَفَٰٓؤُاْ لِلذِينَ اَ۪سْتَكْبَرُوٓاْ إِنَّا كُنَّا لَكُمْ تَبَعا ࣰ فَهَلَ اَنتُم مُّغْنُونَ عَنَّا مِنْ عَذَابِ اِ۬للَّهِ مِن شَےْء ࣲ ۖ قَالُواْ لَوْ هَد۪يٰنَا اَ۬للَّهُ لَهَدَيْنَٰكُمْۖ سَوَآءٌ عَلَيْنَآ أَجَزِعْنَآ أَمْ صَبَرْنَا مَا لَنَا مِن مَّحِيص ࣲ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

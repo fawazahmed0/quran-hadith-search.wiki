@@ -466,6 +466,12 @@ Wa Tará Ash-Shamsa 'Idhā Ţala'at Tazāwaru 'An Kahfihim Dhāta Al-Yamīni Wa 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+۞وترى الشمس اذا طلعت تزور عن كهفهم ذات اليمين واذا غربت تقرضهم ذات الشمال وهم في فجوة منه ذلك من ءايت الله من يهد الله فهو المهتد ومن يضلل فلن تجد له ولي ا مرشد ا
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ۞وَتَرَي اَ۬لشَّمْسَ إِذَا طَلَعَت تَّزَّٰوَرُ عَن كَهْفِهِمْ ذَاتَ اَ۬لْيَمِينِ وَإِذَا غَرَبَت تَّقْرِضُهُمْ ذَاتَ اَ۬لشِّمَالِ وَهُمْ فِے فَجْوَة ࣲ مِّنْهُۖ ذَٰلِكَ مِنَ اٰيَٰتِ اِ۬للَّهِۖ مَنْ يَّهْدِ اِ۬للَّهُ فَهُوَ اَ۬لْمُهْتَدِۦۖ وَمَنْ يُّضْلِلْ فَلَن تَجِدَ لَهُۥ وَلِيّا ࣰ مُّرْشِدا ࣰ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

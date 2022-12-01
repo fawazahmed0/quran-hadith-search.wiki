@@ -466,6 +466,12 @@ Wa 'Idh Zayyana Lahumu Ash-Shayţānu 'A'mālahum Wa Qāla Lā Ghāliba Lakumu A
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+واذ زين لهم الشيطن اعملهم وقال لا غالب لكم اليوم من الناس واني جار لكم فلما تراءت الفيتان نكص على عقبيه وقال اني بريء منكم اني ارى ما لا ترون اني اخاف الله والله شديد العقاب
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ۞وَإِذْ زَيَّنَ لَهُمُ اُ۬لشَّيْطَٰنُ أَعْمَٰلَهُمْ وَقَالَ لَا غَالِبَ لَكُمُ اُ۬لْيَوْمَ مِنَ اَ۬لنَّاسِ وَإِنِّے جَار ࣱ لَّكُمْۖ فَلَمَّا تَرَآءَتِ اِ۬لْفِئَتَٰنِ نَكَصَ عَلَيٰ عَقِبَيْهِ وَقَالَ إِنِّے بَرِےٓء ࣱ مِّنكُمُۥٓ إِنِّيَ أَر۪يٰ مَا لَا تَرَوْنَ إِنِّيَ أَخَافُ اُ۬للَّهَۖ وَاللَّهُ شَدِيدُ اُ۬لْعِقَابِۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

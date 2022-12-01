@@ -466,6 +466,12 @@ Ashiĥĥatan 'Alaykum Fa'idhā Jā'a Al-Khawfu Ra'aytahum Yanžurūna 'Ilayka Ta
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اشحة عليكم فاذا جاء الخوف رايتهم ينظرون اليك تدور اعينهم كالذي يغشى عليه من الموت فاذا ذهب الخوف سلقوكم بالسنة حداد اشحة على الخير اوليك لم يومنوا فاحبط الله اعملهم وكان ذلك على الله يسير ا
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اَشِحَّةً عَلَيْكُمْۖ فَإِذَا جَآءَ اَ۬لْخَوْفُ رَأَيْتَهُمْ يَنظُرُونَ إِلَيْكَ تَدُورُ أَعْيُنُهُمْ كَالذِے يُغْش۪يٰ عَلَيْهِ مِنَ اَ۬لْمَوْتِۖ فَإِذَا ذَهَبَ اَ۬لْخَوْفُ سَلَقُوكُم بِأَلْسِنَةٍ حِدَادٍ اَشِحَّةً عَلَي اَ۬لْخَيْرِۖ أُوْلَٰٓئِكَ لَمْ يُومِنُواْ فَأَحْبَطَ اَ۬للَّهُ أَعْمَٰلَهُمْۖ وَكَانَ ذَٰلِكَ عَلَي اَ۬للَّهِ يَسِيرا ࣰ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

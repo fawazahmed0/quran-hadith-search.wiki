@@ -466,6 +466,12 @@ Fa'idhā Balaghna 'Ajalahunna Fa'amsikūhunna Bima'rūfin 'Aw Fāriqūhunna Bima
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+فاذا بلغن اجلهن فامسكوهن بمعروف او فارقوهن بمعروف واشهدوا ذوي عدل منكم واقيموا الشهدة لله ذلكم يوعظ به من كان يومن بالله واليوم الاخر ومن يتق الله يجعل له مخرج ا
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 فَإِذَا بَلَغْنَ أَجَلَهُنَّ فَأَمْسِكُوهُنَّ بِمَعْرُوفٍ اَوْ فَارِقُوهُنَّ بِمَعْرُوف ࣲ ۖ وَأَشْهِدُواْ ذَوَےْ عَدْل ࣲ مِّنكُمْۖ وَأَقِيمُواْ اُ۬لشَّهَٰدَةَ لِلهِۖ ذَٰلِكُمْ يُوعَظُ بِهِۦ مَن كَانَ يُومِنُ بِاللَّهِ وَالْيَوْمِ اِ۬لَاخِرِۖ وَمَنْ يَّتَّقِ اِ۬للَّهَ يَجْعَل لَّهُۥ مَخْرَجا ࣰ‏
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

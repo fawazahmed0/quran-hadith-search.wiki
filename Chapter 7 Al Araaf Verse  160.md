@@ -466,6 +466,12 @@ Wa Qaţţa'nāhumu Athnatay 'Ashrata 'Asbāţāan 'Umamāan Wa 'Awĥaynā 'Ilá 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وقطعنهم اثنتي عشرة اسباطا امم ا واوحينا الى موسى اذ استسقىه قومه ان اضرب بعصاك الحجر فانبجست منه اثنتا عشرة عين ا قد علم كل اناس مشربهم وظللنا عليهم الغمم وانزلنا عليهم المن والسلوى كلوا من طيبت ما رزقنكم وما ظلمونا ولكن كانوا انفسهم يظلمون
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَقَطَّعْنَٰهُمُ اُ۪ثْنَتَےْ عَشْرَةَ أَسْبَاطاً ا۟مَما ࣰ ۖ وَأَوْحَيْنَآ إِلَيٰ مُوس۪يٰٓ إِذِ اِ۪سْتَسْق۪يٰهُ قَوْمُهُۥٓ أَنِ اِ۪ضْرِب بِّعَصَاكَ اَ۬لْحَجَرَۖ فَانۢبَجَسَتْ مِنْهُ اُ۪ثْنَتَا عَشْرَةَ عَيْنا ࣰ ۖ قَدْ عَلِمَ كُلُّ أُنَاس ࣲ مَّشْرَبَهُمْۖ وَظَلَّلْنَا عَلَيْهِمُ اُ۬لْغَمَٰمَ وَأَنزَلْنَا عَلَيْهِمُ اُ۬لْمَنَّ وَالسَّلْو۪يٰۖ كُلُواْ مِن طَيِّبَٰتِ مَا رَزَقْنَٰكُمْۖ وَمَا ظَلَمُونَاۖ وَلَٰكِن كَانُوٓاْ أَنفُسَهُمْ يَظْلِمُونَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

@@ -466,6 +466,12 @@ Wa Mā Tafarraqū 'Illā Min Ba'di Mā Jā'ahumu Al-'Ilmu Baghyāan Baynahum Wa 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وما تفرقوا الا من بعد ما جاءهم العلم بغيا بينهم ولولا كلمة سبقت من ربك الى اجل مسم ى لقضي بينهم وان الذين اورثوا الكتب من بعدهم لفي شك منه مريب
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَمَا تَفَرَّقُوٓاْ إِلَّا مِنۢ بَعْدِ مَا جَآءَهُمُ اُ۬لْعِلْمُۖ بَغْياَۢ بَيْنَهُمْۖ وَلَوْلَا كَلِمَة ࣱ سَبَقَتْ مِن رَّبِّكَ إِلَيٰٓ أَجَل ࣲ مُّسَمّي ࣰ لَّقُضِيَ بَيْنَهُمْۖ وَإِنَّ اَ۬لذِينَ أُورِثُواْ اُ۬لْكِتَٰبَ مِنۢ بَعْدِهِمْ لَفِے شَكّ ࣲ مِّنْهُ مُرِيب ࣲ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

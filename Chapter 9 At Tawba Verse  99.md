@@ -466,6 +466,12 @@ Wa Mina Al-'A'rābi Man Yu'uminu Billāhi Wa Al-Yawmi Al-'Ākhiri Wa Yattakhidhu
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ومن الاعراب من يومن بالله واليوم الاخر ويتخذ ما ينفق قربت عند الله وصلوت الرسول الا انها قربة لهم سيدخلهم الله في رحمته ان الله غفور رحيم
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَمِنَ اُ۬لَاعْرَابِ مَنْ يُّومِنُ بِاللَّهِ وَالْيَوْمِ اِ۬لَاخِرِ وَيَتَّخِذُ مَا يُنفِقُ قُرُبَٰتٍ عِندَ اَ۬للَّهِ وَصَلَوَٰتِ اِ۬لرَّسُولِۖ أَلَآ إِنَّهَا قُرُبَة ࣱ لَّهُمْۖ سَيُدْخِلُهُمُ اُ۬للَّهُ فِے رَحْمَتِهِۦٓۖ إِنَّ اَ۬للَّهَ غَفُور ࣱ رَّحِيم ࣱ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

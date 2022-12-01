@@ -466,6 +466,12 @@ Yā 'Ayyuhā Al-Ladhīna 'Āamanū Kūnw 'Anşāra Allāhi Kamā Qāla 'Īsá Ab
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+يايها الذين ءامنوا كونوا انصار الله كما قال عيسى ابن مريم للحوارين من انصاري الى الله قال الحواريون نحن انصار الله فامنت طايفة من بني اسرءيل وكفرت طايفة فايدنا الذين ءامنوا على عدوهم فاصبحوا ظهرين
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 يَٰٓأَيُّهَا اَ۬لذِينَ ءَامَنُواْ كُونُوٓاْ أَنصَارا ࣰ لِّلهِ كَمَا قَالَ عِيسَي اَ۪بْنُ مَرْيَمَ لِلْحَوَارِيِّـۧنَ مَنَ اَنصَارِيَ إِلَي اَ۬للَّهِۖ قَالَ اَ۬لْحَوَارِيُّونَ نَحْنُ أَنصَارُ اُ۬للَّهِۖ فَـَٔامَنَت طَّآئِفَة ࣱ مِّنۢ بَنِےٓ إِسْرَآءِيلَ وَكَفَرَت طَّآئِفَة ࣱ ۖ فَأَيَّدْنَا اَ۬لذِينَ ءَامَنُواْ عَلَيٰ عَدُوِّهِمْ فَأَصْبَحُواْ ظَٰهِرِينَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

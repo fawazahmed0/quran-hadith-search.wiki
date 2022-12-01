@@ -466,6 +466,12 @@ In Tastaftiĥū Faqad Jā'akumu Al-Fatĥu Wa 'In Tantahū Fahuwa Khayrun Lakum W
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ان تستفتحوا فقد جاءكم الفتح وان تنتهوا فهو خير لكم وان تعودوا نعد ولن تغني عنكم فيتكم شي ا ولو كثرت وان الله مع المومنين
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 إِن تَسْتَفْتِحُواْ فَقَدْ جَآءَكُمُ اُ۬لْفَتْحُۖ وَإِن تَنتَهُواْ فَهُوَ خَيْر ࣱ لَّكُمْۖ وَإِن تَعُودُواْ نَعُدْۖ وَلَن تُغْنِيَ عَنكُمْ فِئَتُكُمْ شَئْا ࣰ وَلَوْ كَثُرَتْۖ وَأَنَّ اَ۬للَّهَ مَعَ اَ۬لْمُومِنِينَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

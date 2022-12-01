@@ -466,6 +466,12 @@ Huwa Al-Ladhī Khalaqakum Min Turābin Thumma Min Nuţfatin Thumma Min 'Alaqatin
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+هو الذي خلقكم من تراب ثم من نطفة ثم من علقة ثم يخرجكم طفل ا ثم لتبلغوا اشدكم ثم لتكونوا شيوخ ا ومنكم من يتوفى من قبل ولتبلغوا اجل ا مسم ى ولعلكم تعقلون
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 هُوَ اَ۬لذِے خَلَقَكُم مِّن تُرَاب ࣲ ثُمَّ مِن نُّطْفَة ࣲ ثُمَّ مِنْ عَلَقَة ࣲ ثُمَّ يُخْرِجُكُمْ طِفْلا ࣰ ثُمَّ لِتَبْلُغُوٓاْ أَشُدَّكُمْ ثُمَّ لِتَكُونُواْ شُيُوخا ࣰ ۖ وَمِنكُم مَّنْ يُّتَوَفّ۪يٰ مِن قَبْلُ وَلِتَبْلُغُوٓاْ أَجَلا ࣰ مُّسَمّي ࣰ وَلَعَلَّكُمْ تَعْقِلُونَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

@@ -466,6 +466,12 @@ Wa 'Ini Amra'atun Khāfat Min Ba'lihā Nushūzāan 'Aw 'I'rāđāan Falā Junā�
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وان امراة خافت من بعلها نشوزا او اعراض ا فلا جناح عليهما ان يصلحا بينهما صلح ا والصلح خير واحضرت الانفس الشح وان تحسنوا وتتقوا فان الله كان بما تعملون خبير ا
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَإِنِ اِ۪مْرَأَةٌ خَافَتْ مِنۢ بَعْلِهَا نُشُوزاً اَوِ اِعْرَاضا ࣰ فَلَا جُنَاحَ عَلَيْهِمَآ أَنْ يَّصَّٰلَحَا بَيْنَهُمَا صُلْحا ࣰ ۖ وَالصُّلْحُ خَيْر ࣱ ۖ وَأُحْضِرَتِ اِ۬لَانفُسُ اُ۬لشُّحَّۖ وَإِن تُحْسِنُواْ وَتَتَّقُواْ فَإِنَّ اَ۬للَّهَ كَانَ بِمَا تَعْمَلُونَ خَبِيرا ࣰ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

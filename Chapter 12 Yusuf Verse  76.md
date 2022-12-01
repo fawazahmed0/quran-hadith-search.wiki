@@ -466,6 +466,12 @@ Fabada'a Bi'aw'iyatihim Qabla Wi'ā'i 'Akhīhi Thumma Astakhrajahā Min Wi'ā'i 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+فبدا باوعيتهم قبل وعاء اخيه ثم استخرجها من وعاء اخيه كذلك كدنا ليوسف ما كان لياخذ اخاه في دين الملك الا ان يشاء الله نرفع درجت من نشاء وفوق كل ذي علم عليم
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 فَبَدَأَ بِأَوْعِيَتِهِمْ قَبْلَ وِعَآءِ اَ۬خِيهِ ثُمَّ اَ۪سْتَخْرَجَهَا مِنْ وِّعَآءِ اَ۬خِيهِۖ كَذَٰلِكَ كِدْنَا لِيُوسُفَۖ مَا كَانَ لِيَاخُذَ أَخَاهُ فِے دِينِ اِ۬لْمَلِكِ إِلَّآ أَنْ يَّشَآءَ اَ۬للَّهُۖ نَرْفَعُ دَرَجَٰتِ مَن نَّشَآءُۖ وَفَوْقَ كُلِّ ذِے عِلْمٍ عَلِيم ࣱ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

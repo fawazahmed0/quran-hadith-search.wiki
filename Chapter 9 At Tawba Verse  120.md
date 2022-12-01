@@ -466,6 +466,12 @@ Mā Kāna Li'hli Al-Madīnati Wa Man Ĥawlahum Mina Al-'A'rābi 'An Yatakhallaf�
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ما كان لاهل المدينة ومن حولهم من الاعراب ان يتخلفوا عن رسول الله ولا يرغبوا بانفسهم عن نفسه ذلك بانهم لا يصيبهم ظما ولا نصب ولا مخمصة في سبيل الله ولا يطون موطي ا يغيظ الكفار ولا ينالون من عدو نيلا الا كتب لهم به عمل صلح ان الله لا يضيع اجر المحسنين
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 مَا كَانَ لِأَهْلِ اِ۬لْمَدِينَةِ وَمَنْ حَوْلَهُم مِّنَ اَ۬لَاعْرَابِ أَنْ يَّتَخَلَّفُواْ عَن رَّسُولِ اِ۬للَّهِ وَلَا يَرْغَبُواْ بِأَنفُسِهِمْ عَن نَّفْسِهِۦۖ ذَٰلِكَ بِأَنَّهُمْ لَا يُصِيبُهُمْ ظَمَأ ࣱ وَلَا نَصَب ࣱ وَلَا مَخْمَصَة ࣱ فِے سَبِيلِ اِ۬للَّهِ وَلَا يَطَـُٔونَ مَوْطِئا ࣰ يَغِيظُ اُ۬لْكُفَّارَ وَلَا يَنَالُونَ مِنْ عَدُوّ ࣲ نَّيْلاً اِلَّا كُتِبَ لَهُم بِهِۦ عَمَل ࣱ صَٰلِحٌۖ اِنَّ اَ۬للَّهَ لَا يُضِيعُ أَجْرَ اَ۬لْمُحْسِنِينَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

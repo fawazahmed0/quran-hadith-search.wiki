@@ -466,6 +466,12 @@ Wa Ja'alū Lillāhi Mimmā Dhara'a Mina Al-Ĥarthi Wa Al-'An'ām Naşībāan Faq
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وجعلوا لله مما ذرا من الحرث والانعم نصيب ا فقالوا هذا لله بزعمهم وهذا لشركاينا فما كان لشركايهم فلا يصل الى الله وما كان لله فهو يصل الى شركايهم ساء ما يحكمون
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَجَعَلُواْ لِلهِ مِمَّا ذَرَأَ مِنَ اَ۬لْحَرْثِ وَالَانْعَٰمِ نَصِيبا ࣰ فَقَالُواْ هَٰذَا لِلهِ بِزَعْمِهِمْ وَهَٰذَا لِشُرَكَآئِنَاۖ فَمَا كَانَ لِشُرَكَآئِهِمْ فَلَا يَصِلُ إِلَي اَ۬للَّهِۖ وَمَا كَانَ لِلهِ فَهُوَ يَصِلُ إِلَيٰ شُرَكَآئِهِمْۖ سَآءَ مَا يَحْكُمُونَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

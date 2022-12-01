@@ -466,6 +466,12 @@ Wa 'Idh Qāla 'Ibrāhīmu Rabbi 'Arinī Kayfa Tuĥyī Al-Mawtá Qāla 'Awalam Tu
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+واذ قال ابرهم رب ارني كيف تحي الموتى قال اولم تومن قال بلى ولكن ليطمين قلبي قال فخذ اربعة من الطير فصرهن اليك ثم اجعل على كل جبل منهن جزء ا ثم ادعهن ياتينك سعي ا واعلم ان الله عزيز حكيم
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَإِذْ قَالَ إِبْرَٰهِيمُ رَبِّ أَرِنِے كَيْفَ تُحْيِ اِ۬لْمَوْت۪يٰۖ قَالَ أَوَلَمْ تُومِنۖ قَالَ بَل۪يٰ وَلَٰكِن لِّيَطْمَئِنَّ قَلْبِےۖ قَالَ فَخُذَ اَرْبَعَة ࣰ مِّنَ اَ۬لطَّيْرِ فَصُرْهُنَّ إِلَيْكَ ثُمَّ اَ۪جْعَلْ عَلَيٰ كُلِّ جَبَل ࣲ مِّنْهُنَّ جُزْءا ࣰ ثُمَّ اَ۟دْعُهُنَّ يَاتِينَكَ سَعْيا ࣰ ۖ وَاعْلَمَ اَنَّ اَ۬للَّهَ عَزِيزٌ حَكِيم ࣱ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

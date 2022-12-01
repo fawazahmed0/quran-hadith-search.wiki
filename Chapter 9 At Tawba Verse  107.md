@@ -466,6 +466,12 @@ Wa Al-Ladhīna Attakhadhū Masjidāan Đirārāan Wa Kufrāan Wa Tafrīqāan Bay
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+والذين اتخذوا مسجد ا ضرار ا وكفر ا وتفريقا بين المومنين وارصاد ا لمن حارب الله ورسوله من قبل وليحلفن ان اردنا الا الحسنى والله يشهد انهم لكذبون
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اِ۬لذِينَ اَ۪تَّخَذُواْ مَسْجِدا ࣰ ضِرَارا ࣰ وَكُفْرا ࣰ وَتَفْرِيقاَۢ بَيْنَ اَ۬لْمُومِنِينَ وَإِرْصَادا ࣰ لِّمَنْ حَارَبَ اَ۬للَّهَ وَرَسُولَهُۥ مِن قَبْلُۖ وَلَيَحْلِفُنَّ إِنَ اَرَدْنَآ إِلَّا اَ۬لْحُسْن۪يٰۖ وَاللَّهُ يَشْهَدُ إِنَّهُمْ لَكَٰذِبُونَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

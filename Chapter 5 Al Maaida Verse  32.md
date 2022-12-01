@@ -466,6 +466,12 @@ Min 'Ajli Dhālika Katabnā 'Alá Banī 'Isrā'īla 'Annahu Man Qatala Nafsāan 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+من اجل ذلك كتبنا على بني اسرءيل انه من قتل نفسا بغير نفس او فساد في الارض فكانما قتل الناس جميع ا ومن احياها فكانما احيا الناس جميع ا ولقد جاءتهم رسلنا بالبينت ثم ان كثير ا منهم بعد ذلك في الارض لمسرفون
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 مِنَ اَجْلِ ذَٰلِكَۖ كَتَبْنَا عَلَيٰ بَنِےٓ إِسْرَآءِيلَ أَنَّهُۥ مَن قَتَلَ نَفْساَۢ بِغَيْرِ نَفْسٍ اَوْ فَسَاد ࣲ فِے اِ۬لَارْضِ فَكَأَنَّمَا قَتَلَ اَ۬لنَّاسَ جَمِيعا ࣰ ۖ وَمَنَ اَحْي۪اهَا فَكَأَنَّمَآ أَحْيَا اَ۬لنَّاسَ جَمِيعا ࣰ ۖ ۞وَلَقَدْ جَآءَتْهُمْ رُسُلُنَا بِالْبَيِّنَٰتِ ثُمَّ إِنَّ كَثِيرا ࣰ مِّنْهُم بَعْدَ ذَٰلِكَ فِے اِ۬لَارْضِ لَمُسْرِفُونَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

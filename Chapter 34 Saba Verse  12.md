@@ -466,6 +466,12 @@ Wa Lisulaymāna Ar-Rīĥa Ghudūwuhā Shahrun Wa Rawāĥuhā Shahrun Wa 'Asalnā
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ولسليمن الريح غدوها شهر ورواحها شهر واسلنا له عين القطر ومن الجن من يعمل بين يديه باذن ربه ومن يزغ منهم عن امرنا نذقه من عذاب السعير
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَلِسُلَيْمَٰنَ اَ۬لرِّيحَ غُدُوُّهَا شَهْر ࣱ وَرَوَاحُهَا شَهْر ࣱ ۖ وَأَسَلْنَا لَهُۥ عَيْنَ اَ۬لْقِطْرِۖ وَمِنَ اَ۬لْجِنِّ مَنْ يَّعْمَلُ بَيْنَ يَدَيْهِ بِإِذْنِ رَبِّهِۦۖ وَمَنْ يَّزِغْ مِنْهُمْ عَنَ اَمْرِنَا نُذِقْهُ مِنْ عَذَابِ اِ۬لسَّعِيرِۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

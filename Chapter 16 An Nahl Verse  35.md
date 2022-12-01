@@ -466,6 +466,12 @@ Wa Qāla Al-Ladhīna 'Ashrakū Law Shā'a Allāhu Mā 'Abadnā Min Dūnihi Min S
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وقال الذين اشركوا لو شاء الله ما عبدنا من دونه من شيء نحن ولا ءاباونا ولا حرمنا من دونه من شيء كذلك فعل الذين من قبلهم فهل على الرسل الا البلغ المبين
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَقَالَ اَ۬لذِينَ أَشْرَكُواْ لَوْ شَآءَ اَ۬للَّهُ مَا عَبَدْنَا مِن دُونِهِۦ مِن شَےْء ࣲ نَّحْنُ وَلَآ ءَابَآؤُنَا وَلَا حَرَّمْنَا مِن دُونِهِۦ مِن شَےْء ࣲ ۖ كَذَٰلِكَ فَعَلَ اَ۬لذِينَ مِن قَبْلِهِمْۖ فَهَلْ عَلَي اَ۬لرُّسُلِ إِلَّا اَ۬لْبَلَٰغُ اُ۬لْمُبِينُۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

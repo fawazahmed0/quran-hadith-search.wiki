@@ -466,6 +466,12 @@ Wa Al-Lā'ī Ya'isna Mina Al-Maĥīđi Min Nisā'ikum 'Ini Artabtum Fa'iddatuhun
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+والي ييسن من المحيض من نسايكم ان ارتبتم فعدتهن ثلثة اشهر والي لم يحضن واولت الاحمال اجلهن ان يضعن حملهن ومن يتق الله يجعل له من امره يسر ا
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَال۪ےْ يَئِسْنَ مِنَ اَ۬لْمَحِيضِ مِن نِّسَآئِكُمُۥٓ إِنِ اِ۪رْتَبْتُمْ فَعِدَّتُهُنَّ ثَلَٰثَةُ أَشْهُر ࣲ وَال۪ےْ لَمْ يَحِضْنَۖ وَأُوْلَٰتُ اُ۬لَاحْمَالِ أَجَلُهُنَّ أَنْ يَّضَعْنَ حَمْلَهُنَّۖ وَمَنْ يَّتَّقِ اِ۬للَّهَ يَجْعَل لَّهُۥ مِنَ اَمْرِهِۦ يُسْرا ࣰ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

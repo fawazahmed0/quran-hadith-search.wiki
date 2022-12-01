@@ -466,6 +466,12 @@ Alā Lillāhi Ad-Dīnu Al-Khālişu Wa Al-Ladhīna Attakhadhū Min Dūnihi 'Awli
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+الا لله الدين الخالص والذين اتخذوا من دونه اولياء ما نعبدهم الا ليقربونا الى الله زلفى ان الله يحكم بينهم في ما هم فيه يختلفون ان الله لا يهدي من هو كذب كفار
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 أَلَا لِلهِ اِ۬لدِّينُ اُ۬لْخَالِصُۖ وَالذِينَ اَ۪تَّخَذُواْ مِن دُونِهِۦٓ أَوْلِيَآءَ مَا نَعْبُدُهُمُۥٓ إِلَّا لِيُقَرِّبُونَآ إِلَي اَ۬للَّهِ زُلْف۪يٰٓۖ إِنَّ اَ۬للَّهَ يَحْكُمُ بَيْنَهُمْ فِے مَا هُمْ فِيهِ يَخْتَلِفُونَۖ إِنَّ اَ۬للَّهَ لَا يَهْدِے مَنْ هُوَ كَٰذِب ࣱ كَفَّار ࣱ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

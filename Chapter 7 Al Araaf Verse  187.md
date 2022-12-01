@@ -466,6 +466,12 @@ Yas'alūnaka 'Ani As-Sā'ati 'Ayyāna Mursāhā Qul 'Innamā 'Ilmuhā 'Inda Rabb
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+يسلونك عن الساعة ايان مرسىها قل انما علمها عند ربي لا يجليها لوقتها الا هو ثقلت في السموت والارض لا تاتيكم الا بغتة يسلونك كانك حفي عنها قل انما علمها عند الله ولكن اكثر الناس لا يعلمون
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 يَسْـَٔلُونَكَ عَنِ اِ۬لسَّاعَةِ أَيَّانَ مُرْس۪يٰهَاۖ قُلِ اِنَّمَا عِلْمُهَا عِندَ رَبِّےۖ لَا يُجَلِّيهَا لِوَقْتِهَآ إِلَّا هُوَۖ ثَقُلَتْ فِے اِ۬لسَّمَٰوَٰتِ وَالَارْضِۖ لَا تَاتِيكُمُۥٓ إِلَّا بَغْتَة ࣰ ۖ يَسْـَٔلُونَكَ كَأَنَّكَ حَفِيٌّ عَنْهَاۖ قُلِ اِنَّمَا عِلْمُهَا عِندَ اَ۬للَّهِۖ وَلَٰكِنَّ أَكْثَرَ اَ۬لنَّاسِ لَا يَعْلَمُونَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

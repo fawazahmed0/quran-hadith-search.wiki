@@ -466,6 +466,12 @@ Hal Yanžurūna 'Illā 'An Ta'tiyahumu Al-Malā'ikatu 'Aw Ya'tiya Rabbuka 'Aw Ya
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+هل ينظرون الا ان تاتيهم المليكة او ياتي ربك او ياتي بعض ءايت ربك يوم ياتي بعض ءايت ربك لا ينفع نفسا ايمنها لم تكن ءامنت من قبل او كسبت في ايمنها خير ا قل انتظروا انا منتظرون
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ۞هَلْ يَنظُرُونَ إِلَّآ أَن تَاتِيَهُمُ اُ۬لْمَلَٰٓئِكَةُ أَوْ يَاتِيَ رَبُّكَ أَوْ يَاتِيَ بَعْضُ ءَايَٰتِ رَبِّكَۖ يَوْمَ يَاتِے بَعْضُ ءَايَٰتِ رَبِّكَ لَا يَنفَعُ نَفْساً اِيمَٰنُهَا لَمْ تَكُنَ اٰمَنَتْ مِن قَبْلُ أَوْ كَسَبَتْ فِےٓ إِيمَٰنِهَا خَيْرا ࣰ ۖ قُلِ اِ۪نتَظِرُوٓاْۖ إِنَّا مُنتَظِرُونَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

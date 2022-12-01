@@ -466,6 +466,12 @@ Huwa Al-Ladhī Khalaqakum Min Nafsin Wāĥidatin Wa Ja'ala Minhā Zawjahā Liyas
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+۞هو الذي خلقكم من نفس وحدة وجعل منها زوجها ليسكن اليها فلما تغشىها حملت حملا خفيف ا فمرت به فلما اثقلت دعوا الله ربهما لين ءاتيتنا صلح ا لنكونن من الشكرين
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 هُوَ اَ۬لذِے خَلَقَكُم مِّن نَّفْس ࣲ وَٰحِدَة ࣲ وَجَعَلَ مِنْهَا زَوْجَهَا لِيَسْكُنَ إِلَيْهَاۖ فَلَمَّا تَغَشّ۪يٰهَا حَمَلَتْ حَمْلاً خَفِيفا ࣰ فَمَرَّتْ بِهِۦۖ فَلَمَّآ أَثْقَلَت دَّعَوَا اَ۬للَّهَ رَبَّهُمَا لَئِنَ اٰتَيْتَنَا صَٰلِحا ࣰ لَّنَكُونَنَّ مِنَ اَ۬لشَّٰكِرِينَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

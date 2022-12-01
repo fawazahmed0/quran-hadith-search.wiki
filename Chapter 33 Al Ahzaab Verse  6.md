@@ -466,6 +466,12 @@ An-Nabīyu 'Awlá Bil-Mu'uminīna Min 'Anfusihim Wa 'Azwājuhu 'Ummahātuhum Wa 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+النبي اولى بالمومنين من انفسهم وازوجه امهتهم واولوا الارحام بعضهم اولى ببعض في كتب الله من المومنين والمهجرين الا ان تفعلوا الى اوليايكم معروف ا كان ذلك في الكتب مسطور ا
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اِ۬لنَّبِےٓءُ اَ۬وْل۪يٰ بِالْمُومِنِينَ مِنَ اَنفُسِهِمْۖ وَأَزْوَٰجُهُۥٓ أُمَّهَٰتُهُمْۖ وَأُوْلُواْ اُ۬لَارْحَامِ بَعْضُهُمُۥٓ أَوْل۪يٰ بِبَعْض ࣲ فِے كِتَٰبِ اِ۬للَّهِ مِنَ اَ۬لْمُومِنِينَ وَالْمُهَٰجِرِينَ إِلَّآ أَن تَفْعَلُوٓاْ إِلَيٰٓ أَوْلِيَآئِكُم مَّعْرُوفا ࣰ ۖ كَانَ ذَٰلِكَ فِے اِ۬لْكِتَٰبِ مَسْطُورا ࣰ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

@@ -466,6 +466,12 @@ Hurrimat 'Alaykumu Al-Maytatu Wa Ad-Damu Wa Lahmu Al-Khinziri Wa Ma 'Uhilla Ligh
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+حرمت عليكم الميتة والدم ولحم الخنزير وما اهل لغير الله به والمنخنقة والموقوذة والمتردية والنطيحة وما اكل السبع الا ما ذكيتم وما ذبح على النصب وان تستقسموا بالازلم ذلكم فسق اليوم ييس الذين كفروا من دينكم فلا تخشوهم واخشون اليوم اكملت لكم دينكم واتممت عليكم نعمتي ورضيت لكم الاسلم دين ا فمن اضطر في مخمصة غير متجانف لاثم فان الله غفور رحيم
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ۞حُرِّمَتْ عَلَيْكُمُ اُ۬لْمَيْتَةُ وَالدَّمُ وَلَحْمُ اُ۬لْخِنزِيرِ وَمَآ أُهِلَّ لِغَيْرِ اِ۬للَّهِ بِهِۦ وَالْمُنْخَنِقَةُ وَالْمَوْقُوذَةُ وَالْمُتَرَدِّيَةُ وَالنَّطِيحَةُ وَمَآ أَكَلَ اَ۬لسَّبُعُ إِلَّا مَا ذَكَّيْتُمْ وَمَا ذُبِحَ عَلَي اَ۬لنُّصُبِ وَأَن تَسْتَقْسِمُواْ بِالَازْلَٰمِۖ ذَٰلِكُمْ فِسْقٌۖ اِ۬لْيَوْمَ يَئِسَ اَ۬لذِينَ كَفَرُواْ مِن دِينِكُمْۖ فَلَا تَخْشَوْهُمْ وَاخْشَوْنِۖ اِ۬لْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِے وَرَضِيتُ لَكُمُ اُ۬لِاسْلَٰمَ دِينا ࣰ ۖ فَمَنُ اُ۟ضْطُرَّ فِے مَخْمَصَةٍ غَيْرَ مُتَجَانِف ࣲ لِّإِثْم ࣲ فَإِنَّ اَ۬للَّهَ غَفُور ࣱ رَّحِيم ࣱ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

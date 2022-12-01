@@ -466,6 +466,12 @@ Wa Law 'Anna Qur'ānāan Suyyirat Bihi Al-Jibālu 'Aw Quţţi'at Bihi Al-'Arđu 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ولو ان قرءان ا سيرت به الجبال او قطعت به الارض او كلم به الموتى بل لله الامر جميعا افلم يايس الذين ءامنوا ان لو يشاء الله لهدى الناس جميع ا ولا يزال الذين كفروا تصيبهم بما صنعوا قارعة او تحل قريب ا من دارهم حتى ياتي وعد الله ان الله لا يخلف الميعاد
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَلَوَ اَنَّ قُرْءَانا ࣰ سُيِّرَتْ بِهِ اِ۬لْجِبَالُ أَوْ قُطِّعَتْ بِهِ اِ۬لَارْضُ أَوْ كُلِّمَ بِهِ اِ۬لْمَوْت۪يٰۖ بَل لِّلهِ اِ۬لَامْرُ جَمِيعاًۖ اَفَلَمْ يَاْيْـَٔسِ اِ۬لذِينَ ءَامَنُوٓاْ أَن لَّوْ يَشَآءُ اُ۬للَّهُ لَهَدَي اَ۬لنَّاسَ جَمِيعا ࣰ ۖ وَلَا يَزَالُ اُ۬لذِينَ كَفَرُواْ تُصِيبُهُم بِمَا صَنَعُواْ قَارِعَةٌ اَوْ تَحُلُّ قَرِيبا ࣰ مِّن د۪ارِهِمْ حَتَّيٰ يَاتِيَ وَعْدُ اُ۬للَّهِۖ إِنَّ اَ۬للَّهَ لَا يُخْلِفُ اُ۬لْمِيعَادَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

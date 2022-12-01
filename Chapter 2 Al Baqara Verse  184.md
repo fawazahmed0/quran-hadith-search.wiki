@@ -466,6 +466,12 @@ Ayyāmāan Ma'dūdātin Faman Kāna Minkum Marīđāan 'Aw 'Alá Safarin Fa'idda
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ايام ا معدودت فمن كان منكم مريضا او على سفر فعدة من ايام اخر وعلى الذين يطيقونه فدية طعام مسكين فمن تطوع خير ا فهو خير له وان تصوموا خير لكم ان كنتم تعلمون
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 أَيَّاما ࣰ مَّعْدُودَٰت ࣲ ۖ فَمَن كَانَ مِنكُم مَّرِيضاً اَوْ عَلَيٰ سَفَر ࣲ فَعِدَّة ࣱ مِّنَ اَيَّامٍ ا۟خَرَۖ وَعَلَي اَ۬لذِينَ يُطِيقُونَهُۥ فِدْيَةُ طَعَامِ مَسَٰكِينَۖ فَمَن تَطَوَّعَ خَيْرا ࣰ فَهُوَ خَيْر ࣱ لَّهُۥۖ وَأَن تَصُومُواْ خَيْر ࣱ لَّكُمُۥٓ إِن كُنتُمْ تَعْلَمُونَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

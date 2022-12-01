@@ -466,6 +466,12 @@ Alam Tará 'Ilá Al-Ladhīna Nāfaqū Yaqūlūna Li'khwānihimu Al-Ladhīna Kafa
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+۞الم تر الى الذين نافقوا يقولون لاخونهم الذين كفروا من اهل الكتب لين اخرجتم لنخرجن معكم ولا نطيع فيكم احدا ابد ا وان قوتلتم لننصرنكم والله يشهد انهم لكذبون
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ۞اَلَمْ تَرَ إِلَي اَ۬لذِينَ نَافَقُواْ يَقُولُونَ لِإِخْوَٰنِهِمُ اُ۬لذِينَ كَفَرُواْ مِنَ اَهْلِ اِ۬لْكِتَٰبِ لَئِنُ ا۟خْرِجْتُمْ لَنَخْرُجَنَّ مَعَكُمْ وَلَا نُطِيعُ فِيكُمُۥٓ أَحَداً اَبَدا ࣰ وَإِن قُوتِلْتُمْ لَنَنصُرَنَّكُمْۖ وَاللَّهُ يَشْهَدُ إِنَّهُمْ لَكَٰذِبُونَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

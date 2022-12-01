@@ -466,6 +466,12 @@ Wa Yastaftūnaka Fī An-Nisā' Quli Allāhu Yuftīkum Fīhinna Wa Mā Yutlá 'Al
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ويستفتونك في النساء قل الله يفتيكم فيهن وما يتلى عليكم في الكتب في يتمى النساء التي لا توتونهن ما كتب لهن وترغبون ان تنكحوهن والمستضعفين من الولدن وان تقوموا لليتمى بالقسط وما تفعلوا من خير فان الله كان به عليم ا
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَيَسْتَفْتُونَكَ فِے اِ۬لنِّسَآءِۖ قُلِ اِ۬للَّهُ يُفْتِيكُمْ فِيهِنَّ وَمَا يُتْل۪يٰ عَلَيْكُمْ فِے اِ۬لْكِتَٰبِ فِے يَتَٰمَي اَ۬لنِّسَآءِ اِ۬لتِے لَا تُوتُونَهُنَّ مَا كُتِبَ لَهُنَّ وَتَرْغَبُونَ أَن تَنكِحُوهُنَّ وَالْمُسْتَضْعَفِينَ مِنَ اَ۬لْوِلْدَٰنِ وَأَن تَقُومُواْ لِلْيَتَٰم۪يٰ بِالْقِسْطِۖ وَمَا تَفْعَلُواْ مِنْ خَيْر ࣲ فَإِنَّ اَ۬للَّهَ كَانَ بِهِۦ عَلِيما ࣰ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

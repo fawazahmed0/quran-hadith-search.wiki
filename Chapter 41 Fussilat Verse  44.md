@@ -466,6 +466,12 @@ Wa Law Ja'alnāhu Qur'ānāan 'A'jamīyāan Laqālū Lawlā Fuşşilat 'Āyātuh
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ولو جعلنه قرءانا اعجمي ا لقالوا لولا فصلت ءايته ءاعجمي وعربي قل هو للذين ءامنوا هد ى وشفاء والذين لا يومنون في ءاذانهم وقر وهو عليهم عمى اوليك ينادون من مكان بعيد
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَلَوْ جَعَلْنَٰهُ قُرْءَاناً اَعْجَمِيّا ࣰ لَّقَالُواْ لَوْلَا فُصِّلَتَ اٰيَٰتُهُۥٓۖ ءَآعْجَمِيّ ࣱ وَعَرَبِيّ ࣱ ۖ قُلْ هُوَ لِلذِينَ ءَامَنُواْ هُدي ࣰ وَشِفَآء ࣱ ۖ وَالذِينَ لَا يُومِنُونَ فِےٓ ءَاذَانِهِمْ وَقْر ࣱ وَهُوَ عَلَيْهِمْ عَميًۖ ا۟وْلَٰٓئِكَ يُنَادَوْنَ مِن مَّكَانِۢ بَعِيد ࣲ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

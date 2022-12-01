@@ -466,6 +466,12 @@ Yā 'Ayyuhā Al-Ladhīna 'Āmanū 'Idhā Đarabtum Fī Sabīli Allāhi Fatabayya
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+يايها الذين ءامنوا اذا ضربتم في سبيل الله فتبينوا ولا تقولوا لمن القى اليكم السلم لست مومن ا تبتغون عرض الحيوة الدنيا فعند الله مغانم كثيرة كذلك كنتم من قبل فمن الله عليكم فتبينوا ان الله كان بما تعملون خبير ا
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 يَٰٓأَيُّهَا اَ۬لذِينَ ءَامَنُوٓاْ إِذَا ضَرَبْتُمْ فِے سَبِيلِ اِ۬للَّهِ فَتَبَيَّنُواْۖ وَلَا تَقُولُواْ لِمَنَ اَلْق۪يٰٓ إِلَيْكُمُ اُ۬لسَّلَمَ لَسْتَ مُومِنا ࣰ تَبْتَغُونَ عَرَضَ اَ۬لْحَيَوٰةِ اِ۬لدُّنْي۪ا فَعِندَ اَ۬للَّهِ مَغَانِمُ كَثِيرَة ࣱ ۖ كَذَٰلِكَ كُنتُم مِّن قَبْلُ فَمَنَّ اَ۬للَّهُ عَلَيْكُمْۖ فَتَبَيَّنُوٓاْۖ إِنَّ اَ۬للَّهَ كَانَ بِمَا تَعْمَلُونَ خَبِيرا ࣰ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

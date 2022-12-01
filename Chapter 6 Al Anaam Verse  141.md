@@ -466,6 +466,12 @@ Wa Huwa Al-Ladhī 'Ansha'a Jannātin Ma'rūshātin Wa Ghayra Ma'rūshātin Wa An
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+۞وهو الذي انشا جنت معروشت وغير معروشت والنخل والزرع مختلفا اكله والزيتون والرمان متشبه ا وغير متشبه كلوا من ثمره اذا اثمر وءاتوا حقه يوم حصاده ولا تسرفوا انه لا يحب المسرفين
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَهُوَ اَ۬لذِےٓ أَنشَأَ جَنَّٰت ࣲ مَّعْرُوشَٰت ࣲ وَغَيْرَ مَعْرُوشَٰت ࣲ وَالنَّخْلَ وَالزَّرْعَ مُخْتَلِفاً ا۟كْلُهُۥ وَالزَّيْتُونَ وَالرُّمَّانَ مُتَشَٰبِها ࣰ وَغَيْرَ مُتَشَٰبِه ࣲ ۖ كُلُواْ مِن ثَمَرِهِۦٓ إِذَآ أَثْمَرَ وَءَاتُواْ حَقَّهُۥ يَوْمَ حِصَادِهِۦۖ وَلَا تُسْرِفُوٓاْۖ إِنَّهُۥ لَا يُحِبُّ اُ۬لْمُسْرِفِينَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

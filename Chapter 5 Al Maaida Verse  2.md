@@ -466,6 +466,12 @@ Yā 'Ayyuhā Al-Ladhīna 'Āmanū Lā Tuĥillū Sha'ā'ira Allāhi Wa Lā Ash-Sh
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+يايها الذين ءامنوا لا تحلوا شعير الله ولا الشهر الحرام ولا الهدي ولا القليد ولا ءامين البيت الحرام يبتغون فضل ا من ربهم ورضون ا واذا حللتم فاصطادوا ولا يجرمنكم شنان قوم ان صدوكم عن المسجد الحرام ان تعتدوا وتعاونوا على البر والتقوى ولا تعاونوا على الاثم والعدون واتقوا الله ان الله شديد العقاب
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 يَٰٓأَيُّهَا اَ۬لذِينَ ءَامَنُواْ لَا تُحِلُّواْ شَعَٰٓئِرَ اَ۬للَّهِ وَلَا اَ۬لشَّهْرَ اَ۬لْحَرَامَ وَلَا اَ۬لْهَدْيَ وَلَا اَ۬لْقَلَٰٓئِدَ وَلَآ ءَآمِّينَ اَ۬لْبَيْتَ اَ۬لْحَرَامَ يَبْتَغُونَ فَضْلا ࣰ مِّن رَّبِّهِمْ وَرِضْوَٰنا ࣰ ۖ وَإِذَا حَلَلْتُمْ فَاصْطَادُواْۖ وَلَا يَجْرِمَنَّكُمْ شَنَـَٔانُ قَوْمٍ اَن صَدُّوكُمْ عَنِ اِ۬لْمَسْجِدِ اِ۬لْحَرَامِ أَن تَعْتَدُواْۖ وَتَعَاوَنُواْ عَلَي اَ۬لْبِرِّ وَالتَّقْو۪يٰۖ وَلَا تَعَاوَنُواْ عَلَي اَ۬لِاثْمِ وَالْعُدْوَٰنِۖ وَاتَّقُواْ اُ۬للَّهَۖ إِنَّ اَ۬للَّهَ شَدِيدُ اُ۬لْعِقَابِۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

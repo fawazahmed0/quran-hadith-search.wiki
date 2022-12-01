@@ -466,6 +466,12 @@ Wa La'in 'Atayta Al-Ladhīna 'Ūtū Al-Kitāba Bikulli 'Āyatin Mā Tabi'ū Qibl
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ولين اتيت الذين اوتوا الكتب بكل ءاية ما تبعوا قبلتك وما انت بتابع قبلتهم وما بعضهم بتابع قبلة بعض ولين اتبعت اهواءهم من بعد ما جاءك من العلم انك اذ ا لمن الظلمين
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَلَئِنَ اَتَيْتَ اَ۬لذِينَ أُوتُواْ اُ۬لْكِتَٰبَ بِكُلِّ ءَايَة ࣲ مَّا تَبِعُواْ قِبْلَتَكَۖ وَمَآ أَنتَ بِتَابِع ࣲ قِبْلَتَهُمْۖ وَمَا بَعْضُهُم بِتَابِع ࣲ قِبْلَةَ بَعْض ࣲ ۖ وَلَئِنِ اِ۪تَّبَعْتَ أَهْوَآءَهُم مِّنۢ بَعْدِ مَا جَآءَكَ مِنَ اَ۬لْعِلْمِ إِنَّكَ إِذا ࣰ لَّمِنَ اَ۬لظَّٰلِمِينَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

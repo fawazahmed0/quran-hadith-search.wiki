@@ -466,6 +466,12 @@ Wa Allāhu Ja'ala Lakum Mimmā Khalaqa Žilālāan Wa Ja'ala Lakum Mina Al-Jibā
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+والله جعل لكم مما خلق ظلل ا وجعل لكم من الجبال اكنن ا وجعل لكم سربيل تقيكم الحر وسربيل تقيكم باسكم كذلك يتم نعمته عليكم لعلكم تسلمون
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَاللَّهُ جَعَلَ لَكُم مِّمَّا خَلَقَ ظِلَٰلا ࣰ وَجَعَلَ لَكُم مِّنَ اَ۬لْجِبَالِ أَكْنَٰنا ࣰ وَجَعَلَ لَكُمْ سَرَٰبِيلَ تَقِيكُمُ اُ۬لْحَرَّ وَسَرَٰبِيلَ تَقِيكُم بَأْسَكُمْۖ كَذَٰلِكَ يُتِمُّ نِعْمَتَهُۥ عَلَيْكُمْ لَعَلَّكُمْ تُسْلِمُونَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

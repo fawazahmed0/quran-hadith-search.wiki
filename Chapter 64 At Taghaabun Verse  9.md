@@ -466,6 +466,12 @@ Yawma Yajma'ukum Liyawmi Al-Jam'i Dhālika Yawmu At-Taghābuni Wa Man Yu'umin Bi
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+يوم يجمعكم ليوم الجمع ذلك يوم التغابن ومن يومن بالله ويعمل صلح ا يكفر عنه سياته ويدخله جنت تجري من تحتها الانهر خلدين فيها ابد ا ذلك الفوز العظيم
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 يَوْمَ يَجْمَعُكُمْ لِيَوْمِ اِ۬لْجَمْعِ ذَٰلِكَ يَوْمُ اُ۬لتَّغَابُنِۖ وَمَنْ يُّومِنۢ بِاللَّهِ وَيَعْمَلْ صَٰلِحا ࣰ نُّكَفِّرْ عَنْهُ سَيِّـَٔاتِهِۦ وَنُدْخِلْهُ جَنَّٰت ࣲ تَجْرِے مِن تَحْتِهَا اَ۬لَانْهَٰرُ خَٰلِدِينَ فِيهَآ أَبَدا ࣰ ۖ ذَٰلِكَ اَ۬لْفَوْزُ اُ۬لْعَظِيمُۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

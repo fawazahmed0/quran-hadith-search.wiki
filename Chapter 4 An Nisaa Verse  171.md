@@ -466,6 +466,12 @@ Yā 'Ahla Al-Kitābi Lā Taghlū Fī Dīnikum Wa Lā Taqūlū 'Alá Allāhi 'Ill
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ياهل الكتب لا تغلوا في دينكم ولا تقولوا على الله الا الحق انما المسيح عيسى ابن مريم رسول الله وكلمته القىها الى مريم وروح منه فامنوا بالله ورسله ولا تقولوا ثلثة انتهوا خير ا لكم انما الله اله وحد سبحنه ان يكون له ولد له ما في السموت وما في الارض وكفى بالله وكيل ا
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 يَٰٓأَهْلَ اَ۬لْكِتَٰبِ لَا تَغْلُواْ فِے دِينِكُمْ وَلَا تَقُولُواْ عَلَي اَ۬للَّهِ إِلَّا اَ۬لْحَقَّۖ إِنَّمَا اَ۬لْمَسِيحُ عِيسَي اَ۪بْنُ مَرْيَمَ رَسُولُ اُ۬للَّهِ وَكَلِمَتُهُۥٓۖ أَلْق۪يٰهَآ إِلَيٰ مَرْيَمَ وَرُوح ࣱ مِّنْهُۖ فَـَٔامِنُواْ بِاللَّهِ وَرُسُلِهِۦۖ وَلَا تَقُولُواْ ثَلَٰثَةٌۖ اِ۪نتَهُواْ خَيْرا ࣰ لَّكُمُۥٓۖ إِنَّمَا اَ۬للَّهُ إِلَٰه ࣱ وَٰحِد ࣱ ۖ سُبْحَٰنَهُۥٓ أَنْ يَّكُونَ لَهُۥ وَلَد ࣱ ۖ لَّهُۥ مَا فِے اِ۬لسَّمَٰوَٰتِ وَمَا فِے اِ۬لَارْضِۖ وَكَف۪يٰ بِاللَّهِ وَكِيلا ࣰ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

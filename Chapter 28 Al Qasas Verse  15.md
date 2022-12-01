@@ -466,6 +466,12 @@ Wa Dakhala Al-Madīnata 'Alá Ĥīni Ghaflatin Min 'Ahlihā Fawajada Fīhā Raju
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ودخل المدينة على حين غفلة من اهلها فوجد فيها رجلين يقتتلان هذا من شيعته وهذا من عدوه فاستغثه الذي من شيعته على الذي من عدوه فوكزه موسى فقضى عليه قال هذا من عمل الشيطن انه عدو مضل مبين
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَدَخَلَ اَ۬لْمَدِينَةَ عَلَيٰ حِينِ غَفْلَة ࣲ مِّنَ اَهْلِهَا فَوَجَدَ فِيهَا رَجُلَيْنِ يَقْتَتِلَٰنِ هَٰذَا مِن شِيعَتِهِۦ وَهَٰذَا مِنْ عَدُوِّهِۦۖ فَاسْتَغَٰثَهُ اُ۬لذِے مِن شِيعَتِهِۦ عَلَي اَ۬لذِے مِنْ عَدُوِّهِۦ فَوَكَزَهُۥ مُوس۪يٰ فَقَض۪يٰ عَلَيْهِۖ قَالَ هَٰذَا مِنْ عَمَلِ اِ۬لشَّيْطَٰنِۖ إِنَّهُۥ عَدُوّ ࣱ مُّضِلّ ࣱ مُّبِين ࣱ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

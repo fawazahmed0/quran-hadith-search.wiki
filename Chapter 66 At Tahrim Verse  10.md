@@ -466,6 +466,12 @@ daraba l-lahu mathalan lilladhina kafaru im'ra-ata nuhin wa-im'ra-ata lutin kana
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ضرب الله مثل ا للذين كفروا امرات نوح وامرات لوط كانتا تحت عبدين من عبادنا صلحين فخانتاهما فلم يغنيا عنهما من الله شي ا وقيل ادخلا النار مع الدخلين
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ضَرَبَ اَ۬للَّهُ مَثَلا ࣰ لِّلذِينَ كَفَرُواْ اُ۪مْرَأَتَ نُوح ࣲ وَامْرَأَتَ لُوط ࣲ ۖ كَانَتَا تَحْتَ عَبْدَيْنِ مِنْ عِبَادِنَا صَالِحَيْنِ فَخَانَتَٰهُمَا فَلَمْ يُغْنِيَا عَنْهُمَا مِنَ اَ۬للَّهِ شَئْا ࣰ ۖ وَقِيلَ اَ۟دْخُلَا اَ۬لنَّارَ مَعَ اَ۬لدَّٰخِلِينَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

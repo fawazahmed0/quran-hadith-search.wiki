@@ -466,6 +466,12 @@ Wa Qālati Al-Yahūdu Yadu Allāhi Maghlūlatun Ghullat 'Aydīhim Wa Lu'inū Bim
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وقالت اليهود يد الله مغلولة غلت ايديهم ولعنوا بما قالوا بل يداه مبسوطتان ينفق كيف يشاء وليزيدن كثير ا منهم ما انزل اليك من ربك طغين ا وكفر ا والقينا بينهم العدوة والبغضاء الى يوم القيمة كلما اوقدوا نار ا للحرب اطفاها الله ويسعون في الارض فساد ا والله لا يحب المفسدين
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَقَالَتِ اِ۬لْيَهُودُ يَدُ اُ۬للَّهِ مَغْلُولَةٌۖ غُلَّتَ اَيْدِيهِمْ وَلُعِنُواْ بِمَا قَالُواْۖ بَلْ يَدَٰهُ مَبْسُوطَتَٰنِ يُنفِقُ كَيْفَ يَشَآءُۖ وَلَيَزِيدَنَّ كَثِيرا ࣰ مِّنْهُم مَّآ أُنزِلَ إِلَيْكَ مِن رَّبِّكَ طُغْيَٰنا ࣰ وَكُفْرا ࣰ ۖ وَأَلْقَيْنَا بَيْنَهُمُ اُ۬لْعَدَٰوَةَ وَالْبَغْضَآءَ ا۪لَيٰ يَوْمِ اِ۬لْقِيَٰمَةِۖ كُلَّمَآ أَوْقَدُواْ نَارا ࣰ لِّلْحَرْبِ أَطْفَأَهَا اَ۬للَّهُۖ وَيَسْعَوْنَ فِے اِ۬لَارْضِ فَسَادا ࣰ ۖ وَاللَّهُ لَا يُحِبُّ اُ۬لْمُفْسِدِينَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

@@ -466,6 +466,12 @@ Wa Abtalū Al-Yatāmá Ĥattá 'Idhā Balaghū An-Nikāĥa Fa'in 'Ānastum Minhu
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وابتلوا اليتمى حتى اذا بلغوا النكاح فان ءانستم منهم رشد ا فادفعوا اليهم امولهم ولا تاكلوها اسراف ا وبدارا ان يكبروا ومن كان غني ا فليستعفف ومن كان فقير ا فلياكل بالمعروف فاذا دفعتم اليهم امولهم فاشهدوا عليهم وكفى بالله حسيب ا
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ۞وَابْتَلُواْ اُ۬لْيَتَٰم۪يٰ حَتَّيٰٓ إِذَا بَلَغُواْ اُ۬لنِّكَاحَ فَإِنَ اٰنَسْتُم مِّنْهُمْ رُشْدا ࣰ فَادْفَعُوٓاْ إِلَيْهِمُۥٓ أَمْوَٰلَهُمْ وَلَا تَاكُلُوهَآ إِسْرَافا ࣰ وَبِدَاراً اَنْ يَّكْبَرُواْۖ وَمَن كَانَ غَنِيّا ࣰ فَلْيَسْتَعْفِفْۖ وَمَن كَانَ فَقِيرا ࣰ فَلْيَاكُلْ بِالْمَعْرُوفِۖ فَإِذَا دَفَعْتُمُۥٓ إِلَيْهِمُۥٓ أَمْوَٰلَهُمْ فَأَشْهِدُواْ عَلَيْهِمْۖ وَكَف۪يٰ بِاللَّهِ حَسِيبا ࣰ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

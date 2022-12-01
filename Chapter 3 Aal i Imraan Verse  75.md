@@ -466,6 +466,12 @@ Wa Min 'Ahli Al-Kitābi Man 'In Ta'manhu Biqinţārin Yu'uaddihi 'Ilayka Wa Minh
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+۞ومن اهل الكتب من ان تامنه بقنطار يوده اليك ومنهم من ان تامنه بدينار لا يوده اليك الا ما دمت عليه قايم ا ذلك بانهم قالوا ليس علينا في الامين سبيل ويقولون على الله الكذب وهم يعلمون
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ۞وَمِنَ اَهْلِ اِ۬لْكِتَٰبِ مَنِ اِن تَامَنْهُ بِقِنط۪ار ࣲ يُوَ۬دِّهِۦٓ إِلَيْكَۖ وَمِنْهُم مَّنِ اِن تَامَنْهُ بِدِين۪ار ࣲ لَّا يُوَ۬دِّهِۦٓ إِلَيْكَ إِلَّا مَا دُمْتَ عَلَيْهِ قَآئِما ࣰ ۖ ذَٰلِكَ بِأَنَّهُمْ قَالُواْ لَيْسَ عَلَيْنَا فِے اِ۬لُامِّيِّۧنَ سَبِيل ࣱ ۖ وَيَقُولُونَ عَلَي اَ۬للَّهِ اِ۬لْكَذِبَ وَهُمْ يَعْلَمُونَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

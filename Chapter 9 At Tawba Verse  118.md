@@ -466,6 +466,12 @@ Wa 'Alá Ath-Thalāthati Al-Ladhīna Khullifū Ĥattá 'Idhā Đāqat 'Alayhimu 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وعلى الثلثة الذين خلفوا حتى اذا ضاقت عليهم الارض بما رحبت وضاقت عليهم انفسهم وظنوا ان لا ملجا من الله الا اليه ثم تاب عليهم ليتوبوا ان الله هو التواب الرحيم
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَعَلَي اَ۬لثَّلَٰثَةِ اِ۬لذِينَ خُلِّفُواْۖ حَتَّيٰٓ إِذَا ضَاقَتْ عَلَيْهِمُ اُ۬لَارْضُ بِمَا رَحُبَتْ وَضَاقَتْ عَلَيْهِمُۥٓ أَنفُسُهُمْ وَظَنُّوٓاْ أَن لَّا مَلْجَأَ مِنَ اَ۬للَّهِ إِلَّآ إِلَيْهِ ثُمَّ تَابَ عَلَيْهِمْ لِيَتُوبُوٓاْۖ إِنَّ اَ۬للَّهَ هُوَ اَ۬لتَّوَّابُ اُ۬لرَّحِيمُۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

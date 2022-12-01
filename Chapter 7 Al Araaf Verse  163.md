@@ -466,6 +466,12 @@ Wa As'alhum 'Ani Al-Qaryati Allatī Kānat Ĥāđirata Al-Baĥri 'Idh Ya'dūna F
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وسلهم عن القرية التي كانت حاضرة البحر اذ يعدون في السبت اذ تاتيهم حيتانهم يوم سبتهم شرع ا ويوم لا يسبتون لا تاتيهم كذلك نبلوهم بما كانوا يفسقون
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ۞وَسْـَٔلْهُمْ عَنِ اِ۬لْقَرْيَةِ اِ۬لتِے كَانَتْ حَاضِرَةَ اَ۬لْبَحْرِ إِذْ يَعْدُونَ فِے اِ۬لسَّبْتِ إِذْ تَاتِيهِمْ حِيتَانُهُمْ يَوْمَ سَبْتِهِمْ شُرَّعا ࣰ وَيَوْمَ لَا يَسْبِتُونَ لَا تَاتِيهِمْۖ كَذَٰلِكَ نَبْلُوهُم بِمَا كَانُواْ يَفْسُقُونَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

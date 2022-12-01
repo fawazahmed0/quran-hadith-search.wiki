@@ -466,6 +466,12 @@ Wa 'Ammā Al-Jidāru Fakāna Lighulāmayni Yatīmayni Fī Al-Madīnati Wa Kāna 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+واما الجدار فكان لغلمين يتيمين في المدينة وكان تحته كنز لهما وكان ابوهما صلح ا فاراد ربك ان يبلغا اشدهما ويستخرجا كنزهما رحمة من ربك وما فعلته عن امري ذلك تاويل ما لم تسطع عليه صبر ا
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَأَمَّا اَ۬لْجِدَارُ فَكَانَ لِغُلَٰمَيْنِ يَتِيمَيْنِ فِے اِ۬لْمَدِينَةِ وَكَانَ تَحْتَهُۥ كَنز ࣱ لَّهُمَاۖ وَكَانَ أَبُوهُمَا صَٰلِحا ࣰ فَأَرَادَ رَبُّكَ أَنْ يَّبْلُغَآ أَشُدَّهُمَا وَيَسْتَخْرِجَا كَنزَهُمَا رَحْمَة ࣰ مِّن رَّبِّكَۖ وَمَا فَعَلْتُهُۥ عَنَ اَمْرِےۖ ذَٰلِكَ تَاوِيلُ مَا لَمْ تَسْطِع عَّلَيْهِ صَبْرا ࣰ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

@@ -466,6 +466,12 @@ Innamā An-Nasī'u Ziyādatun Fī Al-Kufri Yuđallu Bihi Al-Ladhīna Kafarū Yu�
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+انما النسيء زيادة في الكفر يضل به الذين كفروا يحلونه عام ا ويحرمونه عام ا ليواطوا عدة ما حرم الله فيحلوا ما حرم الله زين لهم سوء اعملهم والله لا يهدي القوم الكفرين
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 إِنَّمَا اَ۬لنَّسِيُّ زِيَادَة ࣱ فِے اِ۬لْكُفْرِ يَضِلُّ بِهِ اِ۬لذِينَ كَفَرُواْ يُحِلُّونَهُۥ عَاما ࣰ وَيُحَرِّمُونَهُۥ عَاما ࣰ لِّيُوَاطِـُٔواْ عِدَّةَ مَا حَرَّمَ اَ۬للَّهُ فَيُحِلُّواْ مَا حَرَّمَ اَ۬للَّهُۖ زُيِّنَ لَهُمْ سُوٓءُ اَ۬عْمَٰلِهِمْۖ وَاللَّهُ لَا يَهْدِے اِ۬لْقَوْمَ اَ۬لْكٰ۪فِرِينَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

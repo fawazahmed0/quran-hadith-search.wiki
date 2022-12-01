@@ -466,6 +466,12 @@ Wa Lā Tu'uminū 'Illā Liman Tabi'a Dīnakum Qul 'Inna Al-Hudá Hudá Allāhi '
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ولا تومنوا الا لمن تبع دينكم قل ان الهدى هدى الله ان يوتى احد مثل ما اوتيتم او يحاجوكم عند ربكم قل ان الفضل بيد الله يوتيه من يشاء والله وسع عليم
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَلَا تُومِنُوٓاْ إِلَّا لِمَن تَبِعَ دِينَكُمْۖ قُلِ اِنَّ اَ۬لْهُد۪يٰ هُدَي اَ۬للَّهِ أَنْ يُّوت۪يٰٓ أَحَد ࣱ مِّثْلَ مَآ أُوتِيتُمُۥٓ أَوْ يُحَآجُّوكُمْ عِندَ رَبِّكُمْۖ قُلِ اِنَّ اَ۬لْفَضْلَ بِيَدِ اِ۬للَّهِۖ يُوتِيهِ مَنْ يَّشَآءُۖ وَاللَّهُ وَٰسِعٌ عَلِيم ࣱ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

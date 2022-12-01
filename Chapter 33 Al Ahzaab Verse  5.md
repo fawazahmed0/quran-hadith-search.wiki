@@ -466,6 +466,12 @@ Ad'ūhum Li'abā'ihim Huwa 'Aqsaţu 'Inda Allāhi Fa'in Lam Ta'lamū 'Ābā'ahum
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ادعوهم لابايهم هو اقسط عند الله فان لم تعلموا ءاباءهم فاخونكم في الدين وموليكم وليس عليكم جناح فيما اخطاتم به ولكن ما تعمدت قلوبكم وكان الله غفور ا رحيما
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اَ۟دْعُوهُمْ لِأٓبَآئِهِمْ هُوَ أَقْسَطُ عِندَ اَ۬للَّهِۖ فَإِن لَّمْ تَعْلَمُوٓاْ ءَابَآءَهُمْ فَإِخْوَٰنُكُمْ فِے اِ۬لدِّينِ وَمَوَٰلِيكُمْۖ وَلَيْسَ عَلَيْكُمْ جُنَاح ࣱ فِيمَآ أَخْطَأْتُم بِهِۦۖ وَلَٰكِن مَّا تَعَمَّدَتْ قُلُوبُكُمْۖ وَكَانَ اَ۬للَّهُ غَفُورا ࣰ رَّحِيماًۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

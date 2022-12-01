@@ -466,6 +466,12 @@ Wa Mathalu Al-Ladhīna Yunfiqūna 'Amwālahumu Abtighā'a Marđāati Allāhi Wa 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ومثل الذين ينفقون امولهم ابتغاء مرضات الله وتثبيت ا من انفسهم كمثل جنة بربوة اصابها وابل فاتت اكلها ضعفين فان لم يصبها وابل فطل والله بما تعملون بصير
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَمَثَلُ اُ۬لذِينَ يُنفِقُونَ أَمْوَٰلَهُمُ اُ۪بْتِغَآءَ مَرْضَاتِ اِ۬للَّهِ وَتَثْبِيتا ࣰ مِّنَ اَنفُسِهِمْ كَمَثَلِ جَنَّةِۢ بِرُبْوَةٍ اَصَابَهَا وَابِل ࣱ فَـَٔاتَتُ ا۟كْلَهَا ضِعْفَيْنِ فَإِن لَّمْ يُصِبْهَا وَابِل ࣱ فَطَلّ ࣱ ۖ وَاللَّهُ بِمَا تَعْمَلُونَ بَصِيرٌۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

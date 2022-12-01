@@ -466,6 +466,12 @@ Falidhalika Fād'u Wa Astaqim Kamā 'Umirta Wa Lā Tattabi' 'Ahwā'ahum Wa Qul '
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+فلذلك فادع واستقم كما امرت ولا تتبع اهواءهم وقل ءامنت بما انزل الله من كتب وامرت لاعدل بينكم الله ربنا وربكم لنا اعملنا ولكم اعملكم لا حجة بيننا وبينكم الله يجمع بيننا واليه المصير
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 فَلِذَٰلِكَ فَادْعُ وَاسْتَقِمْ كَمَآ أُمِرْتَ وَلَا تَتَّبِعَ اَهْوَآءَهُمْۖ وَقُلَ اٰمَنتُ بِمَآ أَنزَلَ اَ۬للَّهُ مِن كِتَٰب ࣲ وَأُمِرْتُ لِأَعْدِلَ بَيْنَكُمُۖ اُ۬للَّهُ رَبُّنَا وَرَبُّكُمْۖ لَنَآ أَعْمَٰلُنَا وَلَكُمُۥٓ أَعْمَٰلُكُمْۖ لَا حُجَّةَ بَيْنَنَا وَبَيْنَكُمُۖ اُ۬للَّهُ يَجْمَعُ بَيْنَنَاۖ وَإِلَيْهِ اِ۬لْمَصِيرُۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

@@ -466,6 +466,12 @@ Aw Kālladhī Marra 'Alá Qaryatin Wa Hiya Khāwiyatun 'Alá 'Urūshihā Qāla '
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+او كالذي مر على قرية وهي خاوية على عروشها قال انى يحي هذه الله بعد موتها فاماته الله ماية عام ثم بعثه قال كم لبثت قال لبثت يوما او بعض يوم قال بل لبثت ماية عام فانظر الى طعامك وشرابك لم يتسنه وانظر الى حمارك ولنجعلك ءاية للناس وانظر الى العظام كيف ننشزها ثم نكسوها لحم ا فلما تبين له قال اعلم ان الله على كل شيء قدير
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 أَوْ كَالذِے مَرَّ عَلَيٰ قَرْيَة ࣲ وَهِيَ خَاوِيَةٌ عَلَيٰ عُرُوشِهَاۖ قَالَ أَنّ۪يٰ يُحْيِۦ هَٰذِهِ اِ۬للَّهُ بَعْدَ مَوْتِهَا فَأَمَاتَهُ اُ۬للَّهُ مِاْئَةَ عَام ࣲ ثُمَّ بَعَثَهُۥۖ قَالَ كَمْ لَبِثْتَۖ قَالَ لَبِثْتُ يَوْماً اَوْ بَعْضَ يَوْم ࣲ ۖ قَالَ بَل لَّبِثْتَ مِاْئَةَ عَام ࣲ ۖ فَانظُرِ اِلَيٰ طَعَامِكَ وَشَرَابِكَ لَمْ يَتَسَنَّهْۖ وَانظُرِ اِلَيٰ حِم۪ارِكَۖ وَلِنَجْعَلَكَ ءَايَة ࣰ لِّلنَّاسِۖ وَانظُرِ اِلَي اَ۬لْعِظَٰمِ كَيْفَ نُنشِرُهَا ثُمَّ نَكْسُوهَا لَحْما ࣰ ۖ فَلَمَّا تَبَيَّنَ لَهُۥ قَالَ أَعْلَمُ أَنَّ اَ۬للَّهَ عَلَيٰ كُلِّ شَےْء ࣲ قَدِير ࣱ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

@@ -466,6 +466,12 @@ Ula'ika Al-Ladhina 'An'ama Allahu 'Alayhim Mina An-Nabiyina Min Dhurriyati 'Adam
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اوليك الذين انعم الله عليهم من النبين من ذرية ءادم وممن حملنا مع نوح ومن ذرية ابرهيم واسرءيل وممن هدينا واجتبينا اذا تتلى عليهم ءايت الرحمن خروا سجد ا وبكي ا۩
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ا۟وْلَٰٓئِكَ اَ۬لذِينَ أَنْعَمَ اَ۬للَّهُ عَلَيْهِم مِّنَ اَ۬لنَّبِيٓـِٕۧنَ مِن ذُرِّيَّةِ ءَادَمَ وَمِمَّنْ حَمَلْنَا مَعَ نُوح ࣲ وَمِن ذُرِّيَّةِ إِبْرَٰهِيمَ وَإِسْرَآءِيلَ وَمِمَّنْ هَدَيْنَا وَاجْتَبَيْنَآۖ إِذَا تُتْل۪يٰ عَلَيْهِمُۥٓ ءَايَٰتُ اُ۬لرَّحْمَٰنِ خَرُّواْ سُجَّدا ࣰ وَبُكِيّا ࣰ ۖ۩
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

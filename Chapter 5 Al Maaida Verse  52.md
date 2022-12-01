@@ -466,6 +466,12 @@ Fatará Al-Ladhīna Fī Qulūbihim Marađun Yusāri'ūna Fīhim Yaqūlūna Nakhs
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+فترى الذين في قلوبهم مرض يسرعون فيهم يقولون نخشى ان تصيبنا دايرة فعسى الله ان ياتي بالفتح او امر من عنده فيصبحوا على ما اسروا في انفسهم ندمين
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 فَتَرَي اَ۬لذِينَ فِے قُلُوبِهِم مَّرَض ࣱ يُسَٰرِعُونَ فِيهِمْ يَقُولُونَ نَخْش۪يٰٓ أَن تُصِيبَنَا دَآئِرَة ࣱ ۖ فَعَسَي اَ۬للَّهُ أَنْ يَّاتِيَ بِالْفَتْحِ أَوَ اَمْر ࣲ مِّنْ عِندِهِۦ فَيُصْبِحُواْ عَلَيٰ مَآ أَسَرُّواْ فِےٓ أَنفُسِهِمْ نَٰدِمِينَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

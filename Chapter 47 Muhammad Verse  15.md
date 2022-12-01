@@ -466,6 +466,12 @@ Mathalu Al-Jannati Allatī Wu'ida Al-Muttaqūna Fīhā 'Anhārun Min Mā'in Ghay
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+مثل الجنة التي وعد المتقون فيها انهر من ماء غير ءاسن وانهر من لبن لم يتغير طعمه وانهر من خمر لذة للشربين وانهر من عسل مصف ى ولهم فيها من كل الثمرت ومغفرة من ربهم كمن هو خلد في النار وسقوا ماء حميم ا فقطع امعاءهم
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 مَّثَلُ اُ۬لْجَنَّةِ اِ۬لتِے وُعِدَ اَ۬لْمُتَّقُونَ فِيهَآ أَنْهَٰر ࣱ مِّن مَّآءٍ غَيْرِ ءَاسِن ࣲ وَأَنْهَٰر ࣱ مِّن لَّبَن ࣲ لَّمْ يَتَغَيَّرْ طَعْمُهُۥ وَأَنْهَٰر ࣱ مِّنْ خَمْر ࣲ لَّذَّة ࣲ لِّلشَّٰرِبِينَ وَأَنْهَٰر ࣱ مِّنْ عَسَل ࣲ مُّصَفّي ࣰ ۖ وَلَهُمْ فِيهَا مِن كُلِّ اِ۬لثَّمَرَٰتِ وَمَغْفِرَة ࣱ مِّن رَّبِّهِمْ كَمَنْ هُوَ خَٰلِد ࣱ فِے اِ۬لنّ۪ارِ وَسُقُواْ مَآءً حَمِيما ࣰ فَقَطَّعَ أَمْعَآءَهُمْۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

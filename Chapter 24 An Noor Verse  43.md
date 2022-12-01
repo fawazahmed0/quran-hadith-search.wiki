@@ -466,6 +466,12 @@ Alam Tará 'Anna Allāha Yuzjī Saĥābāan Thumma Yu'uallifu Baynahu Thumma Yaj
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+الم تر ان الله يزجي سحاب ا ثم يولف بينه ثم يجعله ركام ا فترى الودق يخرج من خلله وينزل من السماء من جبال فيها من برد فيصيب به من يشاء ويصرفه عن من يشاء يكاد سنا برقه يذهب بالابصر
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ۞أَلَمْ تَرَ أَنَّ اَ۬للَّهَ يُزْجِے سَحَابا ࣰ ثُمَّ يُوَ۬لِّفُ بَيْنَهُۥ ثُمَّ يَجْعَلُهُۥ رُكَاما ࣰ فَتَرَي اَ۬لْوَدْقَ يَخْرُجُ مِنْ خِلَٰلِهِۖۦ وَيُنَزِّلُ مِنَ اَ۬لسَّمَآءِ مِن جِبَال ࣲ فِيهَا مِنۢ بَرَد ࣲ فَيُصِيبُ بِهِۦ مَنْ يَّشَآءُ وَيَصْرِفُهُۥ عَن مَّنْ يَّشَآءُۖ يَكَادُ سَنَا بَرْقِهِۦ يَذْهَبُ بِالَابْصٰ۪رِۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

@@ -466,6 +466,12 @@ Allāhu Nūru As-Samāwāti Wa Al-'Arđi Mathalu Nūrihi Kamishkāatin Fīhā Mi
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+۞الله نور السموت والارض مثل نوره كمشكوة فيها مصباح المصباح في زجاجة الزجاجة كانها كوكب دري يوقد من شجرة مبركة زيتونة لا شرقية ولا غربية يكاد زيتها يضيء ولو لم تمسسه نار نور على نور يهدي الله لنوره من يشاء ويضرب الله الامثل للناس والله بكل شيء عليم
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ۞اَ۬للَّهُ نُورُ اُ۬لسَّمَٰوَٰتِ وَالَارْضِۖ مَثَلُ نُورِهِۦ كَمِشْكَوٰة ࣲ فِيهَا مِصْبَاحٌۖ اِ۬لْمِصْبَاحُ فِے زُجَاجَةٍۖ اِ۬لزُّجَاجَةُ كَأَنَّهَا كَوْكَب ࣱ دُرِّيّ ࣱ يُوقَدُ مِن شَجَرَة ࣲ مُّبَٰرَكَة ࣲ زَيْتُونَة ࣲ لَّا شَرْقِيَّة ࣲ وَلَا غَرْبِيَّة ࣲ يَكَادُ زَيْتُهَا يُضِےٓءُ وَلَوْ لَمْ تَمْسَسْهُ نَار ࣱ ۖ نُّورٌ عَلَيٰ نُور ࣲ ۖ يَهْدِے اِ۬للَّهُ لِنُورِهِۦ مَنْ يَّشَآءُۖ وَيَضْرِبُ اُ۬للَّهُ اُ۬لَامْثَٰلَ لِلنَّاسِۖ وَاللَّهُ بِكُلِّ شَےْءٍ عَلِيم ࣱ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

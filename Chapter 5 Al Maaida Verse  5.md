@@ -466,6 +466,12 @@ Al-Yawma 'Uĥilla Lakumu Aţ-Ţayyibātu Wa Ţa'āmu Al-Ladhīna 'Ūtū Al-Kitā
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+اليوم احل لكم الطيبت وطعام الذين اوتوا الكتب حل لكم وطعامكم حل لهم والمحصنت من المومنت والمحصنت من الذين اوتوا الكتب من قبلكم اذا ءاتيتموهن اجورهن محصنين غير مسفحين ولا متخذي اخدان ومن يكفر بالايمن فقد حبط عمله وهو في الاخرة من الخسرين
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اِ۬لْيَوْمَ أُحِلَّ لَكُمُ اُ۬لطَّيِّبَٰتُ وَطَعَامُ اُ۬لذِينَ أُوتُواْ اُ۬لْكِتَٰبَ حِلّ ࣱ لَّكُمْ وَطَعَامُكُمْ حِلّ ࣱ لَّهُمْ وَالْمُحْصَنَٰتُ مِنَ اَ۬لْمُومِنَٰتِ وَالْمُحْصَنَٰتُ مِنَ اَ۬لذِينَ أُوتُواْ اُ۬لْكِتَٰبَ مِن قَبْلِكُمُۥٓ إِذَآ ءَاتَيْتُمُوهُنَّ أُجُورَهُنَّ مُحْصِنِينَ غَيْرَ مُسَٰفِحِينَ وَلَا مُتَّخِذِےٓ أَخْدَان ࣲ ۖ وَمَنْ يَّكْفُرْ بِالِايمَٰنِ فَقَدْ حَبِطَ عَمَلُهُۥ وَهُوَ فِے اِ۬لَاخِرَةِ مِنَ اَ۬لْخَٰسِرِينَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

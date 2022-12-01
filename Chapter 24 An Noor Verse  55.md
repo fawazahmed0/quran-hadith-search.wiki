@@ -466,6 +466,12 @@ Wa'ada Allāhu Al-Ladhīna 'Āmanū Minkum Wa 'Amilū Aş-Şāliĥāti Layastakh
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وعد الله الذين ءامنوا منكم وعملوا الصلحت ليستخلفنهم في الارض كما استخلف الذين من قبلهم وليمكنن لهم دينهم الذي ارتضى لهم وليبدلنهم من بعد خوفهم امن ا يعبدونني لا يشركون بي شي ا ومن كفر بعد ذلك فاوليك هم الفسقون
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَعَدَ اَ۬للَّهُ اُ۬لذِينَ ءَامَنُواْ مِنكُمْ وَعَمِلُواْ اُ۬لصَّٰلِحَٰتِ لَيَسْتَخْلِفَنَّهُمْ فِے اِ۬لَارْضِ كَمَا اَ۪سْتَخْلَفَ اَ۬لذِينَ مِن قَبْلِهِمْ وَلَيُمَكِّنَنَّ لَهُمْ دِينَهُمُ اُ۬لذِے اِ۪رْتَض۪يٰ لَهُمْ وَلَيُبَدِّلَنَّهُم مِّنۢ بَعْدِ خَوْفِهِمُۥٓ أَمْنا ࣰ ۖ يَعْبُدُونَنِے لَا يُشْرِكُونَ بِے شَئْا ࣰ ۖ وَمَن كَفَرَ بَعْدَ ذَٰلِكَ فَأُوْلَٰٓئِكَ هُمُ اُ۬لْفَٰسِقُونَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

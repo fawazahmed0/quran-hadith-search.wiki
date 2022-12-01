@@ -466,6 +466,12 @@ Aw Taqūlū Law 'Annā 'Unzila 'Alaynā Al-Kitābu Lakunnā 'Ahdá Minhum Faqad 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+او تقولوا لو انا انزل علينا الكتب لكنا اهدى منهم فقد جاءكم بينة من ربكم وهد ى ورحمة فمن اظلم ممن كذب بايت الله وصدف عنها سنجزي الذين يصدفون عن ءايتنا سوء العذاب بما كانوا يصدفون
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 أَوْ تَقُولُواْ لَوَ اَنَّآ أُنزِلَ عَلَيْنَا اَ۬لْكِتَٰبُ لَكُنَّآ أَهْد۪يٰ مِنْهُمْۖ فَقَدْ جَآءَكُم بَيِّنَة ࣱ مِّن رَّبِّكُمْ وَهُدي ࣰ وَرَحْمَة ࣱ ۖ فَمَنَ اَظْلَمُ مِمَّن كَذَّبَ بِـَٔايَٰتِ اِ۬للَّهِ وَصَدَفَ عَنْهَاۖ سَنَجْزِے اِ۬لذِينَ يَصْدِفُونَ عَنَ اٰيَٰتِنَا سُوٓءَ اَ۬لْعَذَابِ بِمَا كَانُواْ يَصْدِفُونَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

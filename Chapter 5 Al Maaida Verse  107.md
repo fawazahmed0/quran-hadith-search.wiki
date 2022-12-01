@@ -466,6 +466,12 @@ Fa'in 'Uthira 'Alá 'Annahumā Astaĥaqqā 'Ithmāan Fa'ākharāni Yaqūmāni Ma
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+فان عثر على انهما استحقا اثم ا فاخران يقومان مقامهما من الذين استحق عليهم الاولين فيقسمان بالله لشهدتنا احق من شهدتهما وما اعتدينا انا اذ ا لمن الظلمين
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 فَإِنْ عُثِرَ عَلَيٰٓ أَنَّهُمَا اَ۪سْتَحَقَّآ إِثْما ࣰ فَـَٔاخَرَٰنِ يَقُومَٰنِ مَقَامَهُمَا مِنَ اَ۬لذِينَ اَ۟سْتُحِقَّ عَلَيْهِمُ اُ۬لَاوْلَيَٰنِ فَيُقْسِمَٰنِۖ بِاللَّهِ لَشَهَٰدَتُنَآ أَحَقُّ مِن شَهَٰدَتِهِمَا وَمَا اَ۪عْتَدَيْنَآۖ إِنَّآ إِذا ࣰ لَّمِنَ اَ۬لظَّٰلِمِينَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

@@ -466,6 +466,12 @@ Sayaqūlu Al-Ladhīna 'Ashrakū Law Shā'a Allāhu Mā 'Ashraknā Wa Lā 'Ābā'
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+سيقول الذين اشركوا لو شاء الله ما اشركنا ولا ءاباونا ولا حرمنا من شيء كذلك كذب الذين من قبلهم حتى ذاقوا باسنا قل هل عندكم من علم فتخرجوه لنا ان تتبعون الا الظن وان انتم الا تخرصون
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 سَيَقُولُ اُ۬لذِينَ أَشْرَكُواْ لَوْ شَآءَ اَ۬للَّهُ مَآ أَشْرَكْنَا وَلَآ ءَابَآؤُنَا وَلَا حَرَّمْنَا مِن شَےْء ࣲ ۖ كَذَٰلِكَ كَذَّبَ اَ۬لذِينَ مِن قَبْلِهِمْ حَتَّيٰ ذَاقُواْ بَأْسَنَاۖ قُلْ هَلْ عِندَكُم مِّنْ عِلْم ࣲ فَتُخْرِجُوهُ لَنَآۖ إِن تَتَّبِعُونَ إِلَّا اَ۬لظَّنَّۖ وَإِنَ اَنتُمُۥٓ إِلَّا تَخْرُصُونَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

@@ -466,6 +466,12 @@ Sa'aşrifu 'An 'Āyātiya Al-Ladhīna Yatakabbarūna Fī Al-'Arđi Bighayri Al-�
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ساصرف عن ءايتي الذين يتكبرون في الارض بغير الحق وان يروا كل ءاية لا يومنوا بها وان يروا سبيل الرشد لا يتخذوه سبيل ا وان يروا سبيل الغي يتخذوه سبيل ا ذلك بانهم كذبوا بايتنا وكانوا عنها غفلين
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 سَأَصْرِفُ عَنَ اٰيَٰتِيَ اَ۬لذِينَ يَتَكَبَّرُونَ فِے اِ۬لَارْضِ بِغَيْرِ اِ۬لْحَقِّ وَإِنْ يَّرَوْاْ كُلَّ ءَايَة ࣲ لَّا يُومِنُواْ بِهَا وَإِنْ يَّرَوْاْ سَبِيلَ اَ۬لرُّشْدِ لَا يَتَّخِذُوهُ سَبِيلا ࣰ وَإِنْ يَّرَوْاْ سَبِيلَ اَ۬لْغَيِّ يَتَّخِذُوهُ سَبِيلا ࣰ ۖ ذَٰلِكَ بِأَنَّهُمْ كَذَّبُواْ بِـَٔايَٰتِنَا وَكَانُواْ عَنْهَا غَٰفِلِينَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

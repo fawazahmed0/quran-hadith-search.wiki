@@ -466,6 +466,12 @@ Muĥammadun Rasūlu Allāhi Wa Al-Ladhīna Ma'ahu 'Ashiddā'u 'Alá Al-Kuffāri 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+محمد رسول الله والذين معه اشداء على الكفار رحماء بينهم ترىهم ركع ا سجد ا يبتغون فضل ا من الله ورضون ا سيماهم في وجوههم من اثر السجود ذلك مثلهم في التورىة ومثلهم في الانجيل كزرع اخرج شطه فازره فاستغلظ فاستوى على سوقه يعجب الزراع ليغيظ بهم الكفار وعد الله الذين ءامنوا وعملوا الصلحت منهم مغفرة واجرا عظيما
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 مُّحَمَّد ࣱ رَّسُولُ اُ۬للَّهِۖ وَالذِينَ مَعَهُۥٓ أَشِدَّآءُ عَلَي اَ۬لْكُفّ۪ارِ رُحَمَآءُ بَيْنَهُمْۖ تَر۪يٰهُمْ رُكَّعا ࣰ سُجَّدا ࣰ يَبْتَغُونَ فَضْلا ࣰ مِّنَ اَ۬للَّهِ وَرِضْوَٰنا ࣰ ۖ سِيم۪اهُمْ فِے وُجُوهِهِم مِّنَ اَثَرِ اِ۬لسُّجُودِۖ ذَٰلِكَ مَثَلُهُمْ فِے اِ۬لتَّوْر۪يٰةِۖ وَمَثَلُهُمْ فِے اِ۬لِانجِيلِ كَزَرْعٍ اَخْرَجَ شَطْـَٔهُۥ فَـَٔازَرَهُۥ فَاسْتَغْلَظَ فَاسْتَو۪يٰ عَلَيٰ سُوقِهِۦ يُعْجِبُ اُ۬لزُّرَّاعَ لِيَغِيظَ بِهِمُ اُ۬لْكُفَّارَۖ وَعَدَ اَ۬للَّهُ اُ۬لذِينَ ءَامَنُواْ وَعَمِلُواْ اُ۬لصَّٰلِحَٰتِ مِنْهُم مَّغْفِرَة ࣰ وَأَجْراً عَظِيما ࣰ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

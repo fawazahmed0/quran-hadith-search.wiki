@@ -466,6 +466,12 @@ Wa 'Idh Ja'alnā Al-Bayta Mathābatan Lilnnāsi Wa 'Amnāan Wa Attakhidhū Min M
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+واذ جعلنا البيت مثابة للناس وامن ا واتخذوا من مقام ابرهم مصل ى وعهدنا الى ابرهم واسمعيل ان طهرا بيتي للطايفين والعكفين والركع السجود
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَإِذْ جَعَلْنَا اَ۬لْبَيْتَ مَثَابَة ࣰ لِّلنَّاسِ وَأَمْنا ࣰ وَاتَّخَذُواْ مِن مَّقَامِ إِبْرَٰهِيمَ مُصَلّي ࣰ ۖ وَعَهِدْنَآ إِلَيٰٓ إِبْرَٰهِيمَ وَإِسْمَٰعِيلَ أَن طَهِّرَا بَيْتِيَ لِلطَّآئِفِينَ وَالْعَٰكِفِينَ وَالرُّكَّعِ اِ۬لسُّجُودِۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

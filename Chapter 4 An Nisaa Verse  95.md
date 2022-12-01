@@ -466,6 +466,12 @@ Lā Yastawī Al-Qā'idūna Mina Al-Mu'uminīna Ghayru 'Ūlī Ađ-Đarari Wa Al-M
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+لا يستوي القعدون من المومنين غير اولي الضرر والمجهدون في سبيل الله بامولهم وانفسهم فضل الله المجهدين بامولهم وانفسهم على القعدين درجة وكل ا وعد الله الحسنى وفضل الله المجهدين على القعدين اجرا عظيم ا
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 لَّا يَسْتَوِے اِ۬لْقَٰعِدُونَ مِنَ اَ۬لْمُومِنِينَ غَيْرَ أُوْلِے اِ۬لضَّرَرِ وَالْمُجَٰهِدُونَ فِے سَبِيلِ اِ۬للَّهِ بِأَمْوَٰلِهِمْ وَأَنفُسِهِمْۖ فَضَّلَ اَ۬للَّهُ اُ۬لْمُجَٰهِدِينَ بِأَمْوَٰلِهِمْ وَأَنفُسِهِمْ عَلَي اَ۬لْقَٰعِدِينَ دَرَجَة ࣰ ۖ وَكُلّا ࣰ وَعَدَ اَ۬للَّهُ اُ۬لْحُسْن۪يٰۖ وَفَضَّلَ اَ۬للَّهُ اُ۬لْمُجَٰهِدِينَ عَلَي اَ۬لْقَٰعِدِينَ أَجْراً عَظِيما ࣰ‏
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

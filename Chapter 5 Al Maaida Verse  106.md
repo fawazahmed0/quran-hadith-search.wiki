@@ -466,6 +466,12 @@ Yā 'Ayyuhā Al-Ladhīna 'Āmanū Shahādatu Baynikum 'Idhā Ĥađara 'Aĥadakum
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+يايها الذين ءامنوا شهدة بينكم اذا حضر احدكم الموت حين الوصية اثنان ذوا عدل منكم او ءاخران من غيركم ان انتم ضربتم في الارض فاصبتكم مصيبة الموت تحبسونهما من بعد الصلوة فيقسمان بالله ان ارتبتم لا نشتري به ثمن ا ولو كان ذا قربى ولا نكتم شهدة الله انا اذ ا لمن الاثمين
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ۞يَٰٓأَيُّهَا اَ۬لذِينَ ءَامَنُواْ شَهَٰدَةُ بَيْنِكُمُۥٓ إِذَا حَضَرَ أَحَدَكُمُ اُ۬لْمَوْتُ حِينَ اَ۬لْوَصِيَّةِ اِ۪ثْنَٰنِ ذَوَا عَدْل ࣲ مِّنكُمُۥٓ أَوَ اٰخَرَٰنِ مِنْ غَيْرِكُمُۥٓ إِنَ اَنتُمْ ضَرَبْتُمْ فِے اِ۬لَارْضِ فَأَصَٰبَتْكُم مُّصِيبَةُ اُ۬لْمَوْتِۖ تَحْبِسُونَهُمَا مِنۢ بَعْدِ اِ۬لصَّلَوٰةِ فَيُقْسِمَٰنِ بِاللَّهِ إِنِ اِ۪رْتَبْتُمْ لَا نَشْتَرِے بِهِۦ ثَمَنا ࣰ وَلَوْ كَانَ ذَا قُرْب۪يٰۖ وَلَا نَكْتُمُ شَهَٰدَةَ اَ۬للَّهِ إِنَّآ إِذا ࣰ لَّمِنَ اَ۬لَاثِمِينَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

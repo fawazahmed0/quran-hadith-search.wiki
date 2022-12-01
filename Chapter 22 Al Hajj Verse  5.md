@@ -466,6 +466,12 @@ Yā 'Ayyuhā An-Nāsu 'In Kuntum Fī Raybin Mina Al-Ba'thi Fa'innā Khalaqnākum
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+يايها الناس ان كنتم في ريب من البعث فانا خلقنكم من تراب ثم من نطفة ثم من علقة ثم من مضغة مخلقة وغير مخلقة لنبين لكم ونقر في الارحام ما نشاء الى اجل مسم ى ثم نخرجكم طفل ا ثم لتبلغوا اشدكم ومنكم من يتوفى ومنكم من يرد الى ارذل العمر لكيلا يعلم من بعد علم شي ا وترى الارض هامدة فاذا انزلنا عليها الماء اهتزت وربت وانبتت من كل زوج بهيج
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 يَٰٓأَيُّهَا اَ۬لنَّاسُ إِن كُنتُمْ فِے رَيْب ࣲ مِّنَ اَ۬لْبَعْثِ فَإِنَّا خَلَقْنَٰكُم مِّن تُرَاب ࣲ ثُمَّ مِن نُّطْفَة ࣲ ثُمَّ مِنْ عَلَقَة ࣲ ثُمَّ مِن مُّضْغَة ࣲ مُّخَلَّقَة ࣲ وَغَيْرِ مُخَلَّقَة ࣲ لِّنُبَيِّنَ لَكُمْۖ وَنُقِرُّ فِے اِ۬لَارْحَامِ مَا نَشَآءُ اِ۪لَيٰٓ أَجَل ࣲ مُّسَمّي ࣰ ۖ ثُمَّ نُخْرِجُكُمْ طِفْلا ࣰ ثُمَّ لِتَبْلُغُوٓاْ أَشُدَّكُمْۖ وَمِنكُم مَّنْ يُّتَوَفّ۪يٰ وَمِنكُم مَّنْ يُّرَدُّ إِلَيٰٓ أَرْذَلِ اِ۬لْعُمُرِ لِكَيْلَا يَعْلَمَ مِنۢ بَعْدِ عِلْم ࣲ شَئْا ࣰ ۖ وَتَرَي اَ۬لَارْضَ هَامِدَة ࣰ فَإِذَآ أَنزَلْنَا عَلَيْهَا اَ۬لْمَآءَ اَ۪هْتَزَّتْ وَرَبَتْ وَأَنۢبَتَتْ مِن كُلِّ زَوْجِۢ بَهِيج ࣲ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

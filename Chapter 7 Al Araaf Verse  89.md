@@ -466,6 +466,12 @@ Qadi Aftaraynā 'Alá Allāhi Kadhibāan 'In 'Udnā Fī Millatikum Ba'da 'Idh Na
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+قد افترينا على الله كذبا ان عدنا في ملتكم بعد اذ نجىنا الله منها وما يكون لنا ان نعود فيها الا ان يشاء الله ربنا وسع ربنا كل شيء علما على الله توكلنا ربنا افتح بيننا وبين قومنا بالحق وانت خير الفتحين
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 قَدِ اِ۪فْتَرَيْنَا عَلَي اَ۬للَّهِ كَذِباً اِنْ عُدْنَا فِے مِلَّتِكُم بَعْدَ إِذْ نَجّ۪يٰنَا اَ۬للَّهُ مِنْهَاۖ وَمَا يَكُونُ لَنَآ أَن نَّعُودَ فِيهَآ إِلَّآ أَنْ يَّشَآءَ اَ۬للَّهُ رَبُّنَاۖ وَسِعَ رَبُّنَا كُلَّ شَےْءٍ عِلْماًۖ عَلَي اَ۬للَّهِ تَوَكَّلْنَاۖ رَبَّنَا اَ۪فْتَحْ بَيْنَنَا وَبَيْنَ قَوْمِنَا بِالْحَقِّۖ وَأَنتَ خَيْرُ اُ۬لْفَٰتِحِينَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

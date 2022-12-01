@@ -466,6 +466,12 @@ Wa Qad Nazzala 'Alaykum Fī Al-Kitābi 'An 'Idhā Sami'tum 'Āyāti Allāhi Yukf
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+وقد نزل عليكم في الكتب ان اذا سمعتم ءايت الله يكفر بها ويستهزا بها فلا تقعدوا معهم حتى يخوضوا في حديث غيره انكم اذ ا مثلهم ان الله جامع المنفقين والكفرين في جهنم جميعا
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ۞وَقَدْ نُزِّلَ عَلَيْكُمْ فِے اِ۬لْكِتَٰبِ أَنِ اِذَا سَمِعْتُمُۥٓ ءَايَٰتِ اِ۬للَّهِ يُكْفَرُ بِهَا وَيُسْتَهْزَأُ بِهَا فَلَا تَقْعُدُواْ مَعَهُمْ حَتَّيٰ يَخُوضُواْ فِے حَدِيثٍ غَيْرِهِۦٓۖ إِنَّكُمُۥٓ إِذا ࣰ مِّثْلُهُمُۥٓۖ إِنَّ اَ۬للَّهَ جَامِعُ اُ۬لْمُنَٰفِقِينَ وَالْكٰ۪فِرِينَ فِے جَهَنَّمَ جَمِيعاً
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

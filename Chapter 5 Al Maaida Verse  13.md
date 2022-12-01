@@ -466,6 +466,12 @@ Fabimā Naqđihim Mīthāqahum La'annāhum Wa Ja'alnā Qulūbahum Qāsiyatan Yu�
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+فبما نقضهم ميثقهم لعنهم وجعلنا قلوبهم قسية يحرفون الكلم عن مواضعه ونسوا حظ ا مما ذكروا به ولا تزال تطلع على خاينة منهم الا قليل ا منهم فاعف عنهم واصفح ان الله يحب المحسنين
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 فَبِمَا نَقْضِهِم مِّيثَٰقَهُمْ لَعَنَّٰهُمْ وَجَعَلْنَا قُلُوبَهُمْ قَٰسِيَة ࣰ يُحَرِّفُونَ اَ۬لْكَلِمَ عَن مَّوَاضِعِهِۦ وَنَسُواْ حَظّا ࣰ مِّمَّا ذُكِّرُواْ بِهِۦۖ وَلَا تَزَالُ تَطَّلِعُ عَلَيٰ خَآئِنَة ࣲ مِّنْهُمُۥٓ إِلَّا قَلِيلا ࣰ مِّنْهُمْۖ فَاعْفُ عَنْهُمْ وَاصْفَحِۖ اِنَّ اَ۬للَّهَ يُحِبُّ اُ۬لْمُحْسِنِينَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

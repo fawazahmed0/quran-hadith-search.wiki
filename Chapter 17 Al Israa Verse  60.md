@@ -466,6 +466,12 @@ Wa 'Idh Qulnā Laka 'Inna Rabbaka 'Aĥāţa Bin-Nāsi Wa Mā Ja'alnā Ar-Ru'uyā
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+واذ قلنا لك ان ربك احاط بالناس وما جعلنا الرءيا التي ارينك الا فتنة للناس والشجرة الملعونة في القرءان ونخوفهم فما يزيدهم الا طغين ا كبير ا
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَإِذْ قُلْنَا لَكَ إِنَّ رَبَّكَ أَحَاطَ بِالنَّاسِۖ وَمَا جَعَلْنَا اَ۬لرُّءْيَا اَ۬لتِےٓ أَرَيْنَٰكَ إِلَّا فِتْنَة ࣰ لِّلنَّاسِ وَالشَّجَرَةَ اَ۬لْمَلْعُونَةَ فِے اِ۬لْقُرْءَانِۖ وَنُخَوِّفُهُمْ فَمَا يَزِيدُهُمُۥٓ إِلَّا طُغْيَٰنا ࣰ كَبِيرا ࣰ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

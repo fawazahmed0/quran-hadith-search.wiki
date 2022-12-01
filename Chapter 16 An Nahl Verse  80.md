@@ -466,6 +466,12 @@ Wa Allāhu Ja'ala Lakum Min Buyūtikum Sakanāan Wa Ja'ala Lakum Min Julūdi Al-
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+والله جعل لكم من بيوتكم سكن ا وجعل لكم من جلود الانعم بيوت ا تستخفونها يوم ظعنكم ويوم اقامتكم ومن اصوافها واوبارها واشعارها اثث ا ومتعا الى حين
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَاللَّهُ جَعَلَ لَكُم مِّنۢ بُيُوتِكُمْ سَكَنا ࣰ وَجَعَلَ لَكُم مِّن جُلُودِ اِ۬لَانْعَٰمِ بُيُوتا ࣰ تَسْتَخِفُّونَهَا يَوْمَ ظَعَنِكُمْ وَيَوْمَ إِقَامَتِكُمْۖ وَمِنَ اَصْوَافِهَا وَأَوْب۪ارِهَا وَأَشْع۪ارِهَآ أَثَٰثا ࣰ وَمَتَٰعاً اِلَيٰ حِين ࣲ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

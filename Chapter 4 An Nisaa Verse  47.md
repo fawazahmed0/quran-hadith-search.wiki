@@ -466,6 +466,12 @@ Yā 'Ayyuhā Al-Ladhīna 'Ūtū Al-Kitāba 'Āminū Bimā Nazzalnā Muşaddiqāa
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+يايها الذين اوتوا الكتب ءامنوا بما نزلنا مصدق ا لما معكم من قبل ان نطمس وجوه ا فنردها على ادبارها او نلعنهم كما لعنا اصحب السبت وكان امر الله مفعولا
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 يَٰٓأَيُّهَا اَ۬لذِينَ أُوتُواْ اُ۬لْكِتَٰبَ ءَامِنُواْ بِمَا نَزَّلْنَا مُصَدِّقا ࣰ لِّمَا مَعَكُم مِّن قَبْلِ أَن نَّطْمِسَ وُجُوها ࣰ فَنَرُدَّهَا عَلَيٰٓ أَدْبٰ۪رِهَآ أَوْ نَلْعَنَهُمْ كَمَا لَعَنَّآ أَصْحَٰبَ اَ۬لسَّبْتِۖ وَكَانَ أَمْرُ اُ۬للَّهِ مَفْعُولۖاً
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

@@ -466,6 +466,12 @@ Wa Man Lam Yastaţi' Minkum Ţawlāan 'An Yankiĥa Al-Muĥşanāti Al-Mu'umināt
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+ومن لم يستطع منكم طولا ان ينكح المحصنت المومنت فمن ما ملكت ايمنكم من فتيتكم المومنت والله اعلم بايمنكم بعضكم من بعض فانكحوهن باذن اهلهن وءاتوهن اجورهن بالمعروف محصنت غير مسفحت ولا متخذت اخدان فاذا احصن فان اتين بفحشة فعليهن نصف ما على المحصنت من العذاب ذلك لمن خشي العنت منكم وان تصبروا خير لكم والله غفور رحيم
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَمَن لَّمْ يَسْتَطِعْ مِنكُمْ طَوْلاً اَنْ يَّنكِحَ اَ۬لْمُحْصَنَٰتِ اِ۬لْمُومِنَٰتِ فَمِن مَّا مَلَكَتَ اَيْمَٰنُكُم مِّن فَتَيَٰتِكُمُ اُ۬لْمُومِنَٰتِۖ وَاللَّهُ أَعْلَمُ بِإِيمَٰنِكُمۖ بَعْضُكُم مِّنۢ بَعْض ࣲ ۖ فَانكِحُوهُنَّ بِإِذْنِ أَهْلِهِنَّۖ وَءَاتُوهُنَّ أُجُورَهُنَّ بِالْمَعْرُوفِ مُحْصَنَٰتٍ غَيْرَ مُسَٰفِحَٰت ࣲ وَلَا مُتَّخِذَٰتِ أَخْدَان ࣲ ۖ فَإِذَآ أُحْصِنَّ فَإِنَ اَتَيْنَ بِفَٰحِشَة ࣲ فَعَلَيْهِنَّ نِصْفُ مَا عَلَي اَ۬لْمُحْصَنَٰتِ مِنَ اَ۬لْعَذَابِۖ ذَٰلِكَ لِمَنْ خَشِيَ اَ۬لْعَنَتَ مِنكُمْۖ وَأَن تَصْبِرُواْ خَيْر ࣱ لَّكُمْۖ وَاللَّهُ غَفُور ࣱ رَّحِيم ࣱ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

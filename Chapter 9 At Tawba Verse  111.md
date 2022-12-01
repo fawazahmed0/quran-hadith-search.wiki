@@ -466,6 +466,12 @@ Inna Allāha Ashtará Mina Al-Mu'uminīna 'Anfusahum Wa 'Amwālahum Bi'anna Lahu
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+۞ان الله اشترى من المومنين انفسهم وامولهم بان لهم الجنة يقتلون في سبيل الله فيقتلون ويقتلون وعدا عليه حق ا في التورىة والانجيل والقرءان ومن اوفى بعهده من الله فاستبشروا ببيعكم الذي بايعتم به وذلك هو الفوز العظيم
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 ۞اِنَّ اَ۬للَّهَ اَ۪شْتَر۪يٰ مِنَ اَ۬لْمُومِنِينَ أَنفُسَهُمْ وَأَمْوَٰلَهُم بِأَنَّ لَهُمُ اُ۬لْجَنَّةَۖ يُقَٰتِلُونَ فِے سَبِيلِ اِ۬للَّهِ فَيَقْتُلُونَ وَيُقْتَلُونَ وَعْداً عَلَيْهِ حَقّا ࣰ فِے اِ۬لتَّوْر۪يٰةِ وَالِانجِيلِ وَالْقُرْءَانِۖ وَمَنَ اَوْف۪يٰ بِعَهْدِهِۦ مِنَ اَ۬للَّهِۖ فَاسْتَبْشِرُواْ بِبَيْعِكُمُ اُ۬لذِے بَايَعْتُم بِهِۦۖ وَذَٰلِكَ هُوَ اَ۬لْفَوْزُ اُ۬لْعَظِيمُۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

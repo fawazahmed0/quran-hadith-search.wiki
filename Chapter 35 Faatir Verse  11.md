@@ -466,6 +466,12 @@ Wa Allāhu Khalaqakum Min Turābin Thumma Min Nuţfatin Thumma Ja'alakum 'Azwāj
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+والله خلقكم من تراب ثم من نطفة ثم جعلكم ازوج ا وما تحمل من انثى ولا تضع الا بعلمه وما يعمر من معمر ولا ينقص من عمره الا في كتب ان ذلك على الله يسير
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 وَاللَّهُ خَلَقَكُم مِّن تُرَاب ࣲ ثُمَّ مِن نُّطْفَة ࣲ ثُمَّ جَعَلَكُمُۥٓ أَزْوَٰجا ࣰ ۖ وَمَا تَحْمِلُ مِنُ ا۟نث۪يٰ وَلَا تَضَعُ إِلَّا بِعِلْمِهِۦۖ وَمَا يُعَمَّرُ مِن مُّعَمَّر ࣲ وَلَا يُنقَصُ مِنْ عُمُرِهِۦٓ إِلَّا فِے كِتَٰبٍۖ اِنَّ ذَٰلِكَ عَلَي اَ۬للَّهِ يَسِير ࣱ ۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>

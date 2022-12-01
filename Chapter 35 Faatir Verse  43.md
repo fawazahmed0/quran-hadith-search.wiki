@@ -466,6 +466,12 @@ Astikbārāan Fī Al-'Arđi Wa Makra As-Sayyi'i Wa Lā Yaĥīqu Al-Makru As-Sayy
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
+استكبار ا في الارض ومكر السيي ولا يحيق المكر السيي الا باهله فهل ينظرون الا سنت الاولين فلن تجد لسنت الله تبديل ا ولن تجد لسنت الله تحويلا
+</div>
+<div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs No Diacritics</td></tr></tbody></table></div>
+
+
+<div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
 اِ۪سْتِكْبَارا ࣰ فِے اِ۬لَارْضِ وَمَكْرَ اَ۬لسَّيِّےِٕۖ وَلَا يَحِيقُ اُ۬لْمَكْرُ اُ۬لسَّيِّۓُ اِ۪لَّا بِأَهْلِهِۦۖ فَهَلْ يَنظُرُونَ إِلَّا سُنَّتَ اَ۬لَاوَّلِينَۖ فَلَن تَجِدَ لِسُنَّتِ اِ۬للَّهِ تَبْدِيلا ࣰ ۖ وَلَن تَجِدَ لِسُنَّتِ اِ۬للَّهِ تَحْوِيلاًۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>
