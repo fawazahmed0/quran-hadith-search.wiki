@@ -370,13 +370,13 @@ yunādūnahum alam nakun maʿakum qālū balā walākinnakum fatantum anfusakum 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-يُنَادُونَهُمُۥ أَلَمۡ نَكُن مَّعَكُمُۥۖ قَالُواْ بَلَىٰ وَلَٰكِنَّكُمُۥ فَتَنتُمُۥ أَنفُسَكُمُۥ وَتَرَبَّصۡتُمُۥ وَٱرۡتَبۡتُمُۥ وَغَرَّتۡكُمُ ٱلۡأَمَانِيُّ حَتَّىٰ جَا أَمۡرُ ٱللَّهِ وَغَرَّكُمُۥ بِٱللَّهِ ٱلۡغَرُورُ
+يُنَادُونَهُمُۥ أَلَمۡ نَكُن مَّعَكُمُۥۖ قَالُواْ بَلَىٰ وَلَٰكِنَّكُمُۥ فَتَنتُمُۥ أَنفُسَكُمُۥ وَتَرَبَّصۡتُمُۥ وَٱرۡتَبۡتُمُۥ وَغَرَّتۡكُمُ ٱلۡأَمَانِيُّ حَتَّىٰ جَا أَمۡرُ ٱللَّهِ وَغَرَّكُمُۥ بِٱللَّهِ ٱلۡغَرُورُ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Bazzi</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-يُنَادُونَهُمۡ أَلَمۡ نَكُن مَّعَكُمۡۖ قَالُواْ بَلَىٰ وَلَٰكِنَّكُمۡ فَتَنتُمۡ أَنفُسَكُمۡ وَتَرَبَّصۡتُمۡ وَاَرۡتَبۡتُمۡ وَغَرَّتۡكُمُ اُ۬لۡأَمَانِيُّ حَتَّىٰ جَآ أَمۡرُ اُ۬للَّهِ وَغَرَّكُم بِاللَّهِ اِ۬لۡغَرُورُ
+يُنَادُونَهُمۡ أَلَمۡ نَكُن مَّعَكُمۡۖ قَالُواْ بَلَىٰ وَلَٰكِنَّكُمۡ فَتَنتُمۡ أَنفُسَكُمۡ وَتَرَبَّصۡتُمۡ وَاَرۡتَبۡتُمۡ وَغَرَّتۡكُمُ اُ۬لۡأَمَانِيُّ حَتَّىٰ جَآ أَمۡرُ اُ۬للَّهِ وَغَرَّكُم بِاللَّهِ اِ۬لۡغَرُورُ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Doori</td></tr></tbody></table></div>
 
@@ -388,7 +388,7 @@ yunādūnahum alam nakun maʿakum qālū balā walākinnakum fatantum anfusakum 
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-يُنَادُوۡنَهُمۡ اَلَمۡ نَكُنۡ مَّعَكُمۡ ؕ قَالُوۡا بَلٰي وَلٰكِنَّكُمۡ فَتَنۡتُمۡ اَنۡفُسَكُمۡ وَتَرَبَّصۡتُمۡ وَارۡتَبۡتُمۡ وَغَرَّتۡكُمُ الۡاَمَانِيُّ حَتّٰي جَآءَ اَمۡرُ اللّٰهِ وَغَرَّكُمۡ بِاللّٰهِ الۡغَرُوۡرُ
+يُنَادُوۡنَهُمۡ اَلَمۡ نَكُنۡ مَّعَكُمۡؕ قَالُوۡا بَلٰي وَلٰكِنَّكُمۡ فَتَنۡتُمۡ اَنۡفُسَكُمۡ وَتَرَبَّصۡتُمۡ وَارۡتَبۡتُمۡ وَغَرَّتۡكُمُ الۡاَمَانِيُّ حَتّٰي جَآءَ اَمۡرُ اللّٰهِ وَغَرَّكُمۡ بِاللّٰهِ الۡغَرُوۡرُ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Indopak</td></tr></tbody></table></div>
 
@@ -418,19 +418,19 @@ Yunādūnahum 'Alam Nakun Ma'akum Qālū Balá Wa Lakinnakum Fatantum 'Anfusakum
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-يُنَادُونَهُمْ أَلَمْ نَكُن مَّعَكُمْ ۖ قَالُواْ بَلَيٰ وَلَٰكِنَّكُمْ فَتَنتُمْ أَنفُسَكُمْ وَتَرَبَّصْتُمْ وَارْتَبْتُمْ وَغَرَّتْكُمُ اُ۬لْأَمَانِيُّ حَتَّيٰ جَا أَمْرُ اُ۬للَّهِ وَغَرَّكُم بِاللَّهِ اِ۬لْغَرُورُ ۖ‏
+يُنَادُونَهُمْ أَلَمْ نَكُن مَّعَكُمْۖ قَالُواْ بَلَيٰ وَلَٰكِنَّكُمْ فَتَنتُمْ أَنفُسَكُمْ وَتَرَبَّصْتُمْ وَارْتَبْتُمْ وَغَرَّتْكُمُ اُ۬لْأَمَانِيُّ حَتَّيٰ جَا أَمْرُ اُ۬للَّهِ وَغَرَّكُم بِاللَّهِ اِ۬لْغَرُورُۖ‏
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Qaloon</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-يُنَادُونَهُمُۥ أَلَمۡ نَكُن مَّعَكُمُۥۖ قَالُواْ بَلَىٰ وَلَٰكِنَّكُمُۥ فَتَنتُمُۥ أَنفُسَكُمُۥ وَتَرَبَّصۡتُمُۥ وَٱرۡتَبۡتُمُۥ وَغَرَّتۡكُمُ ٱلۡأَمَانِيُّ حَتَّىٰ جَآءَ ا۬مۡرُ ٱللَّهِ وَغَرَّكُمُۥ بِٱللَّهِ ٱلۡغَرُورُ
+يُنَادُونَهُمُۥ أَلَمۡ نَكُن مَّعَكُمُۥۖ قَالُواْ بَلَىٰ وَلَٰكِنَّكُمُۥ فَتَنتُمُۥ أَنفُسَكُمُۥ وَتَرَبَّصۡتُمُۥ وَٱرۡتَبۡتُمُۥ وَغَرَّتۡكُمُ ٱلۡأَمَانِيُّ حَتَّىٰ جَآءَ ا۬مۡرُ ٱللَّهِ وَغَرَّكُمُۥ بِٱللَّهِ ٱلۡغَرُورُ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Qumbul</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-يُنَادُونَهُمۡ أَلَمۡ نَكُن مَّعَكُمۡۖ قَالُواْ بَلَىٰ وَلَٰكِنَّكُمۡ فَتَنتُمۡ أَنفُسَكُمۡ وَتَرَبَّصۡتُمۡ وَٱرۡتَبۡتُمۡ وَغَرَّتۡكُمُ ٱلۡأَمَانِيُّ حَتَّىٰ جَآءَ أَمۡرُ ٱللَّهِ وَغَرَّكُم بِٱللَّهِ ٱلۡغَرُورُ
+يُنَادُونَهُمۡ أَلَمۡ نَكُن مَّعَكُمۡۖ قَالُواْ بَلَىٰ وَلَٰكِنَّكُمۡ فَتَنتُمۡ أَنفُسَكُمۡ وَتَرَبَّصۡتُمۡ وَٱرۡتَبۡتُمۡ وَغَرَّتۡكُمُ ٱلۡأَمَانِيُّ حَتَّىٰ جَآءَ أَمۡرُ ٱللَّهِ وَغَرَّكُم بِٱللَّهِ ٱلۡغَرُورُ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Shouba</td></tr></tbody></table></div>
 
@@ -442,7 +442,7 @@ Yunādūnahum 'Alam Nakun Ma'akum Qālū Balá Wa Lakinnakum Fatantum 'Anfusakum
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-يُنَادُونَهُمۡ أَلَمۡ نَكُن مَّعَكُمۡۖ قَالُواْ بَلَىٰ وَلَٰكِنَّكُمۡ فَتَنتُمۡ أَنفُسَكُمۡ وَتَرَبَّصۡتُمۡ وَاَرۡتَبۡتُمۡ وَغَرَّتۡكُمُ اُ۬لۡأَمَانِيُّ حَتَّىٰ جَا أَمۡرُ اُ۬للَّهِ وَغَرَّكُم بِاللَّهِ اِ۬لۡغَرُورُ
+يُنَادُونَهُمۡ أَلَمۡ نَكُن مَّعَكُمۡۖ قَالُواْ بَلَىٰ وَلَٰكِنَّكُمۡ فَتَنتُمۡ أَنفُسَكُمۡ وَتَرَبَّصۡتُمۡ وَاَرۡتَبۡتُمۡ وَغَرَّتۡكُمُ اُ۬لۡأَمَانِيُّ حَتَّىٰ جَا أَمۡرُ اُ۬للَّهِ وَغَرَّكُم بِاللَّهِ اِ۬لۡغَرُورُ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Soosi</td></tr></tbody></table></div>
 
@@ -460,7 +460,7 @@ Yunādūnahum 'Alam Nakun Ma'akum Qālū Balá Wa Lakinnakum Fatantum 'Anfusakum
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-يُنَادُونَهُمۡ أَلَمۡ نَكُن مَّعَكُمۡۖ قَالُواْ بَلَىٰ وَلَٰكِنَّكُمۡ فَتَنتُمۡ أَنفُسَكُمۡ وَتَرَبَّصۡتُمۡ وَٱرۡتَبۡتُمۡ وَغَرَّتۡكُمُ ٱلۡأَمَانِيُّ حَتَّىٰ جَآءَ أَمۡرُ ٱللَّهِ وَغَرَّكُم بِٱللَّهِ ٱلۡغَرُورُ
+يُنَادُونَهُمۡ أَلَمۡ نَكُن مَّعَكُمۡۖ قَالُواْ بَلَىٰ وَلَٰكِنَّكُمۡ فَتَنتُمۡ أَنفُسَكُمۡ وَتَرَبَّصۡتُمۡ وَٱرۡتَبۡتُمۡ وَغَرَّتۡكُمُ ٱلۡأَمَانِيُّ حَتَّىٰ جَآءَ أَمۡرُ ٱللَّهِ وَغَرَّكُم بِٱللَّهِ ٱلۡغَرُورُ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs</td></tr></tbody></table></div>
 
@@ -472,7 +472,7 @@ Yunādūnahum 'Alam Nakun Ma'akum Qālū Balá Wa Lakinnakum Fatantum 'Anfusakum
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-يُنَادُونَهُمُۥٓ أَلَمْ نَكُن مَّعَكُمْۖ قَالُواْ بَل۪يٰ وَلَٰكِنَّكُمْ فَتَنتُمُۥٓ أَنفُسَكُمْ وَتَرَبَّصْتُمْ وَارْتَبْتُمْ وَغَرَّتْكُمُ اُ۬لَامَانِيُّ حَتَّيٰ جَآءَ امْرُ اُ۬للَّهِ وَغَرَّكُم بِاللَّهِ اِ۬لْغَرُورُۖ
+يُنَادُونَهُمُۥٓ أَلَمْ نَكُن مَّعَكُمْۖ قَالُواْ بَل۪يٰ وَلَٰكِنَّكُمْ فَتَنتُمُۥٓ أَنفُسَكُمْ وَتَرَبَّصْتُمْ وَارْتَبْتُمْ وَغَرَّتْكُمُ اُ۬لَامَانِيُّ حَتَّيٰ جَآءَ امْرُ اُ۬للَّهِ وَغَرَّكُم بِاللَّهِ اِ۬لْغَرُورُۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>
 

@@ -370,13 +370,13 @@ waḥājjahu qawmuhu qāla atuḥājjūnnī fī l-lahi waqad hadāni walā akhā
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وَحَآجَّهُۥ قَوۡمُهُۥۚ قَالَ أَتُحَٰٓجُّوٓنِّي فِي ٱللَّهِ وَقَدۡ هَدَىٰنِۚ وَلَا أَخَافُ مَا تُشۡرِكُونَ بِهِۦ إِلَّا أَن يَشَآءَ رَبِّي شَيۡـٔ ࣰ اۚ وَسِعَ رَبِّي كُلَّ شَيۡءٍ عِلۡمًاۚ أَفَلَا تَتَذَكَّرُونَ
+وَحَآجَّهُۥ قَوۡمُهُۥۚ قَالَ أَتُحَٰٓجُّوٓنِّي فِي ٱللَّهِ وَقَدۡ هَدَىٰنِۚ وَلَا أَخَافُ مَا تُشۡرِكُونَ بِهِۦ إِلَّا أَن يَشَآءَ رَبِّي شَيۡـࣰٔ اۚ وَسِعَ رَبِّي كُلَّ شَيۡءٍ عِلۡمًاۚ أَفَلَا تَتَذَكَّرُونَ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Bazzi</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وَحَآجَّهُۥ قَوۡمُهُۥۚ قَالَ أَتُحَٰٓجُّوٓنِّي فِي اِ۬للَّهِ وَقَدۡ هَدَىٰنِۦۚ وَلَآ أَخَافُ مَا تُشۡرِكُونَ بِهِۦٓ إِلَّآ أَن يَشَآءَ رَبِّي شَيۡـٔ ࣰ اۗ وَسِعَ رَبِّي كُلَّ شَيۡءٍ عِلۡمًاۗ أَفَلَا تَتَذَكَّرُونَ
+وَحَآجَّهُۥ قَوۡمُهُۥۚ قَالَ أَتُحَٰٓجُّوٓنِّي فِي اِ۬للَّهِ وَقَدۡ هَدَىٰنِۦۚ وَلَآ أَخَافُ مَا تُشۡرِكُونَ بِهِۦٓ إِلَّآ أَن يَشَآءَ رَبِّي شَيۡـࣰٔ اۗ وَسِعَ رَبِّي كُلَّ شَيۡءٍ عِلۡمًاۗ أَفَلَا تَتَذَكَّرُونَ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Doori</td></tr></tbody></table></div>
 
@@ -388,7 +388,7 @@ waḥājjahu qawmuhu qāla atuḥājjūnnī fī l-lahi waqad hadāni walā akhā
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وَحَآجَّهٗ قَوۡمُهٗ ؕ قَالَ اَتُحَآجُّوۡٓنِّيۡ فِي اللّٰهِ وَقَدۡ هَدٰىنِ ؕ وَلَا٘ اَخَافُ مَا تُشۡرِكُوۡنَ بِهٖ٘ اِلَّا٘ اَنۡ يَّشَآءَ رَبِّيۡ شَيۡـًٔا ؕ وَسِعَ رَبِّيۡ كُلَّ شَيۡءٍ عِلۡمًا ؕ اَفَلَا تَتَذَكَّرُوۡنَ
+وَحَآجَّهٗ قَوۡمُهٗؕ قَالَ اَتُحَآجُّوۡٓنِّيۡ فِي اللّٰهِ وَقَدۡ هَدٰىنِؕ وَلَا٘ اَخَافُ مَا تُشۡرِكُوۡنَ بِهٖ٘ اِلَّا٘ اَنۡ يَّشَآءَ رَبِّيۡ شَيۡـًٔاؕ وَسِعَ رَبِّيۡ كُلَّ شَيۡءٍ عِلۡمًاؕ اَفَلَا تَتَذَكَّرُوۡنَ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Indopak</td></tr></tbody></table></div>
 
@@ -418,19 +418,19 @@ Wa Ĥājjahu Qawmuhu Qāla 'Atuĥājjūnī Fī Allāhi Wa Qad Hadāni Wa Lā 'Ak
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-۞وَحَآجَّهُۥ قَوْمُهُۥ ۖ قَالَ أَتُحَٰٓجُّونِے فِے اِ۬للَّهِ وَقَدْ هَدَيٰنِ ۖ وَلَا أَخَافُ مَا تُشْرِكُونَ بِهِۦ إِلَّا أَنْ يَّشَآءَ رَبِّے شَئْا ࣰ ۖ وَسِعَ رَبِّے كُلَّ شَےْءٍ عِلْماً ۖ أَفَلَا تَتَذَكَّرُونَ ۖ‏
+۞وَحَآجَّهُۥ قَوْمُهُۥۖ قَالَ أَتُحَٰٓجُّونِے فِے اِ۬للَّهِ وَقَدْ هَدَيٰنِۖ وَلَا أَخَافُ مَا تُشْرِكُونَ بِهِۦ إِلَّا أَنْ يَّشَآءَ رَبِّے شَئْاࣰۖ وَسِعَ رَبِّے كُلَّ شَےْءٍ عِلْماًۖ أَفَلَا تَتَذَكَّرُونَۖ‏
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Qaloon</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وَحَآجَّهُۥ قَوۡمُهُۥۚ قَالَ أَتُحَٰٓجُّوٓنِّي فِي ٱللَّهِ وَقَدۡ هَدَىٰنِۚ وَلَا أَخَافُ مَا تُشۡرِكُونَ بِهِۦ إِلَّا أَن يَشَآءَ رَبِّي شَيۡـٔ ࣰ اۚ وَسِعَ رَبِّي كُلَّ شَيۡءٍ عِلۡمًاۚ أَفَلَا تَتَذَكَّرُونَ
+وَحَآجَّهُۥ قَوۡمُهُۥۚ قَالَ أَتُحَٰٓجُّوٓنِّي فِي ٱللَّهِ وَقَدۡ هَدَىٰنِۚ وَلَا أَخَافُ مَا تُشۡرِكُونَ بِهِۦ إِلَّا أَن يَشَآءَ رَبِّي شَيۡـࣰٔ اۚ وَسِعَ رَبِّي كُلَّ شَيۡءٍ عِلۡمًاۚ أَفَلَا تَتَذَكَّرُونَ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Qumbul</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وَحَآجَّهُۥ قَوۡمُهُۥۚ قَالَ أَتُحَٰٓجُّوٓنِّي فِي ٱللَّهِ وَقَدۡ هَدَىٰنِۚ وَلَآ أَخَافُ مَا تُشۡرِكُونَ بِهِۦٓ إِلَّآ أَن يَشَآءَ رَبِّي شَيۡـٔ ࣰ اۚ وَسِعَ رَبِّي كُلَّ شَيۡءٍ عِلۡمًاۚ أَفَلَا تَتَذَكَّرُونَ
+وَحَآجَّهُۥ قَوۡمُهُۥۚ قَالَ أَتُحَٰٓجُّوٓنِّي فِي ٱللَّهِ وَقَدۡ هَدَىٰنِۚ وَلَآ أَخَافُ مَا تُشۡرِكُونَ بِهِۦٓ إِلَّآ أَن يَشَآءَ رَبِّي شَيۡـࣰٔ اۚ وَسِعَ رَبِّي كُلَّ شَيۡءٍ عِلۡمًاۚ أَفَلَا تَتَذَكَّرُونَ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Shouba</td></tr></tbody></table></div>
 
@@ -442,7 +442,7 @@ Wa Ĥājjahu Qawmuhu Qāla 'Atuĥājjūnī Fī Allāhi Wa Qad Hadāni Wa Lā 'Ak
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وَحَآجَّهُۥ قَوۡمُهُۥۚ قَالَ أَتُحَٰٓجُّوٓنِّي فِي اِ۬للَّهِ وَقَدۡ هَدَىٰنِۦۚ وَلَا أَخَافُ مَا تُشۡرِكُونَ بِهِۦ إِلَّا أَن يَشَآءَ رَبِّي شَيۡـٔ ࣰ اۗ وَسِعَ رَبِّي كُلَّ شَيۡءٍ عِلۡمًاۚ أَفَلَا تَتَذَكَّرُونَ
+وَحَآجَّهُۥ قَوۡمُهُۥۚ قَالَ أَتُحَٰٓجُّوٓنِّي فِي اِ۬للَّهِ وَقَدۡ هَدَىٰنِۦۚ وَلَا أَخَافُ مَا تُشۡرِكُونَ بِهِۦ إِلَّا أَن يَشَآءَ رَبِّي شَيۡـࣰٔ اۗ وَسِعَ رَبِّي كُلَّ شَيۡءٍ عِلۡمًاۚ أَفَلَا تَتَذَكَّرُونَ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Soosi</td></tr></tbody></table></div>
 
@@ -460,7 +460,7 @@ Wa Ĥājjahu Qawmuhu Qāla 'Atuĥājjūnī Fī Allāhi Wa Qad Hadāni Wa Lā 'Ak
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-وَحَآجَّهُۥ قَوۡمُهُۥۚ قَالَ أَتُحَٰٓجُّوٓنِّي فِي ٱللَّهِ وَقَدۡ هَدَىٰنِۚ وَلَآ أَخَافُ مَا تُشۡرِكُونَ بِهِۦٓ إِلَّآ أَن يَشَآءَ رَبِّي شَيۡـٔ ࣰ اۚ وَسِعَ رَبِّي كُلَّ شَيۡءٍ عِلۡمًاۚ أَفَلَا تَتَذَكَّرُونَ
+وَحَآجَّهُۥ قَوۡمُهُۥۚ قَالَ أَتُحَٰٓجُّوٓنِّي فِي ٱللَّهِ وَقَدۡ هَدَىٰنِۚ وَلَآ أَخَافُ مَا تُشۡرِكُونَ بِهِۦٓ إِلَّآ أَن يَشَآءَ رَبِّي شَيۡـࣰٔ اۚ وَسِعَ رَبِّي كُلَّ شَيۡءٍ عِلۡمًاۚ أَفَلَا تَتَذَكَّرُونَ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs</td></tr></tbody></table></div>
 
@@ -472,7 +472,7 @@ Wa Ĥājjahu Qawmuhu Qāla 'Atuĥājjūnī Fī Allāhi Wa Qad Hadāni Wa Lā 'Ak
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-۞وَحَآجَّهُۥ قَوْمُهُۥۖ قَالَ أَتُحَٰٓجُّونِے فِے اِ۬للَّهِ وَقَدْ هَد۪يٰنِۖ وَلَآ أَخَافُ مَا تُشْرِكُونَ بِهِۦٓ إِلَّآ أَنْ يَّشَآءَ رَبِّے شَئْا ࣰ ۖ وَسِعَ رَبِّے كُلَّ شَےْءٍ عِلْماًۖ اَفَلَا تَتَذَكَّرُونَۖ
+۞وَحَآجَّهُۥ قَوْمُهُۥۖ قَالَ أَتُحَٰٓجُّونِے فِے اِ۬للَّهِ وَقَدْ هَد۪يٰنِۖ وَلَآ أَخَافُ مَا تُشْرِكُونَ بِهِۦٓ إِلَّآ أَنْ يَّشَآءَ رَبِّے شَئْاࣰۖ وَسِعَ رَبِّے كُلَّ شَےْءٍ عِلْماًۖ اَفَلَا تَتَذَكَّرُونَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>
 

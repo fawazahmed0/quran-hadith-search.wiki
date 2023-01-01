@@ -370,13 +370,13 @@ in tastaftiḥū faqad jāakumu l-fatḥu wa-in tantahū fahuwa khayrun lakum wa
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-إِن تَسۡتَفۡتِحُواْ فَقَدۡ جَآءَكُمُ ٱلۡفَتۡحُۖ وَإِن تَنتَهُواْ فَهُوَ خَيۡر ࣱ لَّكُمُۥۖ وَإِن تَعُودُواْ نَعُدۡ وَلَن تُغۡنِيَ عَنكُمُۥ فِئَتُكُمُۥ شَيۡـٔ ࣰ ا وَلَوۡ كَثُرَتۡ وَإِنَّ ٱللَّهَ مَعَ ٱلۡمُؤۡمِنِينَ
+إِن تَسۡتَفۡتِحُواْ فَقَدۡ جَآءَكُمُ ٱلۡفَتۡحُۖ وَإِن تَنتَهُواْ فَهُوَ خَيۡرࣱ لَّكُمُۥۖ وَإِن تَعُودُواْ نَعُدۡ وَلَن تُغۡنِيَ عَنكُمُۥ فِئَتُكُمُۥ شَيۡـࣰٔ ا وَلَوۡ كَثُرَتۡ وَإِنَّ ٱللَّهَ مَعَ ٱلۡمُؤۡمِنِينَ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Bazzi</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-إِن تَسۡتَفۡتِحُواْ فَقَد جَّآءَكُمُ اُ۬لۡفَتۡحُۖ وَإِن تَنتَهُواْ فَهۡوَ خَيۡر ࣱ لَّكُمۡۖ وَإِن تَعُودُواْ نَعُدۡ وَلَن تُغۡنِيَ عَنكُمۡ فِئَتُكُمۡ شَيۡـٔ ࣰ ا وَلَوۡ كَثُرَتۡۚ وَإِنَّ اَ۬للَّهَ مَعَ اَ۬لۡمُؤۡمِنِينَ
+إِن تَسۡتَفۡتِحُواْ فَقَد جَّآءَكُمُ اُ۬لۡفَتۡحُۖ وَإِن تَنتَهُواْ فَهۡوَ خَيۡرࣱ لَّكُمۡۖ وَإِن تَعُودُواْ نَعُدۡ وَلَن تُغۡنِيَ عَنكُمۡ فِئَتُكُمۡ شَيۡـࣰٔ ا وَلَوۡ كَثُرَتۡۚ وَإِنَّ اَ۬للَّهَ مَعَ اَ۬لۡمُؤۡمِنِينَ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Doori</td></tr></tbody></table></div>
 
@@ -388,7 +388,7 @@ in tastaftiḥū faqad jāakumu l-fatḥu wa-in tantahū fahuwa khayrun lakum wa
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-اِنۡ تَسۡتَفۡتِحُوۡا فَقَدۡ جَآءَكُمُ الۡفَتۡحُ ۚ وَاِنۡ تَنۡتَهُوۡا فَهُوَ خَيۡرٌ لَّكُمۡ ۚ وَاِنۡ تَعُوۡدُوۡا نَعُدۡ ۚ وَلَنۡ تُغۡنِيَ عَنۡكُمۡ فِئَتُكُمۡ شَيۡـًٔا وَّلَوۡ كَثُرَتۡ ۙ وَاَنَّ اللّٰهَ مَعَ الۡمُؤۡمِنِيۡنَ ࣖ‏
+اِنۡ تَسۡتَفۡتِحُوۡا فَقَدۡ جَآءَكُمُ الۡفَتۡحُۚ وَاِنۡ تَنۡتَهُوۡا فَهُوَ خَيۡرٌ لَّكُمۡۚ وَاِنۡ تَعُوۡدُوۡا نَعُدۡۚ وَلَنۡ تُغۡنِيَ عَنۡكُمۡ فِئَتُكُمۡ شَيۡـًٔا وَّلَوۡ كَثُرَتۡۙ وَاَنَّ اللّٰهَ مَعَ الۡمُؤۡمِنِيۡنَࣖ‏
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Indopak</td></tr></tbody></table></div>
 
@@ -418,19 +418,19 @@ In Tastaftiĥū Faqad Jā'akumu Al-Fatĥu Wa 'In Tantahū Fahuwa Khayrun Lakum W
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-إِن تَسْتَفْتِحُواْ فَقَدْ جَآءَكُمُ اُ۬لْفَتْحُ ۖ وَإِن تَنتَهُواْ فَهْوَ خَيْر ࣱ لَّكُمْ ۖ وَإِن تَعُودُواْ نَعُدْ ۖ وَلَن تُغْنِيَ عَنكُمْ فِئَتُكُمْ شَئْا ࣰ وَلَوْ كَثُرَتْ ۖ وَأَنَّ اَ۬للَّهَ مَعَ اَ۬لْمُؤْمِنِينَ ۖ‏
+إِن تَسْتَفْتِحُواْ فَقَدْ جَآءَكُمُ اُ۬لْفَتْحُۖ وَإِن تَنتَهُواْ فَهْوَ خَيْرࣱ لَّكُمْۖ وَإِن تَعُودُواْ نَعُدْۖ وَلَن تُغْنِيَ عَنكُمْ فِئَتُكُمْ شَئْاࣰ وَلَوْ كَثُرَتْۖ وَأَنَّ اَ۬للَّهَ مَعَ اَ۬لْمُؤْمِنِينَۖ‏
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Qaloon</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-إِن تَسۡتَفۡتِحُواْ فَقَدۡ جَآءَكُمُ ٱلۡفَتۡحُۖ وَإِن تَنتَهُواْ فَهُوَ خَيۡر ࣱ لَّكُمُۥۖ وَإِن تَعُودُواْ نَعُدۡ وَلَن تُغۡنِيَ عَنكُمُۥ فِئَتُكُمُۥ شَيۡـٔ ࣰ ا وَلَوۡ كَثُرَتۡ وَإِنَّ ٱللَّهَ مَعَ ٱلۡمُؤۡمِنِينَ
+إِن تَسۡتَفۡتِحُواْ فَقَدۡ جَآءَكُمُ ٱلۡفَتۡحُۖ وَإِن تَنتَهُواْ فَهُوَ خَيۡرࣱ لَّكُمُۥۖ وَإِن تَعُودُواْ نَعُدۡ وَلَن تُغۡنِيَ عَنكُمُۥ فِئَتُكُمُۥ شَيۡـࣰٔ ا وَلَوۡ كَثُرَتۡ وَإِنَّ ٱللَّهَ مَعَ ٱلۡمُؤۡمِنِينَ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Qumbul</td></tr></tbody></table></div>
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-إِن تَسۡتَفۡتِحُواْ فَقَدۡ جَآءَكُمُ ٱلۡفَتۡحُۖ وَإِن تَنتَهُواْ فَهُوَ خَيۡر ࣱ لَّكُمۡۖ وَإِن تَعُودُواْ نَعُدۡ وَلَن تُغۡنِيَ عَنكُمۡ فِئَتُكُمۡ شَيۡـٔ ࣰ ا وَلَوۡ كَثُرَتۡۚ وَإِنَّ ٱللَّهَ مَعَ ٱلۡمُؤۡمِنِينَ
+إِن تَسۡتَفۡتِحُواْ فَقَدۡ جَآءَكُمُ ٱلۡفَتۡحُۖ وَإِن تَنتَهُواْ فَهُوَ خَيۡرࣱ لَّكُمۡۖ وَإِن تَعُودُواْ نَعُدۡ وَلَن تُغۡنِيَ عَنكُمۡ فِئَتُكُمۡ شَيۡـࣰٔ ا وَلَوۡ كَثُرَتۡۚ وَإِنَّ ٱللَّهَ مَعَ ٱلۡمُؤۡمِنِينَ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Shouba</td></tr></tbody></table></div>
 
@@ -442,7 +442,7 @@ In Tastaftiĥū Faqad Jā'akumu Al-Fatĥu Wa 'In Tantahū Fahuwa Khayrun Lakum W
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-إِن تَسۡتَفۡتِحُواْ فَقَد جَّآءَكُمُ اُ۬لۡفَتۡحُۖ وَإِن تَنتَهُواْ فَهۡوَ خَيۡر ࣱ لَّكُمۡۖ وَإِن تَعُودُواْ نَعُدۡ وَلَن تُغۡنِيَ عَنكُمۡ فِئَتُكُمۡ شَيۡـٔ ࣰ ا وَلَوۡ كَثُرَتۡۚ وَإِنَّ اَ۬للَّهَ مَعَ اَ۬لۡمُومِنِينَ
+إِن تَسۡتَفۡتِحُواْ فَقَد جَّآءَكُمُ اُ۬لۡفَتۡحُۖ وَإِن تَنتَهُواْ فَهۡوَ خَيۡرࣱ لَّكُمۡۖ وَإِن تَعُودُواْ نَعُدۡ وَلَن تُغۡنِيَ عَنكُمۡ فِئَتُكُمۡ شَيۡـࣰٔ ا وَلَوۡ كَثُرَتۡۚ وَإِنَّ اَ۬للَّهَ مَعَ اَ۬لۡمُومِنِينَ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Soosi</td></tr></tbody></table></div>
 
@@ -460,7 +460,7 @@ In Tastaftiĥū Faqad Jā'akumu Al-Fatĥu Wa 'In Tantahū Fahuwa Khayrun Lakum W
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-إِن تَسۡتَفۡتِحُواْ فَقَدۡ جَآءَكُمُ ٱلۡفَتۡحُۖ وَإِن تَنتَهُواْ فَهُوَ خَيۡر ࣱ لَّكُمۡۖ وَإِن تَعُودُواْ نَعُدۡ وَلَن تُغۡنِيَ عَنكُمۡ فِئَتُكُمۡ شَيۡـٔ ࣰ ا وَلَوۡ كَثُرَتۡ وَأَنَّ ٱللَّهَ مَعَ ٱلۡمُؤۡمِنِينَ
+إِن تَسۡتَفۡتِحُواْ فَقَدۡ جَآءَكُمُ ٱلۡفَتۡحُۖ وَإِن تَنتَهُواْ فَهُوَ خَيۡرࣱ لَّكُمۡۖ وَإِن تَعُودُواْ نَعُدۡ وَلَن تُغۡنِيَ عَنكُمۡ فِئَتُكُمۡ شَيۡـࣰٔ ا وَلَوۡ كَثُرَتۡ وَأَنَّ ٱللَّهَ مَعَ ٱلۡمُؤۡمِنِينَ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Uthmani Hafs</td></tr></tbody></table></div>
 
@@ -472,7 +472,7 @@ In Tastaftiĥū Faqad Jā'akumu Al-Fatĥu Wa 'In Tantahū Fahuwa Khayrun Lakum W
 
 
 <div dir="rtl" lang="ar" style={{fontSize:'larger',backgroundColor:'#f8f9fa',padding:20}}>
-إِن تَسْتَفْتِحُواْ فَقَدْ جَآءَكُمُ اُ۬لْفَتْحُۖ وَإِن تَنتَهُواْ فَهُوَ خَيْر ࣱ لَّكُمْۖ وَإِن تَعُودُواْ نَعُدْۖ وَلَن تُغْنِيَ عَنكُمْ فِئَتُكُمْ شَئْا ࣰ وَلَوْ كَثُرَتْۖ وَأَنَّ اَ۬للَّهَ مَعَ اَ۬لْمُومِنِينَۖ
+إِن تَسْتَفْتِحُواْ فَقَدْ جَآءَكُمُ اُ۬لْفَتْحُۖ وَإِن تَنتَهُواْ فَهُوَ خَيْرࣱ لَّكُمْۖ وَإِن تَعُودُواْ نَعُدْۖ وَلَن تُغْنِيَ عَنكُمْ فِئَتُكُمْ شَئْاࣰ وَلَوْ كَثُرَتْۖ وَأَنَّ اَ۬للَّهَ مَعَ اَ۬لْمُومِنِينَۖ
 </div>
 <div style={{backgroundColor:'#f8f9fa',padding:20, marginBottom: 10}}><table> <thead> <tr> <th>Details</th> <th></th> </tr> </thead> <tbody> <tr><td>Author</td><td>Quran Warsh</td></tr></tbody></table></div>
 
